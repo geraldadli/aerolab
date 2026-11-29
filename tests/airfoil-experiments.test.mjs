@@ -40,3 +40,17 @@ test('AI output cannot invent GUI actions or choose arbitrary selectors',()=>{
  const prompt=coachPrompt(DEFAULT_EXPERIMENT,fixtures,makeGuidance(DEFAULT_EXPERIMENT,fixtures),'beginner',{});
  assert.match(prompt,/non-technical learner/);assert.match(prompt,/Do not invent pressure fields/);assert.match(prompt,/XFOIL/);
 });
+
+test('AI answers a typed question with the current experiment and keeps the blank-question shortcut', () => {
+ const state = { ...DEFAULT_EXPERIMENT, airfoilId: 'clarky', alphaDeg: 6 };
+ const args = [state, fixtures, makeGuidance(state, fixtures), 'beginner', {}];
+ const prompt = coachPrompt(...args, '  Why does "chord" matter?  ');
+ const context = JSON.parse(prompt.split('\n').at(-1));
+ assert.match(prompt, /Answer the learnerQuestion field directly/);
+ assert.equal(context.learnerQuestion, 'Why does "chord" matter?');
+ assert.equal(context.state.airfoilId, 'clarky');
+ assert.equal(context.flow.alphaDeg, 6);
+ assert.equal(context.results[0].dragPerSpan, sectionLoads(fixtures[0], conditions(state)).dragPerSpan);
+ assert.match(context.pitchingMomentReference, /quarter-chord/);
+ assert.equal(coachPrompt(...args, '   '), coachPrompt(...args));
+});

@@ -1,5 +1,5 @@
 import { compareAirfoils, airfoilCurve, cloudJSON } from './airfoil-data.js';
-import { AIRFOIL_NAMES, DEFAULT_EXPERIMENT, FOCUS_TARGETS, AIRFOIL_COACH_SCHEMA, conditions, sectionLoads, validateDataset, makeGuidance, experimentChange, nearestMeasurement, coachPrompt, parseCoachAnswer } from './airfoil-experiments.js?v=2';
+import { AIRFOIL_NAMES, DEFAULT_EXPERIMENT, FOCUS_TARGETS, AIRFOIL_COACH_SCHEMA, conditions, sectionLoads, validateDataset, makeGuidance, experimentChange, nearestMeasurement, coachPrompt, parseCoachAnswer } from './airfoil-experiments.js?v=3';
 import { connectFirebase, isConnected, setCloudAllowed, askCoach, deviceAvailability, prepareLocal, isDevicePrepared } from './firebase-client.js?v=0.1.4';
 import { FIREBASE_CONFIG, APP_CHECK_SITE_KEY } from './firebase-config.js';
 
@@ -9,6 +9,9 @@ let dataset=null, validation=null, measured=null, measurementPromise=null;
 let state={...DEFAULT_EXPERIMENT}, results=[], level='beginner', baseline=null, guidance=null, revision=0, busy=false, aiFocus='comparison';
 let device = 'checking', preparing = false, coachMessage = '';
 const cloudConsent = $('#cloud-coach-consent');
+const questionForm = $('#airfoil-question-form');
+const questionField = $('#airfoil-question');
+const askButton = $('#ask-airfoil-coach');
 const fmt=(n,d=1)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 async function loadData() {
@@ -152,7 +155,8 @@ function paintCoach() {
     : device === 'unavailable' ? 'Local AI is unavailable here. Allow cloud fallback to get an AI explanation.' : availability);
   $('#airfoil-ai-mode').textContent = cloudConsent.checked ? 'Local AI + cloud fallback' : 'On-device only';
   const canAsk = prepared || device === 'available' || cloudConsent.checked;
-  $('#ask-airfoil-coach').disabled = busy || preparing || !results.length || !canAsk;
+  askButton.disabled = busy || preparing || !results.length || !canAsk;
+  askButton.textContent = questionField.value.trim() ? 'Ask AI ✳' : 'Explain this experiment with AI ✳';
   $('#prepare-airfoil-coach').hidden = device === 'unavailable' || prepared;
   $('#prepare-airfoil-coach').disabled = busy || preparing || device === 'checking';
 }
@@ -194,11 +198,22 @@ $('#prepare-airfoil-coach').addEventListener('click', async () => {
     paintCoach();
   }
 });
-$('#ask-airfoil-coach').addEventListener('click', async () => {
-  if ($('#ask-airfoil-coach').disabled) return;
+questionField.addEventListener('input', () => {
+  revision++;
+  $('#ai-answer').hidden = true;
+  setCoachStatus(busy ? 'Question changed. Ask again when ready.' : '');
+});
+questionField.addEventListener('keydown', event => {
+  if (event.key !== 'Enter' || event.shiftKey || event.isComposing) return;
+  event.preventDefault();
+  if (!askButton.disabled) questionForm.requestSubmit(askButton);
+});
+questionForm.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (askButton.disabled) return;
   const captured = revision;
   const current = () => captured === revision;
-  const prompt = coachPrompt({ ...state }, results, guidance, level, validation?.aggregate?.[state.airfoilId]);
+  const prompt = coachPrompt(state, results, guidance, level, validation?.aggregate?.[state.airfoilId], questionField.value);
   const fallback = guidance.focus;
   busy = true;
   $('#ai-answer').hidden = true;

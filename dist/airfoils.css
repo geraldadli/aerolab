@@ -3,3 +3,23 @@
 @media(max-width:1180px){.airfoil-layout{grid-template-columns:230px minmax(0,1fr)}.experiment-coach{grid-column:1/-1;position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}.experiment-coach>.panel-heading,.experiment-coach>.coach-intro{grid-column:1/-1}.experiment-coach>.coach-intro{margin:0}.experiment-coach>.control-hint{grid-column:1}.experiment-coach .next-experiment{margin:0;border:0;padding:14px}.experiment-coach .ai-coach-block{grid-column:1/-1}.ai-coach-block .button{width:auto}.intro{flex-wrap:wrap}}
 @media(max-width:700px){.airfoil-layout{grid-template-columns:1fr}.airfoil-layout .controls{position:static;display:grid;grid-template-columns:1fr 1fr;gap:0 18px}.controls .panel-heading,.controls>.control-hint,.controls .foil-selector,.controls .technical-context,.controls>#reference-condition{grid-column:1/-1}.controls #target-flow{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;grid-column:1/-1}.controls .flow-context{grid-column:1/-1}.controls>#target-angle{grid-column:1/-1}.controls .control{margin-top:18px}.comparison-cards{gap:6px}.foil-card{padding:12px 8px}.foil-card dd{font-size:11px}.foil-card dl div{display:block}.foil-card dt{font-size:10px}.foil-card .efficiency dd{font-size:22px}.technical .foil-card .technical-only{display:block}.scene-footer{font-size:9px}.experiment-coach{display:block}.experiment-coach .coach-intro{margin:8px 0 16px}.experiment-coach .next-experiment{padding:16px 0}.baseline-panel{flex-wrap:wrap}.baseline-panel>div{flex-basis:100%}.chart-select{flex-direction:column;align-items:flex-end}.comparison-heading{align-items:flex-start}.comparison-heading .badge{font-size:8px}.tabs{gap:16px;overflow-x:auto;white-space:nowrap}.tabs a{font-size:12px}.tabs a span{display:none}.intro{padding:25px 0}.intro h1{font-size:30px}.mode-picker{padding:3px}.mode-picker button{font-size:11px}.topbar>.button{font-size:10px;padding:8px}.source-links{gap:12px}.evidence-panel{padding:20px}.polar-panel{padding:15px}.scene-heading{font-size:9px}.dataset-status{line-height:1.7}.control-hint{font-size:11px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.experiment-coach .ai-coach-block { margin-top: 8px; margin-bottom: 16px; }
+.experiment-coach #guidance-badge { margin-bottom: 8px; }
+.airfoil-question { display: grid; gap: 8px; margin-block: 10px; }
+.airfoil-question label { font-weight: 600; }
+.airfoil-question label span { font-weight: 400; color: var(--muted); }
+.airfoil-question textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  resize: vertical;
+}
+.airfoil-question textarea::placeholder { color: var(--muted); }
+.airfoil-question textarea:focus-visible { outline: 2px solid var(--green); }
+.airfoil-question .button { justify-self: start; }

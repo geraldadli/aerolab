@@ -4,9 +4,9 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090d0f"><meta name="description" content="Compare E387, SD7037 and Clark-Y in a guided virtual airfoil lab, using NeuralFoil predictions and UIUC wind-tunnel evidence.">
   <title>AeroLab — Airfoil Lab</title>
-  <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./airfoils.css">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./airfoils.css?v=2">
   <link rel="stylesheet" href="./console.css">
-  <script type="module" src="./airfoils.js?v=3"></script>
+  <script type="module" src="./airfoils.js?v=4"></script>
   <link rel="stylesheet" href="./coach-navigation.css?v=3">
   <script type="module" src="./coach-navigation.js?v=3"></script>
 </head>
@@ -41,13 +41,22 @@
       <section class="panel polar-panel"><div class="panel-heading"><h2>See the whole trend</h2><label class="chart-select">Plot <select id="plot-metric"><option value="cl">Lift coefficient</option><option value="cd">Drag coefficient</option><option value="liftToDrag">Lift / drag</option><option value="cm">Pitching moment</option></select></label></div><svg id="polar-chart" viewBox="0 0 650 260" role="img" aria-label="Airfoil curves across angle of attack"></svg><div class="polar-key"><span><i style="background:#82bcff"></i>E387</span><span><i style="background:#ffb26c"></i>SD7037</span><span><i style="background:#83e9ac"></i>Clark-Y</span></div><p class="control-hint">Dots mark your angle. Shaded regions are outside the −6° to 10° demo policy; they do not identify a measured stall boundary.</p><label class="checkbox"><input id="show-measurements" type="checkbox"> Show nearby wind-tunnel measurements for the selected airfoil</label><p id="measurement-note" class="control-hint" aria-live="polite"></p></section>
       <section class="panel baseline-panel"><div><h2>Change one thing. Learn why.</h2><p id="baseline-note">Pin these conditions, then change one input to compare.</p></div><button id="pin-condition" class="button small">Pin condition</button><button id="clear-condition" class="text-button" hidden>Clear</button></section>
     </div>
-    <aside class="panel experiment-coach" id="airfoil-coach" aria-label="Integrated experiment coach" tabindex="-1"><div class="panel-heading"><h2><span class="spark">✳</span> Your experiment coach</h2><span class="badge" id="guidance-badge">LIVE GUIDANCE</span></div><p class="coach-intro">What matters here, and what to try next.</p><div id="guidance" aria-live="polite"><h3 id="guidance-title">Getting the experiment ready</h3><p id="guidance-body">The airfoil data are loaded from the cloud.</p><button id="show-critical" class="text-button">Show me where ↗</button></div><div class="next-experiment"><span class="eyebrow">TRY ONE CHANGE</span><h3 id="next-title">Explore the angle</h3><p id="next-body"></p><button id="apply-experiment" class="button small primary" disabled>Try this experiment →</button></div><p class="control-hint">Live guidance uses transparent rules and calculated results. Ask AI for a tailored explanation.</p><div class="ai-coach-block">
-      <p class="control-hint"><span class="badge" id="airfoil-ai-mode">On-device only</span></p>
-      <label class="checkbox"><input id="cloud-coach-consent" type="checkbox" autocomplete="off"><span>Allow cloud fallback<small>Send experiment results to Google when on-device AI is unavailable.</small></span></label>
-      <button id="prepare-airfoil-coach" class="text-button" type="button" disabled>Prepare on-device</button>
-      <button id="ask-airfoil-coach" class="button small" type="button" disabled>Explain this experiment with AI ✳</button>
-      <p id="ai-status" class="control-hint" role="status">Checking on-device AI…</p>
-      <div id="ai-answer" hidden><span id="ai-source" class="badge"></span><p id="ai-summary"></p><p id="ai-reason"></p><button id="ai-focus" class="text-button">Highlight this in the lab ↗</button></div></div></aside>
+    <aside class="panel experiment-coach" id="airfoil-coach" aria-label="Integrated experiment coach" tabindex="-1">
+      <div class="panel-heading"><h2><span class="spark">✳</span> Your experiment coach</h2><span class="badge" id="airfoil-ai-mode">On-device only</span></div>
+      <div class="ai-coach-block">
+        <form id="airfoil-question-form" class="airfoil-question">
+          <label for="airfoil-question">Your question <span>(optional)</span></label>
+          <textarea id="airfoil-question" rows="3" maxlength="300" autocomplete="off" placeholder="e.g. Why does drag differ?"></textarea>
+          <button id="ask-airfoil-coach" class="button small" type="submit" disabled>Explain this experiment with AI ✳</button>
+        </form>
+        <label class="checkbox"><input id="cloud-coach-consent" type="checkbox" autocomplete="off"><span>Allow cloud fallback<small>Send your question and experiment results to Google when on-device AI is unavailable.</small></span></label>
+        <button id="prepare-airfoil-coach" class="text-button" type="button" disabled>Prepare on-device</button>
+        <p id="ai-status" class="control-hint" role="status">Checking on-device AI…</p>
+        <div id="ai-answer" hidden><span id="ai-source" class="badge"></span><p id="ai-summary"></p><p id="ai-reason"></p><button id="ai-focus" class="text-button">Highlight this in the lab ↗</button></div>
+      </div>
+      <div id="guidance" aria-live="polite"><span class="badge" id="guidance-badge">LIVE GUIDANCE</span><h3 id="guidance-title">Getting the experiment ready</h3><p id="guidance-body">The airfoil data are loaded from the cloud.</p><button id="show-critical" class="text-button">Show me where ↗</button></div>
+      <div class="next-experiment"><span class="eyebrow">TRY ONE CHANGE</span><h3 id="next-title">Explore the angle</h3><p id="next-body"></p><button id="apply-experiment" class="button small primary" disabled>Try this experiment →</button></div>
+    </aside>
   </div>
   <section id="evidence" class="panel evidence-panel coach-target" tabindex="-1"><div class="panel-heading"><h2>Evidence you can inspect</h2><span class="badge">PREDICTIONS ≠ MEASUREMENTS</span></div><p id="evidence-summary">Loading the model-to-measurement comparison…</p><div id="evidence-values"></div><details><summary>Model limits and how to read the evidence</summary><p>NeuralFoil xlarge predicts isolated, incompressible 2D sections. Ncrit = 9 and natural transition are fixed. The model was trained on XFOIL simulations. It does not provide a pressure field, full-wing induced drag, aircraft trim, structural loads, or flight certification.</p><p>UIUC clean E387 (C), SD7037 (D), and Clark-Y (B) measurements use as-built models that differ from nominal geometry. Lift/moment and drag come from separate runs. MAE means mean absolute coefficient discrepancy, not percent error or a pointwise uncertainty interval. The comparison uses exact measured angles and run-average Reynolds numbers, increasing-angle lift data, and angles from −6° to 10°. It is not an independent training-data holdout.</p><p>Coefficient lookup interpolates in angle and log(Re). No extrapolation is allowed. Diagnostic confidence below 0.8 triggers a guidance rule; it is not a probability of correctness. The suggested angle range is an application policy, not an established physical limit.</p></details><div class="source-links"><a href="https://www.kaggle.com/code/geraldadli/aerolab-neuralfoil-kaggle" target="_blank" rel="noreferrer">Kaggle method &amp; results ↗</a><a href="https://m-selig.ae.illinois.edu/pd.html" target="_blank" rel="noreferrer">UIUC wind-tunnel program ↗</a><a href="https://github.com/peterdsharpe/NeuralFoil" target="_blank" rel="noreferrer">NeuralFoil ↗</a><a href="./airfoil-data/v1/sources/uiuc-volume03/GPL.TXT" target="_blank" rel="noreferrer">Source license &amp; notices ↗</a></div></section>
   <footer><span>AeroLab / Learn the trade-off before choosing the shape.</span><span>Cloud data · no persistent dataset cache</span></footer>

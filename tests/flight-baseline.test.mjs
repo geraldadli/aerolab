@@ -23,8 +23,8 @@ test('stage 1A: the legacy design lab retains its frozen simulation assets',()=>
     'dist/airfoils.js', 'dist/app.js', 'dist/index.html', 'dist/physics.js'
   ]);
   for(const [path,expected] of Object.entries(baseline.sourceSha256)){
-    // Shared navigation, caching, and Firebase can change while the solver stays frozen.
-    if (['dist/flight.html', 'dist/sw.js', 'dist/firebase-client.js'].includes(path) || aerodynamicsLabFiles.has(path)) continue;
+    // Shared UI and deployment-specific Firebase settings don't define the solver.
+    if (['dist/flight.html', 'dist/sw.js', 'dist/firebase-client.js', 'dist/firebase-config.js'].includes(path) || aerodynamicsLabFiles.has(path)) continue;
     assert.equal(createHash('sha256').update(readFileSync(new URL('../'+path,import.meta.url))).digest('hex'),expected,path);
   }
 });

@@ -27,7 +27,7 @@ Run `npm test` for the numerical, replay, and data-handling tests. Run `npm run 
 - **Airfoil Lab.** Compare E387, SD7037, and Clark-Y at a common condition. Send SD7037 to Wing Fundamentals to recalculate the finite-wing estimate using its section data.
 - **Aircraft Flight.** Replay calm air and a 0.10 m/s crosswind from either side. Scrub the 3D aircraft, inspect color-coded forces, and download the run. The **Design & weather lab** is a separate model for comparing trainer designs across environmental and payload conditions.
 
-Use **AI coaches** in the workspace navigation to go directly to the Wing Fundamentals, Airfoil Lab, or Design & weather coach. The menu identifies which coaches use hybrid or cloud inference.
+Use **Go to coach** in Wing Fundamentals, Airfoil Lab, or Design & weather to open that page’s coach. Start an explanation from the coach panel.
 
 ## Test Hybrid AI on the live site
 

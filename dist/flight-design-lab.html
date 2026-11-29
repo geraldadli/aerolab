@@ -6,15 +6,15 @@
   <title>AeroLab — Flight Control</title>
   <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./console.css"><link rel="stylesheet" href="./flight.css">
   <script type="module" src="./flight.js"></script>
-  <link rel="stylesheet" href="./coach-navigation.css">
-  <script type="module" src="./coach-navigation.js"></script>
+  <link rel="stylesheet" href="./coach-navigation.css?v=2">
+  <script type="module" src="./coach-navigation.js?v=2"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to aircraft lab</a>
 <header class="topbar"><a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 27C7 15 20 8 35 21L6 27Z" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Aero<span class="brand-light">Lab</span><small>FLIGHT SIMULATION</small></span></a><span class="console-tag">SIMULATION / TRAINER 01</span><a class="button small" href="https://github.com/peterdsharpe/AeroSandbox" target="_blank" rel="noreferrer">AeroSandbox repository ↗</a></header>
 <main id="main">
   <section class="intro"><div><p class="eyebrow"><span></span> AEROSANDBOX / AIRCRAFT DESIGN LAB</p><h1>Flight <em>control.</em></h1><p class="intro-copy">Change the conditions. Watch the takeoff. Compare the designs.</p></div><div class="intro-code"><strong>TRAINER / 01</strong>OBJECTIVE: CLEAR 15 M<br><a href="#model-source">MODEL &amp; SOURCE ↗</a></div></section>
-  <nav class="tabs" aria-label="Workspaces"><a class="tab active" href="./flight.html" aria-current="page">Aircraft flight</a><a class="tab" href="./airfoils.html">Aerodynamics</a></nav>
+  <nav class="tabs" aria-label="Workspaces"><a class="tab active" href="./flight.html" aria-current="page">Aircraft flight</a><a class="tab" href="./airfoils.html">Aerodynamics</a><a class="tab coach-jump" href="#design-coach">Go to coach <span aria-hidden="true">↓</span></a></nav>
   <p class="flight-status" id="flight-status" role="status">Loading the AeroSandbox aircraft model…</p>
   <div class="flight-layout">
     <aside class="panel controls flight-controls" aria-label="Flight conditions">

@@ -7,15 +7,15 @@
   <link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./airfoils.css">
   <link rel="stylesheet" href="./console.css">
   <script type="module" src="./airfoils.js?v=2"></script>
-  <link rel="stylesheet" href="./coach-navigation.css">
-  <script type="module" src="./coach-navigation.js"></script>
+  <link rel="stylesheet" href="./coach-navigation.css?v=2">
+  <script type="module" src="./coach-navigation.js?v=2"></script>
 </head>
 <body class="airfoil-lab">
 <a class="skip-link" href="#main">Skip to airfoil lab</a>
 <header class="topbar"><a class="brand" href="./" aria-label="AeroLab home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 27C7 15 20 8 35 21L6 27Z" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Aero<span class="brand-light">Lab</span><small>FLIGHT SIMULATION</small></span></a><span class="console-tag">SIMULATION / AIRFOIL 02</span><a class="button small" href="https://www.kaggle.com/code/geraldadli/aerolab-neuralfoil-kaggle" target="_blank" rel="noreferrer">View cloud notebook ↗</a></header>
 <main id="main">
   <section class="intro"><div><p class="eyebrow"><span></span> NEURALFOIL / SECTION ANALYSIS</p><h1>Airfoil <em>comparison.</em></h1><p class="intro-copy">Compare section shapes at the same conditions. NeuralFoil predictions + wind-tunnel evidence.</p></div><div class="mode-picker" role="group" aria-label="Explanation level"><button data-level="beginner" aria-pressed="true">Plain language</button><button data-level="technical" aria-pressed="false">Technical</button></div></section>
-  <nav class="tabs" aria-label="Workspaces"><a class="tab" href="./flight.html">Aircraft flight</a><a class="tab active" href="./airfoils.html" aria-current="true">Aerodynamics</a></nav>
+  <nav class="tabs" aria-label="Workspaces"><a class="tab" href="./flight.html">Aircraft flight</a><a class="tab active" href="./airfoils.html" aria-current="true">Aerodynamics</a><a class="tab coach-jump" href="#airfoil-coach">Go to coach <span aria-hidden="true">↓</span></a></nav>
     <nav class="aero-tabs" aria-label="Aerodynamics tools"><a href="./airfoils.html" class="active" aria-current="page">Airfoil comparison</a><a href="./">Wing fundamentals</a></nav>
   <div class="dataset-status" id="dataset-status" role="status">Connecting to the cloud airfoil dataset…</div>
   <div id="load-error" class="warning" hidden><p id="load-error-text"></p><button class="button small" id="retry-data">Retry cloud connection</button></div>

@@ -1,0 +1,394 @@
+{
+  "sectionDataSha256": "6aa017eff3759b1e195ec190411f82a8b97b83e94a6af4c85784a4636b2ca17a",
+  "coordinatesSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+  "trainerTableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+  "payloadReplaySha256": "12b16779c7d97b33ad31d48f838a0e78429cde1a19077f2b26c390d02b00a1a6",
+  "measuredPolarMethodSha256": "0f18f2e4b594252b7a15c9c501055dfd94b6d2060623b081c8c1155618cc4ce4",
+  "methodSha256": "2c73b5d4da8ac6042156f6a8d39a0470011dd56895c1cb17fb969b6a37139561",
+  "levelStallSha256": "a34ea5fb97b9b41e7a6bf7d0a9d1414e4527cab885fa5c8904c7c068b5e6f3a2",
+  "continuationSha256": "3cd9e0c94d6ea3d721cffae87335b264a71a84c9270d95a56d96c626ad064c5e",
+  "massKg": 2.531337111469594,
+  "pitchInertiaKgM2": 0.256794234746579,
+  "initialHeightReferenceM": 0.0,
+  "entryDurationS": 0.12,
+  "entryElevatorDeltaDeg": -0.5,
+  "elevatorRateLimitDegS": 45.0,
+  "recoveryAlphaBandDeg": [
+    -4.0,
+    8.0
+  ],
+  "recoveryMinimumAirspeedMs": 8.0,
+  "recoveryPitchRateLimitDegS": 12.0,
+  "recoveryHoldS": 0.5,
+  "massModel": "archived loaded aft-centerline case",
+  "unsteadySeparationValidated": false,
+  "physicalRecoveryValidated": false,
+  "sectionModel": "steady UIUC increasing-angle lift and moment, modeled section drag and tail",
+  "nominalRunSha256": "64411d0a211a75b1b1ff6ab387f687412ec14a6aac99c210e90065070d2d8302",
+  "limitM2s": 0.1,
+  "equationResidualLimit": 1e-07,
+  "referenceChordM": 0.2640555555555556,
+  "nominalComparison": "archived one-chord cases",
+  "resolutionAndStepComparison": [
+    {
+      "mesh": 4,
+      "chordTransitTimes": 0.5,
+      "stepS": 0.01,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.017105388292779355,
+      "stopTimeS": 1.9600000000000015,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.460000000000001,
+        "confirmedS": 1.9600000000000015,
+        "timeFromCommandS": 1.8400000000000016,
+        "heightLostFromStartM": 1.9656364429792559
+      },
+      "maxCirculationChangeM2s": 0.014543810724827577,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 2.6573683744146592e-05,
+      "peakAlphaDeg": 13.11516527199402,
+      "peakNoseDownRateDegS": -21.600177409638736
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 0.5,
+      "stepS": 0.005,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.017105388292779355,
+      "stopTimeS": 1.9549999999999803,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.454999999999991,
+        "confirmedS": 1.9549999999999803,
+        "timeFromCommandS": 1.8349999999999804,
+        "heightLostFromStartM": 1.955270802283969
+      },
+      "maxCirculationChangeM2s": 0.007176901086719312,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 6.565628122956468e-06,
+      "peakAlphaDeg": 13.114839196586978,
+      "peakNoseDownRateDegS": -21.60884188587323
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 0.5,
+      "stepS": 0.0025,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.017105388292779355,
+      "stopTimeS": 1.9524999999999695,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.4524999999999801,
+        "confirmedS": 1.9524999999999695,
+        "timeFromCommandS": 1.8324999999999694,
+        "heightLostFromStartM": 1.9501274230648549
+      },
+      "maxCirculationChangeM2s": 0.0035700127669493487,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 1.6316920188330641e-06,
+      "peakAlphaDeg": 13.114522781027393,
+      "peakNoseDownRateDegS": -21.60954105246887
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 1.0,
+      "stepS": 0.01,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.03421077658555871,
+      "stopTimeS": 1.9700000000000015,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.470000000000001,
+        "confirmedS": 1.9700000000000015,
+        "timeFromCommandS": 1.8500000000000014,
+        "heightLostFromStartM": 1.9734324041771698
+      },
+      "maxCirculationChangeM2s": 0.012669437086939322,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 2.6857362659171713e-05,
+      "peakAlphaDeg": 13.126335766575563,
+      "peakNoseDownRateDegS": -22.0743605339374
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 1.0,
+      "stepS": 0.005,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.03421077658555871,
+      "stopTimeS": 1.96499999999998,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.4649999999999908,
+        "confirmedS": 1.96499999999998,
+        "timeFromCommandS": 1.8449999999999802,
+        "heightLostFromStartM": 1.9630734292283964
+      },
+      "maxCirculationChangeM2s": 0.006335734880265648,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 6.636253198522013e-06,
+      "peakAlphaDeg": 13.125118210054689,
+      "peakNoseDownRateDegS": -22.075176539104596
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 1.0,
+      "stepS": 0.0025,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.03421077658555871,
+      "stopTimeS": 1.9624999999999693,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.46249999999998,
+        "confirmedS": 1.9624999999999693,
+        "timeFromCommandS": 1.8424999999999692,
+        "heightLostFromStartM": 1.9579098651252378
+      },
+      "maxCirculationChangeM2s": 0.003162818698196096,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 1.649335619191561e-06,
+      "peakAlphaDeg": 13.124949643823685,
+      "peakNoseDownRateDegS": -22.076622116461916
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 2.0,
+      "stepS": 0.01,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.06842155317111742,
+      "stopTimeS": 1.9900000000000015,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.490000000000001,
+        "confirmedS": 1.9900000000000015,
+        "timeFromCommandS": 1.8700000000000014,
+        "heightLostFromStartM": 1.9887617897005834
+      },
+      "maxCirculationChangeM2s": 0.012996589389732,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 2.7387195185468727e-05,
+      "peakAlphaDeg": 13.142793338877462,
+      "peakNoseDownRateDegS": -23.07127472990004
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 2.0,
+      "stepS": 0.005,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.06842155317111742,
+      "stopTimeS": 1.9849999999999797,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.4849999999999903,
+        "confirmedS": 1.9849999999999797,
+        "timeFromCommandS": 1.8649999999999798,
+        "heightLostFromStartM": 1.9783705988516216
+      },
+      "maxCirculationChangeM2s": 0.0065162945333654965,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 6.767795291295897e-06,
+      "peakAlphaDeg": 13.142089877960647,
+      "peakNoseDownRateDegS": -23.070044681425212
+    },
+    {
+      "mesh": 4,
+      "chordTransitTimes": 2.0,
+      "stepS": 0.0025,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.06842155317111742,
+      "stopTimeS": 1.9849999999999688,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.4849999999999794,
+        "confirmedS": 1.9849999999999688,
+        "timeFromCommandS": 1.8649999999999687,
+        "heightLostFromStartM": 1.9783623208113035
+      },
+      "maxCirculationChangeM2s": 0.003259078289823303,
+      "maxNormalizedPanelDefect": 4.547762166851044e-11,
+      "maxEnergyBalanceErrorJPerKg": 1.6821127886146314e-06,
+      "peakAlphaDeg": 13.141773196775334,
+      "peakNoseDownRateDegS": -23.06961237243867
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 0.5,
+      "stepS": 0.01,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.017045588589251388,
+      "stopTimeS": 2.0000000000000013,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.500000000000001,
+        "confirmedS": 2.0000000000000013,
+        "timeFromCommandS": 1.8800000000000012,
+        "heightLostFromStartM": 2.041647962979302
+      },
+      "maxCirculationChangeM2s": 0.013946996981859,
+      "maxNormalizedPanelDefect": 3.110886364052609e-11,
+      "maxEnergyBalanceErrorJPerKg": 2.538094290471804e-05,
+      "peakAlphaDeg": 13.120832611788932,
+      "peakNoseDownRateDegS": -21.18252056975442
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 0.5,
+      "stepS": 0.005,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.017045588589251388,
+      "stopTimeS": 1.9999999999999793,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.49999999999999,
+        "confirmedS": 1.9999999999999793,
+        "timeFromCommandS": 1.8799999999999795,
+        "heightLostFromStartM": 2.041593677863608
+      },
+      "maxCirculationChangeM2s": 0.006844439272786718,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 6.2677842684877305e-06,
+      "peakAlphaDeg": 13.119784014932351,
+      "peakNoseDownRateDegS": -21.190980724112947
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 0.5,
+      "stepS": 0.0025,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.017045588589251388,
+      "stopTimeS": 1.9999999999999685,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.4999999999999791,
+        "confirmedS": 1.9999999999999685,
+        "timeFromCommandS": 1.8799999999999684,
+        "heightLostFromStartM": 2.0415700442633913
+      },
+      "maxCirculationChangeM2s": 0.0034033078211153367,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 1.557359157189353e-06,
+      "peakAlphaDeg": 13.119623167134405,
+      "peakNoseDownRateDegS": -21.190921606839993
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 1.0,
+      "stepS": 0.01,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.034091177178502775,
+      "stopTimeS": 2.010000000000001,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.5100000000000011,
+        "confirmedS": 2.010000000000001,
+        "timeFromCommandS": 1.890000000000001,
+        "heightLostFromStartM": 2.0505249424004517
+      },
+      "maxCirculationChangeM2s": 0.01222943551554831,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 2.566360720734906e-05,
+      "peakAlphaDeg": 13.1302154820811,
+      "peakNoseDownRateDegS": -21.67841279892663
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 1.0,
+      "stepS": 0.005,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.034091177178502775,
+      "stopTimeS": 2.0099999999999794,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.5099999999999898,
+        "confirmedS": 2.0099999999999794,
+        "timeFromCommandS": 1.8899999999999793,
+        "heightLostFromStartM": 2.0504467165291054
+      },
+      "maxCirculationChangeM2s": 0.00611455522507473,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 6.338659968463389e-06,
+      "peakAlphaDeg": 13.129714519106264,
+      "peakNoseDownRateDegS": -21.67754790573419
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 1.0,
+      "stepS": 0.0025,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.034091177178502775,
+      "stopTimeS": 2.0074999999999683,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.507499999999979,
+        "confirmedS": 2.0074999999999683,
+        "timeFromCommandS": 1.8874999999999682,
+        "heightLostFromStartM": 2.045269890335945
+      },
+      "maxCirculationChangeM2s": 0.003053241233543391,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 1.5750169986006313e-06,
+      "peakAlphaDeg": 13.129387455863242,
+      "peakNoseDownRateDegS": -21.677634450370256
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 2.0,
+      "stepS": 0.01,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.06818235435700555,
+      "stopTimeS": 2.0300000000000007,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.5300000000000011,
+        "confirmedS": 2.0300000000000007,
+        "timeFromCommandS": 1.9100000000000006,
+        "heightLostFromStartM": 2.067729485182423
+      },
+      "maxCirculationChangeM2s": 0.01299278629158232,
+      "maxNormalizedPanelDefect": 2.116309917947634e-11,
+      "maxEnergyBalanceErrorJPerKg": 2.619541389314861e-05,
+      "peakAlphaDeg": 13.146179952646031,
+      "peakNoseDownRateDegS": -22.655937297896934
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 2.0,
+      "stepS": 0.005,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.06818235435700555,
+      "stopTimeS": 2.029999999999979,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.5299999999999894,
+        "confirmedS": 2.029999999999979,
+        "timeFromCommandS": 1.9099999999999788,
+        "heightLostFromStartM": 2.0676562855807576
+      },
+      "maxCirculationChangeM2s": 0.006504187592035859,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 6.470762025756471e-06,
+      "peakAlphaDeg": 13.144958728758416,
+      "peakNoseDownRateDegS": -22.654588736087714
+    },
+    {
+      "mesh": 8,
+      "chordTransitTimes": 2.0,
+      "stepS": 0.0025,
+      "stop": "recovery-window-confirmed",
+      "initialResponseAtReferenceChordS": 0.06818235435700555,
+      "stopTimeS": 2.027499999999968,
+      "passedPriorStopAngle": true,
+      "recovery": {
+        "windowStartedS": 1.5274999999999785,
+        "confirmedS": 2.027499999999968,
+        "timeFromCommandS": 1.9074999999999678,
+        "heightLostFromStartM": 2.0624497475726122
+      },
+      "maxCirculationChangeM2s": 0.003252412027165086,
+      "maxNormalizedPanelDefect": 2.099254103882231e-11,
+      "maxEnergyBalanceErrorJPerKg": 1.6079536688806684e-06,
+      "peakAlphaDeg": 13.144845696569169,
+      "peakNoseDownRateDegS": -22.656086563891797
+    }
+  ]
+}

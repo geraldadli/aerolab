@@ -1,0 +1,11 @@
+{
+  "reference": "c1d8aa1041f1b9640b61ba9ac524fb56b2b95e87145c6be8847dba4e89044a43",
+  "cases": {
+    "roll-negative": "7db7fa49774cdfae38cd0f2cf7ea778683f005207c7ed13a1d4221fb745326b3",
+    "roll-positive": "ee62595009e322e10dd0a38768411ab5537b28593c630d899dce0b221dda6094",
+    "pitch-negative": "80a39b15c8ae7f111e7d91962af058541bdd5ae285958c9277e18de714766728",
+    "pitch-positive": "3bda834a4f1669b58b10ff28accda2cb7b80a4e127c8efea91efbe780191002d",
+    "yaw-negative": "6de524fc7df6d59e69f78fed46a1b81f5ae1e4b87e145defdb8d4d8fd772a74f",
+    "yaw-positive": "e68ffc09c418086d06c791e91d5a98dacd3dc18bbbf3b07dd8c16e5f53ee5897"
+  }
+}

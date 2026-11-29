@@ -1,0 +1,4482 @@
+{
+  "schemaVersion": 1,
+  "scope": "250 g package at the aft station with 30 mm lateral offsets",
+  "packageMassKg": 0.25,
+  "packageDimensionsM": [
+    0.1,
+    0.06,
+    0.06
+  ],
+  "rotationTriggerMs": 11,
+  "controllers": {
+    "lateThrottle": 0.65,
+    "rotationThrottle": 0.35,
+    "elevatorAssistDeg": -0.75
+  },
+  "input": {
+    "candidateId": "s215-c875",
+    "mainWing": "SD7037",
+    "incidenceDeltaDeg": -1,
+    "coordinateSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+    "generatorSha256": "4b3a9138df469eddee5cbdc8a16407e8acfc2b6a28ff3f08125afc7cde40072c",
+    "tables": {
+      "high": {
+        "tableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+        "holdoutSha256": "a11f8e30d6bab845a78ff19ac77eed65a09ac93ef96ccf6eee85fef4566a68bd"
+      },
+      "low": {
+        "tableSha256": "e9b38027cca78ba0895a6f0f87387a0a4661e7a664506103e3baee8cc7cde7ae",
+        "holdoutSha256": "3a6dc7551918045f8182db178cc6d519426978ff3e4eb3adb274cb809b123b36"
+      }
+    }
+  },
+  "refinementLimits": {
+    "liftoffTimeS": 0.02,
+    "relativeLiftoffDistance": 0.005,
+    "clearanceTimeS": 0.02,
+    "clearanceDistanceM": 0.05,
+    "terminalPositionM": 0.02,
+    "terminalRateRadS": 0.002,
+    "obstacleTimeS": 0.02
+  },
+  "maxClearanceStepDifferenceM": 0.000009789111601321565,
+  "sourceSha256": {
+    "scripts/verify-trainer-payload.mjs": "f78542508d9cbff0b001ac0ffa76078be63b1c5b27a0a4013fe2c06d1a8faad6",
+    "scripts/stage-trainer-payload.mjs": "99ce895ed6ec29263e6909d23a6de3a14dad125b9e60dff5a4de69ead028dc5f",
+    "simulation/trainer-payload.mjs": "1e072501a03fb61e8bd28b79d1701f78d2151a8c10c1d1ca443ecdca4b8a42f4",
+    "simulation/runtime/crosswind-assessment.js": "1ff35aa8e4a8a224375d4feb9252c11b65390cf6d2d9d1bb856db055513a944d",
+    "simulation/runtime/path-recovery.js": "e79d57c2683461e7736098c24e5c75f6d5aced9a07ef32801b6045831a6c3b50",
+    "docs/trainer-payload-position.json": "9ed60bfd1f8182573cf3fbb3defab5a2ec60459e9dcf90123da56037b8e5760a",
+    "docs/trainer-payload-crosswinds.json": "84eeba4a3c651bd703d978d08ce9cae9a2fa19c89121224ce246bd1c1bf4c186"
+  },
+  "cases": [
+    {
+      "condition": "calm",
+      "crosswindMs": 0,
+      "positions": [
+        {
+          "id": "aft-left",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": -0.03,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              -0.03,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              -0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24155712379090452,
+                -0.0010138927125803812,
+                -0.008202416179294658
+              ],
+              [
+                -0.0010138927125803812,
+                0.256794234746579,
+                1.9846110441421626e-21
+              ],
+              [
+                -0.008202416179294658,
+                1.9846110441421626e-21,
+                0.4843094117387845
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  -0.03,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              -0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              -0.0029628609978565026,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103175829917,
+            "rollDeg": -0.019058113448125514,
+            "wheelLoadsN": {
+              "main-left": 10.906724649505993,
+              "main-right": 10.56565122041543,
+              "nose": 3.3515612142718596
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719,
+              "rollMomentNm": -0.059749400526722014
+            }
+          },
+          "rows": [
+            {
+              "id": "aft-left",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true
+              },
+              "reason": null,
+              "peakClimbDriftM": 0.2213193111044318,
+              "peakClimbBankDeg": 1.237710964813841,
+              "rotationAirspeedMs": 11.000328012628053,
+              "pitchAtEstablishedDeg": 0.29283012960961724,
+              "mainWheelLoadsAtRotationN": [
+                2.777228603567463,
+                2.640934221139918
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689565188067958,
+              "clearanceS": 12.209999999999507,
+              "distanceTo15mM": 159.75937204766515,
+              "energyTo15mWh": 0.5894892011522642,
+              "heightAtClearanceM": 15.004207195403136,
+              "obstaclePassedS": 12.759999999999408,
+              "obstacleMarginM": 0.49714587649414277,
+              "end": {
+                "timeS": 14.999999999999051,
+                "positionWorldM": [
+                  202.30570486107433,
+                  0.0032718251879432017,
+                  -19.591782016789853
+                ],
+                "velocityWorldMs": [
+                  15.156624835511282,
+                  -0.0044177025543778526,
+                  -1.5682573649931324
+                ],
+                "orientationBodyToWorld": [
+                  0.9992480519397633,
+                  0.000008638104919204361,
+                  0.03877280675449528,
+                  0.000008737838076090245
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.00002998737929815837,
+                  0.0005000887927128213,
+                  -0.0000032091991208405395
+                ]
+              }
+            },
+            {
+              "id": "aft-left",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true
+              },
+              "reason": null,
+              "peakClimbDriftM": 0.22134966949715415,
+              "peakClimbBankDeg": 1.2379053685487218,
+              "rotationAirspeedMs": 11.000328114938448,
+              "pitchAtEstablishedDeg": 0.2928302130252354,
+              "mainWheelLoadsAtRotationN": [
+                2.777233439864301,
+                2.6409290016938938
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68956541125028,
+              "clearanceS": 12.210000000000889,
+              "distanceTo15mM": 159.75936559490623,
+              "energyTo15mWh": 0.5894892740106761,
+              "heightAtClearanceM": 15.004207804261483,
+              "obstaclePassedS": 12.760000000001138,
+              "obstacleMarginM": 0.497143537859964,
+              "end": {
+                "timeS": 15.000000000002137,
+                "positionWorldM": [
+                  202.30570672442664,
+                  0.003272900930823598,
+                  -19.591762980334387
+                ],
+                "velocityWorldMs": [
+                  15.15664006357868,
+                  -0.004418859797008034,
+                  -1.5682443372428296
+                ],
+                "orientationBodyToWorld": [
+                  0.9992480659977199,
+                  0.00000866030976455943,
+                  0.0387724444475414,
+                  0.000008739429084281844
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000029989867170308038,
+                  0.0005035314258584367,
+                  -0.0000032083175213557896
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.630309770223986e-8,
+            "clearanceTimeS": 1.3820056210533949e-12,
+            "clearanceDistanceM": 0.00000645275892452446,
+            "terminalPositionM": 0.000019036455466192592,
+            "terminalRateRadS": 0.000003442633145615457,
+            "obstacleTimeS": 1.730171561575844e-12,
+            "energyTo15mWh": 7.285841185922237e-8,
+            "obstacleMarginM": 0.000002338634178755683,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        },
+        {
+          "id": "aft",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": 0,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              0,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              0,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24135434524838845,
+                0,
+                -0.008202416179294658
+              ],
+              [
+                0,
+                0.256794234746579,
+                0
+              ],
+              [
+                -0.008202416179294658,
+                0,
+                0.4841066331962684
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  0,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              0,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              0,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103158728082,
+            "wheelLoadsN": {
+              "main-left": 10.73618793440418,
+              "main-right": 10.73618793440418,
+              "nose": 3.3515612153848187
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719
+            }
+          },
+          "rows": [
+            {
+              "id": "aft",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true
+              },
+              "reason": null,
+              "peakClimbDriftM": 0.02961396314908761,
+              "peakClimbBankDeg": 0.16551504711319287,
+              "rotationAirspeedMs": 11.000276440598432,
+              "pitchAtEstablishedDeg": 0.2928698705021074,
+              "mainWheelLoadsAtRotationN": [
+                2.7072366557948953,
+                2.7085007529771303
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689833769467588,
+              "clearanceS": 12.209999999999525,
+              "distanceTo15mM": 159.76126636993715,
+              "energyTo15mWh": 0.5894877394640335,
+              "heightAtClearanceM": 15.004373737446569,
+              "obstaclePassedS": 12.75999999999945,
+              "obstacleMarginM": 0.4972909117604676,
+              "end": {
+                "timeS": 14.99999999999912,
+                "positionWorldM": [
+                  202.30767674821627,
+                  -0.00008975945121165706,
+                  -19.591918271920445
+                ],
+                "velocityWorldMs": [
+                  15.156637895723607,
+                  -0.0003179847386306962,
+                  -1.5682238016840282
+                ],
+                "orientationBodyToWorld": [
+                  0.9992480821049645,
+                  -0.00012438011447664967,
+                  0.03877183129142602,
+                  0.0000061193464252725474
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000011440937188624775,
+                  0.0005028081986538643,
+                  -8.060703601836379e-7
+                ]
+              }
+            },
+            {
+              "id": "aft",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true
+              },
+              "reason": null,
+              "peakClimbDriftM": 0.029624372594686976,
+              "peakClimbBankDeg": 0.16562993883990734,
+              "rotationAirspeedMs": 11.000276545971955,
+              "pitchAtEstablishedDeg": 0.2928699864739148,
+              "mainWheelLoadsAtRotationN": [
+                2.7072470249713545,
+                2.7084901700193655
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68983400165547,
+              "clearanceS": 12.210000000000864,
+              "distanceTo15mM": 159.76126969097518,
+              "energyTo15mWh": 0.5894876277011927,
+              "heightAtClearanceM": 15.004367260873574,
+              "obstaclePassedS": 12.760000000001119,
+              "obstacleMarginM": 0.49728468907269985,
+              "end": {
+                "timeS": 15.000000000002087,
+                "positionWorldM": [
+                  202.307677273669,
+                  -0.00008945237373586704,
+                  -19.591914054753403
+                ],
+                "velocityWorldMs": [
+                  15.156637224392348,
+                  -0.0003183576901891033,
+                  -1.5682240359376707
+                ],
+                "orientationBodyToWorld": [
+                  0.9992480816730868,
+                  -0.00012437344359697322,
+                  0.038771842443316634,
+                  0.000006119896739239682
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000011443558637439532,
+                  0.0005027836476128441,
+                  -8.06341275713947e-7
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.696060604810495e-8,
+            "clearanceTimeS": 1.3393730569077889e-12,
+            "clearanceDistanceM": 0.000003321038036574464,
+            "terminalPositionM": 0.000004217167042241954,
+            "terminalRateRadS": 2.4551041020158017e-8,
+            "obstacleTimeS": 1.6697754290362354e-12,
+            "energyTo15mWh": 1.1176284087088817e-7,
+            "obstacleMarginM": 0.000006222687767731827,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        },
+        {
+          "id": "aft-right",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": 0.03,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              0.03,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24155712379090452,
+                0.0010138927125803812,
+                -0.008202416179294658
+              ],
+              [
+                0.0010138927125803812,
+                0.256794234746579,
+                -1.9846110441421626e-21
+              ],
+              [
+                -0.008202416179294658,
+                -1.9846110441421626e-21,
+                0.4843094117387845
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  0.03,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              0.0029628609978565026,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103175830012,
+            "rollDeg": 0.019058113448127786,
+            "wheelLoadsN": {
+              "main-left": 10.56565122041543,
+              "main-right": 10.906724649505993,
+              "nose": 3.3515612142718596
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719,
+              "rollMomentNm": 0.059749400526722014
+            }
+          },
+          "rows": [
+            {
+              "id": "aft-right",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true
+              },
+              "reason": null,
+              "peakClimbDriftM": 0.1566357247159465,
+              "peakClimbBankDeg": 0.967196129240047,
+              "rotationAirspeedMs": 11.00030145811436,
+              "pitchAtEstablishedDeg": 0.29291646293437573,
+              "mainWheelLoadsAtRotationN": [
+                2.637428045456021,
+                2.7761929110922647
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689731409655687,
+              "clearanceS": 12.209999999999479,
+              "distanceTo15mM": 159.76055169736475,
+              "energyTo15mWh": 0.5894836392740554,
+              "heightAtClearanceM": 15.004305797213181,
+              "obstaclePassedS": 12.759999999999389,
+              "obstacleMarginM": 0.49721928280736627,
+              "end": {
+                "timeS": 14.99999999999905,
+                "positionWorldM": [
+                  202.30691955393675,
+                  -0.0027536718970475175,
+                  -19.59191484956632
+                ],
+                "velocityWorldMs": [
+                  15.156623493283735,
+                  0.0034955830655509163,
+                  -1.5682570847260489
+                ],
+                "orientationBodyToWorld": [
+                  0.9992480130734106,
+                  -0.00025760388417163615,
+                  0.03877295445621586,
+                  0.000003437486964819335
+                ],
+                "angularVelocityBodyRadS": [
+                  0.000011172756584233952,
+                  0.0005015177687262546,
+                  0.000002129393266349881
+                ]
+              }
+            },
+            {
+              "id": "aft-right",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true
+              },
+              "reason": null,
+              "peakClimbDriftM": 0.15663010033672156,
+              "peakClimbBankDeg": 0.9671360162304296,
+              "rotationAirspeedMs": 11.000301560955378,
+              "pitchAtEstablishedDeg": 0.29291670993089414,
+              "mainWheelLoadsAtRotationN": [
+                2.637442854172451,
+                2.77617685687496
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689731633218887,
+              "clearanceS": 12.210000000000903,
+              "distanceTo15mM": 159.76054841648073,
+              "energyTo15mWh": 0.5894836128776078,
+              "heightAtClearanceM": 15.00430698431937,
+              "obstaclePassedS": 12.760000000001149,
+              "obstacleMarginM": 0.49721990605059396,
+              "end": {
+                "timeS": 15.00000000000214,
+                "positionWorldM": [
+                  202.3069201657297,
+                  -0.002753394958724195,
+                  -19.59191364914386
+                ],
+                "velocityWorldMs": [
+                  15.15662421729329,
+                  0.0034953090402860686,
+                  -1.5682570729369465
+                ],
+                "orientationBodyToWorld": [
+                  0.9992480132388579,
+                  -0.0002575993726609808,
+                  0.038772950222289916,
+                  0.0000034378086745194623
+                ],
+                "angularVelocityBodyRadS": [
+                  0.000011171579518607812,
+                  0.0005015460778325048,
+                  0.0000021293550370567747
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6330721882819695e-8,
+            "clearanceTimeS": 1.4246381851990009e-12,
+            "clearanceDistanceM": 0.000003280884016021446,
+            "terminalPositionM": 0.0000012004224601014357,
+            "terminalRateRadS": 2.8309106250260126e-8,
+            "obstacleTimeS": 1.7603696278456482e-12,
+            "energyTo15mWh": 2.6396447694310154e-8,
+            "obstacleMarginM": 6.232432276931377e-7,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "condition": "right-wind",
+      "crosswindMs": -0.1,
+      "positions": [
+        {
+          "id": "aft-left",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": -0.03,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              -0.03,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              -0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24155712379090452,
+                -0.0010138927125803812,
+                -0.008202416179294658
+              ],
+              [
+                -0.0010138927125803812,
+                0.256794234746579,
+                1.9846110441421626e-21
+              ],
+              [
+                -0.008202416179294658,
+                1.9846110441421626e-21,
+                0.4843094117387845
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  -0.03,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              -0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              -0.0029628609978565026,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103175829917,
+            "rollDeg": -0.019058113448125514,
+            "wheelLoadsN": {
+              "main-left": 10.906724649505993,
+              "main-right": 10.56565122041543,
+              "nose": 3.3515612142718596
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719,
+              "rollMomentNm": -0.059749400526722014
+            }
+          },
+          "rows": [
+            {
+              "id": "aft-left",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.3400000000002903,
+                "holdS": 8.479999999999137,
+                "peakCrossTrackM": 0.15164136635681166,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.14869791594615853,
+              "peakClimbBankDeg": 0.9561689573816738,
+              "rotationAirspeedMs": 11.000066700940124,
+              "pitchAtEstablishedDeg": 0.2927252628088032,
+              "mainWheelLoadsAtRotationN": [
+                2.7697269124337285,
+                2.6508913595345427
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.6884037026909,
+              "clearanceS": 12.209999999999546,
+              "distanceTo15mM": 159.75531531592762,
+              "energyTo15mWh": 0.5894869724981,
+              "heightAtClearanceM": 15.003260754086511,
+              "obstaclePassedS": 12.759999999999467,
+              "obstacleMarginM": 0.49617713280331266,
+              "end": {
+                "timeS": 14.999999999999108,
+                "positionWorldM": [
+                  202.3008994502073,
+                  0.002919345502473718,
+                  -19.591123772750898
+                ],
+                "velocityWorldMs": [
+                  15.156353130288723,
+                  -0.0026253744620619267,
+                  -1.5682163706160503
+                ],
+                "orientationBodyToWorld": [
+                  0.99924748110547,
+                  0.0008800841121552107,
+                  0.03877752163901303,
+                  -0.000027782455610527885
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.0000182448058024995,
+                  0.0004996655066388472,
+                  -0.000002715829072038465
+                ]
+              }
+            },
+            {
+              "id": "aft-left",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.3399999999996997,
+                "holdS": 8.480000000002889,
+                "peakCrossTrackM": 0.15166508995951367,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.14872163895816976,
+              "peakClimbBankDeg": 0.9563552634155172,
+              "rotationAirspeedMs": 11.000066776433332,
+              "pitchAtEstablishedDeg": 0.29272530985934886,
+              "mainWheelLoadsAtRotationN": [
+                2.769738265950771,
+                2.650879573807654
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688403919327342,
+              "clearanceS": 12.210000000000917,
+              "distanceTo15mM": 159.75530896247594,
+              "energyTo15mWh": 0.5894873305598325,
+              "heightAtClearanceM": 15.00328333240053,
+              "obstaclePassedS": 12.760000000001165,
+              "obstacleMarginM": 0.4961970238696374,
+              "end": {
+                "timeS": 15.000000000002185,
+                "positionWorldM": [
+                  202.30090687658338,
+                  0.0029199262783634375,
+                  -19.59113081263907
+                ],
+                "velocityWorldMs": [
+                  15.156356314698066,
+                  -0.0026260390991386076,
+                  -1.568213754520471
+                ],
+                "orientationBodyToWorld": [
+                  0.9992474850385838,
+                  0.0008800947020680021,
+                  0.03877742004807021,
+                  -0.000027781220155354105
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000018248036679640684,
+                  0.0004997719660663857,
+                  -0.0000027167378502911943
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5826274808612013e-8,
+            "clearanceTimeS": 1.3713474800169934e-12,
+            "clearanceDistanceM": 0.000006353451681206934,
+            "terminalPositionM": 0.000007426376072316998,
+            "terminalRateRadS": 1.0645942753848177e-7,
+            "obstacleTimeS": 1.6981971384666394e-12,
+            "energyTo15mWh": 3.580617324860924e-7,
+            "obstacleMarginM": 0.0000198910663247176,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        },
+        {
+          "id": "aft",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": 0,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              0,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              0,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24135434524838845,
+                0,
+                -0.008202416179294658
+              ],
+              [
+                0,
+                0.256794234746579,
+                0
+              ],
+              [
+                -0.008202416179294658,
+                0,
+                0.4841066331962684
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  0,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              0,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              0,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103158728082,
+            "wheelLoadsN": {
+              "main-left": 10.73618793440418,
+              "main-right": 10.73618793440418,
+              "nose": 3.3515612153848187
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719
+            }
+          },
+          "rows": [
+            {
+              "id": "aft",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.009999999999999787,
+                "holdS": 11.809999999999441,
+                "peakCrossTrackM": 0.03600681673494805,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.036000909059545214,
+              "peakClimbBankDeg": 0.18923018093075053,
+              "rotationAirspeedMs": 11.000252397895133,
+              "pitchAtEstablishedDeg": 0.292824030079298,
+              "mainWheelLoadsAtRotationN": [
+                2.6982529694145017,
+                2.7193356661449712
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688100334539557,
+              "clearanceS": 12.209999999999537,
+              "distanceTo15mM": 159.75683428287007,
+              "energyTo15mWh": 0.5894793496831113,
+              "heightAtClearanceM": 15.003316167016791,
+              "obstaclePassedS": 12.75999999999945,
+              "obstacleMarginM": 0.49621720863292396,
+              "end": {
+                "timeS": 14.99999999999912,
+                "positionWorldM": [
+                  202.30228324300825,
+                  0.0003532805832189778,
+                  -19.590987254997312
+                ],
+                "velocityWorldMs": [
+                  15.156297306190927,
+                  0.0011205514954042998,
+                  -1.5681889493796388
+                ],
+                "orientationBodyToWorld": [
+                  0.999247623397277,
+                  0.0007477738983223008,
+                  0.03877663013984442,
+                  -0.000030398818353507317
+                ],
+                "angularVelocityBodyRadS": [
+                  0.000004207135629883488,
+                  0.0005024630185833994,
+                  2.2146464868818894e-7
+                ]
+              }
+            },
+            {
+              "id": "aft",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.010000000000000675,
+                "holdS": 11.810000000002526,
+                "peakCrossTrackM": 0.036003370926726674,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.03599746425567264,
+              "peakClimbBankDeg": 0.1892164385243136,
+              "rotationAirspeedMs": 11.000252524175506,
+              "pitchAtEstablishedDeg": 0.292825179551928,
+              "mainWheelLoadsAtRotationN": [
+                2.6982693559871276,
+                2.719318629774794
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688100565288583,
+              "clearanceS": 12.210000000000887,
+              "distanceTo15mM": 159.75684009279615,
+              "energyTo15mWh": 0.5894792200409645,
+              "heightAtClearanceM": 15.003308791805722,
+              "obstaclePassedS": 12.760000000001119,
+              "obstacleMarginM": 0.4962103519302392,
+              "end": {
+                "timeS": 15.000000000002125,
+                "positionWorldM": [
+                  202.3022835397601,
+                  0.00035349089059052454,
+                  -19.590982622796762
+                ],
+                "velocityWorldMs": [
+                  15.156296408448181,
+                  0.0011203226214565579,
+                  -1.568188873059448
+                ],
+                "orientationBodyToWorld": [
+                  0.9992476233035421,
+                  0.0007477776843737293,
+                  0.03877663248252441,
+                  -0.00003039856366669912
+                ],
+                "angularVelocityBodyRadS": [
+                  0.000004205981467582532,
+                  0.0005024270561704913,
+                  2.2141324197504157e-7
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6857636610724603e-8,
+            "clearanceTimeS": 1.3500311979441904e-12,
+            "clearanceDistanceM": 0.000005809926079791694,
+            "terminalPositionM": 0.0000046322005502474894,
+            "terminalRateRadS": 3.596241290816562e-8,
+            "obstacleTimeS": 1.6697754290362354e-12,
+            "energyTo15mWh": 1.2964214679556108e-7,
+            "obstacleMarginM": 0.000006856702684743254,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        },
+        {
+          "id": "aft-right",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": 0.03,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              0.03,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24155712379090452,
+                0.0010138927125803812,
+                -0.008202416179294658
+              ],
+              [
+                0.0010138927125803812,
+                0.256794234746579,
+                -1.9846110441421626e-21
+              ],
+              [
+                -0.008202416179294658,
+                -1.9846110441421626e-21,
+                0.4843094117387845
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  0.03,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              0.0029628609978565026,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103175830012,
+            "rollDeg": 0.019058113448127786,
+            "wheelLoadsN": {
+              "main-left": 10.56565122041543,
+              "main-right": 10.906724649505993,
+              "nose": 3.3515612142718596
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719,
+              "rollMomentNm": 0.059749400526722014
+            }
+          },
+          "rows": [
+            {
+              "id": "aft-right",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.800000000000316,
+                "holdS": 8.019999999999104,
+                "peakCrossTrackM": 0.22970527462719284,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.22674786981955852,
+              "peakClimbBankDeg": 1.2173240550594968,
+              "rotationAirspeedMs": 11.000521538471627,
+              "pitchAtEstablishedDeg": 0.29293544801104865,
+              "mainWheelLoadsAtRotationN": [
+                2.6266549181705594,
+                2.7881937560679932
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.68742572354936,
+              "clearanceS": 12.209999999999539,
+              "distanceTo15mM": 159.7557994607754,
+              "energyTo15mWh": 0.5894684054410178,
+              "heightAtClearanceM": 15.003124740415574,
+              "obstaclePassedS": 12.75999999999945,
+              "obstacleMarginM": 0.49602743797607474,
+              "end": {
+                "timeS": 14.999999999999101,
+                "positionWorldM": [
+                  202.30095192274106,
+                  -0.003060750431003455,
+                  -19.59077425189911
+                ],
+                "velocityWorldMs": [
+                  15.156202299787997,
+                  0.005229625536024797,
+                  -1.5681952614225787
+                ],
+                "orientationBodyToWorld": [
+                  0.999247705469913,
+                  0.0006152962504659717,
+                  0.03877684150136846,
+                  -0.00003296688796319187
+                ],
+                "angularVelocityBodyRadS": [
+                  0.000021901890127471795,
+                  0.0005028625233658945,
+                  0.000002532093299070554
+                ]
+              }
+            },
+            {
+              "id": "aft-right",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.799999999999634,
+                "holdS": 8.020000000002982,
+                "peakCrossTrackM": 0.229704853098908,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.22674744731892402,
+              "peakClimbBankDeg": 1.2173008927225026,
+              "rotationAirspeedMs": 11.000521688201287,
+              "pitchAtEstablishedDeg": 0.29293566950385497,
+              "mainWheelLoadsAtRotationN": [
+                2.626676318942424,
+                2.7881708764955944
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687425948879524,
+              "clearanceS": 12.210000000000933,
+              "distanceTo15mM": 159.7557896716638,
+              "energyTo15mWh": 0.5894685729772109,
+              "heightAtClearanceM": 15.003138119142791,
+              "obstaclePassedS": 12.7600000000012,
+              "obstacleMarginM": 0.4960410257767496,
+              "end": {
+                "timeS": 15.000000000002213,
+                "positionWorldM": [
+                  202.3009526423865,
+                  -0.0030605252930669554,
+                  -19.590781345850967
+                ],
+                "velocityWorldMs": [
+                  15.1562035426257,
+                  0.005229441336881403,
+                  -1.5682007560999898
+                ],
+                "orientationBodyToWorld": [
+                  0.9992476988250407,
+                  0.0006152981011487555,
+                  0.03877701270509041,
+                  -0.000032966298952845215
+                ],
+                "angularVelocityBodyRadS": [
+                  0.000021895238021234425,
+                  0.000503022107839155,
+                  0.000002531759032233737
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6462566757149554e-8,
+            "clearanceTimeS": 1.3944401189291966e-12,
+            "clearanceDistanceM": 0.000009789111601321565,
+            "terminalPositionM": 0.0000070939518579393734,
+            "terminalRateRadS": 1.5958447326048977e-7,
+            "obstacleTimeS": 1.751487843648647e-12,
+            "energyTo15mWh": 1.675361931408048e-7,
+            "obstacleMarginM": 0.000013587800674841333,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "condition": "left-wind",
+      "crosswindMs": 0.1,
+      "positions": [
+        {
+          "id": "aft-left",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": -0.03,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              -0.03,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              -0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24155712379090452,
+                -0.0010138927125803812,
+                -0.008202416179294658
+              ],
+              [
+                -0.0010138927125803812,
+                0.256794234746579,
+                1.9846110441421626e-21
+              ],
+              [
+                -0.008202416179294658,
+                1.9846110441421626e-21,
+                0.4843094117387845
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  -0.03,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              -0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              -0.0029628609978565026,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103175829917,
+            "rollDeg": -0.019058113448125514,
+            "wheelLoadsN": {
+              "main-left": 10.906724649505993,
+              "main-right": 10.56565122041543,
+              "nose": 3.3515612142718596
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719,
+              "rollMomentNm": -0.059749400526722014
+            }
+          },
+          "rows": [
+            {
+              "id": "aft-left",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.450000000000152,
+                "holdS": 5.369999999999209,
+                "peakCrossTrackM": 0.30641079350416617,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.3034661717735575,
+              "peakClimbBankDeg": 1.4812476119858469,
+              "rotationAirspeedMs": 11.00076725447463,
+              "pitchAtEstablishedDeg": 0.29291611196651207,
+              "mainWheelLoadsAtRotationN": [
+                2.7814071495305335,
+                2.6344979315478763
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687013577332861,
+              "clearanceS": 12.209999999999464,
+              "distanceTo15mM": 159.75463187702326,
+              "energyTo15mWh": 0.5894636630293382,
+              "heightAtClearanceM": 15.002724610902542,
+              "obstaclePassedS": 12.759999999999367,
+              "obstacleMarginM": 0.4956397563605144,
+              "end": {
+                "timeS": 14.99999999999904,
+                "positionWorldM": [
+                  202.29962982603402,
+                  0.004273074161544899,
+                  -19.59052715479283
+                ],
+                "velocityWorldMs": [
+                  15.15616662385613,
+                  -0.006492254276347214,
+                  -1.568193671917355
+                ],
+                "orientationBodyToWorld": [
+                  0.9992474362868984,
+                  -0.0008629490087283048,
+                  0.03877904523412519,
+                  0.00004520839801273046
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.00003752728837065593,
+                  0.0005029483394683799,
+                  -0.0000032020354514656207
+                ]
+              }
+            },
+            {
+              "id": "aft-left",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.450000000000181,
+                "holdS": 5.370000000002349,
+                "peakCrossTrackM": 0.30644782278155136,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.3035032053399576,
+              "peakClimbBankDeg": 1.481425989103491,
+              "rotationAirspeedMs": 11.000767382935761,
+              "pitchAtEstablishedDeg": 0.2929161955812422,
+              "mainWheelLoadsAtRotationN": [
+                2.781405826156007,
+                2.634499265877205
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68701379180186,
+              "clearanceS": 12.210000000000887,
+              "distanceTo15mM": 159.75463255725583,
+              "energyTo15mWh": 0.5894637492989817,
+              "heightAtClearanceM": 15.002726156307054,
+              "obstaclePassedS": 12.760000000001115,
+              "obstacleMarginM": 0.4956389173825766,
+              "end": {
+                "timeS": 15.000000000002128,
+                "positionWorldM": [
+                  202.29963551387016,
+                  0.004274697503056775,
+                  -19.590527099527495
+                ],
+                "velocityWorldMs": [
+                  15.156162460893185,
+                  -0.00649365081378964,
+                  -1.5682019170288266
+                ],
+                "orientationBodyToWorld": [
+                  0.999247429777454,
+                  -0.0008629289980316089,
+                  0.03877921341113414,
+                  0.00004520962937608228
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.00003753285891206006,
+                  0.0004993030465128165,
+                  -0.00000320226797675202
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5669524577606617e-8,
+            "clearanceTimeS": 1.4228618283596006e-12,
+            "clearanceDistanceM": 6.802325742683024e-7,
+            "terminalPositionM": 0.000005687836136303304,
+            "terminalRateRadS": 0.0000036452929555633824,
+            "obstacleTimeS": 1.7479351299698465e-12,
+            "energyTo15mWh": 8.626964353997124e-8,
+            "obstacleMarginM": 8.389779377893092e-7,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        },
+        {
+          "id": "aft",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": 0,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              0,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              0,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24135434524838845,
+                0,
+                -0.008202416179294658
+              ],
+              [
+                0,
+                0.256794234746579,
+                0
+              ],
+              [
+                -0.008202416179294658,
+                0,
+                0.4841066331962684
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  0,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              0,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              0,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103158728082,
+            "wheelLoadsN": {
+              "main-left": 10.73618793440418,
+              "main-right": 10.73618793440418,
+              "nose": 3.3515612153848187
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719
+            }
+          },
+          "rows": [
+            {
+              "id": "aft",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.840000000000215,
+                "holdS": 8.979999999999224,
+                "peakCrossTrackM": 0.10021461619418781,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.10022411410489988,
+              "peakClimbBankDeg": 0.546301816243245,
+              "rotationAirspeedMs": 11.000462296850229,
+              "pitchAtEstablishedDeg": 0.29289014981581274,
+              "mainWheelLoadsAtRotationN": [
+                2.7120448429402284,
+                2.702102247061058
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687871515870869,
+              "clearanceS": 12.209999999999507,
+              "distanceTo15mM": 159.7569593979594,
+              "energyTo15mWh": 0.5894682358380053,
+              "heightAtClearanceM": 15.003049796589334,
+              "obstaclePassedS": 12.759999999999422,
+              "obstacleMarginM": 0.49595159265972555,
+              "end": {
+                "timeS": 14.999999999999119,
+                "positionWorldM": [
+                  202.30228588947048,
+                  -0.0003946095343793883,
+                  -19.590820429597372
+                ],
+                "velocityWorldMs": [
+                  15.15626261321819,
+                  -0.0019025079355241541,
+                  -1.5681977706464427
+                ],
+                "orientationBodyToWorld": [
+                  0.9992473044210345,
+                  -0.000994153010888951,
+                  0.03877930418089348,
+                  0.00004282911759879757
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000027736096827520218,
+                  0.0005045600724347405,
+                  -0.0000019097035629825647
+                ]
+              }
+            },
+            {
+              "id": "aft",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.839999999999784,
+                "holdS": 8.980000000002757,
+                "peakCrossTrackM": 0.10023213537873114,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.1002416411874434,
+              "peakClimbBankDeg": 0.5464638645780199,
+              "rotationAirspeedMs": 11.000462427752472,
+              "pitchAtEstablishedDeg": 0.2928903012118133,
+              "mainWheelLoadsAtRotationN": [
+                2.7120490393754086,
+                2.7020975501685016
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687871743052959,
+              "clearanceS": 12.210000000000868,
+              "distanceTo15mM": 159.7569653561747,
+              "energyTo15mWh": 0.5894680478513981,
+              "heightAtClearanceM": 15.00304080668503,
+              "obstaclePassedS": 12.760000000001122,
+              "obstacleMarginM": 0.4959452090508041,
+              "end": {
+                "timeS": 15.000000000002139,
+                "positionWorldM": [
+                  202.30228112334987,
+                  -0.0003941288358431648,
+                  -19.590815919717723
+                ],
+                "velocityWorldMs": [
+                  15.156265588432204,
+                  -0.001903049149563689,
+                  -1.568187777498867
+                ],
+                "orientationBodyToWorld": [
+                  0.9992473175893646,
+                  -0.000994144265179378,
+                  0.03877896508665342,
+                  0.000042830451207115116
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000027743396701261764,
+                  0.0005045406036623488,
+                  -0.000001911190583129633
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6597327495001883e-8,
+            "clearanceTimeS": 1.3606893389805919e-12,
+            "clearanceDistanceM": 0.000005958215297141578,
+            "terminalPositionM": 0.0000047661206110660714,
+            "terminalRateRadS": 1.9468772391754638e-8,
+            "obstacleTimeS": 1.6999734953060397e-12,
+            "energyTo15mWh": 1.8798660728069905e-7,
+            "obstacleMarginM": 0.0000063836089214674985,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        },
+        {
+          "id": "aft-right",
+          "stationFromEmptyCgM": -0.15,
+          "lateralFromCenterlineM": 0.03,
+          "payload": {
+            "massKg": 0.25,
+            "dimensionsM": [
+              0.1,
+              0.06,
+              0.06
+            ],
+            "cgBodyM": [
+              -0.2815,
+              0.03,
+              -0.00525
+            ]
+          },
+          "mass": {
+            "massKg": 2.531337111469594,
+            "cgBodyM": [
+              -0.1463143049892825,
+              0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.24155712379090452,
+                0.0010138927125803812,
+                -0.008202416179294658
+              ],
+              [
+                0.0010138927125803812,
+                0.256794234746579,
+                -1.9846110441421626e-21
+              ],
+              [
+                -0.008202416179294658,
+                -1.9846110441421626e-21,
+                0.4843094117387845
+              ]
+            ],
+            "components": [
+              {
+                "name": "Wing",
+                "massKg": 0.591078722141731,
+                "cgBodyM": [
+                  -0.12,
+                  0,
+                  -0.05
+                ],
+                "dimensionsM": [
+                  0.2625,
+                  2.15,
+                  0.035
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.22774878871123122,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.003454424136016856,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.23108253427481082
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Fuselage",
+                "massKg": 0.52,
+                "cgBodyM": [
+                  -0.28,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  1.3,
+                  0.12,
+                  0.12
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001248,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.07385733333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.07385733333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Tail and boom",
+                "massKg": 0.11882981789929195,
+                "cgBodyM": [
+                  -1,
+                  0,
+                  -0.08
+                ],
+                "dimensionsM": [
+                  0.6145152583139147,
+                  0.6694051826891625,
+                  0.30167112680864905
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.005338516387786047,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.004640645741983982,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.008176801583202995
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Battery",
+                "massKg": 0.55,
+                "cgBodyM": [
+                  -0.013521028367185287,
+                  0,
+                  0.01633327582511733
+                ],
+                "dimensionsM": [
+                  0.15,
+                  0.045,
+                  0.045
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.000185625,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.0011240625,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0011240625
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Motor and propeller",
+                "massKg": 0.23142857142857143,
+                "cgBodyM": [
+                  0.35,
+                  0,
+                  0
+                ],
+                "dimensionsM": [
+                  0.09,
+                  0.1,
+                  0.1
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.0003857142857142858,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00034907142857142857,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00034907142857142857
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Landing gear",
+                "massKg": 0.16,
+                "cgBodyM": [
+                  -0.17,
+                  0,
+                  0.12
+                ],
+                "dimensionsM": [
+                  0.06,
+                  0.3,
+                  0.18
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.001632,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00048,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.0012480000000000002
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Avionics",
+                "massKg": 0.11,
+                "cgBodyM": [
+                  -0.1,
+                  0,
+                  -0.01
+                ],
+                "dimensionsM": [
+                  0.08,
+                  0.05,
+                  0.025
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00002864583333333334,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00006439583333333334,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00008158333333333334
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              },
+              {
+                "name": "Payload",
+                "massKg": 0.25,
+                "cgBodyM": [
+                  -0.2815,
+                  0.03,
+                  -0.00525
+                ],
+                "dimensionsM": [
+                  0.1,
+                  0.06,
+                  0.06
+                ],
+                "inertiaBodyKgM2": [
+                  [
+                    0.00015,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.00028333333333333335,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0.00028333333333333335
+                  ]
+                ],
+                "distribution": "uniform equivalent cuboid",
+                "evidence": "assumed"
+              }
+            ],
+            "evidence": "Same assumed trainer components plus a secured cuboid payload."
+          },
+          "static": {
+            "cgBodyM": [
+              -0.1463143049892825,
+              0.0029628609978565026,
+              -0.005250000000000002
+            ],
+            "cgShiftM": [
+              -0.014814304989282517,
+              0.0029628609978565026,
+              -1.734723475976807e-18
+            ],
+            "pitchInertiaKgM2": 0.256794234746579,
+            "massKg": 2.531337111469594,
+            "weightN": 24.823937084193293,
+            "pitchDeg": 0.12074103175830012,
+            "rollDeg": 0.019058113448127786,
+            "wheelLoadsN": {
+              "main-left": 10.56565122041543,
+              "main-right": 10.906724649505993,
+              "nose": 3.3515612142718596
+            },
+            "snapshot11Ms": {
+              "airUpN": 20.16103180548321,
+              "pitchMomentNm": 0.002053770910180719,
+              "rollMomentNm": 0.059749400526722014
+            }
+          },
+          "rows": [
+            {
+              "id": "aft-right",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.009999999999999787,
+                "holdS": 11.809999999999402,
+                "peakCrossTrackM": 0.09092543283879738,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.08797231709414152,
+              "peakClimbBankDeg": 0.628387621157436,
+              "rotationAirspeedMs": 11.00024073439305,
+              "pitchAtEstablishedDeg": 0.2928736997970371,
+              "mainWheelLoadsAtRotationN": [
+                2.6431585613450124,
+                2.7695225953409968
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688345075987403,
+              "clearanceS": 12.209999999999516,
+              "distanceTo15mM": 159.75666989863078,
+              "energyTo15mWh": 0.5894714210145529,
+              "heightAtClearanceM": 15.003191918840772,
+              "obstaclePassedS": 12.75999999999944,
+              "obstacleMarginM": 0.4961019901815238,
+              "end": {
+                "timeS": 14.999999999999082,
+                "positionWorldM": [
+                  202.30217108517036,
+                  -0.0027856027998311417,
+                  -19.591108100383554
+                ],
+                "velocityWorldMs": [
+                  15.156317737664468,
+                  0.0018606774507395367,
+                  -1.5681882453545564
+                ],
+                "orientationBodyToWorld": [
+                  0.9992471723578301,
+                  -0.0011289584375566472,
+                  0.03877901994849344,
+                  0.000039994516313805685
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.000002728461936004446,
+                  0.0004983918133714073,
+                  0.000001343807438959299
+                ]
+              }
+            },
+            {
+              "id": "aft-right",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.010000000000001563,
+                "holdS": 11.810000000002578,
+                "peakCrossTrackM": 0.09091375516727179,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.08796063396248836,
+              "peakClimbBankDeg": 0.6282800113001996,
+              "rotationAirspeedMs": 11.000240821904438,
+              "pitchAtEstablishedDeg": 0.2928739186345003,
+              "mainWheelLoadsAtRotationN": [
+                2.6431675118133917,
+                2.769512692084951
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68834529944312,
+              "clearanceS": 12.210000000000921,
+              "distanceTo15mM": 159.75667003260665,
+              "energyTo15mWh": 0.589471489348128,
+              "heightAtClearanceM": 15.003190779977643,
+              "obstaclePassedS": 12.760000000001174,
+              "obstacleMarginM": 0.49608287447057187,
+              "end": {
+                "timeS": 15.000000000002178,
+                "positionWorldM": [
+                  202.3022055384039,
+                  -0.002785382583815507,
+                  -19.591057160132596
+                ],
+                "velocityWorldMs": [
+                  15.156323198806247,
+                  0.0018603486236690267,
+                  -1.5681962305075183
+                ],
+                "orientationBodyToWorld": [
+                  0.9992471579684143,
+                  -0.0011289523811646915,
+                  0.03877939090641357,
+                  0.000039993694810276434
+                ],
+                "angularVelocityBodyRadS": [
+                  -0.0000027472336180266713,
+                  0.0005026882613018733,
+                  0.000001344415691797793
+                ]
+              }
+            }
+          ],
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6324523619519526e-8,
+            "clearanceTimeS": 1.4050982599655981e-12,
+            "clearanceDistanceM": 1.3397587395047594e-7,
+            "terminalPositionM": 0.00005094025095786492,
+            "terminalRateRadS": 0.000004296447930466035,
+            "obstacleTimeS": 1.7337242752546445e-12,
+            "energyTo15mWh": 6.833357513169602e-8,
+            "obstacleMarginM": 0.000019115710951922438,
+            "classificationAgrees": true,
+            "passed": true
+          }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "condition": "calm",
+      "positions": [
+        {
+          "id": "aft-left",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.689565188067958,
+          "clearanceM": 159.75937204766515,
+          "peakClimbDriftCm": 22.134966949715416,
+          "settleTimeS": null
+        },
+        {
+          "id": "aft",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.689833769467588,
+          "clearanceM": 159.76126636993715,
+          "peakClimbDriftCm": 2.9624372594686976,
+          "settleTimeS": null
+        },
+        {
+          "id": "aft-right",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.689731409655687,
+          "clearanceM": 159.76055169736475,
+          "peakClimbDriftCm": 15.66357247159465,
+          "settleTimeS": null
+        }
+      ]
+    },
+    {
+      "condition": "right-wind",
+      "positions": [
+        {
+          "id": "aft-left",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.6884037026909,
+          "clearanceM": 159.75531531592762,
+          "peakClimbDriftCm": 14.872163895816975,
+          "settleTimeS": 3.3400000000002903
+        },
+        {
+          "id": "aft",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.688100334539557,
+          "clearanceM": 159.75683428287007,
+          "peakClimbDriftCm": 3.6000909059545214,
+          "settleTimeS": 0.009999999999999787
+        },
+        {
+          "id": "aft-right",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.68742572354936,
+          "clearanceM": 159.7557994607754,
+          "peakClimbDriftCm": 22.67478698195585,
+          "settleTimeS": 3.800000000000316
+        }
+      ]
+    },
+    {
+      "condition": "left-wind",
+      "positions": [
+        {
+          "id": "aft-left",
+          "fullPass": false,
+          "refinementPass": true,
+          "liftoffM": 13.687013577332861,
+          "clearanceM": 159.75463187702326,
+          "peakClimbDriftCm": 30.350320533995763,
+          "settleTimeS": 6.450000000000152
+        },
+        {
+          "id": "aft",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.687871515870869,
+          "clearanceM": 159.7569593979594,
+          "peakClimbDriftCm": 10.02416411874434,
+          "settleTimeS": 2.840000000000215
+        },
+        {
+          "id": "aft-right",
+          "fullPass": true,
+          "refinementPass": true,
+          "liftoffM": 13.688345075987403,
+          "clearanceM": 159.75666989863078,
+          "peakClimbDriftCm": 8.797231709414152,
+          "settleTimeS": 0.009999999999999787
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+--- a/runtime/calm-climb.js
++++ b/runtime/calm-climb.js
+@@ -2,7 +2,7 @@
+ import {createCalmTakeoff,runCalmTakeoff,takeoffCommand,batteryEnergyIncrementWh} from './calm-takeoff.js';
+ import {calibratedAirLoads} from './calibrated-air.js';
+ import {propulsionLoads} from './trainer-propulsion.js';
+-import {actuatorRamp} from './flight-actuators.js';
++import {actuatorRamp,ACTUATOR_LIMITS} from './flight-actuators.js';
+ import {stepRigidBody,airRelativeVelocityBody,eulerFromQuaternion} from './rigid-body.js';
+ import {wheelContactLoads} from './wheel-contact.js';
+ import {createTrainerEnvelope,aircraftClearance} from './aircraft-clearance.js';
+@@ -12,16 +12,18 @@
+ import {returnToPathCommand,PATH_GUIDANCE,COMPENSATED_PATH_GUIDANCE} from './path-guidance.js';
+ import {WIND_COMPENSATION,updateWindCompensation} from './wind-compensation.js';
+ import {steadyClimbEnvironment,CLIMB_CROSSWIND_VERSION} from './climb-crosswind.js';
++import {climbSubstepEnds,integrateClimbPathAtLimit} from './climb-limit-integration.mjs';
+ export const CLIMB_VERSION='trainer-calm-climb-4';
+ const rad=Math.PI/180,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),known=new WeakSet();
+ export function createCalmClimb(bench,options={}){
+-  const {lateralAllocation='nonlinear',returnToPath=lateralAllocation!=='legacy',steadyWindCompensation=returnToPath,...takeoffOptions}=options;
++  const {lateralAllocation='nonlinear',returnToPath=lateralAllocation!=='legacy',steadyWindCompensation=returnToPath,stabilizeClimbLimit=false,...takeoffOptions}=options;
+   if(typeof steadyWindCompensation!=='boolean'||steadyWindCompensation&&!returnToPath)throw new RangeError('Wind compensation requires path guidance and a boolean selection.');
+   if(typeof returnToPath!=='boolean'||returnToPath&&lateralAllocation==='legacy')throw new RangeError('Path guidance requires nonlinear allocation and a boolean selection.');
+   if(!['legacy','nonlinear'].includes(lateralAllocation))throw new RangeError('Unsupported lateral allocation mode.');
++  if(typeof stabilizeClimbLimit!=='boolean')throw new TypeError('A boolean climb integrator selection is required.');
+   const takeoff=createCalmTakeoff(bench,takeoffOptions);
+-  const model=freeze({version:lateralAllocation==='legacy'?'trainer-calm-climb-1':returnToPath?(steadyWindCompensation?CLIMB_VERSION:'trainer-calm-climb-3'):'trainer-calm-climb-2',windCompensation:steadyWindCompensation?WIND_COMPENSATION:null,pathGuidance:returnToPath?(steadyWindCompensation?COMPENSATED_PATH_GUIDANCE:PATH_GUIDANCE):null,takeoff,envelope:createTrainerEnvelope(bench.air.trainer),
+-    controller:{targetSpeedMs:15,targetFlightPathDeg:6,speedGain:.12,speedIntegralGain:.025,baseThrottle:.4,pathGain:1.2,pathIntegralGain:.3,baseAlphaDeg:-1.5,lateralAllocation,allocationVersion:lateralAllocation==='nonlinear'?LATERAL_ALLOCATION_VERSION:'legacy-one-degree-secant'},
++  const model=freeze({version:stabilizeClimbLimit?'trainer-climb-limit-2':lateralAllocation==='legacy'?'trainer-calm-climb-1':returnToPath?(steadyWindCompensation?CLIMB_VERSION:'trainer-calm-climb-3'):'trainer-calm-climb-2',windCompensation:steadyWindCompensation?WIND_COMPENSATION:null,pathGuidance:returnToPath?(steadyWindCompensation?COMPENSATED_PATH_GUIDANCE:PATH_GUIDANCE):null,takeoff,envelope:createTrainerEnvelope(bench.air.trainer),
++    controller:{...(stabilizeClimbLimit?{climbIntegral:'projected'}:{}),targetSpeedMs:15,targetFlightPathDeg:6,speedGain:.12,speedIntegralGain:.025,baseThrottle:.4,pathGain:1.2,pathIntegralGain:.3,baseAlphaDeg:-1.5,lateralAllocation,allocationVersion:lateralAllocation==='nonlinear'?LATERAL_ALLOCATION_VERSION:'legacy-one-degree-secant'},
+     mission:{planeHeightM:15,continuousClimbS:3,minClimbRateMs:.5,speedRangeMs:[13,17],flightPathRangeDeg:[4,8],maxBankDeg:3,maxHeadingDeg:3,maxCrossTrackM:2,maxDistanceM:400,clearanceHoldS:.5}});
+   known.add(model);return model;
+ }
+@@ -32,10 +34,13 @@
+   const [roll,pitch,yaw]=eulerFromQuaternion(s.orientationBodyToWorld);
+   return {airspeedMs,gammaDeg,climbRateMs:-velocity[2],bankDeg:roll/rad,pitchDeg:pitch/rad,headingDeg:yaw/rad};
+ }
++function climbAlphaDemand(controller,gammaDeg,integral){
++  return controller.baseAlphaDeg+controller.pathGain*(controller.targetFlightPathDeg-gammaDeg)+controller.pathIntegralGain*integral;
++}
+ export function climbGuidance(model,state,integrals={path:0,speed:0},environment=model.takeoff.environment){
+   requireModel(model);const v=flight(model,state,environment),c=model.controller;
+   if(!Number.isFinite(integrals.path)||!Number.isFinite(integrals.speed))throw new TypeError('Finite guidance integrals required.');
+-  return {pitchTargetDeg:clamp(v.gammaDeg+clamp(c.baseAlphaDeg+c.pathGain*(c.targetFlightPathDeg-v.gammaDeg)+c.pathIntegralGain*integrals.path,-3,6),-10,15),
++  return {pitchTargetDeg:clamp(v.gammaDeg+clamp(climbAlphaDemand(c,v.gammaDeg,integrals.path),-3,6),-10,15),
+     throttle:clamp(c.baseThrottle+c.speedGain*(c.targetSpeedMs-v.airspeedMs)+c.speedIntegralGain*integrals.speed,0,1)};
+ }
+ export function runCalmClimb(model,options={}){
+@@ -57,6 +62,7 @@
+   const t=model.takeoff,bench=t.bench,m=model.mission,dt=t.controller.periodS;
+   let s=baseline.state,actuators=baseline.actuators,energyWh=baseline.energyWh,ok=false,reason=baseline.reason,climbSince=null,sustained=null,clearanceSince=null,clearanceEvent=null;
+   const trace=baseline.trace.map(row=>({...row,clearance:aircraftClearance(model.envelope,row.state,m.planeHeightM)}));
++  const stabilizeClimbLimit=model.controller.climbIntegral==='projected';
+   let fullyCalibrated=true,integrals={path:0,speed:0},appliedImpulseBodyNms=[0,0,0],trimBiasRad=0;
+   if(baseline.ok)while(s.timeS+dt<=maxTimeS+1e-8){
+     // Loop bound uses absolute mission time, including the takeoff phase.
+@@ -68,7 +74,7 @@
+       const guidedCommand=model.pathGuidance?returnToPathCommand(bench.body,bench.gravityMs2,t.controller.rollAttitudeGain,s,initialCommand,trimBiasRad,model.pathGuidance):initialCommand;
+       const command=model.controller.lateralAllocation==='nonlinear'?refineClimbLateralCommand(bench,s,environment,actuators,guidedCommand):guidedCommand;
+       const ramp=actuatorRamp(actuators,command.requested,dt);
+-      let next=s;const n=Math.ceil(dt/airStepS),h=dt/n;let intervalGood=true,intervalClear=true;
++      let next=s,intervalGood=true,intervalClear=true;
+       const evaluate=stage=>{
+         const achieved=actuatorRamp(initial,command.requested,clamp(stage.timeS-start,0,dt)).achieved;
+         const air=calibratedAirLoads(bench.air,stage,environment,achieved),prop=propulsionLoads(t.propulsion,stage,environment,achieved.throttle);
+@@ -82,7 +88,17 @@
+         const moment=add(air.momentBodyNm,prop.momentBodyNm);
+         return {forceBodyN:add(air.forceBodyN,prop.forceBodyN),momentBodyNm:pulse?add(moment,disturbanceMomentBodyNm(pulse,stage.timeS)):moment,forceWorldN:[0,0,bench.body.massKg*bench.gravityMs2]};
+       };
+-      for(let i=0;i<n;i++){next=stepRigidBody(bench.body,next,h,evaluate);evaluate(next);}
++      if(stabilizeClimbLimit){
++        const rampEnds=Object.entries(ACTUATOR_LIMITS).map(([key,{rate}])=>Math.abs(ramp.limited[key]-initial[key])/rate);
++        let elapsed=0;
++        for(const boundary of climbSubstepEnds(dt,airStepS,rampEnds)){
++          next=stepRigidBody(bench.body,next,boundary-elapsed,evaluate);evaluate(next);
++          elapsed=boundary;
++        }
++      }else{
++        const n=Math.ceil(dt/airStepS),h=dt/n;
++        for(let i=0;i<n;i++){next=stepRigidBody(bench.body,next,h,evaluate);evaluate(next);}
++      }
+       const increment=batteryEnergyIncrementWh(t,initial,command.requested,dt);
+       if(energyWh+increment>t.propulsion.usableBatteryWh)throw new RangeError('Usable battery energy exhausted.');
+       if(next.positionWorldM[0]>m.maxDistanceM)throw new RangeError('Mission distance limit exceeded.');
+@@ -93,8 +109,14 @@
+       const f=flight(model,s,environment),clearance=aircraftClearance(model.envelope,s,m.planeHeightM);
+       // Bounded integral corrections; no accumulation outward at an output limit.
+       const pathError=model.controller.targetFlightPathDeg-f.gammaDeg,speedError=model.controller.targetSpeedMs-f.airspeedMs;
+-      const alphaCommand=guidance.pitchTargetDeg-flight(model,trace.at(-1).state,environment).gammaDeg;
+-      if(!((alphaCommand>=6&&pathError>0)||(alphaCommand<=-3&&pathError<0)))integrals.path=clamp(integrals.path+dt*pathError,-12,12);
++      const previousGamma=flight(model,trace.at(-1).state,environment).gammaDeg;
++      if(stabilizeClimbLimit){
++        const demand=climbAlphaDemand(model.controller,previousGamma,integrals.path);
++        integrals.path=integrateClimbPathAtLimit(integrals.path,dt*pathError,demand,previousGamma,model.controller.pathIntegralGain);
++      }else{
++        const alphaCommand=guidance.pitchTargetDeg-previousGamma;
++        if(!((alphaCommand>=6&&pathError>0)||(alphaCommand<=-3&&pathError<0)))integrals.path=clamp(integrals.path+dt*pathError,-12,12);
++      }
+       if(!((guidance.throttle>=1&&speedError>0)||(guidance.throttle<=0&&speedError<0)))integrals.speed=clamp(integrals.speed+dt*speedError,-8,8);
+       if(intervalGood){if(climbSince===null)climbSince=start;}else climbSince=null;
+       if(!sustained&&climbSince!==null&&s.timeS-climbSince>=m.continuousClimbS-1e-8)sustained={timeS:s.timeS,fromTimeS:climbSince,positionWorldM:[...s.positionWorldM]};

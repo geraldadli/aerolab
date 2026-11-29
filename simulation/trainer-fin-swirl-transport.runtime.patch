@@ -1,0 +1,94 @@
+--- a/runtime/trainer-installation.js
++++ b/runtime/trainer-installation.js
+@@ -5,6 +5,7 @@ import {wakeProfileAt} from './trainer-propwash-profile.js';
+ import {createWakeRedirectionSampler} from './trainer-wake-redirection.js';
+ import {createWingSwirlField,localWingAngleDeg,wingChordAt,wingSwirlSectionForce} from './trainer-propwash-swirl.js';
+ import {tailChordAt,tailSwirlSectionChange} from './trainer-tail-swirl.js';
++import {FIN_TRANSPORT_MODES,transportFinSwirl} from './trainer-fin-swirl-transport.js';
+ 
+ export const INSTALLATION_VERSION = 'trainer-tail-axial-wake-1';
+ const rad = Math.PI/180;
+@@ -20,7 +21,7 @@ export function createTrainerInstallation(aircraft,table,propulsion,options) {
+     throw new TypeError('Installation table must match the trainer geometry and controls.');
+   }
+   if (typeof options?.tailGroundEffect!=='boolean' || typeof options?.propwash!=='boolean' ||
+-      Object.keys(options).some(key=>!['tailGroundEffect','propwash','wakeRedirection','wingSwirl','swirlTorqueFraction','tailSwirl'].includes(key))) {
++      Object.keys(options).some(key=>!['tailGroundEffect','propwash','wakeRedirection','wingSwirl','swirlTorqueFraction','tailSwirl','finSwirlTransport'].includes(key))) {
+     throw new TypeError('Select tailGroundEffect and propwash explicitly.');
+   }
+   if (options.wakeRedirection!==undefined && (!options.propwash || !['wing','runway','both'].includes(options.wakeRedirection))) {
+@@ -47,7 +48,15 @@ export function createTrainerInstallation(aircraft,table,propulsion,options) {
+           Array.from(row.pointM).every(Number.isFinite) && Number.isFinite(row.incidenceDeg) &&
+           Number.isFinite(row.areaM2) && row.areaM2>0)) throw new TypeError('Invalid installation surface data.');
+   }
+-  const model = freeze({table:structuredClone(table),propulsion,referenceLengths:[aircraft.spanM,aircraft.chordM,aircraft.spanM],...options});
++  const fin = table.surfaces.verticalTail;
++  let finSwirlStationM;
++  if (options.finSwirlTransport!==undefined) {
++    if (options.tailSwirl!==true || !FIN_TRANSPORT_MODES.includes(options.finSwirlTransport)) {
++      throw new TypeError('Fin swirl transport requires enabled fin swirl and a supported transport mode.');
++    }
++    finSwirlStationM = [fin.stations.reduce((sum,s)=>sum+s.areaM2*s.pointM[0],0)/fin.areaM2,0,0];
++  }
++  const model = freeze({finSwirlStationM,table:structuredClone(table),propulsion,referenceLengths:[aircraft.spanM,aircraft.chordM,aircraft.spanM],...options});
+   known.add(model);
+   return model;
+ }
+@@ -188,12 +197,12 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+     const redirect = model.wakeRedirection ? createWakeRedirectionSampler({mode:model.wakeRedirection,
+       state,table:model.table,propulsion,prop,sampleAxial}) : null;
+     const radiusM = propulsion.diameterM/2;
+-    let swirl, tailSwirl, worldDownBody;
+-    function swirlAt(pointM) {
++    let swirl, tailSwirl, finSwirl, worldDownBody;
++    function swirlAt(pointM,profileRadiusM=radiusM) {
+       const distanceM = propulsion.offsetBodyM[0]-pointM[0];
+       const wake = axialWakeAt(distanceM,radiusM,prop.axialAirspeedMs,prop.inducedVelocityMs);
+       const axialIncrease = wakeProfileAt({distanceM,propellerRadiusM:radiusM,axialMs:prop.axialAirspeedMs,rpm:prop.rpm,wake});
+-      return createWingSwirlField({radiusM,densityKgM3:rho,axialMs:prop.axialAirspeedMs,axialIncrease,
++      return createWingSwirlField({radiusM:profileRadiusM,densityKgM3:rho,axialMs:prop.axialAirspeedMs,axialIncrease,
+         shaftTorqueNm:prop.shaftTorqueNm*(model.swirlTorqueFraction??1),shaftPowerW:prop.shaftPowerW,diskPowerW:prop.diskPowerW,spinDirection:propulsion.spinDirection});
+     }
+     if (model.wingSwirl) {
+@@ -209,6 +218,14 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+         horizontalTail:{upN:0,sideN:0,rollNm:0,pitchNm:0,yawNm:0,strips:[]},
+         verticalTail:{upN:0,sideN:0,rollNm:0,pitchNm:0,yawNm:0,strips:[]}};
+     }
++    if (model.finSwirlTransport) {
++      const station = model.finSwirlStationM;
++      finSwirl = transportFinSwirl({mode:model.finSwirlTransport,
++        stationDiameters:(propulsion.offsetBodyM[0]-station[0])/propulsion.diameterM,
++        radiusM,fieldAtRadius:wakeRadiusM=>swirlAt(station,wakeRadiusM)});
++      const {velocityAt,...transport} = finSwirl;
++      diagnostics.tailSwirl.finTransport = transport;
++    }
+     const spinAt = (field,pointM,nominalIncreaseMs,wingShiftM)=>{
+       const x = propulsion.offsetBodyM[0]-pointM[0];
+       const travelS = x/(prop.axialAirspeedMs+nominalIncreaseMs);
+@@ -232,7 +249,8 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+           velocity = [sample.increaseMs,0,0];
+           nominalIncreaseMs = sample.nominalIncreaseMs;
+         }
+-        if (velocity.every(value=>value===0)) continue;
++        const hasAxialWake = velocity.some(value=>value!==0);
++        if (!hasAxialWake && !(vertical && finSwirl && nominalIncreaseMs>0)) continue;
+         diagnostics.propwashMaxAxialIncreaseMs = Math.max(diagnostics.propwashMaxAxialIncreaseMs,velocity[0]);
+         diagnostics.propwashAffectedAreaM2[name] += areaM2*(nominalIncreaseMs>0?Math.min(1,velocity[0]/nominalIncreaseMs):0);
+         const local = add(flow,cross(omega,pointM));
+@@ -264,7 +282,7 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+           }
+         }
+         if (tailSwirl && (horizontalTail || (vertical && model.tailSwirl===true))) {
+-          const spin = spinAt(tailSwirl,pointM,nominalIncreaseMs,wingShiftM);
++          const spin = spinAt(vertical && finSwirl ? finSwirl : tailSwirl,pointM,nominalIncreaseMs,wingShiftM);
+           if (spin[1]!==0 || spin[2]!==0) {
+             const cg = model.table.momentReferenceBodyM;
+             const spanM = vertical?-pointM[2]-cg[2]:pointM[1]+cg[1];
+@@ -280,6 +298,7 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+             detail.pitchNm += pitchNm;
+             detail.yawNm += yawNm;
+             detail.strips.push({spanM,upN,pitchNm,yawNm,crossflowMs:Math.hypot(spin[1],spin[2]),
++              ...(vertical && finSwirl?{areaM2,sidewaysSwirlMs:spin[1],hasAxialWake}:{}),
+               angleWithoutDeg:change.angleWithoutDeg,angleWithDeg:change.angleWithDeg,reynolds:change.reynolds,
+               confidence:change.confidence,outsideTable:change.outsideTable});
+             after = add(after,change.force);

@@ -1,0 +1,10 @@
+{
+  "projection": [
+    "state",
+    "actuators",
+    "energyWh"
+  ],
+  "prefixEndS": 3.22,
+  "prefixSha256": "2ce1bb2dd17d50b08de843db9eeb430cee4e57f730caab19b19cf21162678152",
+  "legacyDefaultSha256": "96cdfc33d232b154dc0fb9c93d8a14ab697780b811e792f68785e677436681c7"
+}

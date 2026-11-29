@@ -1,0 +1,160 @@
+--- a/runtime/aircraft-clearance.js
++++ b/runtime/aircraft-clearance.js
+@@ -5,14 +5,17 @@
+ const known=new WeakSet();
+ export function createTrainerEnvelope(trainer){
+   const model=trainer?.data?.model, cg=model?.massProperties?.cgBodyM;
+-  if(model?.id!=='trainer-3d-v1'||!cg||cg.some((v,i)=>Math.abs(v-[-.1315,0,-.00525][i])>1e-10))throw new TypeError('Envelope requires the fixed original trainer CG.');
++  if(!['trainer-3d-v1','trainer-span-search-v1'].includes(model?.id)||!cg||cg.some((v,i)=>Math.abs(v-[-.1315,0,-.00525][i])>1e-10))throw new TypeError('Envelope requires the original trainer CG.');
+   // Geometry axes aft/right/up -> body forward/right/down, relative to CG.
+   const point=p=>[-p[0]-cg[0],p[1]-cg[1],-p[2]-cg[2]];
+   const box=(id,lo,hi)=>({id,kind:'box',centerBodyM:point(lo.map((v,i)=>(v+hi[i])/2)),halfSizeM:lo.map((v,i)=>(hi[i]-v)/2)});
++  const span=model.search?.spanScale??1;
++  const horizontalGrowth=Math.max(0,(model.search?.horizontalScale??1)-1);
++  const verticalGrowth=Math.max(0,(model.search?.verticalScale??1)-1);
+   const parts=[
+-    box('main-wing',[-.03,-.92,-.03],[.38,.92,.18]),
+-    box('horizontal-tail',[.89,-.37,-.025],[1.14,.37,.09]),
+-    box('vertical-tail',[.93,-.04,0],[1.19,.04,.33]),
++    box('main-wing',[-.03,-.92*span,-.03],[.38,.92*span,.18]),
++    box('horizontal-tail',[.89,-.37*(1+horizontalGrowth),-.025],[1.14+.18*horizontalGrowth,.37*(1+horizontalGrowth),.09+.06*horizontalGrowth]),
++    box('vertical-tail',[.93,-.04*(1+verticalGrowth),0],[1.19+.22*verticalGrowth,.04*(1+verticalGrowth),.33+.30*verticalGrowth]),
+     box('fuselage',[-.454,-.075,-.095],[1.158,.075,.055]),
+     {id:'propeller-swept-disk',kind:'disk',centerBodyM:[.4815,0,.00525],radiusM:.1524,halfThicknessM:.005},
+   ];
+--- a/runtime/calibrated-gear.js
++++ b/runtime/calibrated-gear.js
+@@ -7,7 +7,8 @@
+ const known=new WeakSet();
+ export function createCalibratedGear(trainer,options={}){
+   lookupTrainerCoefficients(trainer,{reynolds:350000,alphaDeg:0,elevatorDeg:0,betaDeg:0,aileronDeg:0,rudderDeg:0,pHat:0,qHat:0,rHat:0});
+-  if(trainer.body.massKg!==2.2||trainer.data.model.massProperties.cgBodyM.some((v,i)=>Math.abs(v-[-.1315,0,-.00525][i])>1e-10))throw new TypeError('Gear geometry requires the fixed empty trainer mass/CG.');
++  const search=trainer.data.model.search;
++  if((!search&&trainer.body.massKg!==2.2)||trainer.data.model.massProperties.cgBodyM.some((v,i)=>Math.abs(v-[-.1315,0,-.00525][i])>1e-10))throw new TypeError('Gear geometry requires the trainer CG.');
+   const targets={staticSagM:.004,heaveDampingRatio:.65,rollingCoefficient:.035,lateralCoefficient:.6,...options};
+   const ranges={staticSagM:[.002,.008],heaveDampingRatio:[.2,1.2],rollingCoefficient:[.005,.15],lateralCoefficient:[.1,1]};
+   for(const key of Object.keys(targets)){
+@@ -22,9 +23,14 @@
+     return {...w,springNPerM:spring,damperNsPerM:2*targets.heaveDampingRatio*Math.sqrt(spring*supportedMass),
+       rollingCoefficient:targets.rollingCoefficient,lateralCoefficient:targets.lateralCoefficient};
+   });
++  const guards=search ? baseline.guards.map(guard => {
++    if(guard.id.endsWith('wingtip'))return {...guard,offsetBodyM:guard.offsetBodyM.map((v,i)=>i===1?v*search.spanScale:v)};
++    if(guard.id==='tail')return {...guard,offsetBodyM:guard.offsetBodyM.map((v,i)=>i===0?v-.22*Math.max(0,search.verticalScale-1):v)};
++    return guard;
++  }) : baseline.guards;
+   const result=freeze({version:CALIBRATED_GEAR_VERSION,targets,loadShares:shares,massKg:mass,
+     heaveNaturalFrequencyRadS:Math.sqrt(g/targets.staticSagM),
+-    gear:createWheelContacts({wheels,guards:baseline.guards,evidence:'Virtual targets: static sag and linear heave damping ratio; friction remains assumed. No measured calibration.'}),
++    gear:createWheelContacts({wheels,guards,evidence:'Virtual targets: static sag and linear heave damping ratio; friction remains assumed. No measured calibration.'}),
+     evidence:'Assumed engineering targets, not measured aircraft properties.'});
+   known.add(result);return result;
+ }
+--- a/runtime/calm-takeoff.js
++++ b/runtime/calm-takeoff.js
+@@ -13,7 +13,7 @@
+ const rad=Math.PI/180,known=new WeakSet(),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+ export function createCalmTakeoff(bench,options={}){
+   for(const key of Object.keys(options))if(key!=='powerLimitW')throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
+-  const {powerLimitW=350}=options;
++  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350}=options;
+   initializeCalibratedGround(bench); // Require a validated calibrated bench.
+   const model=freeze({version:TAKEOFF_VERSION,bench,propulsion:createTrainerPropulsion(bench.air.trainer,{powerLimitW}),
+     controller:{periodS:.01,rotationSpeedMs:11,rotationPitchDeg:5,climbAlphaDeg:3,maxPitchRateRadS:.15,
+@@ -68,10 +68,11 @@
+ // ceiling can be crossed within the step, independently of actuator saturation.
+ export function batteryEnergyIncrementWh(model,initial,requested,dt){
+   requireModel(model);const ramp=actuatorRamp(initial,requested,dt),u0=initial.throttle,target=ramp.limited.throttle,rate=ACTUATOR_LIMITS.throttle.rate;
+-  const delta=target-u0,sign=Math.sign(delta),reach=Math.abs(delta)/rate,cap=model.propulsion.powerLimitW/350;
++  const rating=model.propulsion.ratedElectricalPowerW;
++  const delta=target-u0,sign=Math.sign(delta),reach=Math.abs(delta)/rate,cap=model.propulsion.powerLimitW/rating;
+   const times=[0,dt];if(reach>0&&reach<dt)times.push(reach);
+   const crossing=sign?(cap-u0)/(sign*rate):Infinity;if(crossing>0&&crossing<Math.min(dt,reach))times.push(crossing);times.sort((a,b)=>a-b);
+-  const power=t=>Math.min(model.propulsion.powerLimitW,350*(u0+sign*rate*Math.min(t,reach)))+model.propulsion.avionicsPowerW;
++  const power=t=>Math.min(model.propulsion.powerLimitW,rating*(u0+sign*rate*Math.min(t,reach)))+model.propulsion.avionicsPowerW;
+   let joules=0;for(let i=1;i<times.length;i++)joules+=(times[i]-times[i-1])*(power(times[i])+power(times[i-1]))/2;
+   return joules/3600;
+ }
+--- a/runtime/low-speed-air.js
++++ b/runtime/low-speed-air.js
+@@ -9,8 +9,9 @@
+   lookupTrainerCoefficients(trainer,{reynolds:350000,alphaDeg:0,elevatorDeg:0,betaDeg:0,aileronDeg:0,rudderDeg:0,pHat:0,qHat:0,rHat:0});
+   // Validate trainer identity through its existing public adapter without accepting
+   // arbitrary mass/CG revisions under this geometry's version.
+-  const m=trainer?.data?.model;
+-  if(trainer?.data?.id!=='trainer-3d-v1'||m?.massProperties?.massKg!==2.2)throw new TypeError('Requires trainer-3d-v1.');
++  const m=trainer.data.model,search=m.search;
++  if(trainer.data.id==='trainer-3d-v1'&&m.massProperties.massKg!==2.2)throw new TypeError('Requires the fixed reference mass.');
++  const {spanScale=1,chordScale=1,horizontalScale=1,verticalScale=1}=search??{};
+   const cg=m.massProperties.cgBodyM;
+   if(cg.some((v,i)=>Math.abs(v-[-.1315,0,-.00525][i])>1e-10))throw new TypeError('Unsupported centre of mass.');
+   const offset=xyz=>geometryVectorToBody(xyz).map((v,i)=>v-cg[i]);
+@@ -24,12 +25,16 @@
+       spanwiseCd:.08,efficiency:.8,camberDeg:camber,control,controlGain:gain});
+   }
+   for(const side of [-1,1]){
+-    const d=-side*Math.atan(.05/.9)/rad;
+-    panel(`wing-inner-${side}`,[.09,side*.225,.0625],.144,6,2,d,2,null,0);
+-    panel(`wing-outer-${side}`,[.1,side*.675,.0875],.126,6,2,d,2,'aileronDeg',-.55*side);
+-    panel(`tail-${side}`,[.985,side*.175,.0375],.056,4.375,0,0,0,'elevatorDeg',.6);
++    const d=-side*Math.atan(.05/(.9*spanScale))/rad;
++    const inner=search ? .01+.08*chordScale : .09;
++    const outer=search ? .03+.07*chordScale : .1;
++    const tail=search ? .945+.04*horizontalScale : .985;
++    panel(`wing-inner-${side}`,[inner,side*.225*spanScale,.0625],.144*spanScale*chordScale,6*spanScale/chordScale,2,d,2,null,0);
++    panel(`wing-outer-${side}`,[outer,side*.675*spanScale,.0875],.126*spanScale*chordScale,6*spanScale/chordScale,2,d,2,'aileronDeg',-.55*side);
++    panel(`tail-${side}`,[tail,side*.175*horizontalScale,.0375],.056*horizontalScale**2,4.375,0,0,0,'elevatorDeg',.6);
+   }
+-  panel('fin',[1.0425,0,.165],.0459,1.588,0,0,0,'rudderDeg',.6,true);
++  const fin=search ? [1+.0425*verticalScale,0,.03+.135*verticalScale] : [1.0425,0,.165];
++  panel('fin',fin,.0459*verticalScale**2,1.588,0,0,0,'rudderDeg',.6,true);
+   // Distributed equivalent fuselage drag area. No additional mass is introduced.
+   const bodies=[-.25,.3,.9].map((x,i)=>({id:`body-${i}`,offsetBodyM:offset([x,0,-.02]),dragAreaM2:[.004,.025,.025]}));
+   const result=freeze({version:LOW_SPEED_VERSION,trainer,panels,bodies,blendMs:[8,10],maxLocalSpeedMs:15,
+--- a/runtime/trainer-3d.js
++++ b/runtime/trainer-3d.js
+@@ -16,7 +16,7 @@
+ function freezeDeep(o){if(o&&typeof o==='object'){Object.values(o).forEach(freezeDeep);Object.freeze(o);}return o;}
+ function requireTrainer(t){if(!known.has(t))throw new TypeError('Load data with createTrainer3D first.');}
+ export function createTrainer3D(input){
+-  if(input?.schemaVersion!==1||input.id!=='trainer-3d-v1')throw new TypeError('Unsupported trainer dataset.');
++  if(input?.schemaVersion!==1||!['trainer-3d-v1','trainer-span-search-v1'].includes(input.id))throw new TypeError('Unsupported trainer dataset.');
+   same(input.fields,fields,'coefficient fields');same(input.terms,terms,'polynomial terms');
+   for(const [key,range] of Object.entries(limits))same(input.limits?.[key],range,`${key} limits`);
+   for(const key of perturbations)near(input.scales?.[key],limits[key][1],`${key} scale`);
+@@ -38,7 +38,16 @@
+   finiteVector(mp?.cgBodyM,'Centre of mass');finiteVector(model.momentReferenceBodyM,'Moment reference');
+   mp.cgBodyM.forEach((v,i)=>near(v,model.momentReferenceBodyM[i],'Moment reference'));
+   const combined=combineMassProperties(mp.components);
+-  near(mp.massKg,2.2,'Empty trainer mass');near(combined.massKg,mp.massKg,'Component total mass');
++  if(input.id==='trainer-3d-v1')near(mp.massKg,2.2,'Empty trainer mass');
++  else{
++    const search=model.search;
++    if(![1.95,2,2.05,2.1,2.15].includes(search?.nominalSpanM)||search.spanScale!==search.nominalSpanM/1.8||
++      !(search.nominalSpanM<2.05?[.9]:[.875,.9,.925]).includes(search.chordScale)||
++      search.ratedElectricalPowerW!==450||![search.horizontalScale,search.verticalScale].every(v=>Number.isFinite(v)&&v>0)||
++      !Number.isFinite(search.assumedSparStressPa)||!Number.isFinite(search.assumedSparStressLimitPa))throw new TypeError('Unsupported span-search inputs.');
++    mp.cgBodyM.forEach((value,i)=>near(value,[-.1315,0,-.00525][i],'Search centre of mass'));
++  }
++  near(combined.massKg,mp.massKg,'Component total mass');
+   combined.cgBodyM.forEach((v,i)=>near(v,mp.cgBodyM[i],'Component centre'));
+   const body=createRigidBody(mp);
+   combined.inertiaBodyKgM2.forEach((row,i)=>row.forEach((v,j)=>near(v,body.inertiaBodyKgM2[i][j],'Component inertia')));
+--- a/runtime/trainer-propulsion.js
++++ b/runtime/trainer-propulsion.js
+@@ -4,11 +4,12 @@
+ export const PROPULSION_VERSION='trainer-actuator-disk-1';
+ const known=new WeakSet();
+ export function createTrainerPropulsion(trainer,{powerLimitW=350}={}){
+-  if(trainer?.data?.id!=='trainer-3d-v1'||trainer?.body?.massKg!==2.2)throw new TypeError('Requires fixed trainer-3d-v1.');
+-  if(!Number.isFinite(powerLimitW)||powerLimitW<0||powerLimitW>350)throw new RangeError('Power limit must be 0–350 W.');
++  if(!['trainer-3d-v1','trainer-span-search-v1'].includes(trainer?.data?.id))throw new TypeError('Requires a trainer dataset.');
++  const ratedElectricalPowerW=trainer.data.model.search?.ratedElectricalPowerW??350;
++  if(!Number.isFinite(powerLimitW)||powerLimitW<0||powerLimitW>ratedElectricalPowerW)throw new RangeError(`Power limit must be 0–${ratedElectricalPowerW} W.`);
+   const mp=trainer.data.model.massProperties,motor=mp.components.find(c=>c.name==='Motor and propeller');
+   if(!motor)throw new TypeError('Missing motor location.');
+-  const m=freeze({version:PROPULSION_VERSION,ratedElectricalPowerW:350,powerLimitW,motorEfficiency:.85,diskPowerFactor:.70,
++  const m=freeze({version:PROPULSION_VERSION,ratedElectricalPowerW,powerLimitW,motorEfficiency:.85,diskPowerFactor:.70,
+     diameterM:.3048,ratedRpm:10000,spinDirection:1,offsetBodyM:motor.cgBodyM.map((v,i)=>v-mp.cgBodyM[i]),
+     avionicsPowerW:5,usableBatteryWh:74*.8,
+     evidence:'Legacy illustrative trainer power/diameter/efficiency; assumed RPM=sqrt(power fraction)*10000 and positive body-x propeller spin. No measured validation.'});

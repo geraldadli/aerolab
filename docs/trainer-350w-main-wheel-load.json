@@ -1,0 +1,2159 @@
+{
+  "schemaVersion": 1,
+  "powerLimitW": 350,
+  "lateRollW": 122.5,
+  "rotationTriggerMs": 11,
+  "clearanceDistanceToleranceM": 0.05,
+  "problem4Closed": false,
+  "trainerValidated": false,
+  "clearanceRetested": false,
+  "extraLevel": 0.125,
+  "summary": [
+    {
+      "level": 0.25,
+      "loadedAtCommand": 0,
+      "stayedLoaded": 0,
+      "normalRotationAndLiftoff": 4,
+      "minMainLoadN": 0
+    },
+    {
+      "level": 0.2,
+      "loadedAtCommand": 0,
+      "stayedLoaded": 0,
+      "normalRotationAndLiftoff": 4,
+      "minMainLoadN": 0
+    },
+    {
+      "level": 0.15,
+      "loadedAtCommand": 0,
+      "stayedLoaded": 0,
+      "normalRotationAndLiftoff": 4,
+      "minMainLoadN": 0
+    },
+    {
+      "level": 0.125,
+      "loadedAtCommand": 0,
+      "stayedLoaded": 0,
+      "normalRotationAndLiftoff": 4,
+      "minMainLoadN": 0
+    },
+    {
+      "level": 0.1,
+      "loadedAtCommand": 4,
+      "stayedLoaded": 4,
+      "normalRotationAndLiftoff": 4,
+      "minMainLoadN": 0.005075207053894984
+    }
+  ],
+  "runs": [
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.25,
+      "bound": {
+        "momentumFraction": 0.8421052631578947,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9404827328932839
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9611507748625102
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.302758186115481,
+          -0.7497570608831601,
+          -0.1799763208767204
+        ],
+        "airspeedMs": 11.018324447032194
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.079155894849375,
+          -0.7719091481038499,
+          -0.18019936822815621
+        ],
+        "pitchDeg": 0.3242545240836048
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000033517085532036583,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00001238246626961148,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000027324569433745394,
+          "normalN": 0.005302713436998178
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002888164036659868,
+          "normalN": 0.8338172433293379
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00021216130796583577,
+          "normalN": 0.45998259101659017
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0024659649924774485,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.6860000000000643,
+            2.6865000000000645
+          ],
+          "airspeedMs": 10.987876107158156
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.691500000000066,
+            2.6920000000000663
+          ],
+          "airspeedMs": 11.000306965696026
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.798500000000102,
+          2.799000000000102
+        ],
+        "airspeedMs": 11.244966391688184,
+        "distanceM": 16.404122985563752,
+        "pitchDeg": 0.7209874574403723
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.2,
+      "bound": {
+        "momentumFraction": 0.8315789473684211,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9310246435857458
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9536834848695239
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.302773270886084,
+          -0.7494523752472947,
+          -0.1799691754283199
+        ],
+        "airspeedMs": 11.01835442037054
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.079177072128083,
+          -0.7714763877399891,
+          -0.18018942143321667
+        ],
+        "pitchDeg": 0.3231997980398698
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000043309159896837146,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000017682228556192836,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00003246711802404323,
+          "normalN": 0.01267740652074566
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00029994977339328766,
+          "normalN": 0.8568876238583045
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002180128888324695,
+          "normalN": 0.47209537485796094
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002448636605978438,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.691500000000066,
+            2.6920000000000663
+          ],
+          "airspeedMs": 11.000333847554348
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.696500000000068,
+            2.697000000000068
+          ],
+          "airspeedMs": 11.011605454411857
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.799000000000102,
+          2.7995000000001022
+        ],
+        "airspeedMs": 11.246234418868026,
+        "distanceM": 16.409767744455998,
+        "pitchDeg": 0.72610850205566
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.15,
+      "bound": {
+        "momentumFraction": 0.8210526315789474,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9215665542782078
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9462161948765376
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.302788106029853,
+          -0.7491522858861996,
+          -0.17996240325191412
+        ],
+        "airspeedMs": 11.018382014979432
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.079197800878713,
+          -0.7710500690175985,
+          -0.18018039952874565
+        ],
+        "pitchDeg": 0.3223797807544244
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000052768079463333395,
+          "normalN": 0.008663274437718832
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000022628095769805512,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000037087515746353494,
+          "normalN": 0.018480435851870917
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00030990881685380445,
+          "normalN": 0.8789581630767227
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00022383615106125188,
+          "normalN": 0.4856056649349071
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0024338758014074424,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.697000000000068,
+            2.697500000000068
+          ],
+          "airspeedMs": 11.012757877025388
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.799000000000102,
+          2.7995000000001022
+        ],
+        "airspeedMs": 11.246286068063746,
+        "distanceM": 16.409791361706137,
+        "pitchDeg": 0.7246552517360466
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.1,
+      "bound": {
+        "momentumFraction": 0.8105263157894737,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9121084649706697
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9387489048835513
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.302802713138162,
+          -0.7488566102105543,
+          -0.17995576537427
+        ],
+        "airspeedMs": 11.018408437356753
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.07921814242323,
+          -0.770630339249134,
+          -0.18017188177445875
+        ],
+        "pitchDeg": 0.3216594778203239
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00006212402981325971,
+          "normalN": 0.030008351370808692
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000027511902996990578,
+          "normalN": 0.005075207053894984
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00004131455206035639,
+          "normalN": 0.0234257280883976
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0003193223267282941,
+          "normalN": 0.9005436634719709
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002294715345147469,
+          "normalN": 0.49969418393124476
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002420317054300236,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [],
+      "bothMainLoadedAtCommand": true,
+      "bothMainStayedLoaded": true,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.7995000000001022,
+          2.8000000000001024
+        ],
+        "airspeedMs": 11.247552331321463,
+        "distanceM": 16.41543588468639,
+        "pitchDeg": 0.7302748270984476
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.25,
+      "bound": {
+        "momentumFraction": 0.8421052631578947,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9404827328932839
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9611507748625102
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.327945882220908,
+          -0.006473510800254352,
+          -0.1799753173289682
+        ],
+        "airspeedMs": 11.017025331187932
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.104561622095655,
+          -0.00573883398217771,
+          -0.18018435221384607
+        ],
+        "pitchDeg": 0.3157389326092063
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000018598560705435085,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000020873164596452165,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00004941463406077373,
+          "normalN": 0.029959189955005013
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00025043056677676034,
+          "normalN": 0.6519667489044825
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002571037727477632,
+          "normalN": 0.6777612724953186
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0023913477389081172,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.6865000000000645,
+            2.6870000000000647
+          ],
+          "airspeedMs": 10.987725993514449
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.688000000000065,
+            2.688500000000065
+          ],
+          "airspeedMs": 10.991117083472638
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7965000000001012,
+          2.7970000000001014
+        ],
+        "airspeedMs": 11.23852036483907,
+        "distanceM": 16.407124973080307,
+        "pitchDeg": 0.6807598171286249
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.2,
+      "bound": {
+        "momentumFraction": 0.8315789473684211,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9310246435857458
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9536834848695239
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.327954724944542,
+          -0.0064837708773012375,
+          -0.17996807139192092
+        ],
+        "airspeedMs": 11.017061482834828
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.104573068121184,
+          -0.005754374392503975,
+          -0.18017462556496333
+        ],
+        "pitchDeg": 0.3147143050049198
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0000263562031351805,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00002877916126006741,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00005373161669391946,
+          "normalN": 0.03734705891077349
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002586916259123273,
+          "normalN": 0.6684054613756885
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00026547017294323294,
+          "normalN": 0.6945610546714935
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0023744502390113664,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.6920000000000663,
+            2.6925000000000665
+          ],
+          "airspeedMs": 11.000179148988604
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.6930000000000667,
+            2.693500000000067
+          ],
+          "airspeedMs": 11.002434033509692
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7965000000001012,
+          2.7970000000001014
+        ],
+        "airspeedMs": 11.238571150006921,
+        "distanceM": 16.40713758884848,
+        "pitchDeg": 0.6789070900961566
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.15,
+      "bound": {
+        "momentumFraction": 0.8210526315789474,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9215665542782078
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9462161948765376
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.327963520548685,
+          -0.006493717814669665,
+          -0.1799613600427766
+        ],
+        "airspeedMs": 11.017095065450325
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.10458435827879,
+          -0.005769362721434982,
+          -0.18016601241745658
+        ],
+        "pitchDeg": 0.3141460285919871
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00003362138112170121,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00003621642718398821,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00005724403564061342,
+          "normalN": 0.042765274241924306
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00026649061549621766,
+          "normalN": 0.6850906152174435
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002733301690942269,
+          "normalN": 0.7115025018527471
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0023618600364883613,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.697000000000068,
+            2.697500000000068
+          ],
+          "airspeedMs": 11.011473884294539
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.6985000000000685,
+            2.6990000000000687
+          ],
+          "airspeedMs": 11.014847484998857
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7970000000001014,
+          2.7975000000001016
+        ],
+        "airspeedMs": 11.239831518673919,
+        "distanceM": 16.41276956377415,
+        "pitchDeg": 0.684692037191488
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.1,
+      "bound": {
+        "momentumFraction": 0.8105263157894737,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9121084649706697
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9387489048835513
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.327972282119235,
+          -0.00650337805472955,
+          -0.17995485089451432
+        ],
+        "airspeedMs": 11.017126571036863
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.104595550831792,
+          -0.005783883160806973,
+          -0.18015786776433462
+        ],
+        "pitchDeg": 0.31358603150742353
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000040685954817903935,
+          "normalN": 0.007390274348494472
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00004347828047934765,
+          "normalN": 0.011620433928147295
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00006048322932697414,
+          "normalN": 0.04698982619230835
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00027383377406781095,
+          "normalN": 0.7022112946742443
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00028073180720469826,
+          "normalN": 0.7288192130362781
+        },
+        {
+          "id": "nose",
+          "gapM": 0.00234979628793322,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [],
+      "bothMainLoadedAtCommand": true,
+      "bothMainStayedLoaded": true,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7975000000001016,
+          2.7980000000001017
+        ],
+        "airspeedMs": 11.241093219923386,
+        "distanceM": 16.418402103303514,
+        "pitchDeg": 0.690489066155817
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.25,
+      "bound": {
+        "momentumFraction": 0.8421052631578947,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9404827328932839
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9611507748625102
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.302760985358018,
+          -0.7497034684371437,
+          -0.17997632318576381
+        ],
+        "airspeedMs": 11.018324939396907
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.0791588918525,
+          -0.7718498057510463,
+          -0.1801993798532219
+        ],
+        "pitchDeg": 0.3242616910239478
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000033518956892075735,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000012386886328097368,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000027294987596071518,
+          "normalN": 0.005278548053165605
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00028882061908708234,
+          "normalN": 0.8338118846379591
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002121535994190349,
+          "normalN": 0.459965778073047
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0024660267796977886,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.686249999999871,
+            2.686499999999871
+          ],
+          "airspeedMs": 10.98787659693647
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.691499999999868,
+            2.691749999999868
+          ],
+          "airspeedMs": 10.999743174667106
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.798499999999809,
+          2.7987499999998087
+        ],
+        "airspeedMs": 11.244359923945492,
+        "distanceM": 16.40131598945456,
+        "pitchDeg": 0.7175168684180365
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.2,
+      "bound": {
+        "momentumFraction": 0.8315789473684211,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9310246435857458
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9536834848695239
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.30277606973824,
+          -0.7493988284938944,
+          -0.17996917779672605
+        ],
+        "airspeedMs": 11.018354913093226
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.079180067912233,
+          -0.7714170969344515,
+          -0.18018943092414394
+        ],
+        "pitchDeg": 0.3232056074366633
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000043310668176116396,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000017685238245468415,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000032441613134981395,
+          "normalN": 0.012656400374440432
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002999557233635264,
+          "normalN": 0.856889303878906
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00021800397147819783,
+          "normalN": 0.472076348446742
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002448686757584917,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.691499999999868,
+            2.691749999999868
+          ],
+          "airspeedMs": 10.999770005005688
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.696749999999865,
+            2.696999999999865
+          ],
+          "airspeedMs": 11.011605946783156
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.7989999999998085,
+          2.7992499999998084
+        ],
+        "airspeedMs": 11.245627509303283,
+        "distanceM": 16.406960417919727,
+        "pitchDeg": 0.7226452655904714
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.15,
+      "bound": {
+        "momentumFraction": 0.8210526315789474,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9215665542782078
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9462161948765376
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.302790904481709,
+          -0.7490987899433074,
+          -0.17996240545076034
+        ],
+        "airspeedMs": 11.018382509084097
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.079200795379922,
+          -0.7709908362251687,
+          -0.18018040797128373
+        ],
+        "pitchDeg": 0.3223849210270743
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00005276943315080107,
+          "normalN": 0.00866049551277523
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000022630176233662258,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00003706573734441054,
+          "normalN": 0.018461523899092093
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00030991511950217987,
+          "normalN": 0.8789624602937114
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00022382713328228387,
+          "normalN": 0.4855868634072551
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002433920221338537,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.696999999999865,
+            2.697249999999865
+          ],
+          "airspeedMs": 11.012195563485285
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.7992499999998084,
+          2.7994999999998083
+        ],
+        "airspeedMs": 11.246286542947745,
+        "distanceM": 16.409794437709273,
+        "pitchDeg": 0.7246632218427921
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.1,
+      "bound": {
+        "momentumFraction": 0.8105263157894737,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9121084649706697
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9387489048835513
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.30280551121014,
+          -0.7488031689874395,
+          -0.179955767286123
+        ],
+        "airspeedMs": 11.018408934141812
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.07922113558935,
+          -0.7705711700992067,
+          -0.18017188997691938
+        ],
+        "pitchDeg": 0.32166443549638296
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00006212553967918644,
+          "normalN": 0.030005578335742772
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000027513376358284658,
+          "normalN": 0.005082645952584557
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000041295622530801435,
+          "normalN": 0.02340793573125748
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0003193288397394245,
+          "normalN": 0.9005485832155982
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00022946228329628893,
+          "normalN": 0.4996748746995341
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002420359956079199,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [],
+      "bothMainLoadedAtCommand": true,
+      "bothMainStayedLoaded": true,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.799749999999808,
+          2.799999999999808
+        ],
+        "airspeedMs": 11.247552793905086,
+        "distanceM": 16.415438960120124,
+        "pitchDeg": 0.7302818864628329
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.25,
+      "bound": {
+        "momentumFraction": 0.8421052631578947,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9404827328932839
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9611507748625102
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.327939642672995,
+          -0.00647308723262468,
+          -0.17997531497485475
+        ],
+        "airspeedMs": 11.017020483024789
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.104555043911333,
+          -0.005738366883756444,
+          -0.1801843834080179
+        ],
+        "pitchDeg": 0.3157627478146982
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000018617535403164798,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000020896134735770566,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.0000493239121077127,
+          "normalN": 0.029878194066476273
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00025042064275909715,
+          "normalN": 0.6518968504236093
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002571169871039003,
+          "normalN": 0.6777764714894922
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002391545604508244,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.6867499999998707,
+            2.6869999999998706
+          ],
+          "airspeedMs": 10.987721101128543
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.68799999999987,
+            2.68824999999987
+          ],
+          "airspeedMs": 10.990547197518895
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.79649999999981,
+          2.7967499999998098
+        ],
+        "airspeedMs": 11.237909779116219,
+        "distanceM": 16.404308733031026,
+        "pitchDeg": 0.6773339921399854
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.2,
+      "bound": {
+        "momentumFraction": 0.8315789473684211,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9310246435857458
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9536834848695239
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.327948485880867,
+          -0.006483363244894,
+          -0.17996807017082223
+        ],
+        "airspeedMs": 11.017056630624424
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.10456649051032,
+          -0.005753935534703503,
+          -0.18017465741786134
+        ],
+        "pitchDeg": 0.3147386946479895
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000026372592831197528,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000028800299141179542,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000053645137160440726,
+          "normalN": 0.037265222925943225
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002586818881250008,
+          "normalN": 0.6683397386283163
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00026548347057742117,
+          "normalN": 0.6945796804252048
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0023746527822013364,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.691999999999868,
+            2.6922499999998677
+          ],
+          "airspeedMs": 10.99961036751507
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.693249999999867,
+            2.693499999999867
+          ],
+          "airspeedMs": 11.002429158601661
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7967499999998098,
+          2.7969999999998096
+        ],
+        "airspeedMs": 11.238566268640968,
+        "distanceM": 16.407130879992792,
+        "pitchDeg": 0.6789418807008327
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.15,
+      "bound": {
+        "momentumFraction": 0.8210526315789474,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9215665542782078
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9462161948765376
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.327957282023505,
+          -0.0064933250400815955,
+          -0.17996135908078728
+        ],
+        "airspeedMs": 11.017090208572514
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.104577781213834,
+          -0.005768950677072818,
+          -0.18016604465901642
+        ],
+        "pitchDeg": 0.31417004665643333
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00003363606516648687,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00003623672751179585,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000057162356918716295,
+          "normalN": 0.04268270936579164
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002664794059498432,
+          "normalN": 0.6850263067127345
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00027334313784435627,
+          "normalN": 0.7115233337422736
+        },
+        {
+          "id": "nose",
+          "gapM": 0.0023620603671280216,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.697249999999865,
+            2.697499999999865
+          ],
+          "airspeedMs": 11.011469019161515
+        },
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.6984999999998642,
+            2.698749999999864
+          ],
+          "airspeedMs": 11.014280540535266
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7972499999998095,
+          2.7974999999998094
+        ],
+        "airspeedMs": 11.239826635622736,
+        "distanceM": 16.412762853088076,
+        "pitchDeg": 0.6847263298511529
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.1,
+      "bound": {
+        "momentumFraction": 0.8105263157894737,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9121084649706697
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9387489048835513
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.327966044166999,
+          -0.006502999446579728,
+          -0.179954849384529
+        ],
+        "airspeedMs": 11.017121713675817
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.10458897446664,
+          -0.005783496702061463,
+          -0.18015789961265968
+        ],
+        "pitchDeg": 0.313609561542484
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0000406999753738424,
+          "normalN": 0.007426246691955754
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00004349864471236975,
+          "normalN": 0.011659493964611634
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00006040633526230299,
+          "normalN": 0.04690806395487966
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002738220498017252,
+          "normalN": 0.7021489381722601
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00028074473258302146,
+          "normalN": 0.7288416075385177
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002349992809185214,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [],
+      "bothMainLoadedAtCommand": true,
+      "bothMainStayedLoaded": true,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7974999999998094,
+          2.7977499999998092
+        ],
+        "airspeedMs": 11.240481585643398,
+        "distanceM": 16.415585218105257,
+        "pitchDeg": 0.6870843777034255
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.125,
+      "bound": {
+        "momentumFraction": 0.8157894736842105,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9168375096244387
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9424825498800444
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.302795438972682,
+          -0.7490038964106448,
+          -0.1799590760914834
+        ],
+        "airspeedMs": 11.018395341793259
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.079208020550045,
+          -0.770839362963435,
+          -0.18017611574806605
+        ],
+        "pitchDeg": 0.3220184130609341
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000057461694178972955,
+          "normalN": 0.01941376108357426
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000025072622337141137,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.0000392047237651183,
+          "normalN": 0.020982256792018126
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00031461479944136506,
+          "normalN": 0.8897456754140572
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00022670108716699167,
+          "normalN": 0.49266138547217697
+        },
+        {
+          "id": "nose",
+          "gapM": 0.00242706300301862,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.699500000000069,
+            2.700000000000069
+          ],
+          "airspeedMs": 11.018395341793257
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.7995000000001022,
+          2.8000000000001024
+        ],
+        "airspeedMs": 11.247527091156126,
+        "distanceM": 16.41542433894316,
+        "pitchDeg": 0.7309285554568801
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.125,
+      "bound": {
+        "momentumFraction": 0.8157894736842105,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9168375096244387
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9424825498800444
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.700000000000069,
+        "positionWorldM": [
+          15.327967904820305,
+          -0.0064985860106002765,
+          -0.17995809868144685
+        ],
+        "airspeedMs": 11.017110936106711
+      },
+      "rotationEstablished": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.104589967207467,
+          -0.005776690191164386,
+          -0.1801618617068105
+        ],
+        "pitchDeg": 0.3138444416354747
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000037145973190738646,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000039839556426807254,
+          "normalN": 0.0036073659182619816
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00005894308684489813,
+          "normalN": 0.045022110755008296
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0002702294877708067,
+          "normalN": 0.6936582286195969
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.0002770609258237189,
+          "normalN": 0.7201291224529068
+        },
+        {
+          "id": "nose",
+          "gapM": 0.00235559869094798,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.699500000000069,
+            2.700000000000069
+          ],
+          "airspeedMs": 11.017110936106707
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7975000000001016,
+          2.7980000000001017
+        ],
+        "airspeedMs": 11.241069026624919,
+        "distanceM": 16.418395934332594,
+        "pitchDeg": 0.6909999543291919
+      },
+      "reason": null
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.125,
+      "bound": {
+        "momentumFraction": 0.8157894736842105,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9168375096244387
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9424825498800444
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.30279823726242,
+          -0.7489504276631893,
+          -0.17995907815393872
+        ],
+        "airspeedMs": 11.01839583732276
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.079211014451015,
+          -0.7707801618786504,
+          -0.18017612383143117
+        ],
+        "pitchDeg": 0.32202334061838683
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00005746312387058805,
+          "normalN": 0.019410927641085374
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.000025074389252449647,
+          "normalN": 0
+        },
+        {
+          "id": "nose",
+          "gapM": -0.000039184357363275524,
+          "normalN": 0.020963866705131885
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.0003146212868390952,
+          "normalN": 0.8897504159472702
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00022669201660574512,
+          "normalN": 0.492642561735659
+        },
+        {
+          "id": "nose",
+          "gapM": 0.00242710557495715,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-right",
+          "bracketS": [
+            2.6997499999998635,
+            2.6999999999998634
+          ],
+          "airspeedMs": 11.01839583732276
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-left",
+        "bracketS": [
+          2.7994999999998083,
+          2.799749999999808
+        ],
+        "airspeedMs": 11.246919665397193,
+        "distanceM": 16.412616668521782,
+        "pitchDeg": 0.7274734295821776
+      },
+      "reason": null
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "level": 0.125,
+      "bound": {
+        "momentumFraction": 0.8157894736842105,
+        "thrustRatioKnots": [
+          {
+            "speedMs": 10.75,
+            "ratio": 0.9168375096244387
+          },
+          {
+            "speedMs": 10.9,
+            "ratio": 0.9424825498800444
+          }
+        ]
+      },
+      "rotation": {
+        "timeS": 2.6999999999998634,
+        "positionWorldM": [
+          15.327961666581448,
+          -0.006498200395208506,
+          -0.17995809748915817
+        ],
+        "airspeedMs": 11.017106078189281
+      },
+      "rotationEstablished": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.104583390508264,
+          -0.005776291103565111,
+          -0.18016189318978554
+        ],
+        "pitchDeg": 0.3138678645745897
+      },
+      "wheelsAtRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.00003716022758998294,
+          "normalN": 0
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00003985979994447497,
+          "normalN": 0.0036461990775902564
+        },
+        {
+          "id": "nose",
+          "gapM": -0.00005886400490723309,
+          "normalN": 0.04493985329357616
+        }
+      ],
+      "wheelsAtEstablishedRotation": [
+        {
+          "id": "main-left",
+          "gapM": -0.000270218463361116,
+          "normalN": 0.6935962730372875
+        },
+        {
+          "id": "main-right",
+          "gapM": -0.00027707358601503085,
+          "normalN": 0.7201512985317033
+        },
+        {
+          "id": "nose",
+          "gapM": 0.002355794097669006,
+          "normalN": 0
+        }
+      ],
+      "mainUnloadBeforeCommand": [
+        {
+          "phase": "accelerate",
+          "id": "main-left",
+          "bracketS": [
+            2.6997499999998635,
+            2.6999999999998634
+          ],
+          "airspeedMs": 11.017106078189281
+        }
+      ],
+      "bothMainLoadedAtCommand": false,
+      "bothMainStayedLoaded": false,
+      "allWheelSeparation": {
+        "phase": "rotate",
+        "id": "main-right",
+        "bracketS": [
+          2.7974999999998094,
+          2.7977499999998092
+        ],
+        "airspeedMs": 11.2404574631153,
+        "distanceM": 16.415579054908,
+        "pitchDeg": 0.6875932329028903
+      },
+      "reason": null
+    }
+  ],
+  "sourceSha256": {
+    "docs/trainer-rotation-sideslip-feedback.json": "f808fdf7412f10714269daeb8712bbf7624e94570a3857db493eac7e34045b5d",
+    "docs/trainer-late-throttle-earlier-verification.json": "ddf76727071beb485464900e6a846988c0da8e3d78f06f0878dd0602e0113b86",
+    "scripts/verify-trainer-rotation-pitch-handoff.mjs": "69072630709353ed7677e3664cfe6a1e21bda11764222d4397f578b81848768f",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "simulation/data/trainer-ground-effect-v1.json": "575f3a44105bcf92f2f7fbb626dc730784964f82a861f61e6c1fcaa45632d2c5",
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/data/trainer-swirl-polar-v1.json": "84cc0295d5e162e65a6aa3b679e20ba5d2e3cbd2f3c56116103b74aac4c9be7e",
+    "simulation/data/trainer-tail-swirl-polar-v1.json": "fe47ee6e7d5ff5110b827d15dc893ca4cacd70b2517110c80a9dcaa356a36165",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/trainer-ground-effect.runtime.patch": "f02f4d952729b970b52e25fe9badc370376cb74961219033964609b0ca2a7516",
+    "simulation/trainer-installation.runtime.patch": "9fc77696fa84650e44d9733ab6153c31cf28943572568d5720bcc806093573c0",
+    "simulation/trainer-low-advance-wake.runtime.patch": "45e99c93b0f6a20908fb8de9ec6c48c3c18d3f68674890befc34fc99ec09b1de",
+    "simulation/trainer-wake-redirection.runtime.patch": "b2d5a03d2a0eaa5547368a9864e91f4f8a9b3308d6d583d2769987b31755fffd",
+    "simulation/trainer-wing-swirl.runtime.patch": "c0a45c3d3a7b3e1582e4ae943b6298308234f236688944d2dddf7ad3bbb22541",
+    "simulation/trainer-tail-swirl.runtime.patch": "c6cd5bdfd24fa7b9dbc6501895fa2b9ab2ebb87c82a94874f8d13731a52780a6",
+    "simulation/trainer-fin-swirl-transport.runtime.patch": "5eccd9ff45b4e237742acafe2ba592220ebccf6602c10e592a5e6f9801699144",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/wheel-contact.js": "289c2bb1f356af02a63f9e0e50a761108b3ba6bff2e66b5e2a60cb321876f234",
+    "simulation/runtime/rigid-body.js": "fa1e272336cbbea11483a5cb757fe5f52d0dac8dc03d9f80d122467a6e0f0716",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/calibrated-ground.js": "dbade0253710ff58a21626818cd749be48f88c57ba94edea61683686e0043937",
+    "simulation/runtime/trainer-3d.js": "5ff2b2adf457b4b9d022e471d7943e0c4d4800b9c448ba150624550c09ff122a",
+    "simulation/runtime/trainer-propulsion.js": "18d3aad88f6c89a94cf552b941ad40899f5a2580643cae460a60a2f8a752ffa2",
+    "simulation/runtime/trainer-fin-swirl-transport.js": "c68d87b1a6c5c70d81bdeba5b87e828422460eae2d5ff168b2d5c73101918f8c",
+    "simulation/runtime/flight-actuators.js": "caaebc4a2998538bb61a72df2681039f8c5e12915e09abde4ee4b967196c123d",
+    "docs/trainer-rotation-pitch-handoff.json": "58192f1d12769be0ad385094687000edd68b4d47aa62211f12626d27c3d8e456",
+    "scripts/verify-trainer-350w-initial-climb.mjs": "281eb96bc2e7d7289c74fa29504245cc7c79c46331f43cdeeb16bd29700fd2e1",
+    "simulation/runtime/calm-climb.js": "c932cd1fa2dc9c06025a5b14f736da5cf3f8882bde6c2d569e51adf79172f3f8",
+    "simulation/runtime/aircraft-clearance.js": "46ac1ea4fb03c53b85201a6968d71b6f6944f43a876a16dee514437c383e2f3c",
+    "simulation/runtime/flight-site.js": "1879a64a75d28101e643c46bcbfbab7cc5487745bd81071f8c4a0cdf393d204c",
+    "simulation/runtime/path-guidance.js": "ac5bb6efc910be8a483324bd49f58a8a5da291e64fff036a2bf8828fe764dc75",
+    "simulation/runtime/lateral-allocation.js": "7a332abdcc77f77bf37fba0e55d1263a085f2c9959d31ff26f05eefc2a5ddff8",
+    "simulation/runtime/wind-compensation.js": "2927b2855691174f5d99b0184bfea3fb9720fb10217984ecac98ec87b7441563",
+    "docs/trainer-350w-initial-climb-verification.json": "e1e537a742fb98d6ba225fb48ac2fe47db83e4b9022498d37aa66b278d15e988",
+    "scripts/verify-trainer-350w-centerline.mjs": "8aacb97e2e5207dd54e8272384c9d88ecba49264ad9bab5b10516bb28dea9430",
+    "simulation/trainer-350w-liftoff.runtime.patch": "01ff44c51fa02d52fbea8f058adfb91f4961082461e763801355d438003e8f69",
+    "scripts/stage-trainer-centerline-steering.mjs": "d0da65443670577ed6cf4fbf23288ddf59c81dcb03338e605250c5090975d043",
+    "docs/trainer-350w-centerline-verification.json": "ecf2f31e649e61461c022571e663fbc70528568bc18fd55d6eab54cee14d8a42",
+    "scripts/verify-trainer-350w-obstacle.mjs": "024c6f52d16cc062fd6a682de02d451445e4eb52ae736380a8fe907118c5c91c",
+    "simulation/trainer-350w-centerline.runtime.patch": "53592237c451d53b2f9378abd592dc8d4335596326a1cad15d011f8a02ffbb60",
+    "scripts/benchmark-trainer-high-rpm.mjs": "f68f5ca998abffbb4d1382f477782c0c17bfa4a8a10e29dba803d5a9dbef8933",
+    "docs/trainer-propwash-strength-benchmark.json": "c2e140862f33dc964de5f11dda81b761fd1103a3ba10220e88260edeccc9bdda",
+    "scripts/benchmark-trainer-power-coverage.mjs": "17325a16e56208d99c49e79ef01e045439b914babcdc55b2ecaaf06ebee63af3",
+    "docs/trainer-350w-high-rpm-propeller.json": "9827a804ed7ebf6ce67daedaa81fc20f3a3a0df359462fd4912c18016bbb6ce4",
+    "docs/trainer-350w-power-coverage.json": "44eaaa9ca9d50cee78da04efad1ebbf6b05ac84feb869e54b9d839c28fd26c99",
+    "scripts/benchmark-trainer-installed-power.mjs": "2ca7e036e5769a65ca7d26eef59b14eac864288d6b9586f1ca131991f893c01e",
+    "simulation/runtime/trainer-installation.js": "1b7d4169b94283237f5210c2f738bfe8480cc62042043f9602e3a79b9eb0582e",
+    "simulation/runtime/trainer-propwash-profile.js": "10c0e3983c5a815547e9dcf746ae6869575e2a5be332e537e65215ebfa94f780",
+    "simulation/runtime/trainer-propwash-swirl.js": "968db55e6cdeb756c2d85ea08a170855580e13c61d9b7a4bc1aa780fb09cbcba",
+    "simulation/runtime/trainer-wake-redirection.js": "8ae8aab107b0de8d05f6beaee885730065717a37ac80f913f7253440eb2c25b5",
+    "docs/trainer-350w-obstacle-verification.json": "a9d215e809d58c2b19c1efc3d9ca44dfeb1d0d647d3e892829a3e5aac73d0063",
+    "docs/trainer-350w-installed-power.json": "ba76c47fe03549c11d8aaeb0b8cb89e5bd7b77e5e9526a199be57320a1d18018",
+    "scripts/verify-trainer-350w-bench-power.mjs": "652b3d8bbc83885a74dfc05b231c8093f8c82e9103cad92cc23bc9950e1c6e59",
+    "scripts/stage-trainer-bench-power.mjs": "ef2ae8ed35b924f3e30a1bd3e99dce13bec97fa34a85bc162915ceb9d0a99cf7",
+    "simulation/trainer-bench-power.mjs": "1c721b2feb1c3a448c3650904a4e76384179097278720f98eb92ea959fa78768",
+    "docs/trainer-350w-bench-power-replays.json": "f409ae533dc5cfe5402db0c3e716dc05f8af057fe9a9f020473d876ec1043767",
+    "simulation/trainer-forward-propeller.mjs": "3c8bc948049223036e672c11ab49c62c09cb5f09abb41b7abd8abecd12efc4e7",
+    "scripts/verify-trainer-350w-forward-propeller.mjs": "b8f9f544bc4efcdd7ca48cd837f74fe60a03afc6e0a0ac2241651d7d0a52c8b9",
+    "docs/trainer-350w-forward-propeller-replays.json": "a71756d941f2a3ac56f99429b6fbe1ea44c1a6573ce1a33290d7b25807da6359",
+    "scripts/diagnose-trainer-forward-wheel-separation.mjs": "c2e90a4e2e0175e47489015ed1f90678439af5100fed4a1238f3edd7ef28b258",
+    "docs/trainer-350w-forward-wheel-separation.json": "b76dcfcef3799957b6c6477b0bf7be8682f038f7f17a4b3f977b1c3466acd181",
+    "simulation/trainer-wing-wake-profile.mjs": "2443b93fba9f8ccfaddd5503b03b364a3ec229569f7f56733d482b64e6da7be2",
+    "scripts/verify-trainer-wing-wake-profile.mjs": "acf6645b2007cbaee15f06e83a1667345165ddc71d667ad0238dde14659a4e32",
+    "docs/trainer-350w-wing-wake-profile.json": "ad6418198823c7d2f6a5d59dbf688bc826235facc973d3f2360216f11e47100e",
+    "scripts/benchmark-trainer-inner-wing-wake.mjs": "a12ec52007a03c6abb28516fc63404917b6a8c2d43c6ba27f0ba914821ae7498",
+    "docs/trainer-inner-wing-wake-bounds.json": "4d8d97634c1fba4426e356d3948738cd8d54421cfbefb78faef95661f9c96409",
+    "simulation/trainer-wing-wake-bounds.mjs": "b0ab5e2500ca3efb0447ecff5e376206b37b9ffef2cf11a44dec283214bfa0dc",
+    "scripts/verify-trainer-inner-wing-wake-bounds.mjs": "1d918361b07231056986e772c9e63cc80f7e39b0143fb1cf1e44f09e4c946101",
+    "docs/trainer-350w-wing-wake-bound-replays.json": "08df7190709a72cdfec5fda5affe62fc36006c097938b2eee1d5118d30bc0fb4",
+    "scripts/stage-trainer-wing-wake-bounds.mjs": "47561173537b9895817a0a54bac825e8352ee1ea254871816c4bf6d6b5ffc6dc",
+    "scripts/verify-trainer-wing-wake-onset.mjs": "1d2a61106a552beab5cd42972b386b222effa80f7d83975fb1a6cc5d9dfb68cd",
+    "docs/trainer-350w-wing-wake-onset.json": "f810ddb603139ed2529f0a52e7c64a84098bc3f459306305af1201b6d7bf45eb",
+    "scripts/verify-trainer-wing-wake-clearance.mjs": "114b8fa11ccc47897d432669a14ffe09c9b3c463f2e476c6c56cb15fb4abccb1",
+    "docs/trainer-350w-wing-wake-clearance.json": "b84b2e7202b18faa09114476ffcf0c04d374efc25f73020500fdab2a1e3f6d6f",
+    "scripts/verify-trainer-main-wheel-load.mjs": "4aac4d5dca5aa665fd963ddf0d885600ae7510673d7b45706bcc25ee46ff4f7a"
+  },
+  "scope": "Ground-roll wheel-load sensitivity with the 25% reference. Per-substep unload events are checked through the rotation command, then the run continues through first all-wheel separation."
+}

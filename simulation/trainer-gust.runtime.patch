@@ -1,0 +1,178 @@
+--- a/runtime/calm-takeoff.js
++++ b/runtime/calm-takeoff.js
+@@ -7,6 +7,7 @@
+ import {eulerFromQuaternion,airRelativeVelocityBody,RIGID_BODY_VERSION} from './rigid-body.js';
+ import {add,cross,dot,freeze} from './ground-math.js';
+ import {steadyClimbEnvironment} from './climb-crosswind.js';
++import {createGustWind,windDuringGust} from './gust-wind.js';
+ export const TAKEOFF_VERSION='trainer-calm-takeoff-1';
+ export const CROSSWIND_TAKEOFF_VERSION='trainer-steady-crosswind-takeoff-1';
+ export const CALM_ENVIRONMENT=freeze({densityKgM3:1.225,dynamicViscosityPaS:1.789e-5,windWorldMs:[0,0,0]});
+@@ -78,10 +79,12 @@
+ }
+ export function runCalmTakeoff(model,options={}){
+   requireModel(model);
+-  for(const key of Object.keys(options))if(!['maxTimeS','maxSubstepS','stopAfter','takeoffCrosswindMs'].includes(key))throw new TypeError(`Unsupported calm-takeoff run option: ${key}.`);
+-  const {maxTimeS=20,maxSubstepS=.0005,stopAfter='liftoff',takeoffCrosswindMs=0}=options;
++  for(const key of Object.keys(options))if(!['maxTimeS','maxSubstepS','stopAfter','takeoffCrosswindMs','gustWind'].includes(key))throw new TypeError(`Unsupported calm-takeoff run option: ${key}.`);
++  const {maxTimeS=20,maxSubstepS=.0005,stopAfter='liftoff',takeoffCrosswindMs=0,gustWind=null}=options;
+   if(!Number.isFinite(takeoffCrosswindMs)||Math.abs(takeoffCrosswindMs)>.1)throw new RangeError('Takeoff crosswind must be in [-0.10, 0.10] m/s.');
+   const environment=steadyClimbEnvironment(model.environment,takeoffCrosswindMs);
++  const gust=gustWind===null?null:createGustWind(gustWind);
++  const windAt=timeS=>windDuringGust(environment,gust,timeS);
+   const windy=takeoffCrosswindMs!==0;
+   if(!Number.isFinite(maxTimeS)||maxTimeS<=0||maxTimeS>30)throw new RangeError('Takeoff time limit must be 0–30 s.');
+   if(!Number.isFinite(maxSubstepS)||maxSubstepS<=0||maxSubstepS>.0005)throw new RangeError('Unsupported contact substep.');
+@@ -90,8 +93,8 @@
+   let rotation=null,liftoff=null,rotationEstablished=null,reason=null,completed=false,calibratedRotation=true;
+   const trace=[],events=[];let partialAirStages=0,peakElectricalPowerW=0,minimumNormalN=Infinity;
+   function record(command=null,ramp=null){
+-    const v=snapshot(model,s,actuators,environment);
+-    trace.push({timeS:s.timeS,phase,state:s,actuators,command,actuatorStatus:ramp?{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited}:null,
++    const airEnvironment=windAt(s.timeS),v=snapshot(model,s,actuators,airEnvironment);
++    trace.push({timeS:s.timeS,phase,state:s,actuators,command,...(gust?{windWorldMs:airEnvironment.windWorldMs}:{}),actuatorStatus:ramp?{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited}:null,
+       air:{conditions:v.air.conditions,calibrationWeight:v.air.calibrationWeight,regime:v.air.regime},propulsion:v.prop,
+       contacts:v.wheel.contacts,pitchDeg:v.euler[1]/rad,bankDeg:v.euler[0]/rad,headingDeg:v.euler[2]/rad,airspeedMs:v.speed,energyWh});
+     return v;
+@@ -100,25 +103,26 @@
+   for(let tick=0;tick<Math.floor(maxTimeS/model.controller.periodS);tick++){
+     const dt=model.controller.periodS,startTime=s.timeS;let command,ramp,result,substats={partial:0,power:0};
+     try{
+-      const before=snapshot(model,s,actuators,environment);
++      const tickEnvironment=windAt(startTime),before=snapshot(model,s,actuators,tickEnvironment);
+       if(phase==='accelerate'&&before.speed>=model.controller.rotationSpeedMs){phase='rotate';rotation={timeS:s.timeS,positionWorldM:[...s.positionWorldM],airspeedMs:before.speed};}
+-      command=commandForEnvironment(model,s,actuators,phase,null,environment);ramp=actuatorRamp(actuators,command.requested,dt);
++      command=commandForEnvironment(model,s,actuators,phase,null,tickEnvironment);ramp=actuatorRamp(actuators,command.requested,dt);
+       const initialActuators=actuators;
+       result=stepWithWheelContacts(model.bench.body,model.bench.gearProfile.gear,s,dt,stage=>{
+         const achieved=actuatorRamp(initialActuators,command.requested,Math.max(0,Math.min(dt,stage.timeS-startTime))).achieved;
+-        const air=calibratedAirLoads(model.bench.air,stage,environment,achieved),prop=propulsionLoads(model.propulsion,stage,environment,achieved.throttle);
++        const stageEnvironment=windAt(stage.timeS);
++        const air=calibratedAirLoads(model.bench.air,stage,stageEnvironment,achieved),prop=propulsionLoads(model.propulsion,stage,stageEnvironment,achieved.throttle);
+         if(phase!=='accelerate'&&air.calibrationWeight!==1)throw new RangeError('Rotation left fully calibrated aerodynamic conditions.');
+         if(air.calibrationWeight!==1)substats.partial++;
+         substats.power=Math.max(substats.power,prop.electricalPowerW);
+         return {forceBodyN:add(air.forceBodyN,prop.forceBodyN),momentBodyNm:add(air.momentBodyNm,prop.momentBodyNm),forceWorldN:[0,0,model.bench.body.massKg*model.bench.gravityMs2]};
+       },{maxSubstepS});
+-      if(windy&&airborneSince!==null&&result.events.some(event=>event.type==='contact')){
++      if((windy||gust)&&airborneSince!==null&&result.events.some(event=>event.type==='contact')){
+         throw new RangeError('Recontact after first all-wheel separation.');
+       }
+       const increment=batteryEnergyIncrementWh(model,actuators,command.requested,dt);
+       if(energyWh+increment>model.propulsion.usableBatteryWh)throw new RangeError('Usable battery energy exhausted.');
+       s=result.state;actuators=ramp.achieved;energyWh+=increment;events.push(...result.events);partialAirStages+=substats.partial;peakElectricalPowerW=Math.max(peakElectricalPowerW,substats.power);
+-      const now=snapshot(model,s,actuators,environment);minimumNormalN=Math.min(minimumNormalN,...now.wheel.contacts.map(c=>c.normalN));
++      const now=snapshot(model,s,actuators,windAt(s.timeS));minimumNormalN=Math.min(minimumNormalN,...now.wheel.contacts.map(c=>c.normalN));
+       const clear=now.wheel.contacts.every(c=>c.gapM>0&&c.normalN===0);
+       if(clear){
+         if(!rotation)throw new RangeError('Uncommanded liftoff before rotation.');
+@@ -137,7 +141,7 @@
+   if(!completed&&!reason)reason='Time limit before requested takeoff checkpoint.';
+   return {ok:completed,checkpoint:stopAfter,reason,modelVersion:model.version,state:s,actuators,phase,energyWh,rotation,rotationEstablished,liftoff,
+     trace,events,diagnostics:{partialAirStages,calibratedRotation,peakElectricalPowerW,minimumNormalN},
+-    environment,controller:model.controller,mission:model.mission,propulsionModel:model.propulsion,actuatorLimits:ACTUATOR_LIMITS,
++    environment,...(gust?{gustWind:gust}:{}),controller:model.controller,mission:model.mission,propulsionModel:model.propulsion,actuatorLimits:ACTUATOR_LIMITS,
+     ...(windy?{crosswindTakeoff:{version:CROSSWIND_TAKEOFF_VERSION,crosswindMs:takeoffCrosswindMs}}:{}),
+     integration:{controllerPeriodS:model.controller.periodS,maxSubstepS,rigidBodyVersion:RIGID_BODY_VERSION,contactVersion:WHEEL_CONTACT_VERSION},
+     modelSources:{trainer:model.bench.air.trainer.data.provenance,lowRe:model.bench.air.data.provenance,
+--- a/runtime/calm-climb.js
++++ b/runtime/calm-climb.js
+@@ -12,6 +12,7 @@
+ import {returnToPathCommand,PATH_GUIDANCE,COMPENSATED_PATH_GUIDANCE} from './path-guidance.js';
+ import {WIND_COMPENSATION,updateWindCompensation} from './wind-compensation.js';
+ import {steadyClimbEnvironment,CLIMB_CROSSWIND_VERSION} from './climb-crosswind.js';
++import {createGustWind,windDuringGust} from './gust-wind.js';
+ import {climbSubstepEnds,integrateClimbPathAtLimit} from './climb-limit-integration.mjs';
+ export const CLIMB_VERSION='trainer-calm-climb-4';
+ const rad=Math.PI/180,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),known=new WeakSet();
+@@ -45,11 +46,15 @@
+ }
+ export function runCalmClimb(model,options={}){
+   requireModel(model);
+-  for(const k of Object.keys(options))if(!['maxTimeS','maxSubstepS','airStepS','stopAfter','disturbance','observationEndS','climbCrosswindMs','takeoffCrosswindMs'].includes(k))throw new TypeError(`Unsupported climb option: ${k}.`);
++  for(const k of Object.keys(options))if(!['maxTimeS','maxSubstepS','airStepS','stopAfter','disturbance','observationEndS','climbCrosswindMs','takeoffCrosswindMs','gustWind'].includes(k))throw new TypeError(`Unsupported climb option: ${k}.`);
+   const {maxTimeS=30,maxSubstepS=.0005,airStepS=.0025,stopAfter='clearance',disturbance=null,climbCrosswindMs=0,
+-    takeoffCrosswindMs=0,observationEndS=takeoffCrosswindMs===0?null:15}=options;
++    takeoffCrosswindMs=0,gustWind=null,observationEndS=takeoffCrosswindMs===0&&gustWind===null?null:15}=options;
+   if(takeoffCrosswindMs!==0&&(climbCrosswindMs!==0||disturbance!==null||observationEndS!==15||stopAfter!=='clearance')){
+     throw new RangeError('Takeoff crosswind requires a 15 s clearance run with the same wind throughout and no disturbance pulse.');
++  }
++  const gust=gustWind===null?null:createGustWind(gustWind);
++  if(gust&&(climbCrosswindMs!==0||stopAfter!=='clearance'||observationEndS===null||observationEndS<gust.endS)){
++    throw new RangeError('Gust experiments require one continuous wind profile through a clearance observation covering the pulse.');
+   }
+   const airborneEnvironment=steadyClimbEnvironment(model.takeoff.environment,climbCrosswindMs);
+   if(climbCrosswindMs!==0&&(observationEndS!==15||stopAfter!=='clearance'))throw new RangeError('Crosswind climb experiments require a 15 s clearance observation.');
+@@ -57,8 +62,9 @@
+   const pulse=disturbance===null?null:createClimbDisturbance(model.takeoff.bench.body,disturbance);
+   if(observationEndS!==null&&(!Number.isFinite(observationEndS)||observationEndS<12||observationEndS>maxTimeS||Math.abs(observationEndS*100-Math.round(observationEndS*100))>1e-7))throw new RangeError('Observation end must be on a 10 ms tick, between 12 s and the run limit.');
+   if(pulse&&(observationEndS===null||observationEndS<pulse.endS+2||stopAfter!=='clearance'))throw new RangeError('Disturbance runs require a clearance mission and at least two seconds of observation after the pulse.');
+-  const baseline=runCalmTakeoff(model.takeoff,{maxTimeS:Math.min(30,maxTimeS),maxSubstepS,takeoffCrosswindMs});
++  const baseline=runCalmTakeoff(model.takeoff,{maxTimeS:Math.min(30,maxTimeS),maxSubstepS,takeoffCrosswindMs,gustWind});
+   const environment=baseline.crosswindTakeoff?baseline.environment:airborneEnvironment;
++  const windAt=timeS=>windDuringGust(environment,gust,timeS);
+   const t=model.takeoff,bench=t.bench,m=model.mission,dt=t.controller.periodS;
+   let s=baseline.state,actuators=baseline.actuators,energyWh=baseline.energyWh,ok=false,reason=baseline.reason,climbSince=null,sustained=null,clearanceSince=null,clearanceEvent=null;
+   const trace=baseline.trace.map(row=>({...row,clearance:aircraftClearance(model.envelope,row.state,m.planeHeightM)}));
+@@ -70,18 +76,20 @@
+     const start=s.timeS,initial=actuators,previousClearance=aircraftClearance(model.envelope,s,m.planeHeightM);
+     try{
+       if(pulse&&start>=pulse.startS-1e-8&&!sustained)throw new RangeError('Scheduled disturbance requires an established sustained climb.');
+-      const guidance=climbGuidance(model,s,integrals,environment),initialCommand=takeoffCommand(t,s,actuators,'airborne',guidance,environment);
++      const tickEnvironment=windAt(start);
++      const guidance=climbGuidance(model,s,integrals,tickEnvironment),initialCommand=takeoffCommand(t,s,actuators,'airborne',guidance,tickEnvironment);
+       const guidedCommand=model.pathGuidance?returnToPathCommand(bench.body,bench.gravityMs2,t.controller.rollAttitudeGain,s,initialCommand,trimBiasRad,model.pathGuidance):initialCommand;
+-      const command=model.controller.lateralAllocation==='nonlinear'?refineClimbLateralCommand(bench,s,environment,actuators,guidedCommand):guidedCommand;
++      const command=model.controller.lateralAllocation==='nonlinear'?refineClimbLateralCommand(bench,s,tickEnvironment,actuators,guidedCommand):guidedCommand;
+       const ramp=actuatorRamp(actuators,command.requested,dt);
+       let next=s,intervalGood=true,intervalClear=true;
+       const evaluate=stage=>{
+         const achieved=actuatorRamp(initial,command.requested,clamp(stage.timeS-start,0,dt)).achieved;
+-        const air=calibratedAirLoads(bench.air,stage,environment,achieved),prop=propulsionLoads(t.propulsion,stage,environment,achieved.throttle);
++        const stageEnvironment=windAt(stage.timeS);
++        const air=calibratedAirLoads(bench.air,stage,stageEnvironment,achieved),prop=propulsionLoads(t.propulsion,stage,stageEnvironment,achieved.throttle);
+         if(air.calibrationWeight!==1){fullyCalibrated=false;throw new RangeError('Climb left calibrated airflow.');}
+         const contacts=wheelContactLoads(bench.gearProfile.gear,stage);
+         if(contacts.contacts.some(c=>c.gapM<=0||c.normalN!==0)||aircraftClearance(model.envelope,stage,0).minimumHeightM<=0)throw new RangeError('Recontact or envelope ground strike during climb.');
+-        const f=flight(model,stage,environment);
++        const f=flight(model,stage,stageEnvironment);
+         if(Math.abs(stage.positionWorldM[1])>m.maxCrossTrackM||Math.abs(f.bankDeg)>m.maxBankDeg||Math.abs(f.headingDeg)>m.maxHeadingDeg)throw new RangeError('Straight-climb corridor exceeded.');
+         intervalGood&&=f.climbRateMs>=m.minClimbRateMs&&f.airspeedMs>=m.speedRangeMs[0]&&f.airspeedMs<=m.speedRangeMs[1]&&f.gammaDeg>=m.flightPathRangeDeg[0]&&f.gammaDeg<=m.flightPathRangeDeg[1];
+         intervalClear&&=aircraftClearance(model.envelope,stage,m.planeHeightM).cleared;
+@@ -106,10 +114,10 @@
+       const trimUpdate=model.windCompensation?updateWindCompensation(trimBiasRad,command.pathGuidance.crossTrackM,command.pathGuidance.rawBankTargetDeg,ramp,dt):null;
+       if(trimUpdate)trimBiasRad=trimUpdate.biasRad;
+       if(pulse){const beforeImpulse=disturbanceImpulseBodyNms(pulse,start),afterImpulse=disturbanceImpulseBodyNms(pulse,s.timeS);appliedImpulseBodyNms=appliedImpulseBodyNms.map((v,i)=>v+afterImpulse[i]-beforeImpulse[i]);}
+-      const f=flight(model,s,environment),clearance=aircraftClearance(model.envelope,s,m.planeHeightM);
++      const sampleEnvironment=windAt(s.timeS),f=flight(model,s,sampleEnvironment),clearance=aircraftClearance(model.envelope,s,m.planeHeightM);
+       // Bounded integral corrections; no accumulation outward at an output limit.
+       const pathError=model.controller.targetFlightPathDeg-f.gammaDeg,speedError=model.controller.targetSpeedMs-f.airspeedMs;
+-      const previousGamma=flight(model,trace.at(-1).state,environment).gammaDeg;
++      const previousGamma=flight(model,trace.at(-1).state,tickEnvironment).gammaDeg;
+       if(stabilizeClimbLimit){
+         const demand=climbAlphaDemand(model.controller,previousGamma,integrals.path);
+         integrals.path=integrateClimbPathAtLimit(integrals.path,dt*pathError,demand,previousGamma,model.controller.pathIntegralGain);
+@@ -122,19 +130,19 @@
+       if(!sustained&&climbSince!==null&&s.timeS-climbSince>=m.continuousClimbS-1e-8)sustained={timeS:s.timeS,fromTimeS:climbSince,positionWorldM:[...s.positionWorldM]};
+       if(!previousClearance.cleared&&clearance.cleared)clearanceEvent={timeBracketS:[start,s.timeS],positionWorldM:[...s.positionWorldM],...clearance};
+       if(intervalClear){if(clearanceSince===null)clearanceSince=start;}else clearanceSince=null;
+-      trace.push({timeS:s.timeS,phase:'climb',state:s,actuators,command,guidanceIntegrals:{...integrals},...(trimUpdate?{windCompensation:trimUpdate}:{}),actuatorStatus:{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited},...f,clearance,
+-        ...(pulse?{disturbanceMomentBodyNm:disturbanceMomentBodyNm(pulse,s.timeS)}:{}),air:calibratedAirLoads(bench.air,s,environment,actuators),propulsion:propulsionLoads(t.propulsion,s,environment,actuators.throttle),energyWh});
++      trace.push({timeS:s.timeS,phase:'climb',state:s,actuators,command,...(gust?{windWorldMs:sampleEnvironment.windWorldMs}:{}),guidanceIntegrals:{...integrals},...(trimUpdate?{windCompensation:trimUpdate}:{}),actuatorStatus:{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited},...f,clearance,
++        ...(pulse?{disturbanceMomentBodyNm:disturbanceMomentBodyNm(pulse,s.timeS)}:{}),air:calibratedAirLoads(bench.air,s,sampleEnvironment,actuators),propulsion:propulsionLoads(t.propulsion,s,sampleEnvironment,actuators.throttle),energyWh});
+       const sustainedNow=climbSince!==null&&s.timeS-climbSince>=m.continuousClimbS-1e-8;
+       if(sustainedNow&&(stopAfter==='climb'||clearanceSince!==null&&s.timeS-clearanceSince>=m.clearanceHoldS-1e-8)&&(observationEndS===null||s.timeS>=observationEndS-1e-8)){ok=true;break;}
+     }catch(error){reason=error.message;break;}
+   }
+   if(!ok&&!reason)reason='Time limit before requested climb checkpoint.';
+-  return {ok,reason,checkpoint:stopAfter,modelVersion:model.version,state:s,actuators,energyWh,trace,sustained,clearanceEvent,
++  return {ok,reason,...(gust?{gustWind:gust}:{}),checkpoint:stopAfter,modelVersion:model.version,state:s,actuators,energyWh,trace,sustained,clearanceEvent,
+     clearance:aircraftClearance(model.envelope,s,m.planeHeightM),fullyCalibrated,controller:model.controller,pathGuidance:model.pathGuidance,windCompensation:model.windCompensation,mission:m,envelope:model.envelope,
+     ...(pulse?{disturbance:pulse,appliedImpulseBodyNms}:{}),...(observationEndS===null?{}:{observationEndS}),
+     ...(climbCrosswindMs===0?{}:{climbEnvironment:environment,crosswindExperiment:{version:CLIMB_CROSSWIND_VERSION,crosswindMs:climbCrosswindMs,entryTimeS:baseline.state.timeS,scope:'Constant wind in an airborne continuation from the calm first-liftoff state; ground takeoff and wind-entry transient are not validated.'}}),
+     ...(baseline.crosswindTakeoff?{climbEnvironment:environment,crosswindExperiment:{
+       ...baseline.crosswindTakeoff,entryTimeS:baseline.state.timeS,windStartTimeS:0,
+-      scope:'Same constant wind from the first ground step through climb. Path settling is timed from climb controller entry.'}}:{}),
++      scope:gust?'Constant crosswind with a temporal gust from ground through climb.':'Same constant wind from the first ground step through climb. Path settling is timed from climb controller entry.'}}:{}),
+     integration:{...baseline.integration,airStepS},baseline:{...baseline,trace:undefined},measuredValidation:false};
+ }

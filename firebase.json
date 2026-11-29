@@ -1,0 +1,12 @@
+{
+  "hosting": {
+    "public": "dist",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "headers": [
+      { "source": "**", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
+      { "source": "/airfoil-data/**", "headers": [{ "key": "Cache-Control", "value": "no-store, max-age=0" }] },
+      { "source": "/aircraft-data/*.py", "headers": [{ "key": "Content-Type", "value": "text/plain; charset=utf-8" }, { "key": "X-Content-Type-Options", "value": "nosniff" }] }
+    ]
+  },
+  "firestore": { "rules": "firestore.rules" }
+}

@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": 1,
+  "powerLimitW": 350,
+  "deliveredPowerLimitW": 325,
+  "rotationTriggerMs": 11,
+  "clearanceDistanceToleranceM": 0.05,
+  "observationEndS": 14,
+  "scope": "Calm-air nose-wheel departure. Isolated propeller bench curve applied only inside its speed and electrical support, with smooth edge transitions. Higher-sag resistance and source voltage are assumptions. Stored energy includes battery internal loss.",
+  "benchPower": {
+    "pack": {
+      "id": "more-sag",
+      "openCircuitV": 15.2,
+      "resistanceOhm": 0.08
+    },
+    "minimumVoltageV": 13.2,
+    "currentLimitA": 40,
+    "blend": {
+      "speedMs": 0.5,
+      "electricalW": 20
+    }
+  },
+  "trainerValidated": false,
+  "problem4Closed": false,
+  "passes": true,
+  "runs": [
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "rotation": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.04344501412998,
+          -0.7683471836660735,
+          -0.17996865393620107
+        ],
+        "airspeedMs": 11.01285933242916
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          2.8600000000001224,
+          2.870000000000126
+        ],
+        "positionWorldM": [
+          17.154394586342562,
+          -0.7981157046860682,
+          -0.18108753836318794
+        ],
+        "airspeedMs": 11.219392750190131
+      },
+      "rotationEstablished": {
+        "timeS": 2.8400000000001158,
+        "positionWorldM": [
+          16.818910258548822,
+          -0.7893207880274068,
+          -0.18021639017029378
+        ],
+        "pitchDeg": 0.3245058920716609
+      },
+      "initialClimb": {
+        "timeS": 7.350000000000662,
+        "fromTimeS": 4.350000000000315,
+        "positionWorldM": [
+          82.36414402992496,
+          -0.7186598401232024,
+          -7.4724710131068175
+        ]
+      },
+      "benchSampleCount": 215,
+      "fullBenchAtCapRpm": [
+        7908.6432793157865,
+        7927.538920209049
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 155.010481962422,
+        "obstaclePassageDistanceM": 168.1177633927976,
+        "terminalEnergyWh": 0.593934592165734,
+        "terminalTimeS": 13.999999999999845
+      },
+      "holdS": 2.0499999999996987,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          11.94000000000016,
+          11.950000000000157
+        ],
+        "positionWorldM": [
+          154.91409265672505,
+          0.05345889155036023,
+          -15.187894992002319
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.187894992002319,
+        "minimumHeightM": 15.00146340115862,
+        "marginM": 0.0014634011586203144,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          154.8460432910155,
+          0.2730003254817193,
+          -15.00146340115862
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.129629433356621,
+            "pointWorldM": [
+              154.67282842078717,
+              1.1529807402448138,
+              -15.129629433356621
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.082504581373662,
+            "pointWorldM": [
+              153.9118363118194,
+              0.4266376596279111,
+              -15.082504581373662
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.10338668544298,
+            "pointWorldM": [
+              153.8332248146853,
+              0.10170533099530599,
+              -15.10338668544298
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.012718315939725,
+            "pointWorldM": [
+              153.89791312544244,
+              0.13136656040230604,
+              -15.012718315939725
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.065411953340067,
+            "pointWorldM": [
+              155.4008174113932,
+              0.051823545956184984,
+              -15.065411953340067
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.003460909771372,
+            "pointWorldM": [
+              154.8444405126809,
+              -0.1669922211153249,
+              -15.003460909771372
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.032686294837417,
+            "pointWorldM": [
+              154.8345036174343,
+              -0.15695937084421568,
+              -15.032686294837417
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.00146340115862,
+            "pointWorldM": [
+              154.8460432910155,
+              0.2730003254817193,
+              -15.00146340115862
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.030688786224667,
+            "pointWorldM": [
+              154.8361063957689,
+              0.28303317575282855,
+              -15.030688786224667
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.037464571989963,
+            "pointWorldM": [
+              155.32396135914018,
+              0.05141910818491202,
+              -15.037464571989963
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.066689957056008,
+            "pointWorldM": [
+              155.3140244638936,
+              0.06145195845602124,
+              -15.066689957056008
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 11.949096956954921,
+        "distanceM": 154.90011296254377
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 13.999999999999856,
+      "terminalPositionWorldM": [
+        186.43128797515337,
+        0.00858501675567525,
+        -18.477032303713578
+      ],
+      "terminalMinimumHeightM": 18.29147052563752,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.350000000000088,
+          12.360000000000086
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.805543590896193,
+        "distanceM": 168.11778462099252
+      },
+      "obstacleEntry": {
+        "timeS": 12.564044684307223,
+        "distanceM": 164.3985957601924
+      },
+      "obstacleExitBracketS": [
+        12.800000000000015,
+        12.810000000000015
+      ],
+      "sampleOverheadMarginM": 1.0027358885046027,
+      "minimumLateralMarginM": 0.49770114693112966,
+      "storedEnergyWh": 0.6366463122172272,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.362629931873958,
+        "headingDeg": -0.026796534968068976
+      },
+      "passed": true
+    },
+    {
+      "mode": "advancing",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "rotation": {
+        "timeS": 3.050000000000186,
+        "positionWorldM": [
+          18.732107233471744,
+          -0.6658137581383419,
+          -0.17992575558078786
+        ],
+        "airspeedMs": 11.007561005428427
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          3.1500000000002193,
+          3.1600000000002226
+        ],
+        "positionWorldM": [
+          19.953385709807673,
+          -0.6703084604336191,
+          -0.18140871575145992
+        ],
+        "airspeedMs": 11.204393289900649
+      },
+      "rotationEstablished": {
+        "timeS": 3.1200000000002093,
+        "positionWorldM": [
+          19.506749537288567,
+          -0.6688416295207781,
+          -0.1801291028528358
+        ],
+        "pitchDeg": 0.30581403742213953
+      },
+      "initialClimb": {
+        "timeS": 7.570000000000765,
+        "fromTimeS": 4.570000000000441,
+        "positionWorldM": [
+          84.02093001122948,
+          0.07757738131766823,
+          -7.3064495590271035
+        ]
+      },
+      "benchSampleCount": 206,
+      "fullBenchAtCapRpm": [
+        7914.53193855824,
+        7927.538920209049
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 158.27444419104026,
+        "obstaclePassageDistanceM": 168.1177114007433,
+        "terminalEnergyWh": 0.5854833621078296,
+        "terminalTimeS": 13.999999999999886
+      },
+      "holdS": 1.7299999999997429,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          12.260000000000149,
+          12.270000000000149
+        ],
+        "positionWorldM": [
+          158.18047852064578,
+          0.031023385730854353,
+          -15.188236068676341
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.188236068676341,
+        "minimumHeightM": 15.002687501296846,
+        "marginM": 0.0026875012968456957,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          158.1118339024141,
+          0.2510064750218597,
+          -15.002687501296846
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.13437664059642,
+            "pointWorldM": [
+              157.93631704531563,
+              1.1301302679743253,
+              -15.13437664059642
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.084439115634908,
+            "pointWorldM": [
+              157.1772320871972,
+              0.4019817375873077,
+              -15.084439115634908
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.104034937965897,
+            "pointWorldM": [
+              157.09947773165598,
+              0.07676317740943248,
+              -15.104034937965897
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.013478608492909,
+            "pointWorldM": [
+              157.1640772827635,
+              0.10695537004287929,
+              -15.013478608492909
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.065694802568734,
+            "pointWorldM": [
+              158.667191150214,
+              0.03054739159705455,
+              -15.065694802568734
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.002932370008775,
+            "pointWorldM": [
+              158.11138836632782,
+              -0.18899323126998513,
+              -15.002932370008775
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.032198779848002,
+            "pointWorldM": [
+              158.10142503308484,
+              -0.17898354415373868,
+              -15.032198779848002
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.002687501296846,
+            "pointWorldM": [
+              158.1118339024141,
+              0.2510064750218597,
+              -15.002687501296846
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.031953911136075,
+            "pointWorldM": [
+              158.10187056917113,
+              0.2610161621381062,
+              -15.031953911136075
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.037755133865929,
+            "pointWorldM": [
+              158.59033716940132,
+              0.030541319887211378,
+              -15.037755133865929
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.067021543705158,
+            "pointWorldM": [
+              158.58037383615834,
+              0.040551007003457824,
+              -15.067021543705158
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 12.268338877111749,
+        "distanceM": 158.15476396202664
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 13.999999999999892,
+      "terminalPositionWorldM": [
+        184.8025498096936,
+        0.010620863993095689,
+        -17.964697408309142
+      ],
+      "terminalMinimumHeightM": 17.779151671684698,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.450000000000117,
+          12.460000000000115
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.913446723523341,
+        "distanceM": 168.11771625767437
+      },
+      "obstacleEntry": {
+        "timeS": 12.672292240985348,
+        "distanceM": 164.39868341667528
+      },
+      "obstacleExitBracketS": [
+        12.91000000000003,
+        12.920000000000028
+      ],
+      "sampleOverheadMarginM": 0.6645630079293241,
+      "minimumLateralMarginM": 1.1892016799598646,
+      "storedEnergyWh": 0.6275397281054798,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.38851118711737,
+        "headingDeg": -0.027087597843576842
+      },
+      "passed": true
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "rotation": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.06865476875017,
+          -0.006046345218109127,
+          -0.1799654885755463
+        ],
+        "airspeedMs": 11.010877829208818
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          2.8600000000001224,
+          2.870000000000126
+        ],
+        "positionWorldM": [
+          17.17978363761886,
+          -0.005132095014925967,
+          -0.18106742767999384
+        ],
+        "airspeedMs": 11.216997694581424
+      },
+      "rotationEstablished": {
+        "timeS": 2.8400000000001158,
+        "positionWorldM": [
+          16.844255003567294,
+          -0.005398432794735805,
+          -0.18020585586084564
+        ],
+        "pitchDeg": 0.3207295837625469
+      },
+      "initialClimb": {
+        "timeS": 7.350000000000643,
+        "fromTimeS": 4.35000000000032,
+        "positionWorldM": [
+          82.39066466645905,
+          -0.00784247596601003,
+          -7.480357033172115
+        ]
+      },
+      "benchSampleCount": 215,
+      "fullBenchAtCapRpm": [
+        7908.63159736899,
+        7927.530238433301
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 154.83634863116836,
+        "obstaclePassageDistanceM": 168.11769317521777,
+        "terminalEnergyWh": 0.5941651550421156,
+        "terminalTimeS": 13.999999999999812
+      },
+      "holdS": 2.04999999999969,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          11.940000000000117,
+          11.950000000000117
+        ],
+        "positionWorldM": [
+          154.95713664267083,
+          -0.0007819180297470934,
+          -15.190293349465646
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.190293349465646,
+        "minimumHeightM": 15.004856180593018,
+        "marginM": 0.004856180593018067,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          154.8882581044971,
+          0.21920679420774788,
+          -15.004856180593018
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.136988080308765,
+            "pointWorldM": [
+              154.71182383592458,
+              1.0980955900437606,
+              -15.136988080308765
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.086705191375746,
+            "pointWorldM": [
+              153.95350006201988,
+              0.36917810681457225,
+              -15.086705191375746
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.106140584317819,
+            "pointWorldM": [
+              153.87608654845354,
+              0.04386862130710313,
+              -15.106140584317819
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.015597804266429,
+            "pointWorldM": [
+              153.94065228316262,
+              0.07417357451562477,
+              -15.015597804266429
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.067740345736096,
+            "pointWorldM": [
+              155.443846549537,
+              -0.0007636829552880661,
+              -15.067740345736096
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.0048815277066,
+            "pointWorldM": [
+              154.88827301404856,
+              -0.2207932048095579,
+              -15.0048815277066
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.03415316717865,
+            "pointWorldM": [
+              154.87829919387516,
+              -0.2107935847122752,
+              -15.03415316717865
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.004856180593018,
+            "pointWorldM": [
+              154.8882581044971,
+              0.21920679420774788,
+              -15.004856180593018
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.034127820065068,
+            "pointWorldM": [
+              154.87828428432368,
+              0.2292064143050306,
+              -15.034127820065068
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.039802508094747,
+            "pointWorldM": [
+              155.36699266263085,
+              -0.000774971042505045,
+              -15.039802508094747
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.069074147566797,
+            "pointWorldM": [
+              155.35701884245745,
+              0.009224649054777663,
+              -15.069074147566797
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 11.94699881797339,
+        "distanceM": 154.9106681114784
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 13.999999999999806,
+      "terminalPositionWorldM": [
+        186.4782411995592,
+        0.00012298901030019117,
+        -18.476664043588734
+      ],
+      "terminalMinimumHeightM": 18.291183487542042,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.340000000000051,
+          12.350000000000048
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.802610960496354,
+        "distanceM": 168.11769217142933
+      },
+      "obstacleEntry": {
+        "timeS": 12.561164573855283,
+        "distanceM": 164.3987458030895
+      },
+      "obstacleExitBracketS": [
+        12.799999999999986,
+        12.809999999999985
+      ],
+      "sampleOverheadMarginM": 1.0048181363465147,
+      "minimumLateralMarginM": 1.8747910496390516,
+      "storedEnergyWh": 0.6371247423662099,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.363779855102107,
+        "headingDeg": 0.00033651316116029435
+      },
+      "passed": true
+    },
+    {
+      "mode": "static",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "rotation": {
+        "timeS": 3.0100000000001725,
+        "positionWorldM": [
+          18.40626445308491,
+          -0.004500276211240832,
+          -0.17992755711110442
+        ],
+        "airspeedMs": 11.01058183790674
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          3.110000000000206,
+          3.1200000000002093
+        ],
+        "positionWorldM": [
+          19.627857505715657,
+          -0.003742003046363752,
+          -0.18140245847395822
+        ],
+        "airspeedMs": 11.20695536371175
+      },
+      "rotationEstablished": {
+        "timeS": 3.080000000000196,
+        "positionWorldM": [
+          19.18111371497883,
+          -0.004010830903040165,
+          -0.1801280335390626
+        ],
+        "pitchDeg": 0.3040766181121866
+      },
+      "initialClimb": {
+        "timeS": 7.530000000000752,
+        "fromTimeS": 4.530000000000418,
+        "positionWorldM": [
+          83.6950176262792,
+          -0.006867661815440542,
+          -7.309926234755074
+        ]
+      },
+      "benchSampleCount": 206,
+      "fullBenchAtCapRpm": [
+        7914.520755425549,
+        7927.530238433301
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 157.81110486231069,
+        "obstaclePassageDistanceM": 168.11767546971552,
+        "terminalEnergyWh": 0.5858242101078706,
+        "terminalTimeS": 13.999999999999911
+      },
+      "holdS": 1.7699999999997313,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          12.220000000000182,
+          12.23000000000018
+        ],
+        "positionWorldM": [
+          157.85552427504132,
+          -0.0005906107264266724,
+          -15.188664411151313
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.188664411151313,
+        "minimumHeightM": 15.003227517407169,
+        "marginM": 0.003227517407168534,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          157.78664459351864,
+          0.21939793792214815,
+          -15.003227517407169
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.135358843066642,
+            "pointWorldM": [
+              157.61021800956803,
+              1.09828834309614,
+              -15.135358843066642
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.08509175840344,
+            "pointWorldM": [
+              156.85188844570536,
+              0.36937579339144616,
+              -15.08509175840344
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.104529781998501,
+            "pointWorldM": [
+              156.7744730576283,
+              0.04406691114224132,
+              -15.104529781998501
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.013985785103705,
+            "pointWorldM": [
+              156.83903746349486,
+              0.07437105984074166,
+              -15.013985785103705
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.066103160684369,
+            "pointWorldM": [
+              158.34223210542226,
+              -0.0005755503625075642,
+              -15.066103160684369
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.003254648268445,
+            "pointWorldM": [
+              157.78665652268836,
+              -0.22060206107968286,
+              -15.003254648268445
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.032526416190391,
+            "pointWorldM": [
+              157.7766827579186,
+              -0.21060237636676207,
+              -15.032526416190391
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.003227517407169,
+            "pointWorldM": [
+              157.78664459351864,
+              0.21939793792214815,
+              -15.003227517407169
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.032499285329115,
+            "pointWorldM": [
+              157.77667082874888,
+              0.22939762263506894,
+              -15.032499285329115
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.038166625281168,
+            "pointWorldM": [
+              158.26537825341268,
+              -0.0005869288878764069,
+              -15.038166625281168
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.067438393203116,
+            "pointWorldM": [
+              158.2554044886429,
+              0.009412755825044373,
+              -15.067438393203116
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 12.228004382465986,
+        "distanceM": 157.82463070594744
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 13.999999999999911,
+      "terminalPositionWorldM": [
+        185.09027639047582,
+        0.00011940178939485439,
+        -18.028113964545447
+      ],
+      "terminalMinimumHeightM": 17.842639517084418,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.440000000000154,
+          12.450000000000154
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.894516261093122,
+        "distanceM": 168.117673416021
+      },
+      "obstacleEntry": {
+        "timeS": 12.65333964450594,
+        "distanceM": 164.3987497103726
+      },
+      "obstacleExitBracketS": [
+        12.890000000000072,
+        12.900000000000071
+      ],
+      "sampleOverheadMarginM": 0.6970820632607406,
+      "minimumLateralMarginM": 1.8747910496390516,
+      "storedEnergyWh": 0.6279019374823722,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.385134790946541,
+        "headingDeg": 0.0003470503996238107
+      },
+      "passed": true
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "rotation": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.04344803776631,
+          -0.7682838782992569,
+          -0.17996862443183564
+        ],
+        "airspeedMs": 11.012859404258137
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          2.8599999999997747,
+          2.869999999999769
+        ],
+        "positionWorldM": [
+          17.15439787717419,
+          -0.7980427820301405,
+          -0.18108747937466207
+        ],
+        "airspeedMs": 11.219392899885992
+      },
+      "rotationEstablished": {
+        "timeS": 2.839999999999786,
+        "positionWorldM": [
+          16.81891346853264,
+          -0.7892508096927503,
+          -0.18021633956187397
+        ],
+        "pitchDeg": 0.32448546630539477
+      },
+      "initialClimb": {
+        "timeS": 7.349999999999014,
+        "fromTimeS": 4.349999999999509,
+        "positionWorldM": [
+          82.36414460690015,
+          -0.7179981151062564,
+          -7.472503889578755
+        ]
+      },
+      "benchSampleCount": 215,
+      "fullBenchAtCapRpm": [
+        7908.643278386434,
+        7927.538918573791
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 155.0104556152498,
+        "obstaclePassageDistanceM": 168.11776352583416,
+        "terminalEnergyWh": 0.5939343470943474,
+        "terminalTimeS": 14.000000000001654
+      },
+      "holdS": 2.050000000000958,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          11.940000000000698,
+          11.950000000000703
+        ],
+        "positionWorldM": [
+          154.91413073671583,
+          0.05340938737809925,
+          -15.187853484028885
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.187853484028885,
+        "minimumHeightM": 15.001423788431316,
+        "marginM": 0.0014237884313157423,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          154.84607948100614,
+          0.2729515858994443,
+          -15.001423788431316
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.129597237851849,
+            "pointWorldM": [
+              154.67285834214385,
+              1.152929939265295,
+              -15.129597237851849
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.082467892781603,
+            "pointWorldM": [
+              153.91187146848534,
+              0.4265816651581792,
+              -15.082467892781603
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.103347514988581,
+            "pointWorldM": [
+              153.83326238900966,
+              0.10164859213681503,
+              -15.103347514988581
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.012679268393248,
+            "pointWorldM": [
+              153.89795031909603,
+              0.13131102742787473,
+              -15.012679268393248
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.065369554973332,
+            "pointWorldM": [
+              155.40085527852594,
+              0.051777362973533435,
+              -15.065369554973332
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.003417747387006,
+            "pointWorldM": [
+              154.8444799290699,
+              -0.16704098853935948,
+              -15.003417747387006
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.032643231367897,
+            "pointWorldM": [
+              154.83454295894023,
+              -0.15700820479911332,
+              -15.032643231367897
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.001423788431316,
+            "pointWorldM": [
+              154.84607948100614,
+              0.2729515858994443,
+              -15.001423788431316
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.030649272412207,
+            "pointWorldM": [
+              154.8361425108765,
+              0.2829843696396904,
+              -15.030649272412207
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.037422308874723,
+            "pointWorldM": [
+              155.32399923700996,
+              0.051373578536013514,
+              -15.037422308874723
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.066647792855614,
+            "pointWorldM": [
+              155.31406226688028,
+              0.06140636227625966,
+              -15.066647792855614
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 11.949121383205794,
+        "distanceM": 154.900529149381
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 14.000000000001661,
+      "terminalPositionWorldM": [
+        186.43132310224877,
+        0.008606844144595536,
+        -18.477032281848473
+      ],
+      "terminalMinimumHeightM": 18.2914707100982,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.35000000000092,
+          12.360000000000925
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.805540545030865,
+        "distanceM": 168.11778543714615
+      },
+      "obstacleEntry": {
+        "timeS": 12.564041528923537,
+        "distanceM": 164.39859586075565
+      },
+      "obstacleExitBracketS": [
+        12.800000000001127,
+        12.810000000001132
+      ],
+      "sampleOverheadMarginM": 1.0027067962878498,
+      "minimumLateralMarginM": 0.49809920334490787,
+      "storedEnergyWh": 0.6366460581353812,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.362623429237992,
+        "headingDeg": -0.02680719367058724
+      },
+      "passed": true
+    },
+    {
+      "mode": "advancing",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "rotation": {
+        "timeS": 3.0499999999996694,
+        "positionWorldM": [
+          18.732142005331735,
+          -0.66581324953041,
+          -0.17992576601340432
+        ],
+        "airspeedMs": 11.007590269419815
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          3.149999999999614,
+          3.1599999999996085
+        ],
+        "positionWorldM": [
+          19.953423680113072,
+          -0.6703086091303164,
+          -0.18140865539834788
+        ],
+        "airspeedMs": 11.20442225026243
+      },
+      "rotationEstablished": {
+        "timeS": 3.1199999999996306,
+        "positionWorldM": [
+          19.506786347621336,
+          -0.6688416122068154,
+          -0.18012907351037866
+        ],
+        "pitchDeg": 0.30578233642603025
+      },
+      "initialClimb": {
+        "timeS": 7.569999999998804,
+        "fromTimeS": 4.569999999999283,
+        "positionWorldM": [
+          84.02104583576454,
+          0.0775820719243033,
+          -7.306410230423877
+        ]
+      },
+      "benchSampleCount": 206,
+      "fullBenchAtCapRpm": [
+        7914.531937542229,
+        7927.538918573791
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 158.27434878746936,
+        "obstaclePassageDistanceM": 168.11771135578525,
+        "terminalEnergyWh": 0.5854824583154346,
+        "terminalTimeS": 14.000000000001444
+      },
+      "holdS": 1.7300000000008282,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          12.260000000000653,
+          12.270000000000659
+        ],
+        "positionWorldM": [
+          158.18055158330876,
+          0.031021996441238837,
+          -15.188205359634827
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.188205359634827,
+        "minimumHeightM": 15.002656809282545,
+        "marginM": 0.0026568092825449696,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          158.11190693140807,
+          0.2510050872658211,
+          -15.002656809282545
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.134346001417537,
+            "pointWorldM": [
+              157.93639005110484,
+              1.1301288694739327,
+              -15.134346001417537
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.084408571927932,
+            "pointWorldM": [
+              157.1773051174845,
+              0.4019803070003829,
+              -15.084408571927932
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.104004396678244,
+            "pointWorldM": [
+              157.09955077933515,
+              0.07676174281017326,
+              -15.104004396678244
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.01344805814733,
+            "pointWorldM": [
+              157.16415031516775,
+              0.10695394095829551,
+              -15.01344805814733
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.065664018588064,
+            "pointWorldM": [
+              158.6672641940295,
+              0.030546022955189944,
+              -15.065664018588064
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.00290166514214,
+            "pointWorldM": [
+              158.11146141480828,
+              -0.1889946190529074,
+              -15.00290166514214
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.032168076809079,
+            "pointWorldM": [
+              158.1014980810099,
+              -0.17898493235551663,
+              -15.032168076809079
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.002656809282545,
+            "pointWorldM": [
+              158.11190693140807,
+              0.2510050872658211,
+              -15.002656809282545
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.031923220949484,
+            "pointWorldM": [
+              158.1019435976097,
+              0.2610147739632119,
+              -15.031923220949484
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.037724361716084,
+            "pointWorldM": [
+              158.59041021353863,
+              0.030539952252132317,
+              -15.037724361716084
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.066990773383022,
+            "pointWorldM": [
+              158.58044687974026,
+              0.040549638949523056,
+              -15.066990773383022
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 12.268357844663072,
+        "distanceM": 158.15513065168213
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 14.000000000001487,
+      "terminalPositionWorldM": [
+        184.80262040421397,
+        0.010620347744656674,
+        -17.964660890499424
+      ],
+      "terminalMinimumHeightM": 17.779115172630757,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.45000000000075,
+          12.460000000000754
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.913442075584944,
+        "distanceM": 168.11771620152192
+      },
+      "obstacleEntry": {
+        "timeS": 12.672287575320041,
+        "distanceM": 164.39868342984536
+      },
+      "obstacleExitBracketS": [
+        12.91000000000098,
+        12.920000000000986
+      ],
+      "sampleOverheadMarginM": 0.6645310590260056,
+      "minimumLateralMarginM": 1.1892010381662868,
+      "storedEnergyWh": 0.6275384605977299,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.38851056662611,
+        "headingDeg": -0.027086403613107334
+      },
+      "passed": true
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "rotation": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.06864851742113,
+          -0.006046945760204041,
+          -0.17996545658470342
+        ],
+        "airspeedMs": 11.010873703364126
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          2.8599999999997747,
+          2.869999999999769
+        ],
+        "positionWorldM": [
+          17.17977697830511,
+          -0.005133040020005874,
+          -0.18106734983343387
+        ],
+        "airspeedMs": 11.216993701276598
+      },
+      "rotationEstablished": {
+        "timeS": 2.839999999999786,
+        "positionWorldM": [
+          16.844248465417017,
+          -0.005399240761603253,
+          -0.18020579118573218
+        ],
+        "pitchDeg": 0.320704626937834
+      },
+      "initialClimb": {
+        "timeS": 7.349999999999032,
+        "fromTimeS": 4.349999999999516,
+        "positionWorldM": [
+          82.39070512537795,
+          -0.007838132203734324,
+          -7.480295423220674
+        ]
+      },
+      "benchSampleCount": 215,
+      "fullBenchAtCapRpm": [
+        7908.631647192747,
+        7927.530271865179
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 154.8363338241086,
+        "obstaclePassageDistanceM": 168.1176931202201,
+        "terminalEnergyWh": 0.5941650604981483,
+        "terminalTimeS": 14.000000000001664
+      },
+      "holdS": 2.050000000000944,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          11.940000000000694,
+          11.9500000000007
+        ],
+        "positionWorldM": [
+          154.9571487287218,
+          -0.0007814217258845247,
+          -15.19023818374728
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.19023818374728,
+        "minimumHeightM": 15.004800999403056,
+        "marginM": 0.004800999403055783,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          154.88827022310153,
+          0.2192072897723633,
+          -15.004800999403056
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.136932855069846,
+            "pointWorldM": [
+              154.71183595450893,
+              1.0980960907230868,
+              -15.136932855069846
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.086649839940565,
+            "pointWorldM": [
+              153.95351217442916,
+              0.3691786226235006,
+              -15.086649839940565
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.1060852235146,
+            "pointWorldM": [
+              153.87609865057425,
+              0.04386913900470684,
+              -15.1060852235146
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.015542454652774,
+            "pointWorldM": [
+              153.9406644022029,
+              0.07417408959670718,
+              -15.015542454652774
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.067685267566887,
+            "pointWorldM": [
+              155.4438586576331,
+              -0.0007631963892153298,
+              -15.067685267566887
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.004826352683079,
+            "pointWorldM": [
+              154.88828512346112,
+              -0.2207927092448986,
+              -15.004826352683079
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.034097990220957,
+            "pointWorldM": [
+              154.87831130362753,
+              -0.21079308894956325,
+              -15.034097990220957
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.004800999403056,
+            "pointWorldM": [
+              154.88827022310153,
+              0.2192072897723633,
+              -15.004800999403056
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.034072636940936,
+            "pointWorldM": [
+              154.87829640326794,
+              0.22920691006769864,
+              -15.034072636940936
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.039747416101212,
+            "pointWorldM": [
+              155.36700477035586,
+              -0.0007744849844407952,
+              -15.039747416101212
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.069019053639092,
+            "pointWorldM": [
+              155.35703095052227,
+              0.009225135310894523,
+              -15.069019053639092
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 11.94703292511174,
+        "distanceM": 154.91120830137245
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 14.000000000001643,
+      "terminalPositionWorldM": [
+        186.47824714835124,
+        0.00012308081488401814,
+        -18.47661086096957
+      ],
+      "terminalMinimumHeightM": 18.291130302667995,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.3400000000009,
+          12.350000000000907
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.802610356999685,
+        "distanceM": 168.1176921987355
+      },
+      "obstacleEntry": {
+        "timeS": 12.561163917861984,
+        "distanceM": 164.3987457973253
+      },
+      "obstacleExitBracketS": [
+        12.800000000001107,
+        12.810000000001112
+      ],
+      "sampleOverheadMarginM": 1.0047641414503516,
+      "minimumLateralMarginM": 1.874790535518674,
+      "storedEnergyWh": 0.6371239113701346,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.363777577489437,
+        "headingDeg": 0.00033617590491515445
+      },
+      "passed": true
+    },
+    {
+      "mode": "static",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "rotation": {
+        "timeS": 3.0099999999996916,
+        "positionWorldM": [
+          18.406257474215693,
+          -0.0045011625642355346,
+          -0.17992754864373156
+        ],
+        "airspeedMs": 11.010577830546728
+      },
+      "takeoff": true,
+      "liftoff": {
+        "timeBracketS": [
+          3.109999999999636,
+          3.1199999999996306
+        ],
+        "positionWorldM": [
+          19.6278500995076,
+          -0.003743305873481692,
+          -0.18140231913515284
+        ],
+        "airspeedMs": 11.20695170376887
+      },
+      "rotationEstablished": {
+        "timeS": 3.079999999999653,
+        "positionWorldM": [
+          19.181106459916812,
+          -0.004011957432396639,
+          -0.18012796890797217
+        ],
+        "pitchDeg": 0.30403662480932125
+      },
+      "initialClimb": {
+        "timeS": 7.5299999999988545,
+        "fromTimeS": 4.5299999999993155,
+        "positionWorldM": [
+          83.69509514450456,
+          -0.006862925073402647,
+          -7.309840527420592
+        ]
+      },
+      "benchSampleCount": 206,
+      "fullBenchAtCapRpm": [
+        7914.520800191579,
+        7927.530271865179
+      ],
+      "peakPowerW": 325,
+      "minimumBatteryVoltageV": 13.2,
+      "peakBatteryCurrentA": 25,
+      "baseline": {
+        "clearanceDistanceM": 157.81112287735093,
+        "obstaclePassageDistanceM": 168.11767563335394,
+        "terminalEnergyWh": 0.5858232908855672,
+        "terminalTimeS": 14.000000000001485
+      },
+      "holdS": 1.7700000000008451,
+      "requiredHoldS": 0.5,
+      "clearanceEvent": {
+        "timeBracketS": [
+          12.220000000000693,
+          12.230000000000699
+        ],
+        "positionWorldM": [
+          157.8555491710197,
+          -0.0005899508367534842,
+          -15.188577009881977
+        ],
+        "version": "trainer-clearance-envelope-1",
+        "planeHeightM": 15,
+        "cgHeightM": 15.188577009881977,
+        "minimumHeightM": 15.003140081793632,
+        "marginM": 0.003140081793631566,
+        "cleared": true,
+        "limitingPart": "main-right-wheel",
+        "lowestPointWorldM": [
+          157.78666956438838,
+          0.21939859699419847,
+          -15.003140081793632
+        ],
+        "parts": [
+          {
+            "id": "main-wing",
+            "heightM": 15.135271314173512,
+            "pointWorldM": [
+              157.61024295797074,
+              1.0982890084977448,
+              -15.135271314173512
+            ]
+          },
+          {
+            "id": "horizontal-tail",
+            "heightM": 15.085003904454934,
+            "pointWorldM": [
+              156.85191339742303,
+              0.36937647776077054,
+              -15.085003904454934
+            ]
+          },
+          {
+            "id": "vertical-tail",
+            "heightM": 15.104441899090926,
+            "pointWorldM": [
+              156.77449799219943,
+              0.04406759786163943,
+              -15.104441899090926
+            ]
+          },
+          {
+            "id": "fuselage",
+            "heightM": 15.013897930406173,
+            "pointWorldM": [
+              156.83906243913464,
+              0.07437174334851201,
+              -15.013897930406173
+            ]
+          },
+          {
+            "id": "propeller-swept-disk",
+            "heightM": 15.066015975918054,
+            "pointWorldM": [
+              158.34225705592007,
+              -0.0005749026784554329,
+              -15.066015975918054
+            ]
+          },
+          {
+            "id": "main-left-wheel",
+            "heightM": 15.003167220069246,
+            "pointWorldM": [
+              157.7866814820494,
+              -0.22060140200748715,
+              -15.003167220069246
+            ]
+          },
+          {
+            "id": "main-left-strut",
+            "heightM": 15.03243898338616,
+            "pointWorldM": [
+              157.77670771786484,
+              -0.21060171704622754,
+              -15.03243898338616
+            ]
+          },
+          {
+            "id": "main-right-wheel",
+            "heightM": 15.003140081793632,
+            "pointWorldM": [
+              157.78666956438838,
+              0.21939859699419847,
+              -15.003140081793632
+            ]
+          },
+          {
+            "id": "main-right-strut",
+            "heightM": 15.032411845110547,
+            "pointWorldM": [
+              157.7766958002038,
+              0.22939828195545808,
+              -15.032411845110547
+            ]
+          },
+          {
+            "id": "nose-wheel",
+            "heightM": 15.038079406327984,
+            "pointWorldM": [
+              158.26540320299242,
+              -0.0005862817361760799,
+              -15.038079406327984
+            ]
+          },
+          {
+            "id": "nose-strut",
+            "heightM": 15.067351169644898,
+            "pointWorldM": [
+              158.25542943880785,
+              0.009413403225083534,
+              -15.067351169644898
+            ]
+          }
+        ]
+      },
+      "betweenSamples": {
+        "timeS": 12.228058452841822,
+        "distanceM": 157.8254926579838
+      },
+      "fullyCalibrated": true,
+      "missionOk": true,
+      "missionReason": null,
+      "terminalTimeS": 14.000000000001544,
+      "terminalPositionWorldM": [
+        185.09029556046625,
+        0.0001195775439806334,
+        -18.02802481018332
+      ],
+      "terminalMinimumHeightM": 17.84255037413162,
+      "siteStatus": "passed",
+      "siteOk": true,
+      "siteFailure": null,
+      "runwayEnd": {
+        "timeBracketS": [
+          12.440000000000813,
+          12.450000000000818
+        ]
+      },
+      "obstacle": {
+        "id": "departure-obstacle",
+        "minWorldM": [
+          165,
+          -4,
+          -15
+        ],
+        "maxWorldM": [
+          167,
+          4,
+          0
+        ]
+      },
+      "obstaclePassage": {
+        "timeS": 12.894514838240116,
+        "distanceM": 168.11767337969889
+      },
+      "obstacleEntry": {
+        "timeS": 12.653338164565215,
+        "distanceM": 164.39874971948532
+      },
+      "obstacleExitBracketS": [
+        12.89000000000104,
+        12.900000000001045
+      ],
+      "sampleOverheadMarginM": 0.6969967413776583,
+      "minimumLateralMarginM": 1.874790535518674,
+      "storedEnergyWh": 0.6279003112986158,
+      "stop": {
+        "phase": "climb",
+        "airspeedMs": 15.385133028450726,
+        "headingDeg": 0.00034650336674979775
+      },
+      "passed": true
+    }
+  ],
+  "comparisons": [
+    {
+      "mode": "advancing",
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "recordedDistanceDeltaM": 0.000038079990787309725,
+      "crossingDistanceDeltaM": 0.00041618683721367233,
+      "obstaclePassageDistanceDeltaM": 8.161536300121952e-7,
+      "passes": true
+    },
+    {
+      "mode": "advancing",
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "recordedDistanceDeltaM": 0.00007306266297746333,
+      "crossingDistanceDeltaM": 0.0003666896554932464,
+      "obstaclePassageDistanceDeltaM": 5.615245868284546e-8,
+      "passes": true
+    },
+    {
+      "mode": "static",
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "recordedDistanceDeltaM": 0.000012086050958259875,
+      "crossingDistanceDeltaM": 0.0005401898940533556,
+      "obstaclePassageDistanceDeltaM": 2.730618575697008e-8,
+      "passes": true
+    },
+    {
+      "mode": "static",
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "recordedDistanceDeltaM": 0.00002489597838462032,
+      "crossingDistanceDeltaM": 0.0008619520363595257,
+      "obstaclePassageDistanceDeltaM": 3.632212042248284e-8,
+      "passes": true
+    }
+  ],
+  "sourceSha256": {
+    "docs/trainer-rotation-sideslip-feedback.json": "f808fdf7412f10714269daeb8712bbf7624e94570a3857db493eac7e34045b5d",
+    "docs/trainer-late-throttle-earlier-verification.json": "ddf76727071beb485464900e6a846988c0da8e3d78f06f0878dd0602e0113b86",
+    "scripts/verify-trainer-rotation-pitch-handoff.mjs": "69072630709353ed7677e3664cfe6a1e21bda11764222d4397f578b81848768f",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "simulation/data/trainer-ground-effect-v1.json": "575f3a44105bcf92f2f7fbb626dc730784964f82a861f61e6c1fcaa45632d2c5",
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/data/trainer-swirl-polar-v1.json": "84cc0295d5e162e65a6aa3b679e20ba5d2e3cbd2f3c56116103b74aac4c9be7e",
+    "simulation/data/trainer-tail-swirl-polar-v1.json": "fe47ee6e7d5ff5110b827d15dc893ca4cacd70b2517110c80a9dcaa356a36165",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/trainer-ground-effect.runtime.patch": "f02f4d952729b970b52e25fe9badc370376cb74961219033964609b0ca2a7516",
+    "simulation/trainer-installation.runtime.patch": "9fc77696fa84650e44d9733ab6153c31cf28943572568d5720bcc806093573c0",
+    "simulation/trainer-low-advance-wake.runtime.patch": "45e99c93b0f6a20908fb8de9ec6c48c3c18d3f68674890befc34fc99ec09b1de",
+    "simulation/trainer-wake-redirection.runtime.patch": "b2d5a03d2a0eaa5547368a9864e91f4f8a9b3308d6d583d2769987b31755fffd",
+    "simulation/trainer-wing-swirl.runtime.patch": "c0a45c3d3a7b3e1582e4ae943b6298308234f236688944d2dddf7ad3bbb22541",
+    "simulation/trainer-tail-swirl.runtime.patch": "c6cd5bdfd24fa7b9dbc6501895fa2b9ab2ebb87c82a94874f8d13731a52780a6",
+    "simulation/trainer-fin-swirl-transport.runtime.patch": "5eccd9ff45b4e237742acafe2ba592220ebccf6602c10e592a5e6f9801699144",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/wheel-contact.js": "289c2bb1f356af02a63f9e0e50a761108b3ba6bff2e66b5e2a60cb321876f234",
+    "simulation/runtime/rigid-body.js": "fa1e272336cbbea11483a5cb757fe5f52d0dac8dc03d9f80d122467a6e0f0716",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/calibrated-ground.js": "dbade0253710ff58a21626818cd749be48f88c57ba94edea61683686e0043937",
+    "simulation/runtime/trainer-3d.js": "5ff2b2adf457b4b9d022e471d7943e0c4d4800b9c448ba150624550c09ff122a",
+    "simulation/runtime/trainer-propulsion.js": "18d3aad88f6c89a94cf552b941ad40899f5a2580643cae460a60a2f8a752ffa2",
+    "simulation/runtime/trainer-fin-swirl-transport.js": "c68d87b1a6c5c70d81bdeba5b87e828422460eae2d5ff168b2d5c73101918f8c",
+    "simulation/runtime/flight-actuators.js": "caaebc4a2998538bb61a72df2681039f8c5e12915e09abde4ee4b967196c123d",
+    "docs/trainer-rotation-pitch-handoff.json": "58192f1d12769be0ad385094687000edd68b4d47aa62211f12626d27c3d8e456",
+    "scripts/verify-trainer-350w-initial-climb.mjs": "281eb96bc2e7d7289c74fa29504245cc7c79c46331f43cdeeb16bd29700fd2e1",
+    "simulation/runtime/calm-climb.js": "c932cd1fa2dc9c06025a5b14f736da5cf3f8882bde6c2d569e51adf79172f3f8",
+    "simulation/runtime/aircraft-clearance.js": "46ac1ea4fb03c53b85201a6968d71b6f6944f43a876a16dee514437c383e2f3c",
+    "simulation/runtime/flight-site.js": "1879a64a75d28101e643c46bcbfbab7cc5487745bd81071f8c4a0cdf393d204c",
+    "simulation/runtime/path-guidance.js": "ac5bb6efc910be8a483324bd49f58a8a5da291e64fff036a2bf8828fe764dc75",
+    "simulation/runtime/lateral-allocation.js": "7a332abdcc77f77bf37fba0e55d1263a085f2c9959d31ff26f05eefc2a5ddff8",
+    "simulation/runtime/wind-compensation.js": "2927b2855691174f5d99b0184bfea3fb9720fb10217984ecac98ec87b7441563",
+    "docs/trainer-350w-initial-climb-verification.json": "e1e537a742fb98d6ba225fb48ac2fe47db83e4b9022498d37aa66b278d15e988",
+    "scripts/verify-trainer-350w-centerline.mjs": "8aacb97e2e5207dd54e8272384c9d88ecba49264ad9bab5b10516bb28dea9430",
+    "simulation/trainer-350w-liftoff.runtime.patch": "01ff44c51fa02d52fbea8f058adfb91f4961082461e763801355d438003e8f69",
+    "scripts/stage-trainer-centerline-steering.mjs": "d0da65443670577ed6cf4fbf23288ddf59c81dcb03338e605250c5090975d043",
+    "docs/trainer-350w-centerline-verification.json": "ecf2f31e649e61461c022571e663fbc70528568bc18fd55d6eab54cee14d8a42",
+    "scripts/verify-trainer-350w-obstacle.mjs": "024c6f52d16cc062fd6a682de02d451445e4eb52ae736380a8fe907118c5c91c",
+    "simulation/trainer-350w-centerline.runtime.patch": "53592237c451d53b2f9378abd592dc8d4335596326a1cad15d011f8a02ffbb60",
+    "scripts/benchmark-trainer-high-rpm.mjs": "f68f5ca998abffbb4d1382f477782c0c17bfa4a8a10e29dba803d5a9dbef8933",
+    "docs/trainer-propwash-strength-benchmark.json": "c2e140862f33dc964de5f11dda81b761fd1103a3ba10220e88260edeccc9bdda",
+    "scripts/benchmark-trainer-power-coverage.mjs": "17325a16e56208d99c49e79ef01e045439b914babcdc55b2ecaaf06ebee63af3",
+    "docs/trainer-350w-high-rpm-propeller.json": "9827a804ed7ebf6ce67daedaa81fc20f3a3a0df359462fd4912c18016bbb6ce4",
+    "docs/trainer-350w-power-coverage.json": "44eaaa9ca9d50cee78da04efad1ebbf6b05ac84feb869e54b9d839c28fd26c99",
+    "scripts/benchmark-trainer-installed-power.mjs": "2ca7e036e5769a65ca7d26eef59b14eac864288d6b9586f1ca131991f893c01e",
+    "simulation/runtime/trainer-installation.js": "1b7d4169b94283237f5210c2f738bfe8480cc62042043f9602e3a79b9eb0582e",
+    "simulation/runtime/trainer-propwash-profile.js": "10c0e3983c5a815547e9dcf746ae6869575e2a5be332e537e65215ebfa94f780",
+    "simulation/runtime/trainer-propwash-swirl.js": "968db55e6cdeb756c2d85ea08a170855580e13c61d9b7a4bc1aa780fb09cbcba",
+    "simulation/runtime/trainer-wake-redirection.js": "8ae8aab107b0de8d05f6beaee885730065717a37ac80f913f7253440eb2c25b5",
+    "docs/trainer-350w-obstacle-verification.json": "a9d215e809d58c2b19c1efc3d9ca44dfeb1d0d647d3e892829a3e5aac73d0063",
+    "docs/trainer-350w-installed-power.json": "ba76c47fe03549c11d8aaeb0b8cb89e5bd7b77e5e9526a199be57320a1d18018",
+    "scripts/verify-trainer-350w-bench-power.mjs": "652b3d8bbc83885a74dfc05b231c8093f8c82e9103cad92cc23bc9950e1c6e59",
+    "scripts/stage-trainer-bench-power.mjs": "ef2ae8ed35b924f3e30a1bd3e99dce13bec97fa34a85bc162915ceb9d0a99cf7",
+    "simulation/trainer-bench-power.mjs": "1c721b2feb1c3a448c3650904a4e76384179097278720f98eb92ea959fa78768"
+  }
+}

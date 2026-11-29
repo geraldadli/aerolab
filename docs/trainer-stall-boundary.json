@@ -1,0 +1,1971 @@
+{
+  "methodSha256": "f61d5a1b03af58fdf0142d0b537351872e4c318a58836f5aed7dd44dba40809a",
+  "studySha256": "f8601088d0b1543bdb5bb4597bf03695e161275e96d9c60d1ed932e62c24d8d2",
+  "input": {
+    "candidateId": "s215-c875",
+    "mainWing": "SD7037",
+    "incidenceDeltaDeg": -1,
+    "coordinateSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+    "generatorSha256": "4b3a9138df469eddee5cbdc8a16407e8acfc2b6a28ff3f08125afc7cde40072c",
+    "tables": {
+      "high": {
+        "tableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+        "holdoutSha256": "a11f8e30d6bab845a78ff19ac77eed65a09ac93ef96ccf6eee85fef4566a68bd"
+      },
+      "low": {
+        "tableSha256": "e9b38027cca78ba0895a6f0f87387a0a4661e7a664506103e3baee8cc7cde7ae",
+        "holdoutSha256": "3a6dc7551918045f8182db178cc6d519426978ff3e4eb3adb274cb809b123b36"
+      }
+    }
+  },
+  "angleDeg": 6,
+  "speedMs": 12,
+  "elevatorDeg": -3.943495051935315,
+  "durationS": 0.16,
+  "steps": [
+    0.0025,
+    0.00125
+  ],
+  "limits": [
+    -4,
+    8
+  ],
+  "cases": [
+    {
+      "peakVerticalWindMs": 0.25,
+      "endS": 0.08,
+      "stepS": 0.0025,
+      "outcome": "supported-through-end",
+      "outside": null,
+      "maxAcceptedAngleDeg": 5.999999999999997,
+      "lastAccepted": {
+        "timeS": 0.08000000000000003,
+        "airspeedMs": 11.892975745679117,
+        "angleDeg": 4.50082446616878,
+        "normalizedPitchRate": 0.0011293511248521575
+      },
+      "airflow": [
+        {
+          "timeS": 0,
+          "airspeedMs": 12,
+          "angleDeg": 5.999999999999997,
+          "normalizedPitchRate": 0
+        },
+        {
+          "timeS": 0.0025,
+          "airspeedMs": 11.996748825719218,
+          "angleDeg": 5.89335809271865,
+          "normalizedPitchRate": 0.000004014916100362398
+        },
+        {
+          "timeS": 0.005,
+          "airspeedMs": 11.993504340218987,
+          "angleDeg": 5.794875285533368,
+          "normalizedPitchRate": 0.000013408837983909159
+        },
+        {
+          "timeS": 0.0075,
+          "airspeedMs": 11.990260307408297,
+          "angleDeg": 5.704354428231728,
+          "normalizedPitchRate": 0.000027584603555160493
+        },
+        {
+          "timeS": 0.01,
+          "airspeedMs": 11.987011481715685,
+          "angleDeg": 5.6215417913939945,
+          "normalizedPitchRate": 0.00004596955877986491
+        },
+        {
+          "timeS": 0.0125,
+          "airspeedMs": 11.983753591504518,
+          "angleDeg": 5.54612995863594,
+          "normalizedPitchRate": 0.00006801983053201642
+        },
+        {
+          "timeS": 0.015000000000000001,
+          "airspeedMs": 11.980483508515585,
+          "angleDeg": 5.4777627118105015,
+          "normalizedPitchRate": 0.00009324421200267444
+        },
+        {
+          "timeS": 0.0175,
+          "airspeedMs": 11.97720135757943,
+          "angleDeg": 5.416056247132467,
+          "normalizedPitchRate": 0.00012141583502782925
+        },
+        {
+          "timeS": 0.02,
+          "airspeedMs": 11.973905957844703,
+          "angleDeg": 5.360570750220973,
+          "normalizedPitchRate": 0.00015213573492060825
+        },
+        {
+          "timeS": 0.0225,
+          "airspeedMs": 11.970596039784011,
+          "angleDeg": 5.310822279340514,
+          "normalizedPitchRate": 0.00018496466702174063
+        },
+        {
+          "timeS": 0.024999999999999998,
+          "airspeedMs": 11.967271003217101,
+          "angleDeg": 5.266293677020601,
+          "normalizedPitchRate": 0.00021950727955270954
+        },
+        {
+          "timeS": 0.027499999999999997,
+          "airspeedMs": 11.963930825901043,
+          "angleDeg": 5.226439765870354,
+          "normalizedPitchRate": 0.0002554127410907433
+        },
+        {
+          "timeS": 0.029999999999999995,
+          "airspeedMs": 11.960575972053995,
+          "angleDeg": 5.190692765917857,
+          "normalizedPitchRate": 0.0002923748779583728
+        },
+        {
+          "timeS": 0.032499999999999994,
+          "airspeedMs": 11.957207304044609,
+          "angleDeg": 5.158467884208725,
+          "normalizedPitchRate": 0.0003301318547300148
+        },
+        {
+          "timeS": 0.034999999999999996,
+          "airspeedMs": 11.953826000049759,
+          "angleDeg": 5.129169025781692,
+          "normalizedPitchRate": 0.00036846543129657745
+        },
+        {
+          "timeS": 0.0375,
+          "airspeedMs": 11.950433479968677,
+          "angleDeg": 5.102194573920581,
+          "normalizedPitchRate": 0.0004071998297728536
+        },
+        {
+          "timeS": 0.04,
+          "airspeedMs": 11.947031341302242,
+          "angleDeg": 5.076943186793688,
+          "normalizedPitchRate": 0.00044620024400905
+        },
+        {
+          "timeS": 0.0425,
+          "airspeedMs": 11.943621306087945,
+          "angleDeg": 5.052819557261642,
+          "normalizedPitchRate": 0.00048537102364277297
+        },
+        {
+          "timeS": 0.045000000000000005,
+          "airspeedMs": 11.940205179347911,
+          "angleDeg": 5.029240082786434,
+          "normalizedPitchRate": 0.0005246535635957904
+        },
+        {
+          "timeS": 0.04750000000000001,
+          "airspeedMs": 11.936784818885583,
+          "angleDeg": 5.005638393023782,
+          "normalizedPitchRate": 0.0005640239287934518
+        },
+        {
+          "timeS": 0.05000000000000001,
+          "airspeedMs": 11.933362521240557,
+          "angleDeg": 4.981472810116457,
+          "normalizedPitchRate": 0.0006035233178891262
+        },
+        {
+          "timeS": 0.05250000000000001,
+          "airspeedMs": 11.929941107812796,
+          "angleDeg": 4.956232547749262,
+          "normalizedPitchRate": 0.0006432625887051693
+        },
+        {
+          "timeS": 0.055000000000000014,
+          "airspeedMs": 11.926522633358166,
+          "angleDeg": 4.929435773999098,
+          "normalizedPitchRate": 0.000683313914822537
+        },
+        {
+          "timeS": 0.057500000000000016,
+          "airspeedMs": 11.923109147962412,
+          "angleDeg": 4.900637485897679,
+          "normalizedPitchRate": 0.0007237703989526704
+        },
+        {
+          "timeS": 0.06000000000000002,
+          "airspeedMs": 11.919702752796294,
+          "angleDeg": 4.869433870008591,
+          "normalizedPitchRate": 0.0007647468859669117
+        },
+        {
+          "timeS": 0.06250000000000001,
+          "airspeedMs": 11.91630560427773,
+          "angleDeg": 4.835465984939284,
+          "normalizedPitchRate": 0.0008063763944502203
+        },
+        {
+          "timeS": 0.06500000000000002,
+          "airspeedMs": 11.912919916374388,
+          "angleDeg": 4.798422990710609,
+          "normalizedPitchRate": 0.0008488064585278416
+        },
+        {
+          "timeS": 0.06750000000000002,
+          "airspeedMs": 11.909547958760887,
+          "angleDeg": 4.758044894967628,
+          "normalizedPitchRate": 0.0008921954108789654
+        },
+        {
+          "timeS": 0.07000000000000002,
+          "airspeedMs": 11.906192048782925,
+          "angleDeg": 4.714124790591032,
+          "normalizedPitchRate": 0.000936708639003415
+        },
+        {
+          "timeS": 0.07250000000000002,
+          "airspeedMs": 11.902854535522165,
+          "angleDeg": 4.666510564096459,
+          "normalizedPitchRate": 0.0009825148480048348
+        },
+        {
+          "timeS": 0.07500000000000002,
+          "airspeedMs": 11.8995377746856,
+          "angleDeg": 4.61510605924463,
+          "normalizedPitchRate": 0.0010297823643180808
+        },
+        {
+          "timeS": 0.07750000000000003,
+          "airspeedMs": 11.896244093542393,
+          "angleDeg": 4.559871685484286,
+          "normalizedPitchRate": 0.0010786755158522625
+        },
+        {
+          "timeS": 0.08000000000000003,
+          "airspeedMs": 11.892975745679117,
+          "angleDeg": 4.50082446616878,
+          "normalizedPitchRate": 0.0011293511248521575
+        }
+      ]
+    },
+    {
+      "peakVerticalWindMs": 0.25,
+      "endS": 0.08,
+      "stepS": 0.00125,
+      "outcome": "supported-through-end",
+      "outside": null,
+      "maxAcceptedAngleDeg": 5.999999999999997,
+      "lastAccepted": {
+        "timeS": 0.08000000000000004,
+        "airspeedMs": 11.892975724337424,
+        "angleDeg": 4.500824232960531,
+        "normalizedPitchRate": 0.00112934988531539
+      },
+      "airflow": [
+        {
+          "timeS": 0,
+          "airspeedMs": 12,
+          "angleDeg": 5.999999999999997,
+          "normalizedPitchRate": 0
+        },
+        {
+          "timeS": 0.00125,
+          "airspeedMs": 11.998373148345976,
+          "angleDeg": 5.9456491163265275,
+          "normalizedPitchRate": 0.0000012969324271812363
+        },
+        {
+          "timeS": 0.0025,
+          "airspeedMs": 11.996748825724021,
+          "angleDeg": 5.893358093152021,
+          "normalizedPitchRate": 0.0000040149135282128766
+        },
+        {
+          "timeS": 0.00375,
+          "airspeedMs": 11.995126159885983,
+          "angleDeg": 5.843107767488184,
+          "normalizedPitchRate": 0.000008077339627434572
+        },
+        {
+          "timeS": 0.005,
+          "airspeedMs": 11.993504340229867,
+          "angleDeg": 5.794875286338124,
+          "normalizedPitchRate": 0.000013408832913133317
+        },
+        {
+          "timeS": 0.00625,
+          "airspeedMs": 11.991882618222393,
+          "angleDeg": 5.748634177664619,
+          "normalizedPitchRate": 0.000019935402803958606
+        },
+        {
+          "timeS": 0.007500000000000001,
+          "airspeedMs": 11.990260307426357,
+          "angleDeg": 5.704354429344657,
+          "normalizedPitchRate": 0.00002758459604514057
+        },
+        {
+          "timeS": 0.00875,
+          "airspeedMs": 11.988636783150474,
+          "angleDeg": 5.662002575896637,
+          "normalizedPitchRate": 0.00003628563565663413
+        },
+        {
+          "timeS": 0.01,
+          "airspeedMs": 11.987011481741849,
+          "angleDeg": 5.621541792752635,
+          "normalizedPitchRate": 0.00004596954887998428
+        },
+        {
+          "timeS": 0.01125,
+          "airspeedMs": 11.985383899543269,
+          "angleDeg": 5.582931997834614,
+          "normalizedPitchRate": 0.00005656928429338993
+        },
+        {
+          "timeS": 0.012499999999999999,
+          "airspeedMs": 11.983753591539504,
+          "angleDeg": 5.546129960180424,
+          "normalizedPitchRate": 0.00006801981828532669
+        },
+        {
+          "timeS": 0.013749999999999998,
+          "airspeedMs": 11.982120169718282,
+          "angleDeg": 5.51108941535237,
+          "normalizedPitchRate": 0.00008025825109630387
+        },
+        {
+          "timeS": 0.014999999999999998,
+          "airspeedMs": 11.980483512830403,
+          "angleDeg": 5.477762770679783,
+          "normalizedPitchRate": 0.00009324450742096549
+        },
+        {
+          "timeS": 0.016249999999999997,
+          "airspeedMs": 11.978843985521825,
+          "angleDeg": 5.446103106509205,
+          "normalizedPitchRate": 0.00010698263714245148
+        },
+        {
+          "timeS": 0.017499999999999998,
+          "airspeedMs": 11.977201361880171,
+          "angleDeg": 5.416056308428967,
+          "normalizedPitchRate": 0.00012141611536924807
+        },
+        {
+          "timeS": 0.01875,
+          "airspeedMs": 11.975555414194027,
+          "angleDeg": 5.387565348820306,
+          "normalizedPitchRate": 0.0001364859939245188
+        },
+        {
+          "timeS": 0.02,
+          "airspeedMs": 11.973905962130473,
+          "angleDeg": 5.360570813688641,
+          "normalizedPitchRate": 0.00015213600038438378
+        },
+        {
+          "timeS": 0.02125,
+          "airspeedMs": 11.972252870019608,
+          "angleDeg": 5.335011054526554,
+          "normalizedPitchRate": 0.00016831257810581495
+        },
+        {
+          "timeS": 0.022500000000000003,
+          "airspeedMs": 11.970596044053767,
+          "angleDeg": 5.310822344740322,
+          "normalizedPitchRate": 0.0001849649178352862
+        },
+        {
+          "timeS": 0.023750000000000004,
+          "airspeedMs": 11.968935429430775,
+          "angleDeg": 5.287939040283407,
+          "normalizedPitchRate": 0.00020204498114789792
+        },
+        {
+          "timeS": 0.025000000000000005,
+          "airspeedMs": 11.967271007469657,
+          "angleDeg": 5.26629374413117,
+          "normalizedPitchRate": 0.0002195075159704502
+        },
+        {
+          "timeS": 0.026250000000000006,
+          "airspeedMs": 11.965602792726287,
+          "angleDeg": 5.245817474222769,
+          "normalizedPitchRate": 0.00023731006444509034
+        },
+        {
+          "timeS": 0.027500000000000007,
+          "airspeedMs": 11.96393083013509,
+          "angleDeg": 5.226439834488283,
+          "normalizedPitchRate": 0.0002554129633926316
+        },
+        {
+          "timeS": 0.028750000000000008,
+          "airspeedMs": 11.962255192201518,
+          "angleDeg": 5.2080891885721865,
+          "normalizedPitchRate": 0.00027377933763636877
+        },
+        {
+          "timeS": 0.03000000000000001,
+          "airspeedMs": 11.960575976268148,
+          "angleDeg": 5.190692835857795,
+          "normalizedPitchRate": 0.0002923750864481634
+        },
+        {
+          "timeS": 0.03125000000000001,
+          "airspeedMs": 11.95889330187562,
+          "angleDeg": 5.174177189391793,
+          "normalizedPitchRate": 0.0003111688633787221
+        },
+        {
+          "timeS": 0.03250000000000001,
+          "airspeedMs": 11.957207308237377,
+          "angleDeg": 5.158467955303227,
+          "normalizedPitchRate": 0.00033013204973335233
+        },
+        {
+          "timeS": 0.03375000000000001,
+          "airspeedMs": 11.955518151845133,
+          "angleDeg": 5.143490313307244,
+          "normalizedPitchRate": 0.00034923872195308415
+        },
+        {
+          "timeS": 0.03500000000000001,
+          "airspeedMs": 11.953826004219628,
+          "angleDeg": 5.129169097880829,
+          "normalizedPitchRate": 0.00036846561315893026
+        },
+        {
+          "timeS": 0.03625000000000001,
+          "airspeedMs": 11.95213104981894,
+          "angleDeg": 5.115428979695603,
+          "normalizedPitchRate": 0.0003877920691143078
+        },
+        {
+          "timeS": 0.03750000000000001,
+          "airspeedMs": 11.950433484114107,
+          "angleDeg": 5.1021946468913395,
+          "normalizedPitchRate": 0.00040719999885732055
+        },
+        {
+          "timeS": 0.038750000000000014,
+          "airspeedMs": 11.948733511839343,
+          "angleDeg": 5.089390985773577,
+          "normalizedPitchRate": 0.0004266738202508253
+        },
+        {
+          "timeS": 0.040000000000000015,
+          "airspeedMs": 11.947031345421701,
+          "angleDeg": 5.076943260519187,
+          "normalizedPitchRate": 0.00044620040069405124
+        },
+        {
+          "timeS": 0.041250000000000016,
+          "airspeedMs": 11.945327203592425,
+          "angleDeg": 5.064777291475387,
+          "normalizedPitchRate": 0.00046576899323516407
+        },
+        {
+          "timeS": 0.04250000000000002,
+          "airspeedMs": 11.94362131017993,
+          "angleDeg": 5.052819631640178,
+          "normalizedPitchRate": 0.00048537116831963466
+        },
+        {
+          "timeS": 0.04375000000000002,
+          "airspeedMs": 11.941913893081795,
+          "angleDeg": 5.040997740915668,
+          "normalizedPitchRate": 0.000505000741404757
+        },
+        {
+          "timeS": 0.04500000000000002,
+          "airspeedMs": 11.940205183410985,
+          "angleDeg": 5.029240157730371,
+          "normalizedPitchRate": 0.0005246536966662307
+        },
+        {
+          "timeS": 0.04625000000000002,
+          "airspeedMs": 11.938495414809221,
+          "angleDeg": 5.017476667631925,
+          "normalizedPitchRate": 0.000544328107018539
+        },
+        {
+          "timeS": 0.04750000000000002,
+          "airspeedMs": 11.936784822918385,
+          "angleDeg": 5.005638468458306,
+          "normalizedPitchRate": 0.0005640240506669803
+        },
+        {
+          "timeS": 0.04875000000000002,
+          "airspeedMs": 11.93507368040462,
+          "angleDeg": 4.993658509652506,
+          "normalizedPitchRate": 0.0005837464284319594
+        },
+        {
+          "timeS": 0.050000000000000024,
+          "airspeedMs": 11.933362499197528,
+          "angleDeg": 4.981472735154955,
+          "normalizedPitchRate": 0.0006035213728213477
+        },
+        {
+          "timeS": 0.051250000000000025,
+          "airspeedMs": 11.93165155136212,
+          "angleDeg": 4.969017845790158,
+          "normalizedPitchRate": 0.0006233569074223559
+        },
+        {
+          "timeS": 0.052500000000000026,
+          "airspeedMs": 11.929941085776678,
+          "angleDeg": 4.956232453313639,
+          "normalizedPitchRate": 0.0006432607069457451
+        },
+        {
+          "timeS": 0.05375000000000003,
+          "airspeedMs": 11.928231354201378,
+          "angleDeg": 4.943057353062853,
+          "normalizedPitchRate": 0.0006632421262183165
+        },
+        {
+          "timeS": 0.05500000000000003,
+          "airspeedMs": 11.92652261134015,
+          "angleDeg": 4.929435661363904,
+          "normalizedPitchRate": 0.0006833120956666759
+        },
+        {
+          "timeS": 0.05625000000000003,
+          "airspeedMs": 11.924815114949215,
+          "angleDeg": 4.91531294698064,
+          "normalizedPitchRate": 0.0007034830144771961
+        },
+        {
+          "timeS": 0.05750000000000003,
+          "airspeedMs": 11.923109125973292,
+          "angleDeg": 4.9006373562996695,
+          "normalizedPitchRate": 0.0007237686416568635
+        },
+        {
+          "timeS": 0.05875000000000003,
+          "airspeedMs": 11.921404908690455,
+          "angleDeg": 4.8853597319592845,
+          "normalizedPitchRate": 0.0007441839852227722
+        },
+        {
+          "timeS": 0.06000000000000003,
+          "airspeedMs": 11.919702730846392,
+          "angleDeg": 4.8694337246458925,
+          "normalizedPitchRate": 0.0007647451897515105
+        },
+        {
+          "timeS": 0.061250000000000034,
+          "airspeedMs": 11.918002863759288,
+          "angleDeg": 4.85281589779749,
+          "normalizedPitchRate": 0.000785469422523486
+        },
+        {
+          "timeS": 0.06250000000000003,
+          "airspeedMs": 11.916305582376843,
+          "angleDeg": 4.835465824970634,
+          "normalizedPitchRate": 0.0008063747585013573
+        },
+        {
+          "timeS": 0.06375000000000003,
+          "airspeedMs": 11.914611165267887,
+          "angleDeg": 4.817346179644629,
+          "normalizedPitchRate": 0.0008274800643861005
+        },
+        {
+          "timeS": 0.06500000000000003,
+          "airspeedMs": 11.912919894531719,
+          "angleDeg": 4.798422817254602,
+          "normalizedPitchRate": 0.0008488048819988124
+        },
+        {
+          "timeS": 0.06625000000000003,
+          "airspeedMs": 11.911232055609723,
+          "angleDeg": 4.778664849263496,
+          "normalizedPitchRate": 0.0008703693112410407
+        },
+        {
+          "timeS": 0.06750000000000003,
+          "airspeedMs": 11.909547936984964,
+          "angleDeg": 4.758044709102077,
+          "normalizedPitchRate": 0.0008921938928911935
+        },
+        {
+          "timeS": 0.06875000000000003,
+          "airspeedMs": 11.907867829757086,
+          "angleDeg": 4.7365382098251985,
+          "normalizedPitchRate": 0.00091429949149931
+        },
+        {
+          "timeS": 0.07000000000000003,
+          "airspeedMs": 11.906192027081536,
+          "angleDeg": 4.714124593352389,
+          "normalizedPitchRate": 0.0009367071786471145
+        },
+        {
+          "timeS": 0.07125000000000004,
+          "airspeedMs": 11.90452082346391,
+          "angleDeg": 4.690786571180855,
+          "normalizedPitchRate": 0.0009594381168447164
+        },
+        {
+          "timeS": 0.07250000000000004,
+          "airspeedMs": 11.90285451390232,
+          "angleDeg": 4.666510356479339,
+          "normalizedPitchRate": 0.000982513444339487
+        },
+        {
+          "timeS": 0.07375000000000004,
+          "airspeedMs": 11.901193392872598,
+          "angleDeg": 4.641285687491894,
+          "normalizedPitchRate": 0.0010059541611164475
+        },
+        {
+          "timeS": 0.07500000000000004,
+          "airspeedMs": 11.899537753153465,
+          "angleDeg": 4.615105842201427,
+          "normalizedPitchRate": 0.0010297810163728334
+        },
+        {
+          "timeS": 0.07625000000000004,
+          "airspeedMs": 11.897887884490897,
+          "angleDeg": 4.587967644223855,
+          "normalizedPitchRate": 0.001054014397752297
+        },
+        {
+          "timeS": 0.07750000000000004,
+          "airspeedMs": 11.896244072103276,
+          "angleDeg": 4.559871459924915,
+          "normalizedPitchRate": 0.0010786742226263424
+        },
+        {
+          "timeS": 0.07875000000000004,
+          "airspeedMs": 11.894606595031107,
+          "angleDeg": 4.530821186772712,
+          "normalizedPitchRate": 0.0011037798317120073
+        },
+        {
+          "timeS": 0.08000000000000004,
+          "airspeedMs": 11.892975724337424,
+          "angleDeg": 4.500824232960531,
+          "normalizedPitchRate": 0.00112934988531539
+        }
+      ]
+    },
+    {
+      "peakVerticalWindMs": 0.25,
+      "endS": 0.3,
+      "stepS": 0.0025,
+      "outcome": "outside-aerodynamic-table",
+      "outside": {
+        "status": "outside-aerodynamic-table",
+        "timeS": 0.13875000000000007,
+        "parameter": "qHat",
+        "attemptedValue": 0.003009454033351246,
+        "bounds": [
+          -0.003,
+          0.003
+        ],
+        "reason": "qHat 0.003009454033351246 outside supported [-0.003, 0.003]."
+      },
+      "maxAcceptedAngleDeg": 5.999999999999997,
+      "lastAccepted": {
+        "timeS": 0.13750000000000007,
+        "airspeedMs": 11.825615014366067,
+        "angleDeg": 2.8032248101166046,
+        "normalizedPitchRate": 0.00296052245881717
+      },
+      "airflow": [
+        {
+          "timeS": 0,
+          "airspeedMs": 12,
+          "angleDeg": 5.999999999999997,
+          "normalizedPitchRate": 0
+        },
+        {
+          "timeS": 0.0025,
+          "airspeedMs": 11.996748825719218,
+          "angleDeg": 5.89335809271865,
+          "normalizedPitchRate": 0.000004014916100362398
+        },
+        {
+          "timeS": 0.005,
+          "airspeedMs": 11.993504340218987,
+          "angleDeg": 5.794875285533368,
+          "normalizedPitchRate": 0.000013408837983909159
+        },
+        {
+          "timeS": 0.0075,
+          "airspeedMs": 11.990260307408297,
+          "angleDeg": 5.704354428231728,
+          "normalizedPitchRate": 0.000027584603555160493
+        },
+        {
+          "timeS": 0.01,
+          "airspeedMs": 11.987011481715685,
+          "angleDeg": 5.6215417913939945,
+          "normalizedPitchRate": 0.00004596955877986491
+        },
+        {
+          "timeS": 0.0125,
+          "airspeedMs": 11.983753591504518,
+          "angleDeg": 5.54612995863594,
+          "normalizedPitchRate": 0.00006801983053201642
+        },
+        {
+          "timeS": 0.015000000000000001,
+          "airspeedMs": 11.980483508515585,
+          "angleDeg": 5.4777627118105015,
+          "normalizedPitchRate": 0.00009324421200267444
+        },
+        {
+          "timeS": 0.0175,
+          "airspeedMs": 11.97720135757943,
+          "angleDeg": 5.416056247132467,
+          "normalizedPitchRate": 0.00012141583502782925
+        },
+        {
+          "timeS": 0.02,
+          "airspeedMs": 11.973905957844703,
+          "angleDeg": 5.360570750220973,
+          "normalizedPitchRate": 0.00015213573492060825
+        },
+        {
+          "timeS": 0.0225,
+          "airspeedMs": 11.970596039784011,
+          "angleDeg": 5.310822279340514,
+          "normalizedPitchRate": 0.00018496466702174063
+        },
+        {
+          "timeS": 0.024999999999999998,
+          "airspeedMs": 11.967271003217101,
+          "angleDeg": 5.266293677020601,
+          "normalizedPitchRate": 0.00021950727955270954
+        },
+        {
+          "timeS": 0.027499999999999997,
+          "airspeedMs": 11.963930825901043,
+          "angleDeg": 5.226439765870354,
+          "normalizedPitchRate": 0.0002554127410907433
+        },
+        {
+          "timeS": 0.029999999999999995,
+          "airspeedMs": 11.960575972053995,
+          "angleDeg": 5.190692765917857,
+          "normalizedPitchRate": 0.0002923748779583728
+        },
+        {
+          "timeS": 0.032499999999999994,
+          "airspeedMs": 11.957207304044609,
+          "angleDeg": 5.158467884208725,
+          "normalizedPitchRate": 0.0003301318547300148
+        },
+        {
+          "timeS": 0.034999999999999996,
+          "airspeedMs": 11.953826000049759,
+          "angleDeg": 5.129169025781692,
+          "normalizedPitchRate": 0.00036846543129657745
+        },
+        {
+          "timeS": 0.0375,
+          "airspeedMs": 11.950433479968677,
+          "angleDeg": 5.102194573920581,
+          "normalizedPitchRate": 0.0004071998297728536
+        },
+        {
+          "timeS": 0.04,
+          "airspeedMs": 11.947031341302242,
+          "angleDeg": 5.076943186793688,
+          "normalizedPitchRate": 0.00044620024400905
+        },
+        {
+          "timeS": 0.0425,
+          "airspeedMs": 11.943621306087945,
+          "angleDeg": 5.052819557261642,
+          "normalizedPitchRate": 0.00048537102364277297
+        },
+        {
+          "timeS": 0.045000000000000005,
+          "airspeedMs": 11.940205179347911,
+          "angleDeg": 5.029240082786434,
+          "normalizedPitchRate": 0.0005246535635957904
+        },
+        {
+          "timeS": 0.04750000000000001,
+          "airspeedMs": 11.936784818885583,
+          "angleDeg": 5.005638393023782,
+          "normalizedPitchRate": 0.0005640239287934518
+        },
+        {
+          "timeS": 0.05000000000000001,
+          "airspeedMs": 11.933362521240557,
+          "angleDeg": 4.981472810116457,
+          "normalizedPitchRate": 0.0006035233178891262
+        },
+        {
+          "timeS": 0.05250000000000001,
+          "airspeedMs": 11.929941107812796,
+          "angleDeg": 4.956232547749262,
+          "normalizedPitchRate": 0.0006432625887051693
+        },
+        {
+          "timeS": 0.055000000000000014,
+          "airspeedMs": 11.926522633358166,
+          "angleDeg": 4.929435773999098,
+          "normalizedPitchRate": 0.000683313914822537
+        },
+        {
+          "timeS": 0.057500000000000016,
+          "airspeedMs": 11.923109147962412,
+          "angleDeg": 4.900637485897679,
+          "normalizedPitchRate": 0.0007237703989526704
+        },
+        {
+          "timeS": 0.06000000000000002,
+          "airspeedMs": 11.919702752796294,
+          "angleDeg": 4.869433870008591,
+          "normalizedPitchRate": 0.0007647468859669117
+        },
+        {
+          "timeS": 0.06250000000000001,
+          "airspeedMs": 11.91630560427773,
+          "angleDeg": 4.835465984939284,
+          "normalizedPitchRate": 0.0008063763944502203
+        },
+        {
+          "timeS": 0.06500000000000002,
+          "airspeedMs": 11.912919916374388,
+          "angleDeg": 4.798422990710609,
+          "normalizedPitchRate": 0.0008488064585278416
+        },
+        {
+          "timeS": 0.06750000000000002,
+          "airspeedMs": 11.909547958760887,
+          "angleDeg": 4.758044894967628,
+          "normalizedPitchRate": 0.0008921954108789654
+        },
+        {
+          "timeS": 0.07000000000000002,
+          "airspeedMs": 11.906192048782925,
+          "angleDeg": 4.714124790591032,
+          "normalizedPitchRate": 0.000936708639003415
+        },
+        {
+          "timeS": 0.07250000000000002,
+          "airspeedMs": 11.902854535522165,
+          "angleDeg": 4.666510564096459,
+          "normalizedPitchRate": 0.0009825148480048348
+        },
+        {
+          "timeS": 0.07500000000000002,
+          "airspeedMs": 11.8995377746856,
+          "angleDeg": 4.61510605924463,
+          "normalizedPitchRate": 0.0010297823643180808
+        },
+        {
+          "timeS": 0.07750000000000003,
+          "airspeedMs": 11.896244093542393,
+          "angleDeg": 4.559871685484286,
+          "normalizedPitchRate": 0.0010786755158522625
+        },
+        {
+          "timeS": 0.08000000000000003,
+          "airspeedMs": 11.892975745679117,
+          "angleDeg": 4.50082446616878,
+          "normalizedPitchRate": 0.0011293511248521575
+        },
+        {
+          "timeS": 0.08250000000000003,
+          "airspeedMs": 11.889736536418646,
+          "angleDeg": 4.438042285879975,
+          "normalizedPitchRate": 0.001182066767969494
+        },
+        {
+          "timeS": 0.08500000000000003,
+          "airspeedMs": 11.886530272206741,
+          "angleDeg": 4.371660459749517,
+          "normalizedPitchRate": 0.0012370791568015447
+        },
+        {
+          "timeS": 0.08750000000000004,
+          "airspeedMs": 11.883358807433577,
+          "angleDeg": 4.301864019070122,
+          "normalizedPitchRate": 0.001294516495564132
+        },
+        {
+          "timeS": 0.09000000000000004,
+          "airspeedMs": 11.880223633246999,
+          "angleDeg": 4.228889363387196,
+          "normalizedPitchRate": 0.00135448650940054
+        },
+        {
+          "timeS": 0.09250000000000004,
+          "airspeedMs": 11.877125802484109,
+          "angleDeg": 4.153021626416025,
+          "normalizedPitchRate": 0.00141707437539109
+        },
+        {
+          "timeS": 0.09500000000000004,
+          "airspeedMs": 11.874065846876043,
+          "angleDeg": 4.074591541648376,
+          "normalizedPitchRate": 0.0014823404624599648
+        },
+        {
+          "timeS": 0.09750000000000004,
+          "airspeedMs": 11.871043751929344,
+          "angleDeg": 3.99397188043634,
+          "normalizedPitchRate": 0.0015503210154443937
+        },
+        {
+          "timeS": 0.10000000000000005,
+          "airspeedMs": 11.868061227773767,
+          "angleDeg": 3.9115750105730656,
+          "normalizedPitchRate": 0.00162113875925621
+        },
+        {
+          "timeS": 0.10250000000000005,
+          "airspeedMs": 11.865118797968007,
+          "angleDeg": 3.827848738163231,
+          "normalizedPitchRate": 0.001694869874674859
+        },
+        {
+          "timeS": 0.10500000000000005,
+          "airspeedMs": 11.862214233893928,
+          "angleDeg": 3.743269552979694,
+          "normalizedPitchRate": 0.001771468708949861
+        },
+        {
+          "timeS": 0.10750000000000005,
+          "airspeedMs": 11.859344448388752,
+          "angleDeg": 3.6583379765109947,
+          "normalizedPitchRate": 0.0018508582011716062
+        },
+        {
+          "timeS": 0.11000000000000006,
+          "airspeedMs": 11.856505474138933,
+          "angleDeg": 3.573573330693276,
+          "normalizedPitchRate": 0.0019329297572943502
+        },
+        {
+          "timeS": 0.11250000000000006,
+          "airspeedMs": 11.853692554223421,
+          "angleDeg": 3.4895082544448615,
+          "normalizedPitchRate": 0.0020175461259179486
+        },
+        {
+          "timeS": 0.11500000000000006,
+          "airspeedMs": 11.85090254613378,
+          "angleDeg": 3.4066818322725334,
+          "normalizedPitchRate": 0.002104610618992139
+        },
+        {
+          "timeS": 0.11750000000000006,
+          "airspeedMs": 11.848130589695552,
+          "angleDeg": 3.325637524376067,
+          "normalizedPitchRate": 0.0021939796546816123
+        },
+        {
+          "timeS": 0.12000000000000006,
+          "airspeedMs": 11.845369272802982,
+          "angleDeg": 3.246917128606926,
+          "normalizedPitchRate": 0.0022854329934415313
+        },
+        {
+          "timeS": 0.12250000000000007,
+          "airspeedMs": 11.842610474401507,
+          "angleDeg": 3.1710535281853964,
+          "normalizedPitchRate": 0.0023787228957976017
+        },
+        {
+          "timeS": 0.12500000000000006,
+          "airspeedMs": 11.839845467676898,
+          "angleDeg": 3.098565180468481,
+          "normalizedPitchRate": 0.0024735761093023154
+        },
+        {
+          "timeS": 0.12750000000000006,
+          "airspeedMs": 11.83706504129305,
+          "angleDeg": 3.0299507574992126,
+          "normalizedPitchRate": 0.0025696961908058054
+        },
+        {
+          "timeS": 0.13000000000000006,
+          "airspeedMs": 11.834260029941563,
+          "angleDeg": 2.96568370551653,
+          "normalizedPitchRate": 0.00266677027899354
+        },
+        {
+          "timeS": 0.13250000000000006,
+          "airspeedMs": 11.831423248379501,
+          "angleDeg": 2.9062064637354257,
+          "normalizedPitchRate": 0.0027644948209032396
+        },
+        {
+          "timeS": 0.13500000000000006,
+          "airspeedMs": 11.828544896452636,
+          "angleDeg": 2.8519295054186173,
+          "normalizedPitchRate": 0.0028625305318401646
+        },
+        {
+          "timeS": 0.13750000000000007,
+          "airspeedMs": 11.825615014366067,
+          "angleDeg": 2.8032248101166046,
+          "normalizedPitchRate": 0.00296052245881717
+        }
+      ]
+    },
+    {
+      "peakVerticalWindMs": 0.25,
+      "endS": 0.3,
+      "stepS": 0.00125,
+      "outcome": "outside-aerodynamic-table",
+      "outside": {
+        "status": "outside-aerodynamic-table",
+        "timeS": 0.1387500000000001,
+        "parameter": "qHat",
+        "attemptedValue": 0.003009387180872505,
+        "bounds": [
+          -0.003,
+          0.003
+        ],
+        "reason": "qHat 0.003009387180872505 outside supported [-0.003, 0.003]."
+      },
+      "maxAcceptedAngleDeg": 5.999999999999997,
+      "lastAccepted": {
+        "timeS": 0.1375000000000001,
+        "airspeedMs": 11.825615023776125,
+        "angleDeg": 2.8032242459677437,
+        "normalizedPitchRate": 0.0029605214257641347
+      },
+      "airflow": [
+        {
+          "timeS": 0,
+          "airspeedMs": 12,
+          "angleDeg": 5.999999999999997,
+          "normalizedPitchRate": 0
+        },
+        {
+          "timeS": 0.00125,
+          "airspeedMs": 11.998373148345976,
+          "angleDeg": 5.9456491163265275,
+          "normalizedPitchRate": 0.0000012969324271812363
+        },
+        {
+          "timeS": 0.0025,
+          "airspeedMs": 11.996748825724021,
+          "angleDeg": 5.893358093152021,
+          "normalizedPitchRate": 0.0000040149135282128766
+        },
+        {
+          "timeS": 0.00375,
+          "airspeedMs": 11.995126159885983,
+          "angleDeg": 5.843107767488184,
+          "normalizedPitchRate": 0.000008077339627434572
+        },
+        {
+          "timeS": 0.005,
+          "airspeedMs": 11.993504340229867,
+          "angleDeg": 5.794875286338124,
+          "normalizedPitchRate": 0.000013408832913133317
+        },
+        {
+          "timeS": 0.00625,
+          "airspeedMs": 11.991882618222393,
+          "angleDeg": 5.748634177664619,
+          "normalizedPitchRate": 0.000019935402803958606
+        },
+        {
+          "timeS": 0.007500000000000001,
+          "airspeedMs": 11.990260307426357,
+          "angleDeg": 5.704354429344657,
+          "normalizedPitchRate": 0.00002758459604514057
+        },
+        {
+          "timeS": 0.00875,
+          "airspeedMs": 11.988636783150474,
+          "angleDeg": 5.662002575896637,
+          "normalizedPitchRate": 0.00003628563565663413
+        },
+        {
+          "timeS": 0.01,
+          "airspeedMs": 11.987011481741849,
+          "angleDeg": 5.621541792752635,
+          "normalizedPitchRate": 0.00004596954887998428
+        },
+        {
+          "timeS": 0.01125,
+          "airspeedMs": 11.985383899543269,
+          "angleDeg": 5.582931997834614,
+          "normalizedPitchRate": 0.00005656928429338993
+        },
+        {
+          "timeS": 0.012499999999999999,
+          "airspeedMs": 11.983753591539504,
+          "angleDeg": 5.546129960180424,
+          "normalizedPitchRate": 0.00006801981828532669
+        },
+        {
+          "timeS": 0.013749999999999998,
+          "airspeedMs": 11.982120169718282,
+          "angleDeg": 5.51108941535237,
+          "normalizedPitchRate": 0.00008025825109630387
+        },
+        {
+          "timeS": 0.014999999999999998,
+          "airspeedMs": 11.980483512830403,
+          "angleDeg": 5.477762770679783,
+          "normalizedPitchRate": 0.00009324450742096549
+        },
+        {
+          "timeS": 0.016249999999999997,
+          "airspeedMs": 11.978843985521825,
+          "angleDeg": 5.446103106509205,
+          "normalizedPitchRate": 0.00010698263714245148
+        },
+        {
+          "timeS": 0.017499999999999998,
+          "airspeedMs": 11.977201361880171,
+          "angleDeg": 5.416056308428967,
+          "normalizedPitchRate": 0.00012141611536924807
+        },
+        {
+          "timeS": 0.01875,
+          "airspeedMs": 11.975555414194027,
+          "angleDeg": 5.387565348820306,
+          "normalizedPitchRate": 0.0001364859939245188
+        },
+        {
+          "timeS": 0.02,
+          "airspeedMs": 11.973905962130473,
+          "angleDeg": 5.360570813688641,
+          "normalizedPitchRate": 0.00015213600038438378
+        },
+        {
+          "timeS": 0.02125,
+          "airspeedMs": 11.972252870019608,
+          "angleDeg": 5.335011054526554,
+          "normalizedPitchRate": 0.00016831257810581495
+        },
+        {
+          "timeS": 0.022500000000000003,
+          "airspeedMs": 11.970596044053767,
+          "angleDeg": 5.310822344740322,
+          "normalizedPitchRate": 0.0001849649178352862
+        },
+        {
+          "timeS": 0.023750000000000004,
+          "airspeedMs": 11.968935429430775,
+          "angleDeg": 5.287939040283407,
+          "normalizedPitchRate": 0.00020204498114789792
+        },
+        {
+          "timeS": 0.025000000000000005,
+          "airspeedMs": 11.967271007469657,
+          "angleDeg": 5.26629374413117,
+          "normalizedPitchRate": 0.0002195075159704502
+        },
+        {
+          "timeS": 0.026250000000000006,
+          "airspeedMs": 11.965602792726287,
+          "angleDeg": 5.245817474222769,
+          "normalizedPitchRate": 0.00023731006444509034
+        },
+        {
+          "timeS": 0.027500000000000007,
+          "airspeedMs": 11.96393083013509,
+          "angleDeg": 5.226439834488283,
+          "normalizedPitchRate": 0.0002554129633926316
+        },
+        {
+          "timeS": 0.028750000000000008,
+          "airspeedMs": 11.962255192201518,
+          "angleDeg": 5.2080891885721865,
+          "normalizedPitchRate": 0.00027377933763636877
+        },
+        {
+          "timeS": 0.03000000000000001,
+          "airspeedMs": 11.960575976268148,
+          "angleDeg": 5.190692835857795,
+          "normalizedPitchRate": 0.0002923750864481634
+        },
+        {
+          "timeS": 0.03125000000000001,
+          "airspeedMs": 11.95889330187562,
+          "angleDeg": 5.174177189391793,
+          "normalizedPitchRate": 0.0003111688633787221
+        },
+        {
+          "timeS": 0.03250000000000001,
+          "airspeedMs": 11.957207308237377,
+          "angleDeg": 5.158467955303227,
+          "normalizedPitchRate": 0.00033013204973335233
+        },
+        {
+          "timeS": 0.03375000000000001,
+          "airspeedMs": 11.955518151845133,
+          "angleDeg": 5.143490313307244,
+          "normalizedPitchRate": 0.00034923872195308415
+        },
+        {
+          "timeS": 0.03500000000000001,
+          "airspeedMs": 11.953826004219628,
+          "angleDeg": 5.129169097880829,
+          "normalizedPitchRate": 0.00036846561315893026
+        },
+        {
+          "timeS": 0.03625000000000001,
+          "airspeedMs": 11.95213104981894,
+          "angleDeg": 5.115428979695603,
+          "normalizedPitchRate": 0.0003877920691143078
+        },
+        {
+          "timeS": 0.03750000000000001,
+          "airspeedMs": 11.950433484114107,
+          "angleDeg": 5.1021946468913395,
+          "normalizedPitchRate": 0.00040719999885732055
+        },
+        {
+          "timeS": 0.038750000000000014,
+          "airspeedMs": 11.948733511839343,
+          "angleDeg": 5.089390985773577,
+          "normalizedPitchRate": 0.0004266738202508253
+        },
+        {
+          "timeS": 0.040000000000000015,
+          "airspeedMs": 11.947031345421701,
+          "angleDeg": 5.076943260519187,
+          "normalizedPitchRate": 0.00044620040069405124
+        },
+        {
+          "timeS": 0.041250000000000016,
+          "airspeedMs": 11.945327203592425,
+          "angleDeg": 5.064777291475387,
+          "normalizedPitchRate": 0.00046576899323516407
+        },
+        {
+          "timeS": 0.04250000000000002,
+          "airspeedMs": 11.94362131017993,
+          "angleDeg": 5.052819631640178,
+          "normalizedPitchRate": 0.00048537116831963466
+        },
+        {
+          "timeS": 0.04375000000000002,
+          "airspeedMs": 11.941913893081795,
+          "angleDeg": 5.040997740915668,
+          "normalizedPitchRate": 0.000505000741404757
+        },
+        {
+          "timeS": 0.04500000000000002,
+          "airspeedMs": 11.940205183410985,
+          "angleDeg": 5.029240157730371,
+          "normalizedPitchRate": 0.0005246536966662307
+        },
+        {
+          "timeS": 0.04625000000000002,
+          "airspeedMs": 11.938495414809221,
+          "angleDeg": 5.017476667631925,
+          "normalizedPitchRate": 0.000544328107018539
+        },
+        {
+          "timeS": 0.04750000000000002,
+          "airspeedMs": 11.936784822918385,
+          "angleDeg": 5.005638468458306,
+          "normalizedPitchRate": 0.0005640240506669803
+        },
+        {
+          "timeS": 0.04875000000000002,
+          "airspeedMs": 11.93507368040462,
+          "angleDeg": 4.993658509652506,
+          "normalizedPitchRate": 0.0005837464284319594
+        },
+        {
+          "timeS": 0.050000000000000024,
+          "airspeedMs": 11.933362499197528,
+          "angleDeg": 4.981472735154955,
+          "normalizedPitchRate": 0.0006035213728213477
+        },
+        {
+          "timeS": 0.051250000000000025,
+          "airspeedMs": 11.93165155136212,
+          "angleDeg": 4.969017845790158,
+          "normalizedPitchRate": 0.0006233569074223559
+        },
+        {
+          "timeS": 0.052500000000000026,
+          "airspeedMs": 11.929941085776678,
+          "angleDeg": 4.956232453313639,
+          "normalizedPitchRate": 0.0006432607069457451
+        },
+        {
+          "timeS": 0.05375000000000003,
+          "airspeedMs": 11.928231354201378,
+          "angleDeg": 4.943057353062853,
+          "normalizedPitchRate": 0.0006632421262183165
+        },
+        {
+          "timeS": 0.05500000000000003,
+          "airspeedMs": 11.92652261134015,
+          "angleDeg": 4.929435661363904,
+          "normalizedPitchRate": 0.0006833120956666759
+        },
+        {
+          "timeS": 0.05625000000000003,
+          "airspeedMs": 11.924815114949215,
+          "angleDeg": 4.91531294698064,
+          "normalizedPitchRate": 0.0007034830144771961
+        },
+        {
+          "timeS": 0.05750000000000003,
+          "airspeedMs": 11.923109125973292,
+          "angleDeg": 4.9006373562996695,
+          "normalizedPitchRate": 0.0007237686416568635
+        },
+        {
+          "timeS": 0.05875000000000003,
+          "airspeedMs": 11.921404908690455,
+          "angleDeg": 4.8853597319592845,
+          "normalizedPitchRate": 0.0007441839852227722
+        },
+        {
+          "timeS": 0.06000000000000003,
+          "airspeedMs": 11.919702730846392,
+          "angleDeg": 4.8694337246458925,
+          "normalizedPitchRate": 0.0007647451897515105
+        },
+        {
+          "timeS": 0.061250000000000034,
+          "airspeedMs": 11.918002863759288,
+          "angleDeg": 4.85281589779749,
+          "normalizedPitchRate": 0.000785469422523486
+        },
+        {
+          "timeS": 0.06250000000000003,
+          "airspeedMs": 11.916305582376843,
+          "angleDeg": 4.835465824970634,
+          "normalizedPitchRate": 0.0008063747585013573
+        },
+        {
+          "timeS": 0.06375000000000003,
+          "airspeedMs": 11.914611165267887,
+          "angleDeg": 4.817346179644629,
+          "normalizedPitchRate": 0.0008274800643861005
+        },
+        {
+          "timeS": 0.06500000000000003,
+          "airspeedMs": 11.912919894531719,
+          "angleDeg": 4.798422817254602,
+          "normalizedPitchRate": 0.0008488048819988124
+        },
+        {
+          "timeS": 0.06625000000000003,
+          "airspeedMs": 11.911232055609723,
+          "angleDeg": 4.778664849263496,
+          "normalizedPitchRate": 0.0008703693112410407
+        },
+        {
+          "timeS": 0.06750000000000003,
+          "airspeedMs": 11.909547936984964,
+          "angleDeg": 4.758044709102077,
+          "normalizedPitchRate": 0.0008921938928911935
+        },
+        {
+          "timeS": 0.06875000000000003,
+          "airspeedMs": 11.907867829757086,
+          "angleDeg": 4.7365382098251985,
+          "normalizedPitchRate": 0.00091429949149931
+        },
+        {
+          "timeS": 0.07000000000000003,
+          "airspeedMs": 11.906192027081536,
+          "angleDeg": 4.714124593352389,
+          "normalizedPitchRate": 0.0009367071786471145
+        },
+        {
+          "timeS": 0.07125000000000004,
+          "airspeedMs": 11.90452082346391,
+          "angleDeg": 4.690786571180855,
+          "normalizedPitchRate": 0.0009594381168447164
+        },
+        {
+          "timeS": 0.07250000000000004,
+          "airspeedMs": 11.90285451390232,
+          "angleDeg": 4.666510356479339,
+          "normalizedPitchRate": 0.000982513444339487
+        },
+        {
+          "timeS": 0.07375000000000004,
+          "airspeedMs": 11.901193392872598,
+          "angleDeg": 4.641285687491894,
+          "normalizedPitchRate": 0.0010059541611164475
+        },
+        {
+          "timeS": 0.07500000000000004,
+          "airspeedMs": 11.899537753153465,
+          "angleDeg": 4.615105842201427,
+          "normalizedPitchRate": 0.0010297810163728334
+        },
+        {
+          "timeS": 0.07625000000000004,
+          "airspeedMs": 11.897887884490897,
+          "angleDeg": 4.587967644223855,
+          "normalizedPitchRate": 0.001054014397752297
+        },
+        {
+          "timeS": 0.07750000000000004,
+          "airspeedMs": 11.896244072103276,
+          "angleDeg": 4.559871459924915,
+          "normalizedPitchRate": 0.0010786742226263424
+        },
+        {
+          "timeS": 0.07875000000000004,
+          "airspeedMs": 11.894606595031107,
+          "angleDeg": 4.530821186772712,
+          "normalizedPitchRate": 0.0011037798317120073
+        },
+        {
+          "timeS": 0.08000000000000004,
+          "airspeedMs": 11.892975724337424,
+          "angleDeg": 4.500824232960531,
+          "normalizedPitchRate": 0.00112934988531539
+        },
+        {
+          "timeS": 0.08125000000000004,
+          "airspeedMs": 11.891352127788888,
+          "angleDeg": 4.46989258500678,
+          "normalizedPitchRate": 0.0011554292669358082
+        },
+        {
+          "timeS": 0.08250000000000005,
+          "airspeedMs": 11.889736511396327,
+          "angleDeg": 4.438042033664878,
+          "normalizedPitchRate": 0.0011820653382815783
+        },
+        {
+          "timeS": 0.08375000000000005,
+          "airspeedMs": 11.888129137467986,
+          "angleDeg": 4.405290738471865,
+          "normalizedPitchRate": 0.0012092759899486427
+        },
+        {
+          "timeS": 0.08500000000000005,
+          "airspeedMs": 11.886530247311798,
+          "angleDeg": 4.371660199226672,
+          "normalizedPitchRate": 0.0012370777883152992
+        },
+        {
+          "timeS": 0.08625000000000005,
+          "airspeedMs": 11.88494006256717,
+          "angleDeg": 4.337175202643889,
+          "normalizedPitchRate": 0.0012654861364942266
+        },
+        {
+          "timeS": 0.08750000000000005,
+          "airspeedMs": 11.8833587826692,
+          "angleDeg": 4.301863751143053,
+          "normalizedPitchRate": 0.001294515187008069
+        },
+        {
+          "timeS": 0.08875000000000005,
+          "airspeedMs": 11.881786582266713,
+          "angleDeg": 4.265756983693106,
+          "normalizedPitchRate": 0.0013241777588924686
+        },
+        {
+          "timeS": 0.09000000000000005,
+          "airspeedMs": 11.880223608615347,
+          "angleDeg": 4.228889088911042,
+          "normalizedPitchRate": 0.001354485259473526
+        },
+        {
+          "timeS": 0.09125000000000005,
+          "airspeedMs": 11.878669978968075,
+          "angleDeg": 4.1912972106333815,
+          "normalizedPitchRate": 0.0013854476110579292
+        },
+        {
+          "timeS": 0.09250000000000005,
+          "airspeedMs": 11.877125777986368,
+          "angleDeg": 4.153021346198136,
+          "normalizedPitchRate": 0.0014170731827641847
+        },
+        {
+          "timeS": 0.09375000000000006,
+          "airspeedMs": 11.875591055196091,
+          "angleDeg": 4.1141042376937,
+          "normalizedPitchRate": 0.0014493687277124564
+        },
+        {
+          "timeS": 0.09500000000000006,
+          "airspeedMs": 11.874065822512497,
+          "angleDeg": 4.074591256449054,
+          "normalizedPitchRate": 0.0014823393257784835
+        },
+        {
+          "timeS": 0.09625000000000006,
+          "airspeedMs": 11.87255005185906,
+          "angleDeg": 4.034530281057189,
+          "normalizedPitchRate": 0.0015159883321038026
+        },
+        {
+          "timeS": 0.09750000000000006,
+          "airspeedMs": 11.871043700278088,
+          "angleDeg": 3.993971580096226,
+          "normalizedPitchRate": 0.0015503186313085525
+        },
+        {
+          "timeS": 0.09875000000000006,
+          "airspeedMs": 11.869547319787761,
+          "angleDeg": 3.9529680148187674,
+          "normalizedPitchRate": 0.0015853617428882656
+        },
+        {
+          "timeS": 0.10000000000000006,
+          "airspeedMs": 11.868061176310391,
+          "angleDeg": 3.9115746924939785,
+          "normalizedPitchRate": 0.001621136473485873
+        },
+        {
+          "timeS": 0.10125000000000006,
+          "airspeedMs": 11.866585069254057,
+          "angleDeg": 3.8698485657550856,
+          "normalizedPitchRate": 0.001657640029650239
+        },
+        {
+          "timeS": 0.10250000000000006,
+          "airspeedMs": 11.865118746695849,
+          "angleDeg": 3.8278484038011795,
+          "normalizedPitchRate": 0.0016948676852903488
+        },
+        {
+          "timeS": 0.10375000000000006,
+          "airspeedMs": 11.863661904020239,
+          "angleDeg": 3.785634638048346,
+          "normalizedPitchRate": 0.001732812761694578
+        },
+        {
+          "timeS": 0.10500000000000007,
+          "airspeedMs": 11.86221418281503,
+          "angleDeg": 3.7432692037223836,
+          "normalizedPitchRate": 0.001771466613922882
+        },
+        {
+          "timeS": 0.10625000000000007,
+          "airspeedMs": 11.860775170042807,
+          "angleDeg": 3.7008153777955695,
+          "normalizedPitchRate": 0.001810818623638871
+        },
+        {
+          "timeS": 0.10750000000000007,
+          "airspeedMs": 11.859344397504035,
+          "angleDeg": 3.658337613679524,
+          "normalizedPitchRate": 0.0018508561984293718
+        },
+        {
+          "timeS": 0.10875000000000007,
+          "airspeedMs": 11.857921341605845,
+          "angleDeg": 3.6159013730946534,
+          "normalizedPitchRate": 0.0018915647776387317
+        },
+        {
+          "timeS": 0.11000000000000007,
+          "airspeedMs": 11.856505423448354,
+          "angleDeg": 3.573572955543968,
+          "normalizedPitchRate": 0.0019329278447237851
+        },
+        {
+          "timeS": 0.11125000000000007,
+          "airspeedMs": 11.855096009238032,
+          "angleDeg": 3.5314193258249276,
+          "normalizedPitchRate": 0.001974926946113158
+        },
+        {
+          "timeS": 0.11250000000000007,
+          "airspeedMs": 11.853692457364676,
+          "angleDeg": 3.489507904107794,
+          "normalizedPitchRate": 0.002017543008526375
+        },
+        {
+          "timeS": 0.11375000000000007,
+          "airspeedMs": 11.85229476384262,
+          "angleDeg": 3.4479059737361,
+          "normalizedPitchRate": 0.0020607746079095344
+        },
+        {
+          "timeS": 0.11500000000000007,
+          "airspeedMs": 11.850902449525627,
+          "angleDeg": 3.4066814570883417,
+          "normalizedPitchRate": 0.0021046076296672616
+        },
+        {
+          "timeS": 0.11625000000000008,
+          "airspeedMs": 11.849514660540967,
+          "angleDeg": 3.365902521221188,
+          "normalizedPitchRate": 0.002149017242248697
+        },
+        {
+          "timeS": 0.11750000000000008,
+          "airspeedMs": 11.848130493341221,
+          "angleDeg": 3.325637126219179,
+          "normalizedPitchRate": 0.002193976790664147
+        },
+        {
+          "timeS": 0.11875000000000008,
+          "airspeedMs": 11.846748997145108,
+          "angleDeg": 3.285952849178813,
+          "normalizedPitchRate": 0.002239457844536105
+        },
+        {
+          "timeS": 0.12000000000000008,
+          "airspeedMs": 11.845369176704827,
+          "angleDeg": 3.2469167092732056,
+          "normalizedPitchRate": 0.00228543025192908
+        },
+        {
+          "timeS": 0.12125000000000008,
+          "airspeedMs": 11.843989995388185,
+          "angleDeg": 3.208594994335619,
+          "normalizedPitchRate": 0.002331862198807734
+        },
+        {
+          "timeS": 0.12250000000000008,
+          "airspeedMs": 11.842610378561272,
+          "angleDeg": 3.171053089394693,
+          "normalizedPitchRate": 0.0023787202739492855
+        },
+        {
+          "timeS": 0.12375000000000008,
+          "airspeedMs": 11.84122921725494,
+          "angleDeg": 3.134355307587362,
+          "normalizedPitchRate": 0.0024259695391126304
+        },
+        {
+          "timeS": 0.12500000000000008,
+          "airspeedMs": 11.839845372095926,
+          "angleDeg": 3.0985647238671943,
+          "normalizedPitchRate": 0.0024735736042433352
+        },
+        {
+          "timeS": 0.12625000000000008,
+          "airspeedMs": 11.838457677481253,
+          "angleDeg": 3.0637430119168747,
+          "normalizedPitchRate": 0.002521494707470833
+        },
+        {
+          "timeS": 0.12750000000000009,
+          "airspeedMs": 11.837064945972525,
+          "angleDeg": 3.02995028466282,
+          "normalizedPitchRate": 0.0025696937996319328
+        },
+        {
+          "timeS": 0.1287500000000001,
+          "airspeedMs": 11.835665984852811,
+          "angleDeg": 2.9972449295014143,
+          "normalizedPitchRate": 0.002618130750660768
+        },
+        {
+          "timeS": 0.1300000000000001,
+          "airspeedMs": 11.834260038623615,
+          "angleDeg": 2.9656831438801214,
+          "normalizedPitchRate": 0.00266676901708039
+        },
+        {
+          "timeS": 0.1312500000000001,
+          "airspeedMs": 11.832846215897286,
+          "angleDeg": 2.9353192959220076,
+          "normalizedPitchRate": 0.002715570731340355
+        },
+        {
+          "timeS": 0.1325000000000001,
+          "airspeedMs": 11.831423257306332,
+          "angleDeg": 2.9062059005083456,
+          "normalizedPitchRate": 0.002764493638048795
+        },
+        {
+          "timeS": 0.1337500000000001,
+          "airspeedMs": 11.82998990455559,
+          "angleDeg": 2.878393181714868,
+          "normalizedPitchRate": 0.0028134945454398163
+        },
+        {
+          "timeS": 0.1350000000000001,
+          "airspeedMs": 11.82854490562189,
+          "angleDeg": 2.851928941370386,
+          "normalizedPitchRate": 0.002862529425260448
+        },
+        {
+          "timeS": 0.1362500000000001,
+          "airspeedMs": 11.827087019973408,
+          "angleDeg": 2.8268584336465303,
+          "normalizedPitchRate": 0.0029115535155211664
+        },
+        {
+          "timeS": 0.1375000000000001,
+          "airspeedMs": 11.825615023776125,
+          "angleDeg": 2.8032242459677437,
+          "normalizedPitchRate": 0.0029605214257641347
+        }
+      ]
+    },
+    {
+      "peakVerticalWindMs": 2.5,
+      "endS": 0.16,
+      "stepS": 0.0025,
+      "outcome": "outside-aerodynamic-table",
+      "outside": {
+        "status": "outside-aerodynamic-table",
+        "timeS": 0.028749999999999998,
+        "parameter": "alphaDeg",
+        "attemptedValue": 8.02207062057714,
+        "bounds": [
+          -4,
+          8
+        ],
+        "reason": "alphaDeg 8.02207062057714 outside supported [-4, 8]."
+      },
+      "maxAcceptedAngleDeg": 7.834798142183526,
+      "lastAccepted": {
+        "timeS": 0.027499999999999997,
+        "airspeedMs": 11.97250552945114,
+        "angleDeg": 7.834798142183526,
+        "normalizedPitchRate": -0.0002006558616430591
+      },
+      "airflow": [
+        {
+          "timeS": 0,
+          "airspeedMs": 12,
+          "angleDeg": 5.999999999999997,
+          "normalizedPitchRate": 0
+        },
+        {
+          "timeS": 0.0025,
+          "airspeedMs": 11.996742553666719,
+          "angleDeg": 5.919037448678031,
+          "normalizedPitchRate": 0.000003551358015451562
+        },
+        {
+          "timeS": 0.005,
+          "airspeedMs": 11.993467094627178,
+          "angleDeg": 5.896600344696386,
+          "normalizedPitchRate": 0.000009754818772626554
+        },
+        {
+          "timeS": 0.0075,
+          "airspeedMs": 11.99017662730228,
+          "angleDeg": 5.930636968555923,
+          "normalizedPitchRate": 0.000015448208023317405
+        },
+        {
+          "timeS": 0.01,
+          "airspeedMs": 11.986908326961162,
+          "angleDeg": 6.018567560311341,
+          "normalizedPitchRate": 0.000017709935292048673
+        },
+        {
+          "timeS": 0.0125,
+          "airspeedMs": 11.983732108288299,
+          "angleDeg": 6.15735124090072,
+          "normalizedPitchRate": 0.000014347326327772847
+        },
+        {
+          "timeS": 0.015000000000000001,
+          "airspeedMs": 11.980739981834121,
+          "angleDeg": 6.343476609969281,
+          "normalizedPitchRate": 0.0000034190518895194454
+        },
+        {
+          "timeS": 0.0175,
+          "airspeedMs": 11.978037043324877,
+          "angleDeg": 6.572975523831018,
+          "normalizedPitchRate": -0.000016943044975646485
+        },
+        {
+          "timeS": 0.02,
+          "airspeedMs": 11.975745371911968,
+          "angleDeg": 6.841596263857429,
+          "normalizedPitchRate": -0.000047213789621348616
+        },
+        {
+          "timeS": 0.0225,
+          "airspeedMs": 11.973982207686973,
+          "angleDeg": 7.1446834951687705,
+          "normalizedPitchRate": -0.00008816387933121432
+        },
+        {
+          "timeS": 0.024999999999999998,
+          "airspeedMs": 11.972868119045728,
+          "angleDeg": 7.477437057421286,
+          "normalizedPitchRate": -0.00013933508693610226
+        },
+        {
+          "timeS": 0.027499999999999997,
+          "airspeedMs": 11.97250552945114,
+          "angleDeg": 7.834798142183526,
+          "normalizedPitchRate": -0.0002006558616430591
+        }
+      ]
+    },
+    {
+      "peakVerticalWindMs": 2.5,
+      "endS": 0.16,
+      "stepS": 0.00125,
+      "outcome": "outside-aerodynamic-table",
+      "outside": {
+        "status": "outside-aerodynamic-table",
+        "timeS": 0.028750000000000008,
+        "parameter": "alphaDeg",
+        "attemptedValue": 8.02109316784076,
+        "bounds": [
+          -4,
+          8
+        ],
+        "reason": "alphaDeg 8.02109316784076 outside supported [-4, 8]."
+      },
+      "maxAcceptedAngleDeg": 7.834802597559152,
+      "lastAccepted": {
+        "timeS": 0.027500000000000007,
+        "airspeedMs": 11.972505852736921,
+        "angleDeg": 7.834802597559152,
+        "normalizedPitchRate": -0.00020062838242510434
+      },
+      "airflow": [
+        {
+          "timeS": 0,
+          "airspeedMs": 12,
+          "angleDeg": 5.999999999999997,
+          "normalizedPitchRate": 0
+        },
+        {
+          "timeS": 0.00125,
+          "airspeedMs": 11.998372261007821,
+          "angleDeg": 5.952096085296035,
+          "normalizedPitchRate": 0.0000012385867807206226
+        },
+        {
+          "timeS": 0.0025,
+          "airspeedMs": 11.996742553679761,
+          "angleDeg": 5.919037442025212,
+          "normalizedPitchRate": 0.0000035513525517232077
+        },
+        {
+          "timeS": 0.00375,
+          "airspeedMs": 11.995107741961032,
+          "angleDeg": 5.9006187650248805,
+          "normalizedPitchRate": 0.000006524099675249311
+        },
+        {
+          "timeS": 0.005,
+          "airspeedMs": 11.993467094657618,
+          "angleDeg": 5.896600331078899,
+          "normalizedPitchRate": 0.000009754807725920615
+        },
+        {
+          "timeS": 0.00625,
+          "airspeedMs": 11.991822161599815,
+          "angleDeg": 5.906708613799475,
+          "normalizedPitchRate": 0.000012854543441466755
+        },
+        {
+          "timeS": 0.007500000000000001,
+          "airspeedMs": 11.990176627344002,
+          "angleDeg": 5.930636947591349,
+          "normalizedPitchRate": 0.000015448190199523894
+        },
+        {
+          "timeS": 0.00875,
+          "airspeedMs": 11.98853614422464,
+          "angleDeg": 5.968046242334216,
+          "normalizedPitchRate": 0.00001717501281347476
+        },
+        {
+          "timeS": 0.01,
+          "airspeedMs": 11.986908236661565,
+          "angleDeg": 6.018566639239594,
+          "normalizedPitchRate": 0.000017699467351151168
+        },
+        {
+          "timeS": 0.01125,
+          "airspeedMs": 11.9853031706005,
+          "angleDeg": 6.081809250443353,
+          "normalizedPitchRate": 0.00001683368284350106
+        },
+        {
+          "timeS": 0.012499999999999999,
+          "airspeedMs": 11.9837320174216,
+          "angleDeg": 6.157350210624533,
+          "normalizedPitchRate": 0.000014337178060911463
+        },
+        {
+          "timeS": 0.013749999999999998,
+          "airspeedMs": 11.98220666403941,
+          "angleDeg": 6.244733595381365,
+          "normalizedPitchRate": 0.000009945985954234916
+        },
+        {
+          "timeS": 0.014999999999999998,
+          "airspeedMs": 11.980739890321424,
+          "angleDeg": 6.343475476263508,
+          "normalizedPitchRate": 0.0000034092063703337512
+        },
+        {
+          "timeS": 0.016249999999999997,
+          "airspeedMs": 11.979345124376684,
+          "angleDeg": 6.453064972015249,
+          "normalizedPitchRate": -0.000005511140453375964
+        },
+        {
+          "timeS": 0.017499999999999998,
+          "airspeedMs": 11.978036816347585,
+          "angleDeg": 6.572972772996602,
+          "normalizedPitchRate": -0.000016968433547477687
+        },
+        {
+          "timeS": 0.01875,
+          "airspeedMs": 11.976831992299783,
+          "angleDeg": 6.702674282671504,
+          "normalizedPitchRate": -0.000030829410138171085
+        },
+        {
+          "timeS": 0.02,
+          "airspeedMs": 11.975745142215503,
+          "angleDeg": 6.841593267611118,
+          "normalizedPitchRate": -0.000047238475165415455
+        },
+        {
+          "timeS": 0.02125,
+          "airspeedMs": 11.97479016295914,
+          "angleDeg": 6.989128482454531,
+          "normalizedPitchRate": -0.00006635821838134372
+        },
+        {
+          "timeS": 0.022500000000000003,
+          "airspeedMs": 11.97398264106743,
+          "angleDeg": 7.144689749236256,
+          "normalizedPitchRate": -0.00008812598090249047
+        },
+        {
+          "timeS": 0.023750000000000004,
+          "airspeedMs": 11.973338144328837,
+          "angleDeg": 7.307678957973398,
+          "normalizedPitchRate": -0.00011240346588462134
+        },
+        {
+          "timeS": 0.025000000000000005,
+          "airspeedMs": 11.972868562897235,
+          "angleDeg": 7.477443615661295,
+          "normalizedPitchRate": -0.00013929822556345067
+        },
+        {
+          "timeS": 0.026250000000000006,
+          "airspeedMs": 11.972586827380455,
+          "angleDeg": 7.65335709639818,
+          "normalizedPitchRate": -0.00016875658979637528
+        },
+        {
+          "timeS": 0.027500000000000007,
+          "airspeedMs": 11.972505852736921,
+          "angleDeg": 7.834802597559152,
+          "normalizedPitchRate": -0.00020062838242510434
+        }
+      ]
+    }
+  ]
+}

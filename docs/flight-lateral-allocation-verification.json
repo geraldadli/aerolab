@@ -1,0 +1,142 @@
+{
+  "passes": true,
+  "firstLiftoffHistoryUnchanged": true,
+  "legacyClimbHistoryUnchanged": true,
+  "allocationOnlyHistoryUnchanged": true,
+  "recoveryGatesUnchanged": true,
+  "golden": {
+    "projection": [
+      "state",
+      "actuators",
+      "energyWh"
+    ],
+    "prefixEndS": 3.22,
+    "prefixSha256": "2ce1bb2dd17d50b08de843db9eeb430cee4e57f730caab19b19cf21162678152",
+    "legacyDefaultSha256": "96cdfc33d232b154dc0fb9c93d8a14ab697780b811e792f68785e677436681c7"
+  },
+  "cases": [
+    {
+      "id": "roll-negative-10",
+      "beforeResidualNm": [
+        0.00010498165854122554,
+        -0.00001432885450802085,
+        0.00020244022493076338
+      ],
+      "afterResidualNm": [
+        -2.8960167597347208e-11,
+        -0.000014639756168735585,
+        -1.1876070884087736e-10
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "roll-positive-8",
+      "beforeResidualNm": [
+        0.0011022345531697397,
+        -0.000029046485557820967,
+        -0.003895814986030308
+      ],
+      "afterResidualNm": [
+        -1.939691296470869e-9,
+        -0.000039474687746583054,
+        1.1658683735224148e-8
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "roll-positive-10",
+      "beforeResidualNm": [
+        0.0019655688343980238,
+        -0.0000371003516628568,
+        -0.0069735724148500865
+      ],
+      "afterResidualNm": [
+        -1.7457563172840196e-10,
+        -0.00006287737123209652,
+        -6.156191459383287e-10
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "roll-positive-12",
+      "beforeResidualNm": [
+        0.0015333721797093636,
+        0.00001641190753930502,
+        -0.004640983326329139
+      ],
+      "afterResidualNm": [
+        -8.526134243069805e-10,
+        0.0000028182168082743764,
+        2.025215311424189e-9
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "pitch-negative-10",
+      "beforeResidualNm": [
+        0.0005930221313825423,
+        -0.00003566734000505847,
+        -0.00037873481728049684
+      ],
+      "afterResidualNm": [
+        -3.568185469315921e-10,
+        -0.00003569087737365084,
+        1.8500121150722554e-10
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "pitch-positive-10",
+      "beforeResidualNm": [
+        0.0005901757414064901,
+        -0.00004128853757907891,
+        -0.00038248637997045546
+      ],
+      "afterResidualNm": [
+        -3.4906397217149276e-10,
+        -0.000041318496397567406,
+        1.8561300700646946e-10
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "yaw-negative-10",
+      "beforeResidualNm": [
+        0.00030962415621355044,
+        -0.000041806841686309326,
+        0.0000661171475443258
+      ],
+      "afterResidualNm": [
+        -1.3504217188931023e-10,
+        -0.00004176242172516595,
+        -2.8822355092883445e-11
+      ],
+      "iterations": 1
+    },
+    {
+      "id": "yaw-positive-10",
+      "beforeResidualNm": [
+        0.0010876753744691048,
+        0.0000393876536737732,
+        -0.002173678323255658
+      ],
+      "afterResidualNm": [
+        -5.892805132745593e-10,
+        0.000035490466585942626,
+        -1.3281959906907836e-10
+      ],
+      "iterations": 1
+    }
+  ],
+  "sourceSha256": {
+    "scripts/verify-lateral-allocation.mjs": "6952b529df2c6d5b246b339f56491ccfae8221bfe5e58e7b5abefdb6bc3a5b63",
+    "tests/fixtures/climb-before-allocation-hashes.json": "d095df3d44dbc1d59922552d2ba56469bcb8115a53043f58215c6949257eff2a",
+    "tests/fixtures/lateral-allocation-cases.json": "6f1c7736205664c7a3fbd6f4df974e69e362a6436d9fa70e4a32abc37479c1d8",
+    "docs/flight-before-path-guidance.json": "7ed0960881c3ca93419be2702915d12245a1144a151665bed70a2c84791f36cc",
+    "simulation/runtime/lateral-allocation.js": "7a332abdcc77f77bf37fba0e55d1263a085f2c9959d31ff26f05eefc2a5ddff8",
+    "simulation/runtime/path-guidance.js": "ac5bb6efc910be8a483324bd49f58a8a5da291e64fff036a2bf8828fe764dc75",
+    "simulation/runtime/calm-climb.js": "c932cd1fa2dc9c06025a5b14f736da5cf3f8882bde6c2d569e51adf79172f3f8",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05"
+  }
+}

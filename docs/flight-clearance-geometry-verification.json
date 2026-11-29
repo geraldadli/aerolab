@@ -1,0 +1,1201 @@
+{
+  "passes": true,
+  "aerosandboxVersion": "4.2.10",
+  "checks": [
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        -4,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        -4,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        -4,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        -4,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        -4,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        -4,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        -4,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        -4,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        -4,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        -4,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        -4,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        -4,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        0,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        0,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        0,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        0,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        0,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        0,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        0,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        0,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        0,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        0,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        0,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        0,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        4,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        4,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        4,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        4,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        4,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        4,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        4,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        4,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        -12,
+        4,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        -12,
+        4,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640238356403328,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        -12,
+        4,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        -12,
+        4,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        -4,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        -4,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        -4,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        -4,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        -4,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        -4,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        -4,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        -4,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        -4,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        -4,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        -4,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        -4,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        0,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        0,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        0,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        0,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        0,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        0,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        0,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        0,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        0,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        0,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        0,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        0,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        4,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        4,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        4,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        4,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        4,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        4,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        4,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        4,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        0,
+        4,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        0,
+        4,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231061633484,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        0,
+        4,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        0,
+        4,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        -4,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        -4,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        -4,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        -4,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        -4,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        -4,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        -4,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        -4,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        -4,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019226430081704216,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        -4,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        -4,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        -4,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        0,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        0,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        0,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        0,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        0,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        0,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        0,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        0,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        0,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249736417500052,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        0,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        0,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        0,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        4,
+        -4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        4,
+        -4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        4,
+        -4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        4,
+        -4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        4,
+        0
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        4,
+        0
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        4,
+        0
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.010000000000000064,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        4,
+        0
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    },
+    {
+      "component": "main-wing",
+      "controls": [
+        5,
+        4,
+        4
+      ],
+      "points": 2406,
+      "minimumBoxMarginM": 0.019249740539983184,
+      "passes": true
+    },
+    {
+      "component": "horizontal-tail",
+      "controls": [
+        5,
+        4,
+        4
+      ],
+      "points": 1604,
+      "minimumBoxMarginM": 0.019640231071961667,
+      "passes": true
+    },
+    {
+      "component": "vertical-tail",
+      "controls": [
+        5,
+        4,
+        4
+      ],
+      "points": 802,
+      "minimumBoxMarginM": 0.00957917129851854,
+      "passes": true
+    },
+    {
+      "component": "fuselage",
+      "controls": [
+        5,
+        4,
+        4
+      ],
+      "points": 2160,
+      "minimumBoxMarginM": -1.3877787807814457e-17,
+      "passes": true
+    }
+  ],
+  "sourceSha256": {
+    "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4",
+    "simulation/trainer_3d_model.py": "f554ffeb151bdf1c43d3c538dc99eac7647790e49978de8407278871f74dcdf4",
+    "simulation/runtime/aircraft-clearance.js": "46ac1ea4fb03c53b85201a6968d71b6f6944f43a876a16dee514437c383e2f3c",
+    "scripts/verify-clearance-geometry.py": "2ab1b15895972f6852eff23339f7dae001c0af86e5e74bfda541592bb704b7bc"
+  },
+  "limits": "Dense mesh consistency, not proof of measured shape. Clearance is exact for the declared conservative boxes, wheel spheres and swept disk; flexible geometry and landing-gear deflection are not modelled."
+}

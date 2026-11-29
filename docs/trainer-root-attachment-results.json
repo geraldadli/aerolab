@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "s215-c875",
+  "geometry": {
+    "stubDiameterM": 0.0116,
+    "sparInnerDiameterM": 0.012,
+    "sparOuterDiameterM": 0.014,
+    "bondOverlapM": 0.075,
+    "flangeWidthM": 0.04,
+    "flangeHeightM": 0.036,
+    "flangeThicknessM": 0.005,
+    "backingThicknessM": 0.004,
+    "boltPitchChordM": 0.028,
+    "boltPitchVerticalM": 0.024,
+    "boltDiameterM": 0.003,
+    "holeDiameterM": 0.0034,
+    "flangeStripWidthM": 0.012,
+    "radialBondThicknessM": 0.00020000000000000052
+  },
+  "materialAssumptions": {
+    "aluminum": "6061-T6, representative bar and plate",
+    "aluminumYieldReferencePa": 240000000.0,
+    "fastener": "M3 x 0.5 A2-70 stainless through bolts and full-height nuts",
+    "fastenerProofStressPa": 450000000.0,
+    "fastenerThreadStressAreaM2": 5.03e-06,
+    "bond": "DP420-type structural epoxy, demand only for this interface"
+  },
+  "rootStationFromCentrelineM": 0.06,
+  "referenceShoulderMultiplier": 1.5,
+  "extraLoadFactor": 1.5,
+  "sources": {
+    "aluminum": "https://www.hydro.com/globalassets/01-products--services/extruded-profiles/americas/ena-resources/alloy-data-sheets/hydro_2019_data_sheet_6061.pdf",
+    "fastener": "https://media.bossard.com/global-en/-/media/bossard-group/website/documents/technical-resources/en/f-021-en.pdf",
+    "fastenerStressArea": "https://www.jungkum.com/en/tech/a2-strength-grades",
+    "bond": "https://www.3m.com/mws/media/66998O/microsoft-word-97106-doc.pdf",
+    "boltGroup": "https://ntrs.nasa.gov/citations/19900009424"
+  },
+  "cases": [
+    {
+      "name": "Calm",
+      "halves": {
+        "left": {
+          "input": {
+            "wingNormalForceN": 9.163079226372501,
+            "bendingNm": 4.105806372175775,
+            "twistNm": -0.2640283529794128
+          },
+          "joiner": {
+            "nominalBendingPa": 26793201.01316072,
+            "nominalTorsionalShearPa": 861482.9942409551,
+            "nominalTransverseShearBoundPa": 115604.38785730035,
+            "nominalEquivalentBoundPa": 26846596.055895124,
+            "shoulderEquivalentBoundPa": 40269894.08384269,
+            "shoulderEquivalentAtExtraLoadPa": 60404841.12576403,
+            "multiplierAtYield": 8.939680825841586,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 26846596.055895124
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 40269894.08384269
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 53693192.11179025
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -3890.8292382476266,
+            "outboardTransferNPerM": 4135.17801761756,
+            "peakNominalRadialTractionPa": 226942.7662306136,
+            "nominalTorsionalShearPa": 16655.337888658465
+          },
+          "flangeBendingAtBoltPlaneNm": 4.1516217683076375,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.329661938053642,
+                "shearVerticalN": -0.42716912113612393,
+                "tensionN": 86.49212017307578,
+                "totalShearN": 2.3685012568432513,
+                "equivalentStressPa": 17214583.323741145,
+                "backingHoleBearingPa": 197375.10473693762,
+                "backingEdgeShearPa": 68851.78072218756,
+                "nominalFlangeStripBendingPa": 21863631.945570853
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.329661938053642,
+                "shearVerticalN": -0.42716912113612393,
+                "tensionN": 0.0,
+                "totalShearN": 2.3685012568432513,
+                "equivalentStressPa": 815579.4263704282,
+                "backingHoleBearingPa": 197375.10473693762,
+                "backingEdgeShearPa": 68851.78072218756,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.329661938053642,
+                "shearVerticalN": 5.008708734322374,
+                "tensionN": 86.49212017307578,
+                "totalShearN": 5.52399202849652,
+                "equivalentStressPa": 17300141.595546976,
+                "backingHoleBearingPa": 460332.6690413766,
+                "backingEdgeShearPa": 160581.16361908492,
+                "nominalFlangeStripBendingPa": 21863631.945570853
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.329661938053642,
+                "shearVerticalN": 5.008708734322374,
+                "tensionN": 0.0,
+                "totalShearN": 5.52399202849652,
+                "equivalentStressPa": 1902154.046513208,
+                "backingHoleBearingPa": 460332.6690413766,
+                "backingEdgeShearPa": 160581.16361908492,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 172.98424034615155,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 86.49212017307578,
+            "peakShearN": 5.52399202849652,
+            "peakEquivalentStressPa": 17300141.595546976,
+            "peakBackingHoleBearingPa": 460332.6690413766,
+            "peakBackingEdgeShearPa": 160581.16361908492,
+            "peakNominalFlangeStripBendingPa": 21863631.945570853
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.16779122534934454,
+            "fastener": 0.0384447591012155,
+            "flangeStrip": 0.09109846643987855,
+            "backingHoleBearing": 0.0019180527876724025,
+            "backingEdgeShear": 0.0011588947255282752
+          },
+          "largestMetalDemand": "joinerShoulder"
+        },
+        "right": {
+          "input": {
+            "wingNormalForceN": 8.904758359984822,
+            "bendingNm": 3.930639079620743,
+            "twistNm": -0.26493811702199754
+          },
+          "joiner": {
+            "nominalBendingPa": 25650114.356136758,
+            "nominalTorsionalShearPa": 864451.411240927,
+            "nominalTransverseShearBoundPa": 112345.32778679856,
+            "nominalEquivalentBoundPa": 25705850.736573935,
+            "shoulderEquivalentBoundPa": 38558776.1048609,
+            "shoulderEquivalentAtExtraLoadPa": 57838164.15729135,
+            "multiplierAtYield": 9.336395922447775,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 25705850.736573935
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 38558776.1048609
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 51411701.47314787
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -3717.7612390629356,
+            "outboardTransferNPerM": 3955.221461995864,
+            "peakNominalRadialTractionPa": 217066.5678275155,
+            "nominalTorsionalShearPa": 16712.727283991255
+          },
+          "flangeBendingAtBoltPlaneNm": 3.9751628714206673,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.3376892678411547,
+                "shearVerticalN": -0.5011145558184751,
+                "tensionN": 82.81589315459723,
+                "totalShearN": 2.390796292249271,
+                "equivalentStressPa": 16484961.767401144,
+                "backingHoleBearingPa": 199233.0243541059,
+                "backingEdgeShearPa": 69499.8922165486,
+                "nominalFlangeStripBendingPa": 20934348.742435794
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.3376892678411547,
+                "shearVerticalN": -0.5011145558184751,
+                "tensionN": 0.0,
+                "totalShearN": 2.390796292249271,
+                "equivalentStressPa": 823256.5902033851,
+                "backingHoleBearingPa": 199233.0243541059,
+                "backingEdgeShearPa": 69499.8922165486,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.3376892678411547,
+                "shearVerticalN": 4.953493735810886,
+                "tensionN": 82.81589315459723,
+                "totalShearN": 5.4773982239469685,
+                "equivalentStressPa": 16572073.588703627,
+                "backingHoleBearingPa": 456449.8519955807,
+                "backingEdgeShearPa": 159226.69255659796,
+                "nominalFlangeStripBendingPa": 20934348.742435794
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.3376892678411547,
+                "shearVerticalN": 4.953493735810886,
+                "tensionN": 0.0,
+                "totalShearN": 5.4773982239469685,
+                "equivalentStressPa": 1886109.7449629584,
+                "backingHoleBearingPa": 456449.8519955807,
+                "backingEdgeShearPa": 159226.69255659796,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 165.63178630919447,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 82.81589315459723,
+            "peakShearN": 5.4773982239469685,
+            "peakEquivalentStressPa": 16572073.588703627,
+            "peakBackingHoleBearingPa": 456449.8519955807,
+            "peakBackingEdgeShearPa": 159226.69255659796,
+            "peakNominalFlangeStripBendingPa": 20934348.742435794
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.1606615671035871,
+            "fastener": 0.03682683019711917,
+            "flangeStrip": 0.08722645309348248,
+            "backingHoleBearing": 0.0019018743833149195,
+            "backingEdgeShear": 0.00114911967262157
+          },
+          "largestMetalDemand": "joinerShoulder"
+        }
+      }
+    },
+    {
+      "name": "Wind from right",
+      "halves": {
+        "left": {
+          "input": {
+            "wingNormalForceN": 9.123829629355864,
+            "bendingNm": 4.091563024660799,
+            "twistNm": -0.26420791331110616
+          },
+          "joiner": {
+            "nominalBendingPa": 26700253.407142267,
+            "nominalTorsionalShearPa": 862068.8713653189,
+            "nominalTransverseShearBoundPa": 115109.20217521056,
+            "nominalEquivalentBoundPa": 26753843.891445532,
+            "shoulderEquivalentBoundPa": 40130765.8371683,
+            "shoulderEquivalentAtExtraLoadPa": 60196148.755752444,
+            "multiplierAtYield": 8.970673559052175,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 26753843.891445532
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 40130765.8371683
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 53507687.782891065
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -3877.7296460725393,
+            "outboardTransferNPerM": 4121.031769522029,
+            "peakNominalRadialTractionPa": 226166.4057786798,
+            "nominalTorsionalShearPa": 16666.664846396165
+          },
+          "flangeBendingAtBoltPlaneNm": 4.137182172807578,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.331246293921525,
+                "shearVerticalN": -0.43882993556947936,
+                "tensionN": 86.19129526682454,
+                "totalShearN": 2.3721890724128123,
+                "equivalentStressPa": 17154904.99127537,
+                "backingHoleBearingPa": 197682.4227010677,
+                "backingEdgeShearPa": 68958.98466316317,
+                "nominalFlangeStripBendingPa": 21787588.890814222
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.331246293921525,
+                "shearVerticalN": -0.43882993556947936,
+                "tensionN": 0.0,
+                "totalShearN": 2.3721890724128123,
+                "equivalentStressPa": 816849.3038923811,
+                "backingHoleBearingPa": 197682.4227010677,
+                "backingEdgeShearPa": 68958.98466316317,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.331246293921525,
+                "shearVerticalN": 5.000744750247412,
+                "tensionN": 86.19129526682454,
+                "totalShearN": 5.517441194978873,
+                "equivalentStressPa": 17240450.575500347,
+                "backingHoleBearingPa": 459786.7662482394,
+                "backingEdgeShearPa": 160390.73241217659,
+                "nominalFlangeStripBendingPa": 21787588.890814222
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.331246293921525,
+                "shearVerticalN": 5.000744750247412,
+                "tensionN": 0.0,
+                "totalShearN": 5.517441194978873,
+                "equivalentStressPa": 1899898.3056614208,
+                "backingHoleBearingPa": 459786.7662482394,
+                "backingEdgeShearPa": 160390.73241217659,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 172.38259053364908,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 86.19129526682454,
+            "peakShearN": 5.517441194978873,
+            "peakEquivalentStressPa": 17240450.575500347,
+            "peakBackingHoleBearingPa": 459786.7662482394,
+            "peakBackingEdgeShearPa": 160390.73241217659,
+            "peakNominalFlangeStripBendingPa": 21787588.890814222
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.16721152432153458,
+            "fastener": 0.03831211239000077,
+            "flangeStrip": 0.09078162037839259,
+            "backingHoleBearing": 0.0019157781927009974,
+            "backingEdgeShear": 0.0011575204066711423
+          },
+          "largestMetalDemand": "joinerShoulder"
+        },
+        "right": {
+          "input": {
+            "wingNormalForceN": 8.943981158863178,
+            "bendingNm": 3.944914544330743,
+            "twistNm": -0.2647896194305242
+          },
+          "joiner": {
+            "nominalBendingPa": 25743271.548868332,
+            "nominalTorsionalShearPa": 863966.8869529237,
+            "nominalTransverseShearBoundPa": 112840.17537485957,
+            "nominalEquivalentBoundPa": 25798807.843577076,
+            "shoulderEquivalentBoundPa": 38698211.765365615,
+            "shoulderEquivalentAtExtraLoadPa": 58047317.64804842,
+            "multiplierAtYield": 9.302755439521246,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 25798807.843577076
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 38698211.765365615
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 51597615.68715415
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -3730.896518813423,
+            "outboardTransferNPerM": 3969.4026830497746,
+            "peakNominalRadialTractionPa": 217844.84763089783,
+            "nominalTorsionalShearPa": 16703.35981442319
+          },
+          "flangeBendingAtBoltPlaneNm": 3.9896344501250587,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.3363789949752136,
+                "shearVerticalN": -0.4897802044219546,
+                "tensionN": 83.11738437760539,
+                "totalShearN": 2.387163893997436,
+                "equivalentStressPa": 16544763.669985628,
+                "backingHoleBearingPa": 198930.3244997863,
+                "backingEdgeShearPa": 69394.29924411152,
+                "nominalFlangeStripBendingPa": 21010560.22992714
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.3363789949752136,
+                "shearVerticalN": -0.4897802044219546,
+                "tensionN": 0.0,
+                "totalShearN": 2.387163893997436,
+                "equivalentStressPa": 822005.795307659,
+                "backingHoleBearingPa": 198930.3244997863,
+                "backingEdgeShearPa": 69394.29924411152,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.3363789949752136,
+                "shearVerticalN": 4.961770783853543,
+                "tensionN": 83.11738437760539,
+                "totalShearN": 5.484326405281144,
+                "equivalentStressPa": 16631894.850918567,
+                "backingHoleBearingPa": 457027.20044009533,
+                "backingEdgeShearPa": 159428.0931767775,
+                "nominalFlangeStripBendingPa": 21010560.22992714
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.3363789949752136,
+                "shearVerticalN": 4.961770783853543,
+                "tensionN": 0.0,
+                "totalShearN": 5.484326405281144,
+                "equivalentStressPa": 1888495.4233078575,
+                "backingHoleBearingPa": 457027.20044009533,
+                "backingEdgeShearPa": 159428.0931767775,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 166.23476875521078,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 83.11738437760539,
+            "peakShearN": 5.484326405281144,
+            "peakEquivalentStressPa": 16631894.850918567,
+            "peakBackingHoleBearingPa": 457027.20044009533,
+            "peakBackingEdgeShearPa": 159428.0931767775,
+            "peakNominalFlangeStripBendingPa": 21010560.22992714
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.16124254902235674,
+            "fastener": 0.036959766335374594,
+            "flangeStrip": 0.08754400095802975,
+            "backingHoleBearing": 0.0019042800018337306,
+            "backingEdgeShear": 0.0011505731564000153
+          },
+          "largestMetalDemand": "joinerShoulder"
+        }
+      }
+    },
+    {
+      "name": "Wind from left",
+      "halves": {
+        "left": {
+          "input": {
+            "wingNormalForceN": 9.202571998660355,
+            "bendingNm": 4.120750859147628,
+            "twistNm": -0.263861262655666
+          },
+          "joiner": {
+            "nominalBendingPa": 26890724.034750078,
+            "nominalTorsionalShearPa": 860937.804791467,
+            "nominalTransverseShearBoundPa": 116102.6415177058,
+            "nominalEquivalentBoundPa": 26943920.709767863,
+            "shoulderEquivalentBoundPa": 40415881.064651795,
+            "shoulderEquivalentAtExtraLoadPa": 60623821.596977696,
+            "multiplierAtYield": 8.907389632904978,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 26943920.709767863
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 40415881.064651795
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 53887841.41953573
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -3904.663743162251,
+            "outboardTransferNPerM": 4150.065663126527,
+            "peakNominalRadialTractionPa": 227759.81532501086,
+            "nominalTorsionalShearPa": 16644.797559301696
+          },
+          "flangeBendingAtBoltPlaneNm": 4.1667637191409295,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.328187611667641,
+                "shearVerticalN": -0.4155758806138259,
+                "tensionN": 86.8075774821027,
+                "totalShearN": 2.364986441329132,
+                "equivalentStressPa": 17277171.23440537,
+                "backingHoleBearingPa": 197082.2034440943,
+                "backingEdgeShearPa": 68749.60585259106,
+                "nominalFlangeStripBendingPa": 21943373.805121798
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.328187611667641,
+                "shearVerticalN": -0.4155758806138259,
+                "tensionN": 0.0,
+                "totalShearN": 2.364986441329132,
+                "equivalentStressPa": 814369.1203963356,
+                "backingHoleBearingPa": 197082.2034440943,
+                "backingEdgeShearPa": 68749.60585259106,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.328187611667641,
+                "shearVerticalN": 5.0168618799440035,
+                "tensionN": 86.8075774821027,
+                "totalShearN": 5.530764926984147,
+                "equivalentStressPa": 17362733.560441058,
+                "backingHoleBearingPa": 460897.0772486789,
+                "backingEdgeShearPa": 160778.05020302758,
+                "nominalFlangeStripBendingPa": 21943373.805121798
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.328187611667641,
+                "shearVerticalN": 5.0168618799440035,
+                "tensionN": 0.0,
+                "totalShearN": 5.530764926984147,
+                "equivalentStressPa": 1904486.2541265434,
+                "backingHoleBearingPa": 460897.0772486789,
+                "backingEdgeShearPa": 160778.05020302758,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 173.6151549642054,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 86.8075774821027,
+            "peakShearN": 5.530764926984147,
+            "peakEquivalentStressPa": 17362733.560441058,
+            "peakBackingHoleBearingPa": 460897.0772486789,
+            "peakBackingEdgeShearPa": 160778.05020302758,
+            "peakNominalFlangeStripBendingPa": 21943373.805121798
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.16839950443604915,
+            "fastener": 0.038583852356535685,
+            "flangeStrip": 0.09143072418800749,
+            "backingHoleBearing": 0.001920404488536162,
+            "backingEdgeShear": 0.0011603156320562642
+          },
+          "largestMetalDemand": "joinerShoulder"
+        },
+        "right": {
+          "input": {
+            "wingNormalForceN": 8.866039856845227,
+            "bendingNm": 3.9160571547245158,
+            "twistNm": -0.26512257309397297
+          },
+          "joiner": {
+            "nominalBendingPa": 25554957.300618723,
+            "nominalTorsionalShearPa": 865053.2623959191,
+            "nominalTransverseShearBoundPa": 111856.84255780246,
+            "nominalEquivalentBoundPa": 25610913.741917297,
+            "shoulderEquivalentBoundPa": 38416370.612875946,
+            "shoulderEquivalentAtExtraLoadPa": 57624555.91931392,
+            "multiplierAtYield": 9.371004971493571,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 25610913.741917297
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 38416370.612875946
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 51221827.483834594
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -3704.2721726744053,
+            "outboardTransferNPerM": 3940.699902190278,
+            "peakNominalRadialTractionPa": 216269.6098880453,
+            "nominalTorsionalShearPa": 16724.363072987766
+          },
+          "flangeBendingAtBoltPlaneNm": 3.9603873540087418,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.3393168214174085,
+                "shearVerticalN": -0.512692994109003,
+                "tensionN": 82.50806987518212,
+                "totalShearN": 2.3948397226484492,
+                "equivalentStressPa": 16423910.791708693,
+                "backingHoleBearingPa": 199569.97688737075,
+                "backingEdgeShearPa": 69617.43379792006,
+                "nominalFlangeStripBendingPa": 20856536.626465652
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.3393168214174085,
+                "shearVerticalN": -0.512692994109003,
+                "tensionN": 0.0,
+                "totalShearN": 2.3948397226484492,
+                "equivalentStressPa": 824648.9215926982,
+                "backingHoleBearingPa": 199569.97688737075,
+                "backingEdgeShearPa": 69617.43379792006,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 2.3393168214174085,
+                "shearVerticalN": 4.945712922531616,
+                "tensionN": 82.50806987518212,
+                "totalShearN": 5.471058353103416,
+                "equivalentStressPa": 16511025.996728623,
+                "backingHoleBearingPa": 455921.52942528465,
+                "backingEdgeShearPa": 159042.39398556447,
+                "nominalFlangeStripBendingPa": 20856536.626465652
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -2.3393168214174085,
+                "shearVerticalN": 4.945712922531616,
+                "tensionN": 0.0,
+                "totalShearN": 5.471058353103416,
+                "equivalentStressPa": 1883926.6478626684,
+                "backingHoleBearingPa": 455921.52942528465,
+                "backingEdgeShearPa": 159042.39398556447,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 165.01613975036423,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 82.50806987518212,
+            "peakShearN": 5.471058353103416,
+            "peakEquivalentStressPa": 16511025.996728623,
+            "peakBackingHoleBearingPa": 455921.52942528465,
+            "peakBackingEdgeShearPa": 159042.39398556447,
+            "peakNominalFlangeStripBendingPa": 20856536.626465652
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.16006821088698311,
+            "fastener": 0.03669116888161916,
+            "flangeStrip": 0.08690223594360688,
+            "backingHoleBearing": 0.0018996730392720194,
+            "backingEdgeShear": 0.0011477896122516018
+          },
+          "largestMetalDemand": "joinerShoulder"
+        }
+      }
+    },
+    {
+      "name": "3.8 g static",
+      "halves": {
+        "left": {
+          "input": {
+            "wingNormalForceN": 39.89131821885191,
+            "bendingNm": 18.40732938618136,
+            "twistNm": -1.0817275760180702
+          },
+          "joiner": {
+            "nominalBendingPa": 120120442.04073425,
+            "nominalTorsionalShearPa": 3529506.966298124,
+            "nominalTransverseShearBoundPa": 503281.8454999654,
+            "nominalEquivalentBoundPa": 120323359.13222788,
+            "shoulderEquivalentBoundPa": 180485038.69834182,
+            "shoulderEquivalentAtExtraLoadPa": 270727558.0475127,
+            "multiplierAtYield": 1.99462516448078,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 120323359.13222788
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 180485038.69834182
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 240646718.26445577
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -17506.94770692135,
+            "outboardTransferNPerM": 18570.7161927574,
+            "peakNominalRadialTractionPa": 1019179.7513220841,
+            "nominalTorsionalShearPa": 68237.13468176372
+          },
+          "flangeBendingAtBoltPlaneNm": 18.60678597727562,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 9.544655082512383,
+                "shearVerticalN": -1.1626013748848045,
+                "tensionN": 387.6413745265754,
+                "totalShearN": 9.615200601184226,
+                "equivalentStressPa": 77136969.80272238,
+                "backingHoleBearingPa": 801266.7167653522,
+                "backingEdgeShearPa": 279511.6453832625,
+                "nominalFlangeStripBendingPa": 97988675.99227262
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -9.544655082512383,
+                "shearVerticalN": -1.1626013748848045,
+                "tensionN": 0.0,
+                "totalShearN": 9.615200601184226,
+                "equivalentStressPa": 3310937.567836559,
+                "backingHoleBearingPa": 801266.7167653522,
+                "backingEdgeShearPa": 279511.6453832625,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 9.544655082512383,
+                "shearVerticalN": 21.108260484310758,
+                "tensionN": 387.6413745265754,
+                "totalShearN": 23.165903852810157,
+                "equivalentStressPa": 77477629.06604508,
+                "backingHoleBearingPa": 1930491.9877341797,
+                "backingEdgeShearPa": 673427.4375816908,
+                "nominalFlangeStripBendingPa": 97988675.99227262
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -9.544655082512383,
+                "shearVerticalN": 21.108260484310758,
+                "tensionN": 0.0,
+                "totalShearN": 23.165903852810157,
+                "equivalentStressPa": 7977042.241813676,
+                "backingHoleBearingPa": 1930491.9877341797,
+                "backingEdgeShearPa": 673427.4375816908,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 775.2827490531508,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 387.6413745265754,
+            "peakShearN": 23.165903852810157,
+            "peakEquivalentStressPa": 77477629.06604508,
+            "peakBackingHoleBearingPa": 1930491.9877341797,
+            "peakBackingEdgeShearPa": 673427.4375816908,
+            "peakNominalFlangeStripBendingPa": 97988675.99227262
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.7520209945764242,
+            "fastener": 0.17217250903565573,
+            "flangeStrip": 0.40828614996780255,
+            "backingHoleBearing": 0.008043716615559082,
+            "backingEdgeShear": 0.004860043904593363
+          },
+          "largestMetalDemand": "joinerShoulder"
+        },
+        "right": {
+          "input": {
+            "wingNormalForceN": 39.89131821885191,
+            "bendingNm": 18.40732938618136,
+            "twistNm": -1.0817275760180702
+          },
+          "joiner": {
+            "nominalBendingPa": 120120442.04073425,
+            "nominalTorsionalShearPa": 3529506.966298124,
+            "nominalTransverseShearBoundPa": 503281.8454999654,
+            "nominalEquivalentBoundPa": 120323359.13222788,
+            "shoulderEquivalentBoundPa": 180485038.69834182,
+            "shoulderEquivalentAtExtraLoadPa": 270727558.0475127,
+            "multiplierAtYield": 1.99462516448078,
+            "shoulderSensitivity": [
+              {
+                "multiplier": 1.0,
+                "stressPa": 120323359.13222788
+              },
+              {
+                "multiplier": 1.5,
+                "stressPa": 180485038.69834182
+              },
+              {
+                "multiplier": 2.0,
+                "stressPa": 240646718.26445577
+              }
+            ]
+          },
+          "bond": {
+            "inboardTransferNPerM": -17506.94770692135,
+            "outboardTransferNPerM": 18570.7161927574,
+            "peakNominalRadialTractionPa": 1019179.7513220841,
+            "nominalTorsionalShearPa": 68237.13468176372
+          },
+          "flangeBendingAtBoltPlaneNm": 18.60678597727562,
+          "flange": {
+            "bolts": [
+              {
+                "chordwiseM": -0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 9.544655082512383,
+                "shearVerticalN": -1.1626013748848045,
+                "tensionN": 387.6413745265754,
+                "totalShearN": 9.615200601184226,
+                "equivalentStressPa": 77136969.80272238,
+                "backingHoleBearingPa": 801266.7167653522,
+                "backingEdgeShearPa": 279511.6453832625,
+                "nominalFlangeStripBendingPa": 97988675.99227262
+              },
+              {
+                "chordwiseM": -0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -9.544655082512383,
+                "shearVerticalN": -1.1626013748848045,
+                "tensionN": 0.0,
+                "totalShearN": 9.615200601184226,
+                "equivalentStressPa": 3310937.567836559,
+                "backingHoleBearingPa": 801266.7167653522,
+                "backingEdgeShearPa": 279511.6453832625,
+                "nominalFlangeStripBendingPa": 0.0
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": -0.012,
+                "shearChordwiseN": 9.544655082512383,
+                "shearVerticalN": 21.108260484310758,
+                "tensionN": 387.6413745265754,
+                "totalShearN": 23.165903852810157,
+                "equivalentStressPa": 77477629.06604508,
+                "backingHoleBearingPa": 1930491.9877341797,
+                "backingEdgeShearPa": 673427.4375816908,
+                "nominalFlangeStripBendingPa": 97988675.99227262
+              },
+              {
+                "chordwiseM": 0.014,
+                "verticalM": 0.012,
+                "shearChordwiseN": -9.544655082512383,
+                "shearVerticalN": 21.108260484310758,
+                "tensionN": 0.0,
+                "totalShearN": 23.165903852810157,
+                "equivalentStressPa": 7977042.241813676,
+                "backingHoleBearingPa": 1930491.9877341797,
+                "backingEdgeShearPa": 673427.4375816908,
+                "nominalFlangeStripBendingPa": 0.0
+              }
+            ],
+            "flangeCompressionN": 775.2827490531508,
+            "flangeCompressionAtVerticalM": 0.012,
+            "peakTensionN": 387.6413745265754,
+            "peakShearN": 23.165903852810157,
+            "peakEquivalentStressPa": 77477629.06604508,
+            "peakBackingHoleBearingPa": 1930491.9877341797,
+            "peakBackingEdgeShearPa": 673427.4375816908,
+            "peakNominalFlangeStripBendingPa": 97988675.99227262
+          },
+          "metalDemandRatios": {
+            "joinerShoulder": 0.7520209945764242,
+            "fastener": 0.17217250903565573,
+            "flangeStrip": 0.40828614996780255,
+            "backingHoleBearing": 0.008043716615559082,
+            "backingEdgeShear": 0.004860043904593363
+          },
+          "largestMetalDemand": "joinerShoulder"
+        }
+      }
+    }
+  ],
+  "sourceSha256": {
+    "simulation/analyze_trainer_root_attachment.py": "b17c6eb9f0239d18f233bc4b6d19cbd7dea2edb8334ea4f0eb7ebe1b7a2da82f",
+    "docs/trainer-wing-twist-results.json": "8b97c6823349e7692f15e71d7b56db39f41e1bbdb62ef8bde52958b93a889500"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "base": "https://virtual-aerospace-lab-f22bb.web.app/airfoil-data/v1/",
+  "files": [
+    {
+      "path": "airfoils.json",
+      "bytes": 158268,
+      "sha256": "fefe2a336eb9ebd7b3d5219217c413383375cb531c39d4b4cd38e61603228849"
+    },
+    {
+      "path": "experimental.json",
+      "bytes": 85258,
+      "sha256": "b9d8d10082bf6be3038208c6e2da4a2000e673742313176f3011b774d51fe6bb"
+    },
+    {
+      "path": "sources/geometry/clarky.dat",
+      "bytes": 2730,
+      "sha256": "bd1822f02d71bf66357774ec58279ff26f75f911414cded2fb34cafd15935f13"
+    },
+    {
+      "path": "sources/geometry/e387.dat",
+      "bytes": 1287,
+      "sha256": "98aa8a4076edbfd1c52e3a2d0cf17b1ef1cbc51ae5da3ab8e5361047b89ee523"
+    },
+    {
+      "path": "sources/geometry/sd7037.dat",
+      "bytes": 1233,
+      "sha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f"
+    },
+    {
+      "path": "sources/manifest.json",
+      "bytes": 3001,
+      "sha256": "d7c158ed03a9b6511bc9a19cc1a43a8a9f1011c3cd73a0bad5ff61f22c0bdb12"
+    },
+    {
+      "path": "sources/uiuc-volume03/ACK03.TXT",
+      "bytes": 9520,
+      "sha256": "82d8bdd7ea1988eff8928cee910ebc4af515af380d8b2e653959ba5eb65cc21a"
+    },
+    {
+      "path": "sources/uiuc-volume03/BOOK03.TXT",
+      "bytes": 7564,
+      "sha256": "93841324741905b0f52842a867b3afbb803a364c48c34b04be5a2acd051dc1e3"
+    },
+    {
+      "path": "sources/uiuc-volume03/COORD03.TXT",
+      "bytes": 169409,
+      "sha256": "7f249bfdf749d5f610820c151b683bd2e8c84a30b9a74f5a90e56910a7bd192c"
+    },
+    {
+      "path": "sources/uiuc-volume03/DRAG03.TXT",
+      "bytes": 286033,
+      "sha256": "5e493c472975e5a84b26889b856a1c7bd37103ba33a43ec7b3281c4f831b094d"
+    },
+    {
+      "path": "sources/uiuc-volume03/FORMAT03.TXT",
+      "bytes": 6799,
+      "sha256": "34edcaef8b6c56aa9704a5772c7e65c387e44006d85f4ec8c742ca299fc82f06"
+    },
+    {
+      "path": "sources/uiuc-volume03/GPL.TXT",
+      "bytes": 18307,
+      "sha256": "99ef66104f7cb52fb3ec2c31953fa02adf87057eebc690c62b79e379a5d6ca87"
+    },
+    {
+      "path": "sources/uiuc-volume03/LIFT03.TXT",
+      "bytes": 388568,
+      "sha256": "088d7aa0c902b3c173b035fa4c8b2c9271ae00a4350004eb70c78edeed6ef4f5"
+    },
+    {
+      "path": "sources/uiuc-volume03/MANIFEST.TXT",
+      "bytes": 8669,
+      "sha256": "92e1cfa4537aca81dac0004a6ac00e962e4f9082f6b0943f56bbcf5aa124cd74"
+    },
+    {
+      "path": "sources/uiuc-volume03/readme.TXT",
+      "bytes": 6340,
+      "sha256": "1d9aaaa7167f4e32fda48edc88abdca666ebb8f5848e0fd362767ad9eb54c370"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 620,
+      "sha256": "aeac0b98269f3ae48efe531025dbda33e09cc87800a5acd37721f8e9e5514585"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 11592,
+      "sha256": "a5b8d280f67ae1459a28b2dd57bc73aa3ffcde66cad8daa6f6c1444ee48aefae"
+    }
+  ]
+}

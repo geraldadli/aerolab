@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "version": "trainer-image-wake-ground-effect-1",
+  "candidateId": "s215-c875",
+  "wingGeometry": [
+    [
+      0,
+      0,
+      0.05,
+      0.29750000000000004,
+      2
+    ],
+    [
+      0.02,
+      0.5375,
+      0.075,
+      0.2625,
+      2
+    ],
+    [
+      0.04,
+      1.075,
+      0.1,
+      0.2275,
+      2
+    ]
+  ],
+  "momentReferenceBodyM": [
+    -0.13149999999999998,
+    0,
+    -0.00525
+  ],
+  "projectedSpanM": 2.15,
+  "referenceSpanM": 2.1525658666782705,
+  "wingAreaM2": 0.5649852262975104,
+  "chordM": 0.26405555555555554,
+  "pointBodyM": [
+    0.046415229143494205,
+    0.0,
+    -0.06633500306868631
+  ],
+  "wingIncidenceDeg": 2.0,
+  "sectionZeroLiftDeg": -2.3015927457794585,
+  "freeLiftSlopePerRad": 4.705623941527281,
+  "freeInducedDragPerRad2": 0.8940275936906582,
+  "heightTable": [
+    {
+      "heightOverSpan": 0.025,
+      "liftFactor": 1.1589335405073662,
+      "inducedDragFactor": 0.355746946514071
+    },
+    {
+      "heightOverSpan": 0.035,
+      "liftFactor": 1.1444057692240917,
+      "inducedDragFactor": 0.41732109908790593
+    },
+    {
+      "heightOverSpan": 0.05,
+      "liftFactor": 1.1273721105410817,
+      "inducedDragFactor": 0.49100048275432095
+    },
+    {
+      "heightOverSpan": 0.075,
+      "liftFactor": 1.1062143501601271,
+      "inducedDragFactor": 0.5831984951264847
+    },
+    {
+      "heightOverSpan": 0.1,
+      "liftFactor": 1.0904156919163273,
+      "inducedDragFactor": 0.6514309646686438
+    },
+    {
+      "heightOverSpan": 0.125,
+      "liftFactor": 1.0780226439122096,
+      "inducedDragFactor": 0.7040485177427329
+    },
+    {
+      "heightOverSpan": 0.15,
+      "liftFactor": 1.0680143248984628,
+      "inducedDragFactor": 0.7457284032330735
+    },
+    {
+      "heightOverSpan": 0.175,
+      "liftFactor": 1.0597715835101758,
+      "inducedDragFactor": 0.7794022550266279
+    },
+    {
+      "heightOverSpan": 0.2,
+      "liftFactor": 1.052884276467894,
+      "inducedDragFactor": 0.8070321623344573
+    },
+    {
+      "heightOverSpan": 0.25,
+      "liftFactor": 1.0421017256211318,
+      "inducedDragFactor": 0.8492714812704122
+    },
+    {
+      "heightOverSpan": 0.3,
+      "liftFactor": 1.0341486497169843,
+      "inducedDragFactor": 0.8795667947211331
+    },
+    {
+      "heightOverSpan": 0.4,
+      "liftFactor": 1.0234922455258981,
+      "inducedDragFactor": 0.918920431755119
+    },
+    {
+      "heightOverSpan": 0.5,
+      "liftFactor": 1.0169527717909144,
+      "inducedDragFactor": 0.9423183858436444
+    },
+    {
+      "heightOverSpan": 0.65,
+      "liftFactor": 1.0111380978831732,
+      "inducedDragFactor": 0.9626086349817502
+    },
+    {
+      "heightOverSpan": 0.8,
+      "liftFactor": 1.0078014465004663,
+      "inducedDragFactor": 0.9740210259608627
+    },
+    {
+      "heightOverSpan": 1.0,
+      "liftFactor": 1.0052244313852319,
+      "inducedDragFactor": 0.9827145923735373
+    },
+    {
+      "heightOverSpan": 1.25,
+      "liftFactor": 1.0029100804992988,
+      "inducedDragFactor": 0.9904156862749288
+    },
+    {
+      "heightOverSpan": 1.5,
+      "liftFactor": 1.001218823041167,
+      "inducedDragFactor": 0.9959964397655962
+    },
+    {
+      "heightOverSpan": 1.75,
+      "liftFactor": 1.0002828942610595,
+      "inducedDragFactor": 0.9990722968619672
+    },
+    {
+      "heightOverSpan": 2.0,
+      "liftFactor": 1.0,
+      "inducedDragFactor": 1.0
+    }
+  ],
+  "verification": {
+    "stripCounts": [
+      80,
+      160
+    ],
+    "maxFactorDifferences": [
+      0.0002896261719811388,
+      0.0019736244719541496
+    ],
+    "ellipticalWingBuiltInRelativeErrors": [
+      0.0012392115137151993,
+      0.003595213893078264
+    ]
+  },
+  "section": {
+    "airfoil": "NACA 2412",
+    "aerosandboxVersion": "4.2.10",
+    "reynolds": 300000,
+    "fittedAngleRangeDeg": [
+      -5,
+      10
+    ],
+    "liftSlopePerRad": 5.922479966608268,
+    "maxLiftFitResidual": 0.0948342428824882
+  },
+  "sources": {
+    "imageMethod": "https://web.mit.edu/drela/Public/web/aswing/ASWING_Extended_User_Manual.pdf",
+    "wingTrend": "https://ntrs.nasa.gov/citations/19700009363",
+    "finiteWingDrag": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/"
+  },
+  "sourceSha256": {
+    "docs/trainer-climb-limit-ranking.json": "15eef29797567390ce9fc66b02093d2e72029c45396a3a055b78e7014aa10210",
+    "simulation/generate_trainer_ground_effect.py": "5234451039f647f37d46eaa206a56b67e51a1d795072facb682de3d5ca73eae9"
+  }
+}

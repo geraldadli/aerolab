@@ -1,0 +1,1480 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "s215-c875",
+  "aluminumYieldMPa": 240.0,
+  "extraLoadFactor": 1.5,
+  "aluminumYoungMPa": 69000.0,
+  "poisson": 0.33,
+  "roundFlangeDiameterMm": 36.0,
+  "flangeThicknessMm": 5.0,
+  "illustrativeMinBoreMm": 11.8,
+  "illustrativeMaxStubDiameterMm": 11.62,
+  "options": [
+    {
+      "radiusMm": 0.05,
+      "tubeSetbackMm": 0.0,
+      "minNominalGapMm": 0.1500000000000002,
+      "minIllustrativeGapMm": 0.04000000000000074,
+      "effectiveStraightOverlapMm": 74.95,
+      "fineVsMediumPeakRelative": 0.0007929229992426068,
+      "meshes": [
+        {
+          "elements": 1266,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 142.09251296477856,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 213.13876944716785
+                },
+                "right": {
+                  "peakVonMisesMPa": 136.05035893026465,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 204.07553839539696
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 141.59977416647047,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 212.3996612497057
+                },
+                "right": {
+                  "peakVonMisesMPa": 136.54418755831657,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 204.81628133747483
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 142.60938782671533,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 213.91408174007302
+                },
+                "right": {
+                  "peakVonMisesMPa": 135.54606823881267,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 203.319102358219
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 636.8665062108728,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 955.2997593163092
+                },
+                "right": {
+                  "peakVonMisesMPa": 636.8665062108728,
+                  "peakAxialStationMm": 0.02270005578488956,
+                  "peakAtExtraLoadMPa": 955.2997593163092
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1538,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 141.47521921330346,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 212.21282881995518
+                },
+                "right": {
+                  "peakVonMisesMPa": 135.45924564563623,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 203.18886846845436
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 140.98463391913873,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 211.4769508787081
+                },
+                "right": {
+                  "peakVonMisesMPa": 135.9509160388432,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 203.9263740582648
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 141.98983688317287,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 212.9847553247593
+                },
+                "right": {
+                  "peakVonMisesMPa": 134.9571577832473,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 202.43573667487095
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 634.100447141595,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 951.1506707123926
+                },
+                "right": {
+                  "peakVonMisesMPa": 634.100447141595,
+                  "peakAxialStationMm": 0.02281912454167645,
+                  "peakAtExtraLoadMPa": 951.1506707123926
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1964,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 141.36341874090402,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 212.04512811135604
+                },
+                "right": {
+                  "peakVonMisesMPa": 135.35184565393362,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 203.02776848090042
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 140.87323151641525,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 211.30984727462288
+                },
+                "right": {
+                  "peakVonMisesMPa": 135.8431174307479,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 203.76467614612184
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 141.8776223646933,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 212.81643354703996
+                },
+                "right": {
+                  "peakVonMisesMPa": 134.85016172652084,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 202.27524258978127
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 633.6024470315422,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 950.4036705473133
+                },
+                "right": {
+                  "peakVonMisesMPa": 633.6024470315422,
+                  "peakAxialStationMm": 0.024895298938353173,
+                  "peakAtExtraLoadMPa": 950.4036705473133
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "radiusMm": 0.1,
+      "tubeSetbackMm": 0.0,
+      "minNominalGapMm": 0.10000000000000017,
+      "minIllustrativeGapMm": -0.00999999999999926,
+      "effectiveStraightOverlapMm": 74.9,
+      "fineVsMediumPeakRelative": 0.0009605073439822309,
+      "meshes": [
+        {
+          "elements": 1258,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.99200690925497,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 158.98801036388244
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.48539839552564,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 152.22809759328845
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.62457280892141,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 158.43685921338212
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.8536443608277,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 152.78046654124154
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 106.37744812086532,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 159.566172181298
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.10934863027998,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 151.66402294541996
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 475.0590871110372,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 712.5886306665558
+                },
+                "right": {
+                  "peakVonMisesMPa": 475.0590871110372,
+                  "peakAxialStationMm": 0.046523353646991714,
+                  "peakAtExtraLoadMPa": 712.5886306665558
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1518,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.57467977472209,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 158.36201966208313
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.08550324551803,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 151.62825486827705
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.20870791194051,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 157.81306186791076
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.45228401787843,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 152.17842602681765
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.9585908497205,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 158.93788627458073
+                },
+                "right": {
+                  "peakVonMisesMPa": 100.71094665756719,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 151.06641998635078
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 473.19139821928144,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 709.7870973289222
+                },
+                "right": {
+                  "peakVonMisesMPa": 473.19139821928144,
+                  "peakAxialStationMm": 0.05207219580219611,
+                  "peakAtExtraLoadMPa": 709.7870973289222
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1978,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.67562183717162,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 158.51343275575744
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.18191464206065,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 151.77287196309098
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 105.30930553720957,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 157.96395830581434
+                },
+                "right": {
+                  "peakVonMisesMPa": 101.54904084236354,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 152.32356126354532
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 106.05989645291832,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 159.08984467937748
+                },
+                "right": {
+                  "peakVonMisesMPa": 100.80700326755307,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 151.2105049013296
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 473.64590203238026,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 710.4688530485704
+                },
+                "right": {
+                  "peakVonMisesMPa": 473.64590203238026,
+                  "peakAxialStationMm": 0.05438511925768243,
+                  "peakAtExtraLoadMPa": 710.4688530485704
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "radiusMm": 0.15,
+      "tubeSetbackMm": 0.0,
+      "minNominalGapMm": 0.05000000000000018,
+      "minIllustrativeGapMm": -0.05999999999999925,
+      "effectiveStraightOverlapMm": 74.85,
+      "fineVsMediumPeakRelative": 0.0009091261234239756,
+      "meshes": [
+        {
+          "elements": 1244,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.7349068079293,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 134.60236021189397
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.91910381362446,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 128.87865572043668
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.42391308806222,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 134.13586963209332
+                },
+                "right": {
+                  "peakVonMisesMPa": 86.2307848767375,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 129.34617731510625
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 90.06115307318866,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 135.091729609783
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.60081054087672,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 128.40121581131507
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 402.1985542818928,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 603.2978314228392
+                },
+                "right": {
+                  "peakVonMisesMPa": 402.1985542818928,
+                  "peakAxialStationMm": 0.08680659550603682,
+                  "peakAtExtraLoadMPa": 603.2978314228392
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1568,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.39021079658991,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 134.08531619488485
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.58939519476341,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 128.3840927921451
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.08040822184496,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 133.62061233276745
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.89988215072104,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 128.84982322608155
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.71520484805022,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 134.57280727207532
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.27232397963829,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 127.90848596945743
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 400.6507617261144,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 600.9761425891716
+                },
+                "right": {
+                  "peakVonMisesMPa": 400.6507617261144,
+                  "peakAxialStationMm": 0.07913036598798098,
+                  "peakAtExtraLoadMPa": 600.9761425891716
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 2009,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.47128519470365,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 134.20692779205547
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.66692183773694,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 128.5003827566054
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.16120242656568,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 133.7418036398485
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.97768970723291,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 128.96653456084937
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 89.79657395910468,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 134.69486093865703
+                },
+                "right": {
+                  "peakVonMisesMPa": 85.34956296705217,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 128.02434445057824
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 401.0150037999693,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 601.522505699954
+                },
+                "right": {
+                  "peakVonMisesMPa": 401.0150037999693,
+                  "peakAxialStationMm": 0.08157767890213462,
+                  "peakAtExtraLoadMPa": 601.522505699954
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "radiusMm": 0.6,
+      "tubeSetbackMm": 0.8,
+      "minNominalGapMm": 0.20000000000000018,
+      "minIllustrativeGapMm": 0.09000000000000075,
+      "effectiveStraightOverlapMm": 75.0,
+      "fineVsMediumPeakRelative": 0.00021643626828660167,
+      "meshes": [
+        {
+          "elements": 1257,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 52.94225016620503,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 79.41337524930753
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.69050685923346,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 76.03576028885018
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 52.75895987873481,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 79.13843981810221
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.87420217082709,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 76.31130325624063
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 53.13455278199751,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 79.70182917299627
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.502901761040675,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 75.75435264156101
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 237.29669234588107,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 355.9450385188216
+                },
+                "right": {
+                  "peakVonMisesMPa": 237.29669234588107,
+                  "peakAxialStationMm": 0.42719783408808887,
+                  "peakAtExtraLoadMPa": 355.9450385188216
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1608,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 53.032109349040056,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 79.54816402356008
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.776616007863026,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 76.16492401179454
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 52.848503209943544,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 79.27275481491532
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.96062780916173,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 76.44094171374259
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 53.22474235906048,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 79.83711353859071
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.58868844679334,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 75.88303267019
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 237.69880726547788,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 356.54821089821684
+                },
+                "right": {
+                  "peakVonMisesMPa": 237.69880726547788,
+                  "peakAxialStationMm": 0.40740987962461456,
+                  "peakAtExtraLoadMPa": 356.54821089821684
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 2205,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 53.04353836402756,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 79.56530754604134
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.78753323186587,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 76.18129984779881
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 52.85989274873373,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 79.28983912310059
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.97158462274272,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 76.45737693411408
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 53.23621297939864,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 79.85431946909796
+                },
+                "right": {
+                  "peakVonMisesMPa": 50.5995650432605,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 75.89934756489075
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 237.75025390829862,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 356.6253808624479
+                },
+                "right": {
+                  "peakVonMisesMPa": 237.75025390829862,
+                  "peakAxialStationMm": 0.4132007697314401,
+                  "peakAtExtraLoadMPa": 356.6253808624479
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "radiusMm": 1.2,
+      "tubeSetbackMm": 1.4,
+      "minNominalGapMm": 0.20000000000000018,
+      "minIllustrativeGapMm": 0.09000000000000075,
+      "effectiveStraightOverlapMm": 75.0,
+      "fineVsMediumPeakRelative": 0.0009414724520413476,
+      "meshes": [
+        {
+          "elements": 1382,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.53319928499353,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 63.79979892749029
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.723714311305706,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 61.085571466958555
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.38604444857161,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 63.579066672857415
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.87119450411674,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 61.3067917561751
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.68760299321074,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 64.03140448981611
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.57308697132047,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 60.85963045698071
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 190.64615275157925,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 285.96922912736886
+                },
+                "right": {
+                  "peakVonMisesMPa": 190.64615275157925,
+                  "peakAxialStationMm": 0.8697690480371303,
+                  "peakAtExtraLoadMPa": 285.96922912736886
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 1835,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.46787959908638,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 63.70181939862957
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.66107145185654,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 60.991607177784815
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.320961556028976,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 63.481442334043464
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.808314400773156,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 61.212471601159734
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.622036669467256,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 63.93305500420088
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.51068513873995,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 60.76602770810993
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 190.35432628304582,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 285.53148942456875
+                },
+                "right": {
+                  "peakVonMisesMPa": 190.35432628304582,
+                  "peakAxialStationMm": 0.9099709342244391,
+                  "peakAtExtraLoadMPa": 285.53148942456875
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 2589,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.50778613742744,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 63.76167920614115
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.69934690940556,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 61.049020364108344
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.36072391639679,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 63.54108587459519
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.84673430459573,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 61.27010145689359
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 42.66209339641072,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 63.99314009461608
+                },
+                "right": {
+                  "peakVonMisesMPa": 40.5488138578069,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 60.82322078671035
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 190.53258248481856,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 285.79887372722783
+                },
+                "right": {
+                  "peakVonMisesMPa": 190.53258248481856,
+                  "peakAxialStationMm": 0.8922828282729282,
+                  "peakAtExtraLoadMPa": 285.79887372722783
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "radiusMm": 2.0,
+      "tubeSetbackMm": 2.2,
+      "minNominalGapMm": 0.20000000000000018,
+      "minIllustrativeGapMm": 0.09000000000000075,
+      "effectiveStraightOverlapMm": 75.0,
+      "fineVsMediumPeakRelative": 0.002276699596120535,
+      "meshes": [
+        {
+          "elements": 1520,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.59586773315461,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 54.893801599731916
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.03810248644073,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 52.557153729661096
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.46937541209077,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 54.704063118136155
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.16487501861633,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 52.74731252792449
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.728609557304054,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 55.09291433595608
+                },
+                "right": {
+                  "peakVonMisesMPa": 34.908612394492536,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 52.362918591738804
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 164.0416910692499,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 246.06253660387486
+                },
+                "right": {
+                  "peakVonMisesMPa": 164.0416910692499,
+                  "peakAxialStationMm": 1.7022901326108433,
+                  "peakAtExtraLoadMPa": 246.06253660387486
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 2142,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.91241607864357,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 55.36862411796535
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.34116952542322,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 53.011754288134824
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.784819315158146,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 55.17722897273722
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.46904898405918,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 53.20357347608876
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 37.04631589896823,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 55.56947384845235
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.21054922552057,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 52.81582383828086
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 165.4606025271896,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 248.19090379078438
+                },
+                "right": {
+                  "peakVonMisesMPa": 165.4606025271896,
+                  "peakAxialStationMm": 1.663221623955288,
+                  "peakAtExtraLoadMPa": 248.19090379078438
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 3109,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.99631597688067,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 55.494473965321006
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.42161843971543,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 53.132427659573146
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 36.86841634342062,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 55.30262451513093
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.549801353555964,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 53.324702030333945
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 37.13053146894513,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 55.6957972034177
+                },
+                "right": {
+                  "peakVonMisesMPa": 35.29068969639259,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 52.936034544588885
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 165.83555773956715,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 248.75333660935073
+                },
+                "right": {
+                  "peakVonMisesMPa": 165.83555773956715,
+                  "peakAxialStationMm": 1.5890062208027607,
+                  "peakAtExtraLoadMPa": 248.75333660935073
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "radiusMm": 3.0,
+      "tubeSetbackMm": 3.2,
+      "minNominalGapMm": 0.20000000000000018,
+      "minIllustrativeGapMm": 0.09000000000000075,
+      "effectiveStraightOverlapMm": 75.0,
+      "fineVsMediumPeakRelative": 0.0012408849388216847,
+      "meshes": [
+        {
+          "elements": 1516,
+          "division": 7,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.753702871331804,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 50.63055430699771
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.315981484555614,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 48.473972226833425
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.63711984110539,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 50.45567976165808
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.4328234855111,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 48.64923522826665
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.8760611399251,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 50.81409170988765
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.196623700048555,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 48.294935550072836
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 151.3103007324321,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 226.96545109864815
+                },
+                "right": {
+                  "peakVonMisesMPa": 151.3103007324321,
+                  "peakAxialStationMm": 2.5930834862176186,
+                  "peakAtExtraLoadMPa": 226.96545109864815
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 2288,
+          "division": 12,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.76100305513001,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 50.64150458269502
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.32313487373871,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 48.484702310608064
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.6443742625163,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 50.466561393774455
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.4400226306563,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 48.66003394598445
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.88340609403991,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 50.82510914105987
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.20373256342379,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 48.30559884513569
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 151.34146402894785,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 227.0121960434218
+                },
+                "right": {
+                  "peakVonMisesMPa": 151.34146402894785,
+                  "peakAxialStationMm": 2.494832435817811,
+                  "peakAtExtraLoadMPa": 227.0121960434218
+                }
+              }
+            }
+          ]
+        },
+        {
+          "elements": 3466,
+          "division": 19,
+          "cases": [
+            {
+              "name": "Calm",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.80275740823863,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 50.70413611235794
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.36304181907615,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 48.544562728614224
+                }
+              }
+            },
+            {
+              "name": "Wind from right",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.68598876837124,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 50.52898315255686
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.4800697917975,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 48.72010468769625
+                }
+              }
+            },
+            {
+              "name": "Wind from left",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 33.92530815156312,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 50.88796222734469
+                },
+                "right": {
+                  "peakVonMisesMPa": 32.2434955502266,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 48.3652433253399
+                }
+              }
+            },
+            {
+              "name": "3.8 g static",
+              "halves": {
+                "left": {
+                  "peakVonMisesMPa": 151.52926137228062,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 227.2938920584209
+                },
+                "right": {
+                  "peakVonMisesMPa": 151.52926137228062,
+                  "peakAxialStationMm": 2.5234522042813214,
+                  "peakAtExtraLoadMPa": 227.2938920584209
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "solverVersions": {
+    "gmsh": "4.13.1",
+    "scikit-fem": "11.0.0",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5"
+  },
+  "sourceSha256": {
+    "simulation/analyze_trainer_shoulder.py": "dabd9bcb68f6f9ef5b77acdeae77d58752da4d5d5a8987c3649a772197d976f5",
+    "docs/trainer-root-attachment-results.json": "1e3be775748018d22ba68a49cfcb6c3622f5685be1410758ed889d0ada52e819"
+  }
+}

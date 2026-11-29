@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "trainerValidated": false,
+  "problem4Closed": false,
+  "uiuc": {
+    "reference": "https://m-selig.ae.illinois.edu/props/volume-4/propDB-volume-4.html",
+    "diameterM": 0.3048,
+    "densityKgM3": 1.225,
+    "sources": [
+      {
+        "rpm": 3040,
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0630od_3040.txt",
+        "sha256": "9c4a5f792437654f53e3f82f21dbc9e03aca8fb2ac9161b215d24d9143a101f7"
+      },
+      {
+        "rpm": 4030,
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0631od_4030.txt",
+        "sha256": "9cd03ff9d82859758b8c8ebcfc3808dd7df5fbae5f0ca44b49346a6b3c100991"
+      },
+      {
+        "rpm": 5007,
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0632od_5007.txt",
+        "sha256": "ceca8efee96a894dff65eefff9da84e174de5174f71908d6f468687bc7da078b"
+      },
+      {
+        "rpm": 5042,
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0633od_5042.txt",
+        "sha256": "0605d2560baa05564e3b1d97b56713587ce4899d16560b7eb295756e9890c200"
+      },
+      {
+        "rpm": 5993,
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0634od_5993.txt",
+        "sha256": "20906e8822d16379dac03024da856c94d0f4a9deffd0f23b7ae856589c854d24"
+      },
+      {
+        "rpm": 6044,
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0635od_6044.txt",
+        "sha256": "7e969b7089fc74ac373cefde1fd7c1297938b79457dd1efb6e0876d9fbde6d85"
+      }
+    ],
+    "rows": [
+      {
+        "rpm": 3040,
+        "advanceRatio": 0.191688,
+        "airspeedMs": 2.9602761216,
+        "thrustN": 1.9952570055683054,
+        "shaftPowerW": 13.204319640879573,
+        "modelThrustN": 1.8428530135612813,
+        "errorPct": -7.63831384035738
+      },
+      {
+        "rpm": 3040,
+        "advanceRatio": 0.551231,
+        "airspeedMs": 8.5127705792,
+        "thrustN": 0.26558371149589005,
+        "shaftPowerW": 5.375283952594745,
+        "modelThrustN": 0.4282865837391084,
+        "errorPct": 61.26236858683865
+      },
+      {
+        "rpm": 4030,
+        "advanceRatio": 0.17154,
+        "airspeedMs": 3.5118354960000002,
+        "thrustN": 4.095191186546113,
+        "shaftPowerW": 33.00179716776355,
+        "modelThrustN": 3.5342290418839974,
+        "errorPct": -13.698069738600683
+      },
+      {
+        "rpm": 4030,
+        "advanceRatio": 0.200697,
+        "airspeedMs": 4.1087492628,
+        "thrustN": 3.817491281029067,
+        "shaftPowerW": 32.37976660805633,
+        "modelThrustN": 3.3194585489807698,
+        "errorPct": -13.046073858066398
+      },
+      {
+        "rpm": 4030,
+        "advanceRatio": 0.444427,
+        "airspeedMs": 9.098487314800002,
+        "thrustN": 1.4866627714110747,
+        "shaftPowerW": 19.715536892447215,
+        "modelThrustN": 1.3957097448754041,
+        "errorPct": -6.117932612877763
+      },
+      {
+        "rpm": 4030,
+        "advanceRatio": 0.470744,
+        "airspeedMs": 9.637259465600001,
+        "thrustN": 1.2578536943301288,
+        "shaftPowerW": 18.11310023863315,
+        "modelThrustN": 1.230373669099702,
+        "errorPct": -2.184675797693736
+      },
+      {
+        "rpm": 4030,
+        "advanceRatio": 0.505121,
+        "airspeedMs": 10.341039160400001,
+        "thrustN": 0.9612175362383207,
+        "shaftPowerW": 16.100533545451693,
+        "modelThrustN": 1.036432474437746,
+        "errorPct": 7.82496525123495
+      },
+      {
+        "rpm": 4030,
+        "advanceRatio": 0.530346,
+        "airspeedMs": 10.8574554504,
+        "thrustN": 0.7184805353492371,
+        "shaftPowerW": 14.27740787045422,
+        "modelThrustN": 0.8847838443133045,
+        "errorPct": 23.14652948576139
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.161521,
+        "airspeedMs": 4.10837708676,
+        "thrustN": 6.821869698792347,
+        "shaftPowerW": 64.9615928793151,
+        "modelThrustN": 5.654621051472912,
+        "errorPct": -17.1103920018594
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.184751,
+        "airspeedMs": 4.69924514556,
+        "thrustN": 6.564757396972819,
+        "shaftPowerW": 64.86982599111244,
+        "modelThrustN": 5.44082005431348,
+        "errorPct": -17.120774991283238
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.211592,
+        "airspeedMs": 5.3819610115200005,
+        "thrustN": 6.171063388430719,
+        "shaftPowerW": 64.03081444183076,
+        "modelThrustN": 5.15374951591572,
+        "errorPct": -16.485228047117793
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.351896,
+        "airspeedMs": 8.95067182176,
+        "thrustN": 3.8850316739711843,
+        "shaftPowerW": 51.72843304176097,
+        "modelThrustN": 3.379387112333898,
+        "errorPct": -13.015197920392463
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.376204,
+        "airspeedMs": 9.56895941424,
+        "thrustN": 3.5091558719125677,
+        "shaftPowerW": 48.78814703200156,
+        "modelThrustN": 3.0725111474317357,
+        "errorPct": -12.443013089722088
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.400254,
+        "airspeedMs": 10.180684632240002,
+        "thrustN": 3.145576104906604,
+        "shaftPowerW": 45.85722499042609,
+        "modelThrustN": 2.783774301682077,
+        "errorPct": -11.501924962494892
+      },
+      {
+        "rpm": 5007,
+        "advanceRatio": 0.424357,
+        "airspeedMs": 10.793757934920002,
+        "thrustN": 2.7758115058981074,
+        "shaftPowerW": 42.68658536334158,
+        "modelThrustN": 2.497978349832511,
+        "errorPct": -10.00907862350343
+      },
+      {
+        "rpm": 5042,
+        "advanceRatio": 0.400771,
+        "airspeedMs": 10.26509190056,
+        "thrustN": 3.178208371024866,
+        "shaftPowerW": 46.634383988496594,
+        "modelThrustN": 2.8097915806722997,
+        "errorPct": -11.591964633639307
+      },
+      {
+        "rpm": 5042,
+        "advanceRatio": 0.426,
+        "airspeedMs": 10.911291360000002,
+        "thrustN": 2.81699402928886,
+        "shaftPowerW": 43.651129702346566,
+        "modelThrustN": 2.528995807078842,
+        "errorPct": -10.223600732399207
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.173818,
+        "airspeedMs": 5.29179167192,
+        "thrustN": 10.782882301697764,
+        "shaftPowerW": 124.57536120700199,
+        "modelThrustN": 8.645486323069262,
+        "errorPct": -19.822121013895977
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.193206,
+        "airspeedMs": 5.8820484746399995,
+        "thrustN": 10.511791290630272,
+        "shaftPowerW": 124.97035938777277,
+        "modelThrustN": 8.408716143233978,
+        "errorPct": -20.006819858294556
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.213269,
+        "airspeedMs": 6.492855274360001,
+        "thrustN": 10.198718091856609,
+        "shaftPowerW": 125.03137536691627,
+        "modelThrustN": 8.15029575586352,
+        "errorPct": -20.085096161533254
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.293798,
+        "airspeedMs": 8.944515583120001,
+        "thrustN": 8.524071830491826,
+        "shaftPowerW": 118.19116296820224,
+        "modelThrustN": 6.835453252432753,
+        "errorPct": -19.809999395108825
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.314016,
+        "airspeedMs": 9.560041271040001,
+        "thrustN": 8.057204587307108,
+        "shaftPowerW": 114.90914556374885,
+        "modelThrustN": 6.456186456940856,
+        "errorPct": -19.870640158354814
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.334569,
+        "airspeedMs": 10.185765846360002,
+        "thrustN": 7.524832473354724,
+        "shaftPowerW": 111.37985287539827,
+        "modelThrustN": 6.075075107290706,
+        "errorPct": -19.26630753837483
+      },
+      {
+        "rpm": 5993,
+        "advanceRatio": 0.355731,
+        "airspeedMs": 10.830031085640002,
+        "thrustN": 7.03412609845746,
+        "shaftPowerW": 107.12800253929623,
+        "modelThrustN": 5.669208048636385,
+        "errorPct": -19.40423061395491
+      },
+      {
+        "rpm": 6044,
+        "advanceRatio": 0.333913,
+        "airspeedMs": 10.252304473760002,
+        "thrustN": 7.687351303235798,
+        "shaftPowerW": 113.67775211378893,
+        "modelThrustN": 6.159371214301723,
+        "errorPct": -19.876548223975533
+      }
+    ]
+  },
+  "dayton": {
+    "reference": "https://core.ac.uk/download/pdf/232840905.pdf",
+    "table": 15,
+    "rows": [
+      {
+        "rpm": 4971,
+        "airspeedMs": 9.253727999999999,
+        "correctedAirspeedMs": 9.0436192,
+        "thrustN": 3.749850821664601,
+        "shaftPowerW": 52.72230166607848,
+        "modelThrustN": 3.3644087511839613,
+        "errorPct": -10.278864115173992,
+        "atCorrectedTunnelSpeed": {
+          "modelThrustN": 3.4139565513977903,
+          "errorPct": -8.957536879232531
+        }
+      },
+      {
+        "rpm": 5433,
+        "airspeedMs": 9.4817184,
+        "correctedAirspeedMs": 9.2224352,
+        "thrustN": 5.004249317168062,
+        "shaftPowerW": 78.52672400079413,
+        "modelThrustN": 4.69007362477638,
+        "errorPct": -6.278178253706123,
+        "atCorrectedTunnelSpeed": {
+          "modelThrustN": 4.765854413362069,
+          "errorPct": -4.763849454665103
+        }
+      },
+      {
+        "rpm": 6602,
+        "airspeedMs": 9.9198176,
+        "correctedAirspeedMs": 9.5264224,
+        "thrustN": 9.501401370196428,
+        "shaftPowerW": 154.38287201842826,
+        "modelThrustN": 8.110370333934377,
+        "errorPct": -14.640272335251247,
+        "atCorrectedTunnelSpeed": {
+          "modelThrustN": 8.270348997194368,
+          "errorPct": -12.956534778791362
+        }
+      },
+      {
+        "rpm": 7802,
+        "airspeedMs": 10.134396800000001,
+        "correctedAirspeedMs": 9.620300799999999,
+        "thrustN": 14.754751097819078,
+        "shaftPowerW": 269.73351278188386,
+        "modelThrustN": 12.676274921927416,
+        "errorPct": -14.086826420263264,
+        "atCorrectedTunnelSpeed": {
+          "modelThrustN": 12.945480081353569,
+          "errorPct": -12.262294392298767
+        }
+      }
+    ]
+  },
+  "wake": {
+    "paired": {
+      "source": "https://m-selig.ae.illinois.edu/pubs/DetersAnandaSelig-2015-AIAA-2015-2265-LRN-PropSlipstream.pdf",
+      "conditions": {
+        "propeller": "DA4002 9 x 6.75 in",
+        "radiusM": 0.1143,
+        "speedMs": 10.972800000000001,
+        "rpm": 5000,
+        "assumedDensityKgM3": 1.225,
+        "measuredThrustN": 1.623600889570081,
+        "xOverDiameter": 0.5,
+        "advanceRatio": 0.5760000000000002
+      },
+      "rows": [
+        {
+          "radius": 0,
+          "measuredMs": 8.010144,
+          "predictedMs": 13.21610959873313
+        },
+        {
+          "radius": 0.1,
+          "measuredMs": 8.010144,
+          "predictedMs": 13.21610959873313
+        },
+        {
+          "radius": 0.25,
+          "measuredMs": 10.643616000000002,
+          "predictedMs": 13.21610959873313
+        },
+        {
+          "radius": 0.5,
+          "measuredMs": 13.386816000000001,
+          "predictedMs": 13.21610959873313
+        },
+        {
+          "radius": 0.75,
+          "measuredMs": 14.045184000000003,
+          "predictedMs": 13.196015391252311
+        },
+        {
+          "radius": 0.9,
+          "measuredMs": 14.374368000000002,
+          "predictedMs": 12.531992942431488
+        },
+        {
+          "radius": 1.1,
+          "measuredMs": 11.082528000000002,
+          "predictedMs": 11.246902353395159
+        }
+      ]
+    },
+    "enac": {
+      "source": "https://www.eucass.eu/component/docindexer/?id=5976&task=download#page=4",
+      "conditions": {
+        "radiusM": 0.0635,
+        "axialMs": 4.2,
+        "xOverDiameter": 1.7,
+        "rpm": 8000
+      },
+      "pairedThrustMeasurement": false,
+      "fasterSurveyPlanes": [
+        {
+          "figure": "5(b)",
+          "freestreamMs": 6.8,
+          "centerlineMs": 12.790799999999999,
+          "speedAtPointFourRMs": 16.1908,
+          "peakSampleMs": 16.1908,
+          "advanceRatio": 0.4015748031496063
+        },
+        {
+          "figure": "5(c)",
+          "freestreamMs": 10.1,
+          "centerlineMs": 11.0595,
+          "speedAtPointFourRMs": 13.4128,
+          "peakSampleMs": 14.503599999999999,
+          "advanceRatio": 0.5964566929133858
+        }
+      ],
+      "fittedEquivalentThrustN": 0.8286340659014968,
+      "fittedEquivalentCt": 0.14626295313249366,
+      "rows": [
+        {
+          "radius": 0,
+          "measuredMs": 10.290000000000001,
+          "fittedMs": 10.290000000000138,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 0.12,
+          "measuredMs": 10.395000000000001,
+          "fittedMs": 10.39500000000014,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 0.2,
+          "measuredMs": 10.709999999999999,
+          "fittedMs": 10.920432098765584,
+          "usedForAmplitude": false
+        },
+        {
+          "radius": 0.3,
+          "measuredMs": 11.655,
+          "fittedMs": 11.655000000000168,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 0.4,
+          "measuredMs": 11.76,
+          "fittedMs": 11.760000000000169,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 0.5,
+          "measuredMs": 11.13,
+          "fittedMs": 11.130000000000155,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 0.6,
+          "measuredMs": 10.075800000000001,
+          "fittedMs": 10.107300000000132,
+          "usedForAmplitude": false
+        },
+        {
+          "radius": 0.7,
+          "measuredMs": 9.0846,
+          "fittedMs": 9.084600000000108,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 0.8,
+          "measuredMs": 8.1312,
+          "fittedMs": 7.925400000000083,
+          "usedForAmplitude": false
+        },
+        {
+          "radius": 0.9,
+          "measuredMs": 6.7662,
+          "fittedMs": 6.766200000000058,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 1,
+          "measuredMs": 6.195,
+          "fittedMs": 6.195000000000046,
+          "usedForAmplitude": true
+        },
+        {
+          "radius": 1.1,
+          "measuredMs": 4.9266000000000005,
+          "fittedMs": 4.9266000000000165,
+          "usedForAmplitude": true
+        }
+      ]
+    }
+  },
+  "fixedStateSensitivity": [
+    {
+      "case": "propwash",
+      "contactStepS": 0.0005,
+      "airspeedMs": 9.358057003040956,
+      "rotationTriggerMs": 11,
+      "rpm": 10000,
+      "shaftPowerW": 382.5,
+      "thrustN": 17.21727983368856,
+      "verticalMarginN": 1.4284406129684228,
+      "zeroMarginThrustN": 12.90184720615669,
+      "thrustReductionPct": 25.06454369805843,
+      "curveScaledToModelRpm": {
+        "rpm": 10000,
+        "advanceRatio": 0.1842137205323023,
+        "airspeedMs": 9.358057003040958,
+        "thrustN": 29.617748462007874,
+        "shaftPowerW": 579.7450593149896
+      },
+      "curveScaledToModelShaftPower": {
+        "rpm": 8700.024476709586,
+        "advanceRatio": 0.21173931294728182,
+        "airspeedMs": 9.358057003040956,
+        "thrustN": 21.543350918491402,
+        "shaftPowerW": 382.5000000001087
+      }
+    },
+    {
+      "case": "propwash",
+      "contactStepS": 0.00025,
+      "airspeedMs": 9.35805708398866,
+      "rotationTriggerMs": 11,
+      "rpm": 10000,
+      "shaftPowerW": 382.5,
+      "thrustN": 17.217279783799416,
+      "verticalMarginN": 1.4284412241815296,
+      "zeroMarginThrustN": 12.901845452265498,
+      "thrustReductionPct": 25.06455366773166,
+      "curveScaledToModelRpm": {
+        "rpm": 10000,
+        "advanceRatio": 0.18421372212576104,
+        "airspeedMs": 9.35805708398866,
+        "thrustN": 29.617748399973223,
+        "shaftPowerW": 579.7450594658135
+      },
+      "curveScaledToModelShaftPower": {
+        "rpm": 8700.02447657862,
+        "advanceRatio": 0.2117393147820259,
+        "airspeedMs": 9.35805708398866,
+        "thrustN": 21.543350857506596,
+        "shaftPowerW": 382.49999999990536
+      }
+    },
+    {
+      "case": "combined",
+      "contactStepS": 0.0005,
+      "airspeedMs": 8.930351768018944,
+      "rotationTriggerMs": 11,
+      "rpm": 10000,
+      "shaftPowerW": 382.5,
+      "thrustN": 17.482195423605873,
+      "verticalMarginN": 1.6522523137475176,
+      "zeroMarginThrustN": 12.71720991985061,
+      "thrustReductionPct": 27.2562191892741,
+      "curveScaledToModelRpm": {
+        "rpm": 10000,
+        "advanceRatio": 0.17579432614210522,
+        "airspeedMs": 8.930351768018946,
+        "thrustN": 29.945522389161923,
+        "shaftPowerW": 578.9481477949782
+      },
+      "curveScaledToModelShaftPower": {
+        "rpm": 8700.70836458217,
+        "advanceRatio": 0.20204599301099238,
+        "airspeedMs": 8.930351768018944,
+        "thrustN": 21.86555628675187,
+        "shaftPowerW": 382.49999999985016
+      }
+    },
+    {
+      "case": "combined",
+      "contactStepS": 0.00025,
+      "airspeedMs": 8.930351857812846,
+      "rotationTriggerMs": 11,
+      "rpm": 10000,
+      "shaftPowerW": 382.5,
+      "thrustN": 17.482195367709384,
+      "verticalMarginN": 1.652249652746061,
+      "zeroMarginThrustN": 12.717217085420664,
+      "thrustReductionPct": 27.256177968871732,
+      "curveScaledToModelRpm": {
+        "rpm": 10000,
+        "advanceRatio": 0.1757943279097017,
+        "airspeedMs": 8.930351857812846,
+        "thrustN": 29.945522320347937,
+        "shaftPowerW": 578.9481479622846
+      },
+      "curveScaledToModelShaftPower": {
+        "rpm": 8700.708364440288,
+        "advanceRatio": 0.2020459950458418,
+        "airspeedMs": 8.930351857812845,
+        "thrustN": 21.865556219111504,
+        "shaftPowerW": 382.5000000000751
+      }
+    },
+    {
+      "case": "combined-350w",
+      "contactStepS": 0.0005,
+      "airspeedMs": 9.109596755440625,
+      "rotationTriggerMs": 11,
+      "rpm": 8819.17103688197,
+      "shaftPowerW": 297.5,
+      "thrustN": 14.277873710191491,
+      "verticalMarginN": 1.260769511079463,
+      "zeroMarginThrustN": 10.742256643603627,
+      "thrustReductionPct": 24.762910348927903,
+      "curveScaledToModelRpm": {
+        "rpm": 8819.17103688197,
+        "advanceRatio": 0.2033329096651584,
+        "airspeedMs": 9.109596755440627,
+        "thrustN": 22.421533644882402,
+        "shaftPowerW": 398.3497027824202
+      },
+      "curveScaledToModelShaftPower": {
+        "rpm": 8010.146223708944,
+        "advanceRatio": 0.22386953467293674,
+        "airspeedMs": 9.109596755440625,
+        "thrustN": 17.883492563221957,
+        "shaftPowerW": 297.4999999999525
+      }
+    },
+    {
+      "case": "combined-350w",
+      "contactStepS": 0.00025,
+      "airspeedMs": 9.109596836591756,
+      "rotationTriggerMs": 11,
+      "rpm": 8819.17103688197,
+      "shaftPowerW": 297.5,
+      "thrustN": 14.277873664816635,
+      "verticalMarginN": 1.2607707196799858,
+      "zeroMarginThrustN": 10.742253398507778,
+      "thrustReductionPct": 24.76293283797075,
+      "curveScaledToModelRpm": {
+        "rpm": 8819.17103688197,
+        "advanceRatio": 0.2033329114765114,
+        "airspeedMs": 9.109596836591756,
+        "thrustN": 22.421533583672726,
+        "shaftPowerW": 398.34970279997526
+      },
+      "curveScaledToModelShaftPower": {
+        "rpm": 8010.146225429708,
+        "advanceRatio": 0.22386953661914402,
+        "airspeedMs": 9.109596836591756,
+        "thrustN": 17.88349250920489,
+        "shaftPowerW": 297.5000000001147
+      }
+    }
+  ],
+  "sourceSha256": {
+    "docs/trainer-installation-verification.json": "77665c1a5c21fed352ef156cadcd76de670fcf835d569a1257e064d1f767173d",
+    "docs/trainer-low-advance-wake-verification.json": "e511eab8a3ff898035e2da5b0cd8d8c98c6663f36fb1a84f9e37d36d9e3571b2",
+    "docs/trainer-installation-published-benchmark.json": "46c31fbe08a6f7c5d40b4ebc0c3e7c116f62baddd4a233c9052ded317647e5c1",
+    "scripts/benchmark-trainer-propwash-strength.mjs": "6b1346694b949ff2648687e50f6b7fc7676e5146eb6787ba2a98244da4cefe29"
+  }
+}

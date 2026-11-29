@@ -1,0 +1,27 @@
+--- a/runtime/trainer-installation.js
++++ b/runtime/trainer-installation.js
+@@ -1,6 +1,7 @@
+ import {airRelativeVelocityBody,bodyToWorld,loadAtPoint} from './rigid-body.js';
+ import {add,cross,dot,freeze,scale} from './ground-math.js';
+ import {propulsionLoads} from './trainer-propulsion.js';
++import {wakeProfileAt} from './trainer-propwash-profile.js';
+ 
+ export const INSTALLATION_VERSION = 'trainer-tail-axial-wake-1';
+ const rad = Math.PI/180;
+@@ -164,11 +165,12 @@
+         const time = x/(prop.axialAirspeedMs+wake.speedIncreaseMs);
+         const radialDistance = Math.hypot(pointM[1]-propulsion.offsetBodyM[1]+atDisk[1]*time,
+           pointM[2]-propulsion.offsetBodyM[2]+atDisk[2]*time);
+-        const weight = 1-smooth((radialDistance/wake.radiusM-.75)/.5);
+-        if (weight===0) continue;
+-        const increase = wake.speedIncreaseMs*weight;
++        const profile = wakeProfileAt({distanceM:x,propellerRadiusM:propulsion.diameterM/2,
++          axialMs:prop.axialAirspeedMs,rpm:prop.rpm,wake});
++        const increase = profile(radialDistance);
++        if (increase===0) continue;
+         diagnostics.propwashMaxAxialIncreaseMs = Math.max(diagnostics.propwashMaxAxialIncreaseMs,increase);
+-        diagnostics.propwashAffectedAreaM2[name] += areaM2*weight;
++        diagnostics.propwashAffectedAreaM2[name] += areaM2*Math.min(1,increase/wake.speedIncreaseMs);
+         const local = add(flow,cross(omega,pointM));
+         if (horizontalTail) local[2] -= downwash.near;
+         const before = surfaceForce(surface,vertical,local,areaM2,incidenceDeg,deflection,rho,factors);

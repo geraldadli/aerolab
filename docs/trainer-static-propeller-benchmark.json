@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "component": "APC Thin Electric 12 x 6",
+  "conditions": "Isolated propeller in static air, matched shaft power.",
+  "dataSource": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_static_0629od.txt",
+  "dataSha256": "e392a17a430ad2796172f21ee0106152375b298636584b33ba23f836a3a6c96c",
+  "assumedDiskPowerFactor": 0.7,
+  "count": 14,
+  "rpmRange": [
+    1046.667,
+    7546.667
+  ],
+  "meanSignedErrorPct": -4.0386762214049226,
+  "meanAbsoluteErrorPct": 8.514204232383303,
+  "worstAbsoluteErrorPct": 23.334546277396594,
+  "impliedDiskPowerFactorRange": [
+    0.5110588687596271,
+    0.8122262036767438
+  ],
+  "trainerValidated": false,
+  "rows": [
+    {
+      "rpm": 1046.667,
+      "predictedThrustCoefficient": 0.09497253401544647,
+      "signedErrorPct": 23.334546277396594,
+      "impliedDiskPowerFactor": 0.5110588687596271
+    },
+    {
+      "rpm": 1520,
+      "predictedThrustCoefficient": 0.09614560188111644,
+      "signedErrorPct": 7.76359506508304,
+      "impliedDiskPowerFactor": 0.6257342586619342
+    },
+    {
+      "rpm": 1980,
+      "predictedThrustCoefficient": 0.09277340146213198,
+      "signedErrorPct": 0.23055473436903728,
+      "impliedDiskPowerFactor": 0.697586133229303
+    },
+    {
+      "rpm": 2520,
+      "predictedThrustCoefficient": 0.0928482756252401,
+      "signedErrorPct": -3.59235408767693,
+      "impliedDiskPowerFactor": 0.7394874748270381
+    },
+    {
+      "rpm": 2980,
+      "predictedThrustCoefficient": 0.09229271887748458,
+      "signedErrorPct": -6.105439927681678,
+      "impliedDiskPowerFactor": 0.769373799842109
+    },
+    {
+      "rpm": 3460,
+      "predictedThrustCoefficient": 0.0919767102254272,
+      "signedErrorPct": -7.549945495509814,
+      "impliedDiskPowerFactor": 0.7874759203834886
+    },
+    {
+      "rpm": 3960,
+      "predictedThrustCoefficient": 0.09164470221548374,
+      "signedErrorPct": -8.211189351798588,
+      "impliedDiskPowerFactor": 0.796000657043113
+    },
+    {
+      "rpm": 4453.333,
+      "predictedThrustCoefficient": 0.09276764065976618,
+      "signedErrorPct": -8.546545481662326,
+      "impliedDiskPowerFactor": 0.8003830218708482
+    },
+    {
+      "rpm": 4953.333,
+      "predictedThrustCoefficient": 0.09309380467089058,
+      "signedErrorPct": -9.141318884549499,
+      "impliedDiskPowerFactor": 0.8082549953510706
+    },
+    {
+      "rpm": 5500,
+      "predictedThrustCoefficient": 0.09304971005138758,
+      "signedErrorPct": -9.199420307593332,
+      "impliedDiskPowerFactor": 0.8090308980558316
+    },
+    {
+      "rpm": 6000,
+      "predictedThrustCoefficient": 0.09366035494373885,
+      "signedErrorPct": -8.178823227023857,
+      "impliedDiskPowerFactor": 0.7955798197099467
+    },
+    {
+      "rpm": 6473.333,
+      "predictedThrustCoefficient": 0.0944099288593886,
+      "signedErrorPct": -8.844328609260776,
+      "impliedDiskPowerFactor": 0.8043082044736013
+    },
+    {
+      "rpm": 6966.667,
+      "predictedThrustCoefficient": 0.09486812216344717,
+      "signedErrorPct": -9.063080851349014,
+      "impliedDiskPowerFactor": 0.8072121403964112
+    },
+    {
+      "rpm": 7546.667,
+      "predictedThrustCoefficient": 0.09550698370198654,
+      "signedErrorPct": -9.43771695241178,
+      "impliedDiskPowerFactor": 0.8122262036767438
+    }
+  ]
+}

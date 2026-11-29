@@ -1,0 +1,2671 @@
+{
+  "sectionDataSource": "https://m-selig.ae.illinois.edu/pd/pub/lsat/vol3/SD7037D.LFT",
+  "sectionDataSha256": "6aa017eff3759b1e195ec190411f82a8b97b83e94a6af4c85784a4636b2ca17a",
+  "baselineSha256": "f8601088d0b1543bdb5bb4597bf03695e161275e96d9c60d1ed932e62c24d8d2",
+  "sectionReynoldsLimits": [
+    59200.0,
+    296000.0
+  ],
+  "sectionAngleLimitsDeg": [
+    [
+      -5.75,
+      18.61
+    ],
+    [
+      -6.36,
+      18.61
+    ]
+  ],
+  "trainerTableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+  "coordinatesSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+  "methodSha256": "0f18f2e4b594252b7a15c9c501055dfd94b6d2060623b081c8c1155618cc4ce4",
+  "versions": {
+    "aerosandbox": "4.2.10",
+    "neuralfoil": "0.3.3",
+    "casadi": "3.8.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "trainerWingAreaM2": 0.5649851580662922,
+  "loadedCgBodyM": [
+    -0.1463143049892825,
+    0,
+    -0.005250000000000002
+  ],
+  "physicalStallValidated": false,
+  "dynamicRecoveryValidated": false,
+  "cases": [
+    {
+      "mesh": 4,
+      "airspeedMs": 12.0,
+      "branches": {
+        "rising": {
+          "peak": {
+            "aircraftAngleDeg": 12.75,
+            "elevatorDeg": 0.0,
+            "maxSectionLiftResidual": 1.412203687323199e-13,
+            "mainWingLocalAlphaDeg": [
+              7.620180175694216,
+              12.184300187703172
+            ],
+            "mainWingLocalReynolds": [
+              185444.72120775364,
+              236409.8816709306
+            ],
+            "supportedBySectionData": true,
+            "liftN": 63.760879462596456,
+            "pitchNm": -1.7146359594152791
+          },
+          "rows": [
+            {
+              "aircraftAngleDeg": 8.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.065514757125356e-11,
+              "mainWingLocalAlphaDeg": [
+                4.732916281015051,
+                7.401648729087995
+              ],
+              "mainWingLocalReynolds": [
+                188445.78467768215,
+                239903.3815377983
+              ],
+              "supportedBySectionData": true,
+              "liftN": 51.987062154900784,
+              "pitchNm": -0.775712734228416
+            },
+            {
+              "aircraftAngleDeg": 8.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.172040739078511e-14,
+              "mainWingLocalAlphaDeg": [
+                4.8941166915248715,
+                7.626670699054998
+              ],
+              "mainWingLocalReynolds": [
+                188319.9277992568,
+                239773.28925274636
+              ],
+              "supportedBySectionData": true,
+              "liftN": 52.97013118630816,
+              "pitchNm": -0.8211913558631189
+            },
+            {
+              "aircraftAngleDeg": 8.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.2648549702353193e-14,
+              "mainWingLocalAlphaDeg": [
+                5.054394420254653,
+                7.853200323727549
+              ],
+              "mainWingLocalReynolds": [
+                188190.51402055807,
+                239637.94920503595
+              ],
+              "supportedBySectionData": true,
+              "liftN": 53.93292772577773,
+              "pitchNm": -0.8649848629680715
+            },
+            {
+              "aircraftAngleDeg": 8.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.9976021664879227e-15,
+              "mainWingLocalAlphaDeg": [
+                5.213894324139289,
+                8.081066336752798
+              ],
+              "mainWingLocalReynolds": [
+                188057.53285840797,
+                239497.17325727045
+              ],
+              "supportedBySectionData": true,
+              "liftN": 54.872638729672815,
+              "pitchNm": -0.9080005659555116
+            },
+            {
+              "aircraftAngleDeg": 9.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.370282327836321e-14,
+              "mainWingLocalAlphaDeg": [
+                5.373364826214427,
+                8.310105023839682
+              ],
+              "mainWingLocalReynolds": [
+                187920.94659946806,
+                239350.8401471462
+              ],
+              "supportedBySectionData": true,
+              "liftN": 55.79075269630336,
+              "pitchNm": -0.9508617026049726
+            },
+            {
+              "aircraftAngleDeg": 9.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.732703366514215e-14,
+              "mainWingLocalAlphaDeg": [
+                5.533092433199101,
+                8.543020728067901
+              ],
+              "mainWingLocalReynolds": [
+                187780.7225365985,
+                239198.80799715559
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.67530389070438,
+              "pitchNm": -0.9936658709323305
+            },
+            {
+              "aircraftAngleDeg": 9.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 8.409939411535561e-14,
+              "mainWingLocalAlphaDeg": [
+                5.693249012801857,
+                8.778287228101163
+              ],
+              "mainWingLocalReynolds": [
+                187636.83971998695,
+                239040.91343967192
+              ],
+              "supportedBySectionData": true,
+              "liftN": 57.517632806561856,
+              "pitchNm": -1.0359757185568688
+            },
+            {
+              "aircraftAngleDeg": 9.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.4646951146678475e-14,
+              "mainWingLocalAlphaDeg": [
+                5.8533525003421545,
+                9.012664708894846
+              ],
+              "mainWingLocalReynolds": [
+                187489.35403750575,
+                238876.79244457211
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.332208335005284,
+              "pitchNm": -1.078799020866011
+            },
+            {
+              "aircraftAngleDeg": 10.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.325873406851315e-15,
+              "mainWingLocalAlphaDeg": [
+                6.012782584975511,
+                9.24878282267953
+              ],
+              "mainWingLocalReynolds": [
+                187338.29724882153,
+                238706.58974321606
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.113729625981705,
+              "pitchNm": -1.1220512557431928
+            },
+            {
+              "aircraftAngleDeg": 10.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1546319456101628e-14,
+              "mainWingLocalAlphaDeg": [
+                6.171752172801362,
+                9.489582193387491
+              ],
+              "mainWingLocalReynolds": [
+                187183.65259486297,
+                238531.17916652598
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.85800391679946,
+              "pitchNm": -1.1640301670327864
+            },
+            {
+              "aircraftAngleDeg": 10.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.9190872769268026e-14,
+              "mainWingLocalAlphaDeg": [
+                6.329407342294061,
+                9.736884999632096
+              ],
+              "mainWingLocalReynolds": [
+                187025.44596862045,
+                238349.84906919833
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.54990440728044,
+              "pitchNm": -1.206474785039807
+            },
+            {
+              "aircraftAngleDeg": 10.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.8405723873656825e-14,
+              "mainWingLocalAlphaDeg": [
+                6.484990492935481,
+                9.981602531563368
+              ],
+              "mainWingLocalReynolds": [
+                186863.73286858355,
+                238162.0803668182
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.194639577793914,
+              "pitchNm": -1.249781916140935
+            },
+            {
+              "aircraftAngleDeg": 11.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.216449660063518e-15,
+              "mainWingLocalAlphaDeg": [
+                6.6391675947635775,
+                10.224024581847331
+              ],
+              "mainWingLocalReynolds": [
+                186698.52883953138,
+                237967.48973481052
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.82257617804252,
+              "pitchNm": -1.2951615100374423
+            },
+            {
+              "aircraftAngleDeg": 11.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.547918011776346e-15,
+              "mainWingLocalAlphaDeg": [
+                6.791743691235354,
+                10.475035391608813
+              ],
+              "mainWingLocalReynolds": [
+                186529.79511637375,
+                237765.45181418525
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.40423979883109,
+              "pitchNm": -1.3444954760799384
+            },
+            {
+              "aircraftAngleDeg": 11.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1524114995609125e-13,
+              "mainWingLocalAlphaDeg": [
+                6.941373835345502,
+                10.752391471457145
+              ],
+              "mainWingLocalReynolds": [
+                186357.53450949406,
+                237558.3662275012
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.89004029487061,
+              "pitchNm": -1.3932255141018808
+            },
+            {
+              "aircraftAngleDeg": 11.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.794564910705958e-14,
+              "mainWingLocalAlphaDeg": [
+                7.084735132036258,
+                11.064793708130011
+              ],
+              "mainWingLocalReynolds": [
+                186181.81698103188,
+                237345.20590056677
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.20284491740199,
+              "pitchNm": -1.4435577444834609
+            },
+            {
+              "aircraftAngleDeg": 12.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.53423973315148e-12,
+              "mainWingLocalAlphaDeg": [
+                7.222924323232277,
+                11.34762364733929
+              ],
+              "mainWingLocalReynolds": [
+                186002.67532319776,
+                237125.20350368702
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.401505843661845,
+              "pitchNm": -1.4919141655511037
+            },
+            {
+              "aircraftAngleDeg": 12.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.8833827526759706e-15,
+              "mainWingLocalAlphaDeg": [
+                7.3578437129434064,
+                11.622932713834672
+              ],
+              "mainWingLocalReynolds": [
+                185820.1441017223,
+                236897.71075061284
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.56531384623693,
+              "pitchNm": -1.5465488212167224
+            },
+            {
+              "aircraftAngleDeg": 12.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.884981308350689e-15,
+              "mainWingLocalAlphaDeg": [
+                7.489049106903934,
+                11.89696670066185
+              ],
+              "mainWingLocalReynolds": [
+                185634.2384936783,
+                236660.01435693773
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.683666470369644,
+              "pitchNm": -1.618999242560091
+            },
+            {
+              "aircraftAngleDeg": 12.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.412203687323199e-13,
+              "mainWingLocalAlphaDeg": [
+                7.620180175694216,
+                12.184300187703172
+              ],
+              "mainWingLocalReynolds": [
+                185444.72120775364,
+                236409.8816709306
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.760879462596456,
+              "pitchNm": -1.7146359594152791
+            },
+            {
+              "aircraftAngleDeg": 13.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.2670754162845697e-13,
+              "mainWingLocalAlphaDeg": [
+                7.749871786282824,
+                12.47436031679021
+              ],
+              "mainWingLocalReynolds": [
+                185251.61541133877,
+                236155.07000207793
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.751313119181276,
+              "pitchNm": -1.8133943369995769
+            },
+            {
+              "aircraftAngleDeg": 13.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1057821325266559e-13,
+              "mainWingLocalAlphaDeg": [
+                7.87771306642631,
+                12.738434193200135
+              ],
+              "mainWingLocalReynolds": [
+                185055.0070471684,
+                235897.13188039113
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.68172308692324,
+              "pitchNm": -1.9099109611859997
+            },
+            {
+              "aircraftAngleDeg": 13.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.8972826622039065e-12,
+              "mainWingLocalAlphaDeg": [
+                8.002152183605588,
+                13.038492409825594
+              ],
+              "mainWingLocalReynolds": [
+                184855.11291914238,
+                235633.6617856073
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.61266796750255,
+              "pitchNm": -2.014973167569658
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.886579864025407e-15,
+              "mainWingLocalAlphaDeg": [
+                8.117990069842861,
+                13.341587725222738
+              ],
+              "mainWingLocalReynolds": [
+                184652.25187255628,
+                235363.08534942335
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.54906700766927,
+              "pitchNm": -2.138359880104869
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.286082765427636e-13,
+              "mainWingLocalAlphaDeg": [
+                8.213243147168399,
+                14.102205025143263
+              ],
+              "mainWingLocalReynolds": [
+                184445.09770982532,
+                235124.7674183493
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.40748165165722,
+              "pitchNm": -2.42453871739819
+            },
+            {
+              "aircraftAngleDeg": 14.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.682298827494378e-13,
+              "mainWingLocalAlphaDeg": [
+                8.316675492554964,
+                15.426460581611366
+              ],
+              "mainWingLocalReynolds": [
+                184234.89395894806,
+                234863.78165398116
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.76029419134053,
+              "pitchNm": -2.6954870945448715
+            },
+            {
+              "aircraftAngleDeg": 14.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.055777852978281e-12,
+              "mainWingLocalAlphaDeg": [
+                8.442922292732405,
+                16.428033279625524
+              ],
+              "mainWingLocalReynolds": [
+                184022.82047103732,
+                234501.1536025432
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.64351071342727,
+              "pitchNm": -2.9388886810160724
+            },
+            {
+              "aircraftAngleDeg": 14.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.690314968693656e-12,
+              "mainWingLocalAlphaDeg": [
+                8.500888360379193,
+                16.00379157271638
+              ],
+              "mainWingLocalReynolds": [
+                183807.6111618356,
+                234209.6546477879
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.10064222787593,
+              "pitchNm": -3.227264042713546
+            },
+            {
+              "aircraftAngleDeg": 15.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.42579347906758e-13,
+              "mainWingLocalAlphaDeg": [
+                8.601571954367344,
+                16.17735590028981
+              ],
+              "mainWingLocalReynolds": [
+                183587.72776477257,
+                233906.47800208133
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.62799580092807,
+              "pitchNm": -3.406965110871562
+            },
+            {
+              "aircraftAngleDeg": 15.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.6001423236721166e-12,
+              "mainWingLocalAlphaDeg": [
+                8.735503290518707,
+                16.313060089931568
+              ],
+              "mainWingLocalReynolds": [
+                183362.8826100874,
+                233598.38266717375
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.639831595053764,
+              "pitchNm": -3.5040121703823894
+            },
+            {
+              "aircraftAngleDeg": 15.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.490541189421492e-13,
+              "mainWingLocalAlphaDeg": [
+                8.853935743433397,
+                16.491865681485933
+              ],
+              "mainWingLocalReynolds": [
+                183135.4078610801,
+                233253.58012672127
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.674785670829934,
+              "pitchNm": -3.684819848649415
+            },
+            {
+              "aircraftAngleDeg": 15.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.6012081377757568e-11,
+              "mainWingLocalAlphaDeg": [
+                8.919508736285493,
+                16.36403804409906
+              ],
+              "mainWingLocalReynolds": [
+                182904.24231572976,
+                232726.0305397925
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.01431497349238,
+              "pitchNm": -4.129394606844718
+            },
+            {
+              "aircraftAngleDeg": 16.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.512701406473752e-12,
+              "mainWingLocalAlphaDeg": [
+                9.048136184955013,
+                16.612869295311583
+              ],
+              "mainWingLocalReynolds": [
+                182669.72104290512,
+                232367.3579829894
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.23442815444712,
+              "pitchNm": -4.406816453210918
+            },
+            {
+              "aircraftAngleDeg": 16.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.950306665638891e-12,
+              "mainWingLocalAlphaDeg": [
+                9.164230210009066,
+                16.80805767343007
+              ],
+              "mainWingLocalReynolds": [
+                182432.7028396273,
+                232022.9588077386
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.53258579196647,
+              "pitchNm": -4.664728133290279
+            },
+            {
+              "aircraftAngleDeg": 16.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.3768652884493804e-11,
+              "mainWingLocalAlphaDeg": [
+                9.256694249338892,
+                16.9267004177793
+              ],
+              "mainWingLocalReynolds": [
+                182191.33269691048,
+                231794.2555701252
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.710533344153234,
+              "pitchNm": -4.736265458217661
+            },
+            {
+              "aircraftAngleDeg": 16.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.1086244689504383e-15,
+              "mainWingLocalAlphaDeg": [
+                9.336341422828966,
+                17.03464055960039
+              ],
+              "mainWingLocalReynolds": [
+                181948.00577526994,
+                231443.30925945795
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.23613576413021,
+              "pitchNm": -4.5828567780325855
+            },
+            {
+              "aircraftAngleDeg": 17.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.5107138590385603e-11,
+              "mainWingLocalAlphaDeg": [
+                9.025457460908171,
+                16.791447389393113
+              ],
+              "mainWingLocalReynolds": [
+                181722.2569509023,
+                231104.03245689048
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.59058092530425,
+              "pitchNm": -4.2796304447951385
+            },
+            {
+              "aircraftAngleDeg": 17.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.261657858885883e-14,
+              "mainWingLocalAlphaDeg": [
+                9.162225685371666,
+                17.0283549385437
+              ],
+              "mainWingLocalReynolds": [
+                181469.79451379125,
+                230767.81152878178
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.68523275038215,
+              "pitchNm": -4.351068650275589
+            },
+            {
+              "aircraftAngleDeg": 17.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.2878587085651816e-14,
+              "mainWingLocalAlphaDeg": [
+                9.313120375292442,
+                17.27473763461893
+              ],
+              "mainWingLocalReynolds": [
+                181213.20397726307,
+                230434.11453651835
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.84619632267494,
+              "pitchNm": -4.425882427294607
+            },
+            {
+              "aircraftAngleDeg": 17.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.782840790085174e-13,
+              "mainWingLocalAlphaDeg": [
+                9.47747566013932,
+                17.53609709143278
+              ],
+              "mainWingLocalReynolds": [
+                180952.36871488593,
+                230092.4447390006
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.993652566057406,
+              "pitchNm": -4.502531754339567
+            },
+            {
+              "aircraftAngleDeg": 18.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.887379141862766e-14,
+              "mainWingLocalAlphaDeg": [
+                9.64274404759152,
+                17.826762868306844
+              ],
+              "mainWingLocalReynolds": [
+                180687.87432734316,
+                229746.76699241306
+              ],
+              "supportedBySectionData": true,
+              "liftN": 57.02020705850376,
+              "pitchNm": -4.5672168040875185
+            }
+          ],
+          "controlProbe": [
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.7755575615628914e-15,
+              "mainWingLocalAlphaDeg": [
+                8.117990069842861,
+                13.341587725222723
+              ],
+              "mainWingLocalReynolds": [
+                184652.25187255628,
+                235363.08534942335
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.549067007669294,
+              "pitchNm": -2.13835988010488
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": -12.0,
+              "maxSectionLiftResidual": 2.0026202918188574e-12,
+              "mainWingLocalAlphaDeg": [
+                8.100349417479876,
+                13.257166615611837
+              ],
+              "mainWingLocalReynolds": [
+                184643.33810138676,
+                235354.85589967354
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.82064921781742,
+              "pitchNm": 1.845539971661156
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 5.0,
+              "maxSectionLiftResidual": 9.29256671611256e-14,
+              "mainWingLocalAlphaDeg": [
+                8.123916641417594,
+                13.370386590124411
+              ],
+              "mainWingLocalReynolds": [
+                184655.27104491493,
+                235365.82391417096
+              ],
+              "supportedBySectionData": true,
+              "liftN": 65.12512872029008,
+              "pitchNm": -3.487451675013733
+            }
+          ]
+        },
+        "returning": {
+          "peak": {
+            "aircraftAngleDeg": 12.5,
+            "elevatorDeg": 0.0,
+            "maxSectionLiftResidual": 1.8525181388895362e-12,
+            "mainWingLocalAlphaDeg": [
+              7.49773388253827,
+              11.878442500727743
+            ],
+            "mainWingLocalReynolds": [
+              185634.2125183855,
+              236664.5631157026
+            ],
+            "supportedBySectionData": true,
+            "liftN": 63.98509858223718,
+            "pitchNm": -1.6267384702483014
+          },
+          "rows": [
+            {
+              "aircraftAngleDeg": 18.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.7785772854495008e-13,
+              "mainWingLocalAlphaDeg": [
+                9.575946611252249,
+                17.876292197862895
+              ],
+              "mainWingLocalReynolds": [
+                180690.71598441922,
+                229767.82174961836
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.31457506695438,
+              "pitchNm": -4.4921565380401
+            },
+            {
+              "aircraftAngleDeg": 17.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.842170943040401e-14,
+              "mainWingLocalAlphaDeg": [
+                9.444426499559228,
+                17.60879272184627
+              ],
+              "mainWingLocalReynolds": [
+                180953.5400596295,
+                230109.74124342488
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.46148715252385,
+              "pitchNm": -4.446597342788085
+            },
+            {
+              "aircraftAngleDeg": 17.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.404210081545898e-12,
+              "mainWingLocalAlphaDeg": [
+                9.312905772705875,
+                17.340979148882155
+              ],
+              "mainWingLocalReynolds": [
+                181212.86991111535,
+                230446.00389618223
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.57357857719653,
+              "pitchNm": -4.4048603866499025
+            },
+            {
+              "aircraftAngleDeg": 17.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.4876988529977098e-14,
+              "mainWingLocalAlphaDeg": [
+                9.180620018899162,
+                17.073279855033547
+              ],
+              "mainWingLocalReynolds": [
+                181468.74915533565,
+                230778.1519509585
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.6505618647878,
+              "pitchNm": -4.365141712989628
+            },
+            {
+              "aircraftAngleDeg": 17.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.4424906541753444e-15,
+              "mainWingLocalAlphaDeg": [
+                9.048017963395154,
+                16.806604619805185
+              ],
+              "mainWingLocalReynolds": [
+                181721.15486255774,
+                231108.121501314
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.69402045680288,
+              "pitchNm": -4.323217880525185
+            },
+            {
+              "aircraftAngleDeg": 16.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.348077867343818e-14,
+              "mainWingLocalAlphaDeg": [
+                8.916705878598293,
+                16.546636355357705
+              ],
+              "mainWingLocalReynolds": [
+                181970.05298753688,
+                231456.64673766508
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.701050562205204,
+              "pitchNm": -4.230410353187912
+            },
+            {
+              "aircraftAngleDeg": 16.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.4217073618947325e-13,
+              "mainWingLocalAlphaDeg": [
+                8.787839770882258,
+                16.295737870243954
+              ],
+              "mainWingLocalReynolds": [
+                182215.37371379393,
+                231813.67826828914
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.68499080213846,
+              "pitchNm": -4.104473259846422
+            },
+            {
+              "aircraftAngleDeg": 16.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.4104273304837989e-12,
+              "mainWingLocalAlphaDeg": [
+                8.66402121390206,
+                16.03948588478272
+              ],
+              "mainWingLocalReynolds": [
+                182456.85347404997,
+                232137.38956791195
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.66579101856456,
+              "pitchNm": -4.025536442576341
+            },
+            {
+              "aircraftAngleDeg": 16.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.5926817076870066e-13,
+              "mainWingLocalAlphaDeg": [
+                8.55433744880466,
+                16.697487356444583
+              ],
+              "mainWingLocalReynolds": [
+                182695.2627109763,
+                232786.59538374704
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.731235129636865,
+              "pitchNm": -3.0981169024568556
+            },
+            {
+              "aircraftAngleDeg": 15.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0016886192200538108
+            },
+            {
+              "aircraftAngleDeg": 15.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.3860028376439e-13,
+              "mainWingLocalAlphaDeg": [
+                8.826914136871466,
+                16.383818916818342
+              ],
+              "mainWingLocalReynolds": [
+                183134.1828974293,
+                233449.1424781256
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.883512358317226,
+              "pitchNm": -3.4351628511544194
+            },
+            {
+              "aircraftAngleDeg": 15.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.6902924332716793e-12,
+              "mainWingLocalAlphaDeg": [
+                8.699729544443045,
+                16.238482959970412
+              ],
+              "mainWingLocalReynolds": [
+                183362.10154271105,
+                233758.78694781626
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.93547716161521,
+              "pitchNm": -3.3156348012171852
+            },
+            {
+              "aircraftAngleDeg": 15.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.040412531798211e-14,
+              "mainWingLocalAlphaDeg": [
+                8.56833457821483,
+                16.04100681129502
+              ],
+              "mainWingLocalReynolds": [
+                183586.67589277195,
+                234057.851343803
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.924991968387396,
+              "pitchNm": -3.203135438578313
+            },
+            {
+              "aircraftAngleDeg": 14.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.5698553568199713e-13,
+              "mainWingLocalAlphaDeg": [
+                8.490850504123998,
+                16.525467445629275
+              ],
+              "mainWingLocalReynolds": [
+                183807.34141061394,
+                234332.63703823372
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.84573999352671,
+              "pitchNm": -2.7003473135752074
+            },
+            {
+              "aircraftAngleDeg": 14.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.212186155427844e-13,
+              "mainWingLocalAlphaDeg": [
+                8.353990422803008,
+                16.670515927710795
+              ],
+              "mainWingLocalReynolds": [
+                184025.50587865367,
+                234615.8012669863
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.89712286293623,
+              "pitchNm": -2.477412752230837
+            },
+            {
+              "aircraftAngleDeg": 14.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.631228568361621e-13,
+              "mainWingLocalAlphaDeg": [
+                8.217693958336866,
+                16.465658305138504
+              ],
+              "mainWingLocalReynolds": [
+                184239.99008574904,
+                234897.91544972255
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.9061448941601,
+              "pitchNm": -2.3949184430125867
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.9976021664879227e-15,
+              "mainWingLocalAlphaDeg": [
+                8.083124683129853,
+                16.254775274952905
+              ],
+              "mainWingLocalReynolds": [
+                184450.81073696687,
+                235173.64253418296
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.88587839244247,
+              "pitchNm": -2.3139453228630082
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0021907071392723854
+            },
+            {
+              "aircraftAngleDeg": 13.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.337618987269252e-11,
+              "mainWingLocalAlphaDeg": [
+                7.895353507993448,
+                15.796899204080631
+              ],
+              "mainWingLocalReynolds": [
+                184857.9389444659,
+                235694.43786450702
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.746232471335105,
+              "pitchNm": -2.0108832084967387
+            },
+            {
+              "aircraftAngleDeg": 13.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.864375403532904e-14,
+              "mainWingLocalAlphaDeg": [
+                7.736622753692856,
+                15.413722992642377
+              ],
+              "mainWingLocalReynolds": [
+                185059.56895799423,
+                235943.3140398167
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.58839598245494,
+              "pitchNm": -1.9891296825407028
+            },
+            {
+              "aircraftAngleDeg": 13.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.008888443782141042
+            },
+            {
+              "aircraftAngleDeg": 12.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.0540235351186311e-11,
+              "mainWingLocalAlphaDeg": [
+                7.614682169849431,
+                14.380936772702029
+              ],
+              "mainWingLocalReynolds": [
+                185442.48634231248,
+                236427.1068525098
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.80337481016065,
+              "pitchNm": -1.6935430115034786
+            },
+            {
+              "aircraftAngleDeg": 12.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.8525181388895362e-12,
+              "mainWingLocalAlphaDeg": [
+                7.49773388253827,
+                11.878442500727743
+              ],
+              "mainWingLocalReynolds": [
+                185634.2125183855,
+                236664.5631157026
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.98509858223718,
+              "pitchNm": -1.6267384702483014
+            },
+            {
+              "aircraftAngleDeg": 12.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.024869409453459e-13,
+              "mainWingLocalAlphaDeg": [
+                7.360155722083249,
+                11.59435217268063
+              ],
+              "mainWingLocalReynolds": [
+                185820.4377929588,
+                236900.40636894607
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.82786881732162,
+              "pitchNm": -1.5543732903314014
+            },
+            {
+              "aircraftAngleDeg": 12.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.1958437552457326e-14,
+              "mainWingLocalAlphaDeg": [
+                7.219366514026106,
+                11.315472049943395
+              ],
+              "mainWingLocalReynolds": [
+                186003.24010372095,
+                237127.28869223798
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.61741718010498,
+              "pitchNm": -1.4987521535701949
+            },
+            {
+              "aircraftAngleDeg": 11.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.0874413309002193e-12,
+              "mainWingLocalAlphaDeg": [
+                7.075366113322204,
+                11.021117600768434
+              ],
+              "mainWingLocalReynolds": [
+                186182.57677596217,
+                237347.03428888737
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.33108897783032,
+              "pitchNm": -1.4444561026310203
+            },
+            {
+              "aircraftAngleDeg": 11.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.4513724383723456e-12,
+              "mainWingLocalAlphaDeg": [
+                6.927700952194002,
+                10.736728776025373
+              ],
+              "mainWingLocalReynolds": [
+                186358.38041642337,
+                237560.6129440594
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.919539962418085,
+              "pitchNm": -1.3897650181531433
+            },
+            {
+              "aircraftAngleDeg": 11.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1102230246251565e-14,
+              "mainWingLocalAlphaDeg": [
+                6.77749309731233,
+                10.477068580950103
+              ],
+              "mainWingLocalReynolds": [
+                186530.62613280656,
+                237768.31143072876
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.40802141295183,
+              "pitchNm": -1.3370039111178198
+            },
+            {
+              "aircraftAngleDeg": 11.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1324274851176597e-14,
+              "mainWingLocalAlphaDeg": [
+                6.625223254514623,
+                10.228483870356868
+              ],
+              "mainWingLocalReynolds": [
+                186699.3569883161,
+                237969.17064112567
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.837603324407745,
+              "pitchNm": -1.288211817874089
+            },
+            {
+              "aircraftAngleDeg": 10.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 8.992806499463768e-15,
+              "mainWingLocalAlphaDeg": [
+                6.4717454013278655,
+                9.978721092663449
+              ],
+              "mainWingLocalReynolds": [
+                186864.55784214698,
+                238162.7631263645
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.231727959061416,
+              "pitchNm": -1.2436045055828737
+            },
+            {
+              "aircraftAngleDeg": 10.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1324274851176597e-14,
+              "mainWingLocalAlphaDeg": [
+                6.316876284222701,
+                9.729600094247232
+              ],
+              "mainWingLocalReynolds": [
+                187026.20641473684,
+                238349.77505861336
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.57291334200312,
+              "pitchNm": -1.2009793811291845
+            },
+            {
+              "aircraftAngleDeg": 10.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.5765166949677223e-14,
+              "mainWingLocalAlphaDeg": [
+                6.160950877493988,
+                9.486817446281336
+              ],
+              "mainWingLocalReynolds": [
+                187184.27852265036,
+                238530.8537981162
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.86094592648529,
+              "pitchNm": -1.159033112981671
+            },
+            {
+              "aircraftAngleDeg": 10.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.587618925213974e-14,
+              "mainWingLocalAlphaDeg": [
+                6.004230046630823,
+                9.248807502091395
+              ],
+              "mainWingLocalReynolds": [
+                187338.77825326056,
+                238706.1508914213
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.108071716204215,
+              "pitchNm": -1.1174972644471146
+            },
+            {
+              "aircraftAngleDeg": 9.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.4638958368304884e-14,
+              "mainWingLocalAlphaDeg": [
+                5.846734010226768,
+                9.01236305115269
+              ],
+              "mainWingLocalReynolds": [
+                187489.71960550267,
+                238875.6840040697
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.32492839343802,
+              "pitchNm": -1.0762145057643373
+            },
+            {
+              "aircraftAngleDeg": 9.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.900036098045348e-14,
+              "mainWingLocalAlphaDeg": [
+                5.688126114565961,
+                8.777187611613826
+              ],
+              "mainWingLocalReynolds": [
+                187637.11029042737,
+                239039.40313136313
+              ],
+              "supportedBySectionData": true,
+              "liftN": 57.50635147753023,
+              "pitchNm": -1.0351897958602467
+            },
+            {
+              "aircraftAngleDeg": 9.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 8.559819519859957e-14,
+              "mainWingLocalAlphaDeg": [
+                5.529371186405797,
+                8.544529468309094
+              ],
+              "mainWingLocalReynolds": [
+                187780.89441195875,
+                239197.52766800133
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.6546420112867,
+              "pitchNm": -0.9939326442601955
+            },
+            {
+              "aircraftAngleDeg": 9.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.5021317523178368e-13,
+              "mainWingLocalAlphaDeg": [
+                5.370861862763917,
+                8.31423473911461
+              ],
+              "mainWingLocalReynolds": [
+                187921.0580155699,
+                239350.31555977857
+              ],
+              "supportedBySectionData": true,
+              "liftN": 55.77724230795742,
+              "pitchNm": -0.9516034590096204
+            },
+            {
+              "aircraftAngleDeg": 8.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.551115123125783e-15,
+              "mainWingLocalAlphaDeg": [
+                5.212387506054924,
+                8.085111938152409
+              ],
+              "mainWingLocalReynolds": [
+                188057.61785527857,
+                239497.5804744169
+              ],
+              "supportedBySectionData": true,
+              "liftN": 54.87894174731033,
+              "pitchNm": -0.9083229777310871
+            },
+            {
+              "aircraftAngleDeg": 8.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.0483614804334138e-14,
+              "mainWingLocalAlphaDeg": [
+                5.053641430249499,
+                7.855969872500225
+              ],
+              "mainWingLocalReynolds": [
+                188190.58939442865,
+                239639.22636587248
+              ],
+              "supportedBySectionData": true,
+              "liftN": 53.960394374162426,
+              "pitchNm": -0.8639777199114637
+            },
+            {
+              "aircraftAngleDeg": 8.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.889733145636455e-14,
+              "mainWingLocalAlphaDeg": [
+                4.894050978347565,
+                7.627947971837443
+              ],
+              "mainWingLocalReynolds": [
+                188319.9935676817,
+                239775.24950503864
+              ],
+              "supportedBySectionData": true,
+              "liftN": 53.01594821218407,
+              "pitchNm": -0.8184083368725346
+            },
+            {
+              "aircraftAngleDeg": 8.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.73749903353837e-13,
+              "mainWingLocalAlphaDeg": [
+                4.733432027095532,
+                7.401392901344138
+              ],
+              "mainWingLocalReynolds": [
+                188445.84041963925,
+                239905.7647870349
+              ],
+              "supportedBySectionData": true,
+              "liftN": 52.0471113048525,
+              "pitchNm": -0.7714189014461439
+            }
+          ],
+          "controlProbe": [
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0021907071392723854
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": -12.0,
+              "maxSectionLiftResidual": 2.8345104041704872e-11,
+              "mainWingLocalAlphaDeg": [
+                8.102544537816343,
+                16.009872074235815
+              ],
+              "mainWingLocalReynolds": [
+                184639.6136997036,
+                235424.68601105627
+              ],
+              "supportedBySectionData": true,
+              "liftN": 57.20645861713936,
+              "pitchNm": 2.299023026689678
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 5.0,
+              "maxSectionLiftResidual": 7.962963621821473e-12,
+              "mainWingLocalAlphaDeg": [
+                8.126420806927399,
+                16.088460885547747
+              ],
+              "mainWingLocalReynolds": [
+                184649.8636791758,
+                235438.80929891544
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.64366719908727,
+              "pitchNm": -2.350115702685219
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mesh": 8,
+      "airspeedMs": 12.0,
+      "branches": {
+        "rising": {
+          "peak": {
+            "aircraftAngleDeg": 13.0,
+            "elevatorDeg": 0.0,
+            "maxSectionLiftResidual": 6.799005802804459e-13,
+            "mainWingLocalAlphaDeg": [
+              5.636462928094005,
+              12.477190202711654
+            ],
+            "mainWingLocalReynolds": [
+              183619.17649554744,
+              240394.62669497912
+            ],
+            "supportedBySectionData": true,
+            "liftN": 63.24190173295733,
+            "pitchNm": -1.766980621463827
+          },
+          "rows": [
+            {
+              "aircraftAngleDeg": 8.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.062382487011405e-10,
+              "mainWingLocalAlphaDeg": [
+                3.275036916398605,
+                7.3905736890555005
+              ],
+              "mainWingLocalReynolds": [
+                186747.27787993877,
+                243656.40389634474
+              ],
+              "supportedBySectionData": true,
+              "liftN": 51.38462979896675,
+              "pitchNm": -0.6896247033915115
+            },
+            {
+              "aircraftAngleDeg": 8.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.265288205436036e-12,
+              "mainWingLocalAlphaDeg": [
+                3.399031765930644,
+                7.615567157476647
+              ],
+              "mainWingLocalReynolds": [
+                186624.63617229162,
+                243560.83208118324
+              ],
+              "supportedBySectionData": true,
+              "liftN": 52.361609708796976,
+              "pitchNm": -0.7343710419978655
+            },
+            {
+              "aircraftAngleDeg": 8.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.1119442840151805e-12,
+              "mainWingLocalAlphaDeg": [
+                3.523512976792958,
+                7.842107065987776
+              ],
+              "mainWingLocalReynolds": [
+                186498.39172990498,
+                243459.52577941192
+              ],
+              "supportedBySectionData": true,
+              "liftN": 53.31890870201966,
+              "pitchNm": -0.7776429171879694
+            },
+            {
+              "aircraftAngleDeg": 8.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.630962280316453e-12,
+              "mainWingLocalAlphaDeg": [
+                3.648487052569095,
+                8.070054096846022
+              ],
+              "mainWingLocalReynolds": [
+                186368.54185151999,
+                243352.13023042894
+              ],
+              "supportedBySectionData": true,
+              "liftN": 54.25329063365712,
+              "pitchNm": -0.8204015554374883
+            },
+            {
+              "aircraftAngleDeg": 9.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.8666513607333854e-12,
+              "mainWingLocalAlphaDeg": [
+                3.7740474110739655,
+                8.29908734880972
+              ],
+              "mainWingLocalReynolds": [
+                186235.08566566627,
+                243238.47226953323
+              ],
+              "supportedBySectionData": true,
+              "liftN": 55.16569614337496,
+              "pitchNm": -0.863029182010997
+            },
+            {
+              "aircraftAngleDeg": 9.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.4796497360691774e-12,
+              "mainWingLocalAlphaDeg": [
+                3.8998987597815074,
+                8.532233188053226
+              ],
+              "mainWingLocalReynolds": [
+                186098.02835043322,
+                243118.0904579506
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.047017017700256,
+              "pitchNm": -0.9055804381499273
+            },
+            {
+              "aircraftAngleDeg": 9.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.672440377997191e-13,
+              "mainWingLocalAlphaDeg": [
+                4.02560669743599,
+                8.767982215226766
+              ],
+              "mainWingLocalReynolds": [
+                185957.38166451754,
+                242990.3755847662
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.887319413247866,
+              "pitchNm": -0.9487550760208455
+            },
+            {
+              "aircraftAngleDeg": 9.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.940425680719727e-13,
+              "mainWingLocalAlphaDeg": [
+                4.15119478315863,
+                9.002914510335401
+              ],
+              "mainWingLocalReynolds": [
+                185813.1685675636,
+                242855.90134339978
+              ],
+              "supportedBySectionData": true,
+              "liftN": 57.69934331583936,
+              "pitchNm": -0.9915863242413104
+            },
+            {
+              "aircraftAngleDeg": 10.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.3572476476042539e-13,
+              "mainWingLocalAlphaDeg": [
+                4.276421627663737,
+                9.240173456719788
+              ],
+              "mainWingLocalReynolds": [
+                185665.405764444,
+                242714.4584265845
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.48217852731878,
+              "pitchNm": -1.0335918356429072
+            },
+            {
+              "aircraftAngleDeg": 10.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.680389326632394e-14,
+              "mainWingLocalAlphaDeg": [
+                4.400873596560459,
+                9.481635356287654
+              ],
+              "mainWingLocalReynolds": [
+                185514.10308825824,
+                242565.04418613482
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.22611665534545,
+              "pitchNm": -1.0760819575575682
+            },
+            {
+              "aircraftAngleDeg": 10.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.103828801926284e-14,
+              "mainWingLocalAlphaDeg": [
+                4.524036526466972,
+                9.729616088981203
+              ],
+              "mainWingLocalReynolds": [
+                185359.27503311643,
+                242408.6143060204
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.919464933802644,
+              "pitchNm": -1.119421012876408
+            },
+            {
+              "aircraftAngleDeg": 10.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.551115123125783e-15,
+              "mainWingLocalAlphaDeg": [
+                4.645672793475612,
+                9.974589569940548
+              ],
+              "mainWingLocalReynolds": [
+                185200.9460662389,
+                242245.11248560066
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.567454084103154,
+              "pitchNm": -1.1649289428632934
+            },
+            {
+              "aircraftAngleDeg": 11.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.956135336518173e-12,
+              "mainWingLocalAlphaDeg": [
+                4.766600080763979,
+                10.217312160873163
+              ],
+              "mainWingLocalReynolds": [
+                185039.11463758204,
+                242074.59904753097
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.19830072222575,
+              "pitchNm": -1.2103667731640575
+            },
+            {
+              "aircraftAngleDeg": 11.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.742617327162634e-12,
+              "mainWingLocalAlphaDeg": [
+                4.886065779845694,
+                10.471088618882618
+              ],
+              "mainWingLocalReynolds": [
+                184873.7931306994,
+                241896.44047798694
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.78919777628885,
+              "pitchNm": -1.2549508580778574
+            },
+            {
+              "aircraftAngleDeg": 11.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.7360336218862358e-12,
+              "mainWingLocalAlphaDeg": [
+                5.002302998763753,
+                10.753174706774203
+              ],
+              "mainWingLocalReynolds": [
+                184704.99309095077,
+                241708.43929129507
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.28126279821932,
+              "pitchNm": -1.3018496948536675
+            },
+            {
+              "aircraftAngleDeg": 11.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.747935543671701e-13,
+              "mainWingLocalAlphaDeg": [
+                5.1138800304734815,
+                11.064842376810233
+              ],
+              "mainWingLocalReynolds": [
+                184532.68449303642,
+                241508.51474521193
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.603822265470896,
+              "pitchNm": -1.3557860735726832
+            },
+            {
+              "aircraftAngleDeg": 12.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.1380674180827555e-11,
+              "mainWingLocalAlphaDeg": [
+                5.221981186058585,
+                11.346128738291256
+              ],
+              "mainWingLocalReynolds": [
+                184356.92248799515,
+                241300.03227720258
+              ],
+              "supportedBySectionData": true,
+              "liftN": 62.830775948704236,
+              "pitchNm": -1.4218045036244682
+            },
+            {
+              "aircraftAngleDeg": 12.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.6911806116913795e-12,
+              "mainWingLocalAlphaDeg": [
+                5.328222657133622,
+                11.618932650040335
+              ],
+              "mainWingLocalReynolds": [
+                184177.69968066202,
+                241084.58584196836
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.01344959167158,
+              "pitchNm": -1.4948597008391233
+            },
+            {
+              "aircraftAngleDeg": 12.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.915623463830343e-12,
+              "mainWingLocalAlphaDeg": [
+                5.4329151037013474,
+                11.891046021003035
+              ],
+              "mainWingLocalReynolds": [
+                183994.99666057632,
+                240860.957871674
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.15244884078338,
+              "pitchNm": -1.5745917441056543
+            },
+            {
+              "aircraftAngleDeg": 12.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.552713678800501e-14,
+              "mainWingLocalAlphaDeg": [
+                5.535841936319329,
+                12.183800456417472
+              ],
+              "mainWingLocalReynolds": [
+                183808.8311490622,
+                240631.14126112845
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.24092635435438,
+              "pitchNm": -1.6640548646177722
+            },
+            {
+              "aircraftAngleDeg": 13.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.799005802804459e-13,
+              "mainWingLocalAlphaDeg": [
+                5.636462928094005,
+                12.477190202711654
+              ],
+              "mainWingLocalReynolds": [
+                183619.17649554744,
+                240394.62669497912
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.24190173295733,
+              "pitchNm": -1.766980621463827
+            },
+            {
+              "aircraftAngleDeg": 13.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.497868661384018e-12,
+              "mainWingLocalAlphaDeg": [
+                5.734965575908717,
+                13.04358561622196
+              ],
+              "mainWingLocalReynolds": [
+                183426.0824379992,
+                240151.1332718236
+              ],
+              "supportedBySectionData": true,
+              "liftN": 63.189171655543966,
+              "pitchNm": -1.8911453723070477
+            },
+            {
+              "aircraftAngleDeg": 13.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.3298697960381105e-15,
+              "mainWingLocalAlphaDeg": [
+                5.80362380086666,
+                17.964148046294284
+              ],
+              "mainWingLocalReynolds": [
+                183227.92987888906,
+                239779.95056888126
+              ],
+              "supportedBySectionData": true,
+              "liftN": 61.58764277904199,
+              "pitchNm": -2.8463684543810226
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.660238778735447e-12,
+              "mainWingLocalAlphaDeg": [
+                5.575555259716637,
+                26.544024216957453
+              ],
+              "mainWingLocalReynolds": [
+                183035.2421244617,
+                239320.61187207114
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.546174630666201e-12,
+              "mainWingLocalAlphaDeg": [
+                5.441188268709652,
+                30.032716049822135
+              ],
+              "mainWingLocalReynolds": [
+                182835.5063637278,
+                239099.8847793525
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 14.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.595834989298055e-13,
+              "mainWingLocalAlphaDeg": [
+                4.847464912667903,
+                32.976448598664184
+              ],
+              "mainWingLocalReynolds": [
+                182632.05585325972,
+                238922.1759887848
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 14.5,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0028043434992937044
+            },
+            {
+              "aircraftAngleDeg": 14.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.815970093361102e-14,
+              "mainWingLocalAlphaDeg": [
+                4.351116051737662,
+                36.651678751591994
+              ],
+              "mainWingLocalReynolds": [
+                182211.42430434132,
+                238425.45793968625
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 15.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.42045314083839e-14,
+              "mainWingLocalAlphaDeg": [
+                4.380802199971171,
+                39.23619374679304
+              ],
+              "mainWingLocalReynolds": [
+                181995.52932759144,
+                238169.3258865045
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 15.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.755307672776325e-12,
+              "mainWingLocalAlphaDeg": [
+                4.681478679686791,
+                41.97529278808593
+              ],
+              "mainWingLocalReynolds": [
+                181776.26677203507,
+                237906.95959591097
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 15.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.119371924271036e-13,
+              "mainWingLocalAlphaDeg": [
+                6.238043182919796,
+                17.325153162071942
+              ],
+              "mainWingLocalReynolds": [
+                181547.13436704784,
+                237623.76770491042
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.22686493896065,
+              "pitchNm": -3.9179152652174785
+            },
+            {
+              "aircraftAngleDeg": 15.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.3669954885008337e-13,
+              "mainWingLocalAlphaDeg": [
+                6.33881210510404,
+                17.52679618926024
+              ],
+              "mainWingLocalReynolds": [
+                181319.35649931146,
+                237340.728315622
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.21401987856145,
+              "pitchNm": -4.001749161891227
+            },
+            {
+              "aircraftAngleDeg": 16.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.573274926476188e-12,
+              "mainWingLocalAlphaDeg": [
+                6.4355848550601,
+                17.883507141815755
+              ],
+              "mainWingLocalReynolds": [
+                181088.4271103537,
+                237052.74587326628
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.22813209150976,
+              "pitchNm": -4.071485110627962
+            },
+            {
+              "aircraftAngleDeg": 16.25,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.005365188088249484
+            },
+            {
+              "aircraftAngleDeg": 16.5,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.015704022058914857
+            },
+            {
+              "aircraftAngleDeg": 16.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.01222325880333952
+            },
+            {
+              "aircraftAngleDeg": 17.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.030680711934005123
+            },
+            {
+              "aircraftAngleDeg": 17.25,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.005652088185576609
+            },
+            {
+              "aircraftAngleDeg": 17.5,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.03146483604872774
+            },
+            {
+              "aircraftAngleDeg": 17.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.021758966684269465
+            },
+            {
+              "aircraftAngleDeg": 18.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.002137172999020942
+            }
+          ],
+          "controlProbe": [
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0012256327111372922
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": -12.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.005327231801643295
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 5.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0012931505833466694
+            }
+          ]
+        },
+        "returning": {
+          "peak": {
+            "aircraftAngleDeg": 11.75,
+            "elevatorDeg": 0.0,
+            "maxSectionLiftResidual": 4.781508522455624e-12,
+            "mainWingLocalAlphaDeg": [
+              5.074741548062121,
+              16.036405218946555
+            ],
+            "mainWingLocalReynolds": [
+              184532.30109257132,
+              241475.4266311468
+            ],
+            "supportedBySectionData": true,
+            "liftN": 60.96814262825546,
+            "pitchNm": -1.7217900184487327
+          },
+          "rows": [
+            {
+              "aircraftAngleDeg": 18.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.038783651627277926
+            },
+            {
+              "aircraftAngleDeg": 17.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.795097900498149e-12,
+              "mainWingLocalAlphaDeg": [
+                7.049772975429235,
+                25.684909044478403
+              ],
+              "mainWingLocalReynolds": [
+                179373.05635947685,
+                232811.8682710523
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 17.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.254375044065455e-12,
+              "mainWingLocalAlphaDeg": [
+                6.9530002095772545,
+                25.19669584291745
+              ],
+              "mainWingLocalReynolds": [
+                179628.56237239006,
+                233336.14329459608
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 17.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.268008251846368e-12,
+              "mainWingLocalAlphaDeg": [
+                6.852975258038029,
+                24.75328904886871
+              ],
+              "mainWingLocalReynolds": [
+                179880.8745671819,
+                233878.96276737208
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 17.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.566702488910778e-12,
+              "mainWingLocalAlphaDeg": [
+                6.750328174891564,
+                24.373258903206448
+              ],
+              "mainWingLocalReynolds": [
+                180129.97845384607,
+                234457.94055441392
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 16.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 9.128919842282812e-12,
+              "mainWingLocalAlphaDeg": [
+                6.645535188889454,
+                23.90528544692593
+              ],
+              "mainWingLocalReynolds": [
+                180375.7333309855,
+                235015.0423321645
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 16.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.702415985960215e-12,
+              "mainWingLocalAlphaDeg": [
+                6.539405828106794,
+                23.175493968582288
+              ],
+              "mainWingLocalReynolds": [
+                180617.9575396969,
+                235408.74255272906
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 16.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 5.064726416037502e-12,
+              "mainWingLocalAlphaDeg": [
+                6.397813772532274,
+                17.38247738004226
+              ],
+              "mainWingLocalReynolds": [
+                180860.13945983956,
+                236011.06374417065
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.89198597978306,
+              "pitchNm": -4.103026069296235
+            },
+            {
+              "aircraftAngleDeg": 16.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.014150522152640788
+            },
+            {
+              "aircraftAngleDeg": 15.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0014485678429716486
+            },
+            {
+              "aircraftAngleDeg": 15.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.8125947671451286e-12,
+              "mainWingLocalAlphaDeg": [
+                6.21696589022811,
+                18.258372360072457
+              ],
+              "mainWingLocalReynolds": [
+                181548.32653856397,
+                237626.2967326027
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.17878758797102,
+              "pitchNm": -3.989649073108514
+            },
+            {
+              "aircraftAngleDeg": 15.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.69340105774063e-13,
+              "mainWingLocalAlphaDeg": [
+                6.258748936274088,
+                19.878833097029116
+              ],
+              "mainWingLocalReynolds": [
+                181764.91938259985,
+                237907.83777018296
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 15.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.001555352953203748
+            },
+            {
+              "aircraftAngleDeg": 14.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0033476040952509223
+            },
+            {
+              "aircraftAngleDeg": 14.5,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0005163958556846371
+            },
+            {
+              "aircraftAngleDeg": 14.25,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.00976798427866199
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.361089184750199e-12,
+              "mainWingLocalAlphaDeg": [
+                5.815302747622766,
+                17.250252263103917
+              ],
+              "mainWingLocalReynolds": [
+                182833.5049370299,
+                239246.6265921172
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.11591224134572,
+              "pitchNm": -3.1575950312742345
+            },
+            {
+              "aircraftAngleDeg": 13.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.0813129825446595e-12,
+              "mainWingLocalAlphaDeg": [
+                5.711864082352633,
+                16.48996429399284
+              ],
+              "mainWingLocalReynolds": [
+                183036.7937003633,
+                239495.32108621908
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.78434710834744,
+              "pitchNm": -3.106338641565237
+            },
+            {
+              "aircraftAngleDeg": 13.5,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.006457370002963092
+            },
+            {
+              "aircraftAngleDeg": 13.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.709743457922741e-14,
+              "mainWingLocalAlphaDeg": [
+                5.529956239648783,
+                19.556498725553382
+              ],
+              "mainWingLocalReynolds": [
+                183432.38702372686,
+                239985.35225305305
+              ],
+              "supportedBySectionData": false,
+              "status": "outside-measured-section-grid"
+            },
+            {
+              "aircraftAngleDeg": 13.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.506017532904025e-11,
+              "mainWingLocalAlphaDeg": [
+                5.4353557060405535,
+                17.52258391541551
+              ],
+              "mainWingLocalReynolds": [
+                183625.25061173382,
+                240220.3016232464
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.83369291784983,
+              "pitchNm": -2.5737120338109554
+            },
+            {
+              "aircraftAngleDeg": 12.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.007369668652925654
+            },
+            {
+              "aircraftAngleDeg": 12.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.943112337698949e-12,
+              "mainWingLocalAlphaDeg": [
+                5.371721695325945,
+                16.59342592973981
+              ],
+              "mainWingLocalReynolds": [
+                183993.84722348806,
+                240708.66776528995
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.52200621139884,
+              "pitchNm": -2.2490196590038565
+            },
+            {
+              "aircraftAngleDeg": 12.25,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0059829619548263935
+            },
+            {
+              "aircraftAngleDeg": 12.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.0142419129092759
+            },
+            {
+              "aircraftAngleDeg": 11.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 4.781508522455624e-12,
+              "mainWingLocalAlphaDeg": [
+                5.074741548062121,
+                16.036405218946555
+              ],
+              "mainWingLocalReynolds": [
+                184532.30109257132,
+                241475.4266311468
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.96814262825546,
+              "pitchNm": -1.7217900184487327
+            },
+            {
+              "aircraftAngleDeg": 11.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.5503158452884236e-15,
+              "mainWingLocalAlphaDeg": [
+                4.95802347560786,
+                14.908818082969617
+              ],
+              "mainWingLocalReynolds": [
+                184704.6743751564,
+                241668.5030925069
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.45361459038853,
+              "pitchNm": -1.6380844674647657
+            },
+            {
+              "aircraftAngleDeg": 11.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.265632126352557e-11,
+              "mainWingLocalAlphaDeg": [
+                4.857417132287637,
+                14.374385597281304
+              ],
+              "mainWingLocalReynolds": [
+                184874.09029097934,
+                241885.8297298073
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.76955162480494,
+              "pitchNm": -1.2756358874727534
+            },
+            {
+              "aircraftAngleDeg": 11.0,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.009554723143555544
+            },
+            {
+              "aircraftAngleDeg": 10.75,
+              "elevatorDeg": 0.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.03086576486646897
+            },
+            {
+              "aircraftAngleDeg": 10.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.884048969231117e-11,
+              "mainWingLocalAlphaDeg": [
+                4.522180839024642,
+                9.722370196759826
+              ],
+              "mainWingLocalReynolds": [
+                185359.41489669823,
+                242408.77253872863
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.94242176117873,
+              "pitchNm": -1.1130812529123162
+            },
+            {
+              "aircraftAngleDeg": 10.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 6.433742427702782e-14,
+              "mainWingLocalAlphaDeg": [
+                4.396918614673879,
+                9.47878575615205
+              ],
+              "mainWingLocalReynolds": [
+                185514.32928869792,
+                242564.08962967043
+              ],
+              "supportedBySectionData": true,
+              "liftN": 59.22938420356722,
+              "pitchNm": -1.0711878043549636
+            },
+            {
+              "aircraftAngleDeg": 10.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.765254609153999e-13,
+              "mainWingLocalAlphaDeg": [
+                4.2700520806120466,
+                9.24004215790616
+              ],
+              "mainWingLocalReynolds": [
+                185665.75460439728,
+                242712.2593140336
+              ],
+              "supportedBySectionData": true,
+              "liftN": 58.47732601591811,
+              "pitchNm": -1.0298378258802972
+            },
+            {
+              "aircraftAngleDeg": 9.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.674838211509268e-13,
+              "mainWingLocalAlphaDeg": [
+                4.142816579622405,
+                9.002810307054787
+              ],
+              "mainWingLocalReynolds": [
+                185813.6321962449,
+                242853.73057307026
+              ],
+              "supportedBySectionData": true,
+              "liftN": 57.69530395260862,
+              "pitchNm": -0.9883984394687386
+            },
+            {
+              "aircraftAngleDeg": 9.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 7.563949466771192e-13,
+              "mainWingLocalAlphaDeg": [
+                4.016065970318962,
+                8.767124847988228
+              ],
+              "mainWingLocalReynolds": [
+                185957.90333091604,
+                242988.54865205704
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.8788866440555,
+              "pitchNm": -0.9471171401090503
+            },
+            {
+              "aircraftAngleDeg": 9.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.4814816040598089e-12,
+              "mainWingLocalAlphaDeg": [
+                3.8907294453474606,
+                8.534278405152534
+              ],
+              "mainWingLocalReynolds": [
+                186098.51537274555,
+                243116.87000111982
+              ],
+              "supportedBySectionData": true,
+              "liftN": 56.03088787816674,
+              "pitchNm": -0.9057430047381567
+            },
+            {
+              "aircraftAngleDeg": 9.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.3581137043038325e-12,
+              "mainWingLocalAlphaDeg": [
+                3.766627600596621,
+                8.303762802216355
+              ],
+              "mainWingLocalReynolds": [
+                186235.48437820477,
+                243238.5541877975
+              ],
+              "supportedBySectionData": true,
+              "liftN": 55.15730606120547,
+              "pitchNm": -0.8638293783785016
+            },
+            {
+              "aircraftAngleDeg": 8.75,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.8963498266421084e-12,
+              "mainWingLocalAlphaDeg": [
+                3.643340501871151,
+                8.074466776148682
+              ],
+              "mainWingLocalReynolds": [
+                186368.8393998408,
+                243353.765996745
+              ],
+              "supportedBySectionData": true,
+              "liftN": 54.263173035769285,
+              "pitchNm": -0.8208305395231853
+            },
+            {
+              "aircraftAngleDeg": 8.5,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.825095630181295e-12,
+              "mainWingLocalAlphaDeg": [
+                3.5205789487554995,
+                7.845085286297376
+              ],
+              "mainWingLocalReynolds": [
+                186498.59348037606,
+                243462.51988116186
+              ],
+              "supportedBySectionData": true,
+              "liftN": 53.34831229525164,
+              "pitchNm": -0.7768118954527249
+            },
+            {
+              "aircraftAngleDeg": 8.25,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 1.2480572131323697e-12,
+              "mainWingLocalAlphaDeg": [
+                3.398046909622053,
+                7.616899295535035
+              ],
+              "mainWingLocalReynolds": [
+                186624.75350324303,
+                243564.7841714707
+              ],
+              "supportedBySectionData": true,
+              "liftN": 52.40826865851133,
+              "pitchNm": -0.7318376775512486
+            },
+            {
+              "aircraftAngleDeg": 8.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 2.5424107263916085e-12,
+              "mainWingLocalAlphaDeg": [
+                3.2756038448066818,
+                7.390205086323462
+              ],
+              "mainWingLocalReynolds": [
+                186747.32703813608,
+                243660.7565249319
+              ],
+              "supportedBySectionData": true,
+              "liftN": 51.44454904548008,
+              "pitchNm": -0.6857374978098425
+            }
+          ],
+          "controlProbe": [
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 0.0,
+              "maxSectionLiftResidual": 3.3306690738754696e-15,
+              "mainWingLocalAlphaDeg": [
+                5.8153027476221695,
+                17.25025226314152
+              ],
+              "mainWingLocalReynolds": [
+                182833.50493702994,
+                239246.6265921168
+              ],
+              "supportedBySectionData": true,
+              "liftN": 60.11591224132501,
+              "pitchNm": -3.1575950312765455
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": -12.0,
+              "maxSectionLiftResidual": 4.291705879566621e-11,
+              "mainWingLocalAlphaDeg": [
+                5.799969934261441,
+                17.07448218588827
+              ],
+              "mainWingLocalReynolds": [
+                182825.3784514158,
+                239231.9283753785
+              ],
+              "supportedBySectionData": true,
+              "liftN": 55.64619413192082,
+              "pitchNm": 0.5167118548180041
+            },
+            {
+              "aircraftAngleDeg": 14.0,
+              "elevatorDeg": 5.0,
+              "supportedBySectionData": false,
+              "status": "no-converged-circulation",
+              "maxSectionLiftResidual": 0.006086545821237799
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

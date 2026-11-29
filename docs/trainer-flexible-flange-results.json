@@ -1,0 +1,143 @@
+{
+  "candidateId": "s215-c875",
+  "filletRadiusMm": 3.0,
+  "setbackMm": 3.2,
+  "overlapMm": 75.0,
+  "circularRigidBackReferenceMPa": 227.2938920584209,
+  "aluminumYieldMPa": 240.0,
+  "loadFactor": 1.5,
+  "targetForceN": 59.83697732827786,
+  "targetBendingNmm": 27610.99407927204,
+  "targetTorqueNmm": -1622.5913640271053,
+  "washerRadiusMm": 3.35,
+  "edgeSupportBandMm": 2.0,
+  "meshes": [
+    {
+      "bulkMeshMm": 2.25,
+      "filletMeshMm": 0.61,
+      "elements": 17902,
+      "degreesOfFreedom": 93720,
+      "rigidBack": {
+        "peakShoulderMPa": 227.5884132921491,
+        "positionMm": [
+          -0.27360225265729843,
+          -5.8439099826019545,
+          2.4588374119597516
+        ]
+      },
+      "flexible": [
+        {
+          "freeShorteningPreloadN": 0.0,
+          "installedBoltTensionN": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peakLoadedBoltTensionN": 618.4338616777549,
+          "peakBoltEquivalentMPa": 138.20462052470566,
+          "contactAreaFraction": 0.24684135003019478,
+          "maxFaceOpeningMm": 0.03400020941086794,
+          "maxAxialBackingDeflectionMm": 0.00467783510262497,
+          "maxPenaltyPenetrationMm": 0.0002850756260182278,
+          "newtonIterations": 10,
+          "peakShoulderMPa": 243.78106275244366,
+          "positionMm": [
+            0.17537618802443122,
+            5.8471790388304825,
+            2.445827945143095
+          ]
+        },
+        {
+          "freeShorteningPreloadN": 600.0,
+          "installedBoltTensionN": [
+            450.5093887542612,
+            450.6719753481382,
+            450.7415873398525,
+            450.9485895884435
+          ],
+          "peakLoadedBoltTensionN": 755.8698106957129,
+          "peakBoltEquivalentMPa": 159.45427551543136,
+          "contactAreaFraction": 0.32526771365957036,
+          "maxFaceOpeningMm": 0.02616565885742387,
+          "maxAxialBackingDeflectionMm": 0.005357779553853348,
+          "maxPenaltyPenetrationMm": 0.0002784602904354435,
+          "newtonIterations": 13,
+          "peakShoulderMPa": 242.1151273188133,
+          "positionMm": [
+            0.17537618802443122,
+            5.8471790388304825,
+            2.445827945143095
+          ]
+        }
+      ]
+    },
+    {
+      "bulkMeshMm": 1.8,
+      "filletMeshMm": 0.46,
+      "elements": 34287,
+      "degreesOfFreedom": 171288,
+      "rigidBack": {
+        "peakShoulderMPa": 229.19552568828612,
+        "positionMm": [
+          0.16661914430832855,
+          -5.833782779247113,
+          2.544918059292145
+        ]
+      },
+      "flexible": [
+        {
+          "freeShorteningPreloadN": 0.0,
+          "installedBoltTensionN": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peakLoadedBoltTensionN": 613.6099177971876,
+          "peakBoltEquivalentMPa": 137.77179683264382,
+          "contactAreaFraction": 0.24791782576440127,
+          "maxFaceOpeningMm": 0.03438764982177667,
+          "maxAxialBackingDeflectionMm": 0.00471357100100052,
+          "maxPenaltyPenetrationMm": 0.0002641101614115379,
+          "newtonIterations": 10,
+          "peakShoulderMPa": 243.79027321810025,
+          "positionMm": [
+            0.4231918000886926,
+            5.894510855457033,
+            2.204285387711441
+          ]
+        },
+        {
+          "freeShorteningPreloadN": 600.0,
+          "installedBoltTensionN": [
+            448.4883063611869,
+            447.62557591970756,
+            449.76327356426987,
+            448.77193965606904
+          ],
+          "peakLoadedBoltTensionN": 751.5716881847724,
+          "peakBoltEquivalentMPa": 159.09001777611653,
+          "contactAreaFraction": 0.32491832603988413,
+          "maxFaceOpeningMm": 0.026616850816941682,
+          "maxAxialBackingDeflectionMm": 0.005393407957375075,
+          "maxPenaltyPenetrationMm": 0.00028769336623655573,
+          "newtonIterations": 13,
+          "peakShoulderMPa": 241.92597915802614,
+          "positionMm": [
+            0.4231918000886926,
+            5.894510855457033,
+            2.204285387711441
+          ]
+        }
+      ]
+    }
+  ],
+  "preview": false,
+  "sparseBackend": "mkl",
+  "sourceSha256": {
+    "simulation/analyze_trainer_flexible_flange.py": "4a78df1ce7314e5ee07cc9b1c3847b946fe85f1583eacbba928599b5bd374cb8",
+    "docs/trainer-root-attachment-results.json": "1e3be775748018d22ba68a49cfcb6c3622f5685be1410758ed889d0ada52e819",
+    "docs/trainer-shoulder-results.json": "936f7ed655410b8c4fb6bc87879030ac2616989c0fb90ae21576e13d2d011c67"
+  }
+}

@@ -1,0 +1,87 @@
+.trainer-monitor { margin-top: 14px; }
+.trainer-toolbar, .trainer-playback {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 15px;
+  background: #131d1c;
+  font: 11px var(--mono);
+}
+.trainer-toolbar h2 { margin-right: auto; font: 700 12px var(--mono); text-transform: uppercase; color: var(--ink); }
+.trainer-toolbar label { color: var(--muted); }
+.trainer-viewport { position: relative; border-block: 1px solid var(--line); }
+#trainer-scene {
+  display: block;
+  width: 100%;
+  height: clamp(390px, 58vh, 680px);
+  background: #0b1718;
+  touch-action: none;
+  cursor: grab;
+}
+#trainer-scene:active { cursor: grabbing; }
+.trainer-overlay, .trainer-legend {
+  position: absolute;
+  left: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  font: 11px var(--mono);
+}
+.trainer-overlay { top: 14px; right: 14px; }
+.trainer-overlay span, .trainer-legend { background: #0b1516; border: 1px solid #394845; padding: 7px 9px; }
+#trainer-flight-status { color: var(--orange); }
+#trainer-flight-status[data-tone="pass"], #trainer-obstacle[data-tone="pass"] { color: var(--green); }
+#trainer-flight-status[data-tone="error"] { color: #ff9ca8; }
+#trainer-wind-indicator:empty { display: none; }
+.trainer-legend { bottom: 12px; gap: 13px; color: var(--muted); }
+.trainer-legend span::before { content: ""; display: inline-block; width: 9px; height: 2px; margin: 0 6px 3px 0; background: var(--green); }
+.trainer-legend span:nth-child(2)::before { background: #79c6ff; }
+.trainer-legend span:nth-child(3)::before { background: var(--orange); }
+.trainer-playback { border-bottom: 1px solid var(--line); }
+.trainer-playback input { min-width: 65px; flex: 1; }
+.trainer-playback output { min-width: 7ch; text-align: right; }
+.trainer-stages, .trainer-telemetry {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.trainer-stages { border-bottom: 1px solid var(--line); }
+.trainer-stages li, .trainer-telemetry > div { padding: 11px 14px; border-right: 1px solid var(--line); }
+.trainer-stages li:last-child, .trainer-telemetry > div:last-child { border-right: 0; }
+.trainer-stages li { color: var(--muted); font: 11px var(--mono); }
+.trainer-stages li[data-state="done"] { color: var(--mint); }
+.trainer-stages li[aria-current="step"] { background: #253326; color: var(--green); box-shadow: inset 0 -2px var(--green); }
+.trainer-telemetry dt { font: 10px/1.4 var(--mono); color: var(--muted); }
+.trainer-telemetry dd { margin: 5px 0 0; font: 17px/1.4 var(--mono); color: var(--ink); }
+.trainer-model { margin-top: 14px; }
+.trainer-model p { margin-top: 10px; color: var(--muted); }
+.trainer-model a { color: var(--green); }
+.trainer-details { margin-top: 14px; }
+.trainer-details .trainer-toolbar { border-bottom: 1px solid var(--line); }
+.trainer-force-toggle { display: flex; align-items: center; gap: 6px; }
+.trainer-detail-grid { display: grid; margin: 0; }
+.trainer-attitude { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.trainer-forces { grid-template-columns: repeat(6,minmax(0,1fr)); border-top: 1px solid var(--line); }
+.trainer-detail-grid > div { min-width: 0; padding: 10px 14px; }
+.trainer-detail-grid dt { color: var(--muted); font: 10px/1.4 var(--mono); }
+.trainer-detail-grid dd { margin: 4px 0 0; font: 16px var(--mono); color: var(--force-color,var(--ink)); }
+.trainer-force-note { border-top: 1px solid var(--line); padding: 8px 14px; color: var(--muted); font: 10px/1.4 var(--mono); }
+@media (max-width: 700px) {
+  .trainer-toolbar h2 { flex-basis: 100%; }
+  #trainer-scene { height: clamp(315px, 52vh, 470px); }
+  .trainer-telemetry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trainer-telemetry > div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .trainer-telemetry > div:nth-child(even) { border-right: 0; }
+  .trainer-forces { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 420px) {
+  .trainer-toolbar, .trainer-playback { padding-inline: 8px; gap: 6px; }
+  .trainer-toolbar select { padding-inline: 4px; }
+  .trainer-stages li { padding-inline: 8px; }
+  .trainer-legend { left: 8px; gap: 7px; font-size: 9px; }
+}

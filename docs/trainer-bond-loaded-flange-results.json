@@ -1,0 +1,297 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "s215-c875",
+  "aluminumYieldMPa": 240,
+  "nominalPairMm": [
+    7,
+    4
+  ],
+  "testedPairMm": [
+    6.8,
+    4
+  ],
+  "runs": {
+    "shared": {
+      "schemaVersion": 1,
+      "flangeMm": 6.8,
+      "backingMm": 4.0,
+      "rigidSupport": true,
+      "filletMm": 3.0,
+      "setbackMm": 3.2,
+      "overlapMm": 75.0,
+      "loadFactor": 1.5,
+      "referenceBondModuliPa": [
+        110000000000.0,
+        5330000000.0,
+        1500000000.0
+      ],
+      "loadProjection": {
+        "targetNAndNm": [
+          59.83697732827786,
+          27.61099407927204,
+          -1.6225913640271052,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "correctionsNAndNm": [
+          4.5059067588226753e-10,
+          0.03649315484605964,
+          -0.008461442026171495,
+          5.1986399170750734e-09,
+          0.00031622282259467994,
+          6.629279896894479e-11
+        ],
+        "uncorrectedNAndNm": [
+          59.83697732782882,
+          27.574554958247088,
+          -1.6141735294566801,
+          -5.1911037936362745e-09,
+          -0.00031537898667066705,
+          -6.620993523081502e-11
+        ]
+      },
+      "matchedMeshSha256": "b294148878ef243e498eacf1c33c1e65fdf966958702ca5be8179ae53fc961d7",
+      "mesh": {
+        "bulkMeshMm": 1.8,
+        "filletMeshMm": 0.46,
+        "elements": 35508,
+        "degreesOfFreedom": 176298,
+        "rigidBack": null,
+        "flexible": [
+          {
+            "freeShorteningPreloadN": 0.0,
+            "installedBoltTensionN": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "peakLoadedBoltTensionN": 526.5571266627671,
+            "peakBoltEquivalentMPa": 112.41213009654726,
+            "contactAreaFraction": 0.2324383671879193,
+            "maxFaceOpeningMm": 0.02284579811526419,
+            "maxAxialBackingDeflectionMm": 0.003666946873158869,
+            "maxNormalSupportTravelMm": 0.0,
+            "maxPenaltyPenetrationMm": 0.00016905982354526762,
+            "newtonIterations": 11,
+            "peakShoulderMPa": 239.722712193435,
+            "positionMm": [
+              -0.27806297594875584,
+              5.820802497655965,
+              2.5921884541106546
+            ],
+            "joinerVolume": {
+              "peakMPa": 232.1895541196368,
+              "positionMm": [
+                -0.2690145758694463,
+                5.785625156702866,
+                2.5689950885456883
+              ]
+            },
+            "backingVolume": {
+              "peakMPa": 54.70365620266148,
+              "positionMm": [
+                -3.4394461626044555,
+                15.506756901447147,
+                -10.670444849407444
+              ]
+            },
+            "peakAluminumMPa": 239.722712193435,
+            "marginMPa": 0.2772878065649991
+          },
+          {
+            "freeShorteningPreloadN": 600.0,
+            "installedBoltTensionN": [
+              459.6673628871691,
+              458.905683204244,
+              461.0347715747711,
+              460.0472630680062
+            ],
+            "peakLoadedBoltTensionN": 618.9388978288728,
+            "peakBoltEquivalentMPa": 128.78361217275233,
+            "contactAreaFraction": 0.36020934782366437,
+            "maxFaceOpeningMm": 0.015312593517597362,
+            "maxAxialBackingDeflectionMm": 0.004245598546660611,
+            "maxNormalSupportTravelMm": 0.0,
+            "maxPenaltyPenetrationMm": 0.00015331349500216383,
+            "newtonIterations": 15,
+            "peakShoulderMPa": 238.392191396983,
+            "positionMm": [
+              -0.27806297594875584,
+              5.820802497655965,
+              2.5921884541106546
+            ],
+            "joinerVolume": {
+              "peakMPa": 230.87559944661342,
+              "positionMm": [
+                -0.2690145758694463,
+                5.785625156702866,
+                2.5689950885456883
+              ]
+            },
+            "backingVolume": {
+              "peakMPa": 61.84934157419015,
+              "positionMm": [
+                -3.4394461626044555,
+                15.506756901447147,
+                -10.670444849407444
+              ]
+            },
+            "peakAluminumMPa": 238.392191396983,
+            "marginMPa": 1.6078086030169914
+          }
+        ]
+      },
+      "sourceSha256": {
+        "simulation/check_trainer_bond_loaded_flange.py": "5b61a6ba1fb8df095f8c64bdc2f67bed0338d7e9ed0a50004d1a5beb6d4767b9",
+        "simulation/analyze_trainer_bond_transfer.py": "a7f8d39578a1551387cfe96749a20f33f6fa92264de483acf88be377f88ecbdf",
+        "simulation/analyze_trainer_flexible_flange.py": "76487ba0d06037fb380ef84d368fb55c36500418f2b89316c83e1c104d292318",
+        "docs/trainer-flexible-flange-results.json": "72f4c6d05cd510b4e66441c355c10c97a03473cd9501ae600788db0743738547",
+        "docs/trainer-root-attachment-results.json": "1e3be775748018d22ba68a49cfcb6c3622f5685be1410758ed889d0ada52e819",
+        "docs/trainer-thicker-plate-sensitivity-results.json": "d32b726a8b421007892593e5db86873a519cb9cc8c53bec65e53768f07d06ba4"
+      }
+    },
+    "fresh": {
+      "schemaVersion": 1,
+      "flangeMm": 6.8,
+      "backingMm": 4.0,
+      "rigidSupport": true,
+      "filletMm": 3.0,
+      "setbackMm": 3.2,
+      "overlapMm": 75.0,
+      "loadFactor": 1.5,
+      "referenceBondModuliPa": [
+        110000000000.0,
+        5330000000.0,
+        1500000000.0
+      ],
+      "loadProjection": {
+        "targetNAndNm": [
+          59.83697732827786,
+          27.61099407927204,
+          -1.6225913640271052,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "correctionsNAndNm": [
+          1.0763301361293998e-10,
+          0.03649551166448717,
+          -0.008197713275628127,
+          1.955386138468765e-09,
+          2.6913590779037302e-06,
+          -1.0223775726688088e-09
+        ],
+        "uncorrectedNAndNm": [
+          59.836977328170576,
+          27.574552493042702,
+          -1.614435433256844,
+          -1.95191234254097e-09,
+          -2.7032095537719816e-06,
+          1.0208341505110208e-09
+        ]
+      },
+      "matchedMeshSha256": null,
+      "mesh": {
+        "bulkMeshMm": 1.8,
+        "filletMeshMm": 0.46,
+        "elements": 35878,
+        "degreesOfFreedom": 178122,
+        "rigidBack": null,
+        "flexible": [
+          {
+            "freeShorteningPreloadN": 0.0,
+            "installedBoltTensionN": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "peakLoadedBoltTensionN": 526.5573916771723,
+            "peakBoltEquivalentMPa": 112.40857554725987,
+            "contactAreaFraction": 0.2321763789939884,
+            "maxFaceOpeningMm": 0.022846782043463663,
+            "maxAxialBackingDeflectionMm": 0.003667593334358339,
+            "maxNormalSupportTravelMm": 0.0,
+            "maxPenaltyPenetrationMm": 0.00016894957144985613,
+            "newtonIterations": 11,
+            "peakShoulderMPa": 237.87065299813528,
+            "positionMm": [
+              -0.27806297594875584,
+              5.820802497655965,
+              2.5921884541106546
+            ],
+            "joinerVolume": {
+              "peakMPa": 230.43473150862775,
+              "positionMm": [
+                -1.2650456778754962,
+                5.659113392260648,
+                2.566389177114357
+              ]
+            },
+            "backingVolume": {
+              "peakMPa": 52.18542492308464,
+              "positionMm": [
+                -3.4297934624976913,
+                15.490734172939746,
+                -10.662620554380165
+              ]
+            },
+            "peakAluminumMPa": 237.87065299813528,
+            "marginMPa": 2.1293470018647156
+          },
+          {
+            "freeShorteningPreloadN": 600.0,
+            "installedBoltTensionN": [
+              459.81357524559064,
+              459.14682652391065,
+              461.09046944142614,
+              460.21818409233754
+            ],
+            "peakLoadedBoltTensionN": 618.9309836822221,
+            "peakBoltEquivalentMPa": 128.77888577858857,
+            "contactAreaFraction": 0.359673738057052,
+            "maxFaceOpeningMm": 0.015313506014863325,
+            "maxAxialBackingDeflectionMm": 0.004247047615621328,
+            "maxNormalSupportTravelMm": 0.0,
+            "maxPenaltyPenetrationMm": 0.00015392653152242382,
+            "newtonIterations": 15,
+            "peakShoulderMPa": 236.5162315232274,
+            "positionMm": [
+              -0.27806297594875584,
+              5.820802497655965,
+              2.5921884541106546
+            ],
+            "joinerVolume": {
+              "peakMPa": 229.17778462431525,
+              "positionMm": [
+                -1.2650456778754962,
+                5.659113392260648,
+                2.566389177114357
+              ]
+            },
+            "backingVolume": {
+              "peakMPa": 59.05675280157328,
+              "positionMm": [
+                -3.4297934624976913,
+                15.490734172939746,
+                -10.662620554380165
+              ]
+            },
+            "peakAluminumMPa": 236.5162315232274,
+            "marginMPa": 3.4837684767726103
+          }
+        ]
+      },
+      "sourceSha256": {
+        "simulation/check_trainer_bond_loaded_flange.py": "5b61a6ba1fb8df095f8c64bdc2f67bed0338d7e9ed0a50004d1a5beb6d4767b9",
+        "simulation/analyze_trainer_bond_transfer.py": "a7f8d39578a1551387cfe96749a20f33f6fa92264de483acf88be377f88ecbdf",
+        "simulation/analyze_trainer_flexible_flange.py": "76487ba0d06037fb380ef84d368fb55c36500418f2b89316c83e1c104d292318",
+        "docs/trainer-flexible-flange-results.json": "72f4c6d05cd510b4e66441c355c10c97a03473cd9501ae600788db0743738547",
+        "docs/trainer-root-attachment-results.json": "1e3be775748018d22ba68a49cfcb6c3622f5685be1410758ed889d0ada52e819",
+        "docs/trainer-thicker-plate-sensitivity-results.json": "d32b726a8b421007892593e5db86873a519cb9cc8c53bec65e53768f07d06ba4"
+      }
+    }
+  }
+}

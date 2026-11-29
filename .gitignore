@@ -1,0 +1,15 @@
+node_modules/
+.env*
+!.env.example
+.firebase/
+firebase-debug.log
+*.tgz
+.DS_Store
+dist/airfoil-data/
+docs/flight-disturbance-verification.json
+docs/flight-combined-recovery-verification.json
+docs/flight-crosswind-verification.json
+*hosting-release.json
+__pycache__/
+*.pyc
+.venv/

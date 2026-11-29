@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "versions": {
+    "aerosandbox": "4.2.10",
+    "neuralfoil": "0.3.3"
+  },
+  "method": "Steady wing; alternate tunnel model kept separate",
+  "figureEvidence": {
+    "sourceUrl": "https://m-selig.ae.illinois.edu/pubs/McGranahanSelig-2003-AIAA-2003-4067-LRN-Airfoils.pdf",
+    "sourceSha256": "40cce5d795ebd0667ce632d71c930fdfc654be7f412adaf74696d77aeece4fae",
+    "figure": 20,
+    "pdfPage": 12,
+    "model": "SD7037 (F)",
+    "origin": "Lift-curve coordinates extracted from PDF vectors",
+    "reportedLiftUncertaintyFraction": 0.015,
+    "peakSamples": [
+      {
+        "reynolds": 200000,
+        "sampleCount": 21,
+        "peakSampleAlphaDeg": 11.342627960275014,
+        "peakSampleCl": 1.2677304860347993,
+        "nearPeakSampleAngleRangeDeg": [
+          11.342627960275014,
+          12.283892578010217
+        ]
+      },
+      {
+        "reynolds": 350000,
+        "sampleCount": 21,
+        "peakSampleAlphaDeg": 11.342627960275014,
+        "peakSampleCl": 1.305559636370047,
+        "nearPeakSampleAngleRangeDeg": [
+          11.342627960275014,
+          12.330169830169833
+        ]
+      },
+      {
+        "reynolds": 500000,
+        "sampleCount": 20,
+        "peakSampleAlphaDeg": 11.342627960275014,
+        "peakSampleCl": 1.3225276630252747,
+        "nearPeakSampleAngleRangeDeg": [
+          11.342627960275014,
+          12.376447082329435
+        ]
+      }
+    ]
+  },
+  "wingStudySha256": "045aa49ba0f650ade65e350a2b92bddf5196d8ff0a947406e44ecfafea1cd4b3",
+  "wingMethodSha256": "7634c68b1de753f70b7a24549f7a7e67a1537ecc9a6d4055f3fdac9e538e9d8b",
+  "analysisSha256": "5f3f95bacdf8419360493660a2d48ac4970280bd15db473d68599c7df6c8600f",
+  "peakInputSha256": "b6ad8a8b8cf9dfad3e24f229b3ff603175d148e17bc4e8aa7a29fa4befad08af",
+  "originalCleanTestRange": [
+    59200,
+    296000
+  ],
+  "fastestClimbSnapshots": [
+    {
+      "windFrom": "calm",
+      "step": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "timeS": 7.100000000000013,
+      "airspeedMs": 15.9606837394589,
+      "bodyAngleDeg": -1.7517104137997133,
+      "sideslipDeg": 0.008584021752791396,
+      "reynoldsRange": [
+        249161.27661960592,
+        324449.368814872
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": -1.1528201878767033,
+        "angleBeforeDownwashDeg": -0.7493618185380693,
+        "downwashAngleChangeDeg": -0.40345836933863394,
+        "localReynolds": 296963.7869263193,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 12.495448148151716
+      },
+      "originalCoveredStrips": 80,
+      "additionalCoveredStrips": 48,
+      "farthestNewStripCenterM": 0.39478166002266163,
+      "closestNewStripToFPeakDeg": 12.495448148151716,
+      "peakAngleDifferenceInOverlapDeg": [
+        0.3429366103103426,
+        0.41065953795988364
+      ]
+    },
+    {
+      "windFrom": "calm",
+      "step": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "timeS": 7.099999999999181,
+      "airspeedMs": 15.960683771610519,
+      "bodyAngleDeg": -1.7517104251214741,
+      "sideslipDeg": 0.00859807371041173,
+      "reynoldsRange": [
+        249161.27588538904,
+        324449.37105267245
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": -1.1528197552493014,
+        "angleBeforeDownwashDeg": -0.749361167883513,
+        "downwashAngleChangeDeg": -0.4034585873657883,
+        "localReynolds": 296963.78897454543,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 12.495447715524314
+      },
+      "originalCoveredStrips": 80,
+      "additionalCoveredStrips": 48,
+      "farthestNewStripCenterM": 0.39478166002266163,
+      "closestNewStripToFPeakDeg": 12.495447715524314,
+      "peakAngleDifferenceInOverlapDeg": [
+        0.3429366075863687,
+        0.41065953912366737
+      ]
+    },
+    {
+      "windFrom": "right",
+      "step": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "timeS": 7.100000000000015,
+      "airspeedMs": 15.960831141719193,
+      "bodyAngleDeg": -1.751735264115003,
+      "sideslipDeg": 0.340160549791001,
+      "reynoldsRange": [
+        249130.2498940789,
+        324484.33124616975
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": -1.1423900883246865,
+        "angleBeforeDownwashDeg": -0.7337542027220216,
+        "downwashAngleChangeDeg": -0.40863588560266473,
+        "localReynolds": 296995.7875310246,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 12.4850180485997
+      },
+      "originalCoveredStrips": 80,
+      "additionalCoveredStrips": 48,
+      "farthestNewStripCenterM": 0.39478166002266163,
+      "closestNewStripToFPeakDeg": 12.4850180485997,
+      "peakAngleDifferenceInOverlapDeg": [
+        0.34289405441447585,
+        0.41070872049171747
+      ]
+    },
+    {
+      "windFrom": "right",
+      "step": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "timeS": 7.099999999999196,
+      "airspeedMs": 15.96083175057348,
+      "bodyAngleDeg": -1.7517353854947384,
+      "sideslipDeg": 0.3401698507350581,
+      "reynoldsRange": [
+        249130.2583393192,
+        324484.3443601483
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": -1.1423898979831866,
+        "angleBeforeDownwashDeg": -0.733753885117684,
+        "downwashAngleChangeDeg": -0.4086360128655025,
+        "localReynolds": 296995.79953405843,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 12.4850178582582
+      },
+      "originalCoveredStrips": 80,
+      "additionalCoveredStrips": 48,
+      "farthestNewStripCenterM": 0.39478166002266163,
+      "closestNewStripToFPeakDeg": 12.4850178582582,
+      "peakAngleDifferenceInOverlapDeg": [
+        0.34289403845314226,
+        0.4107087071037707
+      ]
+    },
+    {
+      "windFrom": "left",
+      "step": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "timeS": 7.10000000000001,
+      "airspeedMs": 15.9609198372572,
+      "bodyAngleDeg": -1.7516916996359857,
+      "sideslipDeg": -0.31688178881426166,
+      "reynoldsRange": [
+        249134.24871204587,
+        324484.2477594273
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": -1.1430881575620337,
+        "angleBeforeDownwashDeg": -0.7348089894802275,
+        "downwashAngleChangeDeg": -0.4082791680818061,
+        "localReynolds": 296995.71111682395,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 12.485716117837047
+      },
+      "originalCoveredStrips": 80,
+      "additionalCoveredStrips": 48,
+      "farthestNewStripCenterM": 0.39478166002266163,
+      "closestNewStripToFPeakDeg": 12.485716117837047,
+      "peakAngleDifferenceInOverlapDeg": [
+        0.34289415602817996,
+        0.41070238135483983
+      ]
+    },
+    {
+      "windFrom": "left",
+      "step": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "timeS": 7.099999999999196,
+      "airspeedMs": 15.96092516037252,
+      "bodyAngleDeg": -1.7516927169185519,
+      "sideslipDeg": -0.31686072173482216,
+      "reynoldsRange": [
+        249134.334092152,
+        324484.3541735337
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": -1.1430896882938641,
+        "angleBeforeDownwashDeg": -0.7348109995135929,
+        "downwashAngleChangeDeg": -0.40827868878027135,
+        "localReynolds": 296995.80851610727,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 12.485717648568878
+      },
+      "originalCoveredStrips": 80,
+      "additionalCoveredStrips": 48,
+      "farthestNewStripCenterM": 0.39478166002266163,
+      "closestNewStripToFPeakDeg": 12.485717648568878,
+      "peakAngleDifferenceInOverlapDeg": [
+        0.34289402650903966,
+        0.41070224600690786
+      ]
+    }
+  ],
+  "constantSpeedProbes": [
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 8,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        246064.31006231369,
+        320414.67713150196
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 7.29190792143076,
+        "angleBeforeDownwashDeg": 8.991037597829743,
+        "downwashAngleChangeDeg": -1.6991296763989832,
+        "localReynolds": 293270.892328465,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 4.050720038844253
+      },
+      "insideFlightAngleRange": true,
+      "closestGapToNearPeakAngleRangeDeg": [
+        4.050720038844253,
+        5.023638475973768
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 10,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        244545.78264993406,
+        318437.3140981155
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 9.183192511835237,
+        "angleBeforeDownwashDeg": 10.988748570005988,
+        "downwashAngleChangeDeg": -1.805556058170751,
+        "localReynolds": 291461.0407122715,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 2.159435448439776
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        2.159435448439776,
+        3.1318419737630503
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 11,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        243674.6610915088,
+        317302.9759536913
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 10.17392718464408,
+        "angleBeforeDownwashDeg": 11.987592735017806,
+        "downwashAngleChangeDeg": -1.813665550373726,
+        "localReynolds": 290422.79751194216,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 1.168700775630933
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        1.168700775630933,
+        2.1408121998310463
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 11.5,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        243211.2482202385,
+        316699.5390493753
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 10.681144595678745,
+        "angleBeforeDownwashDeg": 12.487011644840168,
+        "downwashAngleChangeDeg": -1.805867049161422,
+        "localReynolds": 289870.48049270635,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 0.6614833645962683
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        0.6614833645962683,
+        1.633437372888622
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 12,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        242729.31387078564,
+        316071.9842490086
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 11.195697823260074,
+        "angleBeforeDownwashDeg": 12.986428305567921,
+        "downwashAngleChangeDeg": -1.7907304823078463,
+        "localReynolds": 289296.0887141019,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": 0.14693013701493918
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        0.14693013701493918,
+        1.1187201193908294
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 12.5,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        242228.8947443167,
+        315420.35934331885
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 11.716566646754359,
+        "angleBeforeDownwashDeg": 13.485842614906009,
+        "downwashAngleChangeDeg": -1.7692759681516501,
+        "localReynolds": 288699.66591828637,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": -0.37393868647934525
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        -0.37393868647934525,
+        0.5976806336961804
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 13,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        241710.02894968574,
+        314744.71395606553
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 12.24219552200759,
+        "angleBeforeDownwashDeg": 13.985254469016349,
+        "downwashAngleChangeDeg": -1.7430589470087583,
+        "localReynolds": 288081.25752516504,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": -0.8995675617325762
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        -0.8995675617325762,
+        0.07187443250953862
+      ]
+    },
+    {
+      "airspeedMs": 15.96,
+      "bodyAngleDeg": 14,
+      "sideslipDeg": 0,
+      "reynoldsRange": [
+        240617.11681227013,
+        313321.569374251
+      ],
+      "sections": 128,
+      "sectionsWithMeasurementCoverage": 128,
+      "closestCoveredSection": {
+        "stationM": 0.39478166002266163,
+        "localAngleDeg": 13.3029932666279,
+        "angleBeforeDownwashDeg": 14.984070388017194,
+        "downwashAngleChangeDeg": -1.6810771213892948,
+        "localReynolds": 286778.6739944803,
+        "peakReferenceDeg": 11.342627960275014,
+        "differenceToPeakDeg": -1.9603653063528856
+      },
+      "insideFlightAngleRange": false,
+      "closestGapToNearPeakAngleRangeDeg": [
+        -1.9603653063528856,
+        -0.9892980709526853
+      ]
+    }
+  ],
+  "airframeAngleLimitsDeg": [
+    -4.0,
+    8.0
+  ],
+  "wholeAircraftStallMeasured": false
+}

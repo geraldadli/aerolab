@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "measuredWholeAircraftStall": false,
+  "probes": [
+    {
+      "airspeedMs": 12,
+      "aircraftAngleDeg": 12,
+      "elevatorDeg": 0,
+      "sectionModel": "NeuralFoil small",
+      "method": "Nonlinear wing and horizontal tail coupling; isolated fin and fuselage from AeroBuildup",
+      "source": "https://github.com/peterdsharpe/AeroSandbox/blob/v4.2.10/aerosandbox/aerodynamics/aero_3D/nonlinear_lifting_line.py",
+      "baselineSha256": "f8601088d0b1543bdb5bb4597bf03695e161275e96d9c60d1ed932e62c24d8d2",
+      "methodSha256": "71954c7999cb5260e357c3fc7f1e333f307e5050fd53423f208296a5ea27775c",
+      "mesh": 4,
+      "liftN": 65.80909541015146,
+      "pitchNm": -1.3229188563822722,
+      "maxSectionLiftResidual": 5.181626239192383e-10
+    },
+    {
+      "airspeedMs": 12,
+      "aircraftAngleDeg": 12,
+      "elevatorDeg": 0,
+      "sectionModel": "NeuralFoil small",
+      "method": "Nonlinear wing and horizontal tail coupling; isolated fin and fuselage from AeroBuildup",
+      "source": "https://github.com/peterdsharpe/AeroSandbox/blob/v4.2.10/aerosandbox/aerodynamics/aero_3D/nonlinear_lifting_line.py",
+      "baselineSha256": "f8601088d0b1543bdb5bb4597bf03695e161275e96d9c60d1ed932e62c24d8d2",
+      "methodSha256": "71954c7999cb5260e357c3fc7f1e333f307e5050fd53423f208296a5ea27775c",
+      "mesh": 8,
+      "liftN": 65.18942873819688,
+      "pitchNm": -1.2404672597890944,
+      "maxSectionLiftResidual": 3.2529903215561262e-9
+    }
+  ]
+}

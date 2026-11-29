@@ -1,0 +1,102 @@
+--- a/runtime/trainer-installation.js
++++ b/runtime/trainer-installation.js
+@@ -1,8 +1,9 @@
+-import {airRelativeVelocityBody,bodyToWorld,loadAtPoint} from './rigid-body.js';
++import {airRelativeVelocityBody,bodyToWorld,loadAtPoint,worldToBody} from './rigid-body.js';
+ import {add,cross,dot,freeze,scale} from './ground-math.js';
+ import {propulsionLoads} from './trainer-propulsion.js';
+ import {wakeProfileAt} from './trainer-propwash-profile.js';
+ import {createWakeRedirectionSampler} from './trainer-wake-redirection.js';
++import {createWingSwirlField,localWingAngleDeg,wingChordAt,wingSwirlSectionForce} from './trainer-propwash-swirl.js';
+ 
+ export const INSTALLATION_VERSION = 'trainer-tail-axial-wake-1';
+ const rad = Math.PI/180;
+@@ -18,12 +19,21 @@ export function createTrainerInstallation(aircraft,table,propulsion,options) {
+     throw new TypeError('Installation table must match the trainer geometry and controls.');
+   }
+   if (typeof options?.tailGroundEffect!=='boolean' || typeof options?.propwash!=='boolean' ||
+-      Object.keys(options).some(key=>!['tailGroundEffect','propwash','wakeRedirection'].includes(key))) {
++      Object.keys(options).some(key=>!['tailGroundEffect','propwash','wakeRedirection','wingSwirl','swirlTorqueFraction'].includes(key))) {
+     throw new TypeError('Select tailGroundEffect and propwash explicitly.');
+   }
+   if (options.wakeRedirection!==undefined && (!options.propwash || !['wing','runway','both'].includes(options.wakeRedirection))) {
+     throw new TypeError('Select a wake-redirection mode with propwash enabled.');
+   }
++  if (options.wingSwirl!==undefined && (!options.propwash || !['attached','section'].includes(options.wingSwirl))) {
++    throw new TypeError('Select a wing swirl response with propwash enabled.');
++  }
++  if (options.swirlTorqueFraction!==undefined && (!options.wingSwirl || !Number.isFinite(options.swirlTorqueFraction) || options.swirlTorqueFraction<0 || options.swirlTorqueFraction>1)) {
++    throw new TypeError('The wing swirl torque fraction must be between zero and one.');
++  }
++  if (options.wingSwirl==='section' && table.swirlPolar?.airfoil!=='NACA 2412') {
++    throw new TypeError('Wing swirl requires the NACA 2412 section table.');
++  }
+   for (const name of ['wing','horizontalTail','verticalTail']) {
+     const surface = table.surfaces?.[name];
+     if (!surface || ![surface.liftSlopePerRad,surface.inducedDragFactor,surface.profileDrag,surface.spanM,surface.areaM2]
+@@ -173,15 +183,27 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+     };
+     const redirect = model.wakeRedirection ? createWakeRedirectionSampler({mode:model.wakeRedirection,
+       state,table:model.table,propulsion,prop,sampleAxial}) : null;
++    const radiusM = propulsion.diameterM/2;
++    let swirl, worldDownBody;
++    if (model.wingSwirl) {
++      const distanceM = propulsion.offsetBodyM[0]-model.table.wingWake.pointBodyM[0];
++      const wake = axialWakeAt(distanceM,radiusM,prop.axialAirspeedMs,prop.inducedVelocityMs);
++      const axialIncrease = wakeProfileAt({distanceM,propellerRadiusM:radiusM,axialMs:prop.axialAirspeedMs,rpm:prop.rpm,wake});
++      swirl = createWingSwirlField({radiusM,densityKgM3:rho,axialMs:prop.axialAirspeedMs,axialIncrease,
++        shaftTorqueNm:prop.shaftTorqueNm*(model.swirlTorqueFraction??1),shaftPowerW:prop.shaftPowerW,diskPowerW:prop.diskPowerW,spinDirection:propulsion.spinDirection});
++      worldDownBody = worldToBody(state.orientationBodyToWorld,[0,0,1]);
++      diagnostics.wingSwirl = {law:model.wingSwirl,leftUpN:0,rightUpN:0,rollNm:0,
++        transferredTorqueNm:swirl.transferredTorqueNm,swirlPowerW:swirl.swirlPowerW,availablePowerW:swirl.availablePowerW,strips:[]};
++    }
+     for (const [name,surface] of Object.entries(surfaces)) {
+       const vertical = name==='verticalTail', horizontalTail = name==='horizontalTail';
+       const deflection = vertical ? rudder : horizontalTail ? elevator : 0;
+       const factors = horizontalTail ? downwash.tailFactors : [1,1];
+       for (const {pointM,areaM2,incidenceDeg} of surface.stations) {
+-        let velocity, nominalIncreaseMs;
++        let velocity, nominalIncreaseMs, wingShiftM=0;
+         if (redirect) {
+           const sample = redirect(pointM);
+-          ({velocity,nominalIncreaseMs} = sample);
++          ({velocity,nominalIncreaseMs,wingShiftM} = sample);
+           const details = diagnostics.wakeRedirection;
+           details.maximumWingShiftM = Math.max(details.maximumWingShiftM,Math.abs(sample.wingShiftM));
+           details.maximumReflectedIncreaseMs = Math.max(details.maximumReflectedIncreaseMs,sample.reflectedIncreaseMs);
+@@ -196,7 +218,34 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+         const local = add(flow,cross(omega,pointM));
+         if (horizontalTail) local[2] -= downwash.near;
+         const before = surfaceForce(surface,vertical,local,areaM2,incidenceDeg,deflection,rho,factors);
+-        const after = surfaceForce(surface,vertical,add(local,velocity),areaM2,incidenceDeg,deflection,rho,factors);
++        const axialOnly = add(local,velocity);
++        let after = surfaceForce(surface,vertical,axialOnly,areaM2,incidenceDeg,deflection,rho,factors);
++        if (swirl && name==='wing') {
++          const x = propulsion.offsetBodyM[0]-pointM[0];
++          const travelS = x/(prop.axialAirspeedMs+nominalIncreaseMs);
++          const spin = swirl.velocityAt(pointM[1]-propulsion.offsetBodyM[1]+atDisk[1]*travelS-wingShiftM,
++            pointM[2]-propulsion.offsetBodyM[2]+atDisk[2]*travelS);
++          if (spin[1]!==0 || spin[2]!==0) {
++            const rotated = add(axialOnly,spin);
++            const chordM = wingChordAt(model.table.geometry.wing,pointM[1]+model.table.momentReferenceBodyM[1]);
++            const section = v=>wingSwirlSectionForce(model.table.swirlPolar,surface,v,areaM2,chordM,incidenceDeg,
++              rho,environment.dynamicViscosityPaS);
++            const useSection = model.wingSwirl==='section';
++            const end = useSection ? section(rotated) : null;
++            const delta = useSection ? add(end.force,scale(section(axialOnly).force,-1)) :
++              add(surfaceForce(surface,false,rotated,areaM2,incidenceDeg,0,rho),scale(after,-1));
++            const worldUpN = -dot(worldDownBody,delta);
++            const partition = pointM[1]<0 ? "leftUpN" : "rightUpN";
++            const details = diagnostics.wingSwirl;
++            details[partition] += worldUpN;
++            details.rollNm += cross(pointM,delta)[0];
++            details.strips.push({spanM:pointM[1],widthM:areaM2/chordM,upN:worldUpN,
++              upNPerM:worldUpN*chordM/areaM2,angleWithoutDeg:localWingAngleDeg(axialOnly,incidenceDeg),
++              angleWithDeg:localWingAngleDeg(rotated,incidenceDeg),crossflowMs:Math.hypot(spin[1],spin[2]),
++              ...(end?{sectionReynolds:end.reynolds,sectionConfidence:end.confidence,outsideSectionTable:end.outside}:{})});
++            after = add(after,delta);
++          }
++        }
+         diagnostics.propwashPitchNm += applyDifference(before,after,pointM);
+       }
+     }

@@ -1,0 +1,4117 @@
+{
+  "schemaVersion": 1,
+  "problem4Closed": false,
+  "trainerValidated": false,
+  "rotationTriggerMs": 11,
+  "wakeEvidence": {
+    "source": "https://m-selig.ae.illinois.edu/pubs/DetersAnandaSelig-2015-AIAA-2015-2265-LRN-PropSlipstream.pdf",
+    "anchorDiameters": 2,
+    "observations": {
+      "advancing": {
+        "figure": "22(b)",
+        "page": 16,
+        "advanceRatio": 0.52,
+        "at2D": {
+          "peakFeetPerSecond": 2.5,
+          "quarterPeakRadiusOverR": 0.93
+        },
+        "at3D": {
+          "peakFeetPerSecond": 2.3,
+          "quarterPeakRadiusOverR": 0.93
+        }
+      },
+      "static": {
+        "figure": "15(b)",
+        "page": 11,
+        "advanceRatio": 0,
+        "at2D": {
+          "peakFeetPerSecond": 5.3,
+          "quarterPeakRadiusOverR": 1.09
+        },
+        "at3D": {
+          "peakFeetPerSecond": 4.1,
+          "quarterPeakRadiusOverR": 1.14
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "propwash",
+      "powerLimitW": 450,
+      "steps": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "variations": [
+            {
+              "fraction": 0.54,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.982124921641536
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.639999999999875,
+                    "speedMs": 7.99024547042433,
+                    "pitchDeg": 0.33189908304686805,
+                    "sideslipDeg": 1.2238171324413558,
+                    "yawRateDegS": -12.163498343559164,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0013001107363220799,
+                        "normalN": 2.9096296383310225
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0028498797448613944,
+                        "normalN": 6.288545917122487
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0007055004651701502,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.12654738215564146,
+                      "rudderDeg": 4,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -1.3025030409338496,
+                    "finSideN": 1.4483910923691397,
+                    "tailPitchNm": 0.17109331853029666,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.15783074171075204,
+                      "swirlPowerW": 0.9909278964772938,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 1.5404132358969118,
+                    "peakSidewaysMs": 1.4981803792528239,
+                    "meanSidewaysMs": -1.0077860196237016,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.574499999999882,
+                        1.574999999999882
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.022858892107961,
+                      "finYawNm": -0.924780254206218,
+                      "finSideN": 1.0286569786001685,
+                      "tailPitchNm": 0.09613740708601677,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.11495537955988148,
+                        "swirlPowerW": 0.7616277777965443,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.5628427098093487,
+                      "peakSidewaysMs": 1.474268738075854,
+                      "meanSidewaysMs": -0.9880253876608729,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.021581510922953,
+                      "finYawNm": -1.0560479025139435,
+                      "finSideN": 1.1741350423121286,
+                      "tailPitchNm": 0.12034194450966741,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.13500824643909937,
+                        "swirlPowerW": 0.8800174584563423,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 1.5585973354463938,
+                      "peakSidewaysMs": 1.4602090854614331,
+                      "meanSidewaysMs": -0.9788234918169328,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.025643136318455,
+                      "finYawNm": -1.1770574683829116,
+                      "finSideN": 1.308185092602594,
+                      "tailPitchNm": 0.15821696294234852,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.15094380828043502,
+                        "swirlPowerW": 0.9598337554476213,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 1.5491947604420724,
+                      "peakSidewaysMs": 1.4731229288554952,
+                      "meanSidewaysMs": -0.988279949421017,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [],
+                  "terminal": {
+                    "timeS": 1.639999999999875,
+                    "speedMs": 7.980047780148747,
+                    "pitchDeg": 0.318536736272353,
+                    "sideslipDeg": 0.08240060229682952,
+                    "yawRateDegS": -6.5866120715475525,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015490955412226504,
+                        "normalN": 3.6223373911769685
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0025989054942176515,
+                        "normalN": 5.590226578683258
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0005945528570555636,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.39789020609087833,
+                      "rudderDeg": 3.2790825654722555,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -0.8805365494164483,
+                    "finSideN": 0.9775840392413612,
+                    "tailPitchNm": 0.17350740524956684,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.12861726162439946,
+                      "swirlPowerW": 0.46782245447581045,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 0.9543230903282133,
+                    "peakSidewaysMs": 0.9116504450018796,
+                    "meanSidewaysMs": -0.604742317030165,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5804999999998814,
+                        1.5809999999998814
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0155124272241878,
+                      "finYawNm": -0.6274070150552346,
+                      "finSideN": 0.696961943922906,
+                      "tailPitchNm": 0.10616658056200384,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.08939164093427636,
+                        "swirlPowerW": 0.34714899460192805,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 0.9874313481437933,
+                      "peakSidewaysMs": 0.9406343143878493,
+                      "meanSidewaysMs": -0.6159108757154076,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.0094620455288466,
+                      "finYawNm": -0.7370716314774928,
+                      "finSideN": 0.8180789167781174,
+                      "tailPitchNm": 0.13186896861215897,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.10733236349492296,
+                        "swirlPowerW": 0.4077667278363852,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 0.9844306498634036,
+                      "peakSidewaysMs": 0.9333440035927444,
+                      "meanSidewaysMs": -0.6125545669466341,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.011015723911081,
+                      "finYawNm": -0.8076271500674024,
+                      "finSideN": 0.8959754741395157,
+                      "tailPitchNm": 0.15486995190675754,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.12211839743032225,
+                        "swirlPowerW": 0.45070612874015287,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 0.9672377217575602,
+                      "peakSidewaysMs": 0.9149568374728286,
+                      "meanSidewaysMs": -0.6046354257775522,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fraction": 1,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.997925294728285
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated betaDeg outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.619999999999877,
+                    "speedMs": 7.944242616773908,
+                    "pitchDeg": 0.37684948186287853,
+                    "sideslipDeg": 7.5673370768317385,
+                    "yawRateDegS": -26.143517920114522,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0014458116807856691,
+                        "normalN": 3.268378958111041
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0031528481790337737,
+                        "normalN": 7.0146931926140015
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0008577341439424679,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.36194293767555535,
+                      "rudderDeg": 4,
+                      "throttle": 0.9720000000000008
+                    },
+                    "finYawNm": -2.06078724907268,
+                    "finSideN": 2.292011346479878,
+                    "tailPitchNm": 0.3741088648474049,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.29049149447738803,
+                      "swirlPowerW": 3.3805702362046044,
+                      "availablePowerW": 111.53700000000009
+                    },
+                    "peakTangentialMs": 2.8521344897149077,
+                    "peakSidewaysMs": 2.747722859918265,
+                    "meanSidewaysMs": -1.8476521131303782,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5509999999998847,
+                        1.5514999999998846
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.019393211509172,
+                      "finYawNm": -1.49746941586642,
+                      "finSideN": 1.6666734454105838,
+                      "tailPitchNm": 0.009250262762846548,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.21288033251829905,
+                        "swirlPowerW": 2.612325203539889,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 2.8570448237170094,
+                      "peakSidewaysMs": 2.6279101112922674,
+                      "meanSidewaysMs": -1.7654352227209693,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.025526774265532,
+                      "finYawNm": -1.8156372499284452,
+                      "finSideN": 2.0199923073174615,
+                      "tailPitchNm": 0.1374004344264046,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.24897136152529598,
+                        "swirlPowerW": 2.999031017991148,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 2.8682630813134478,
+                      "peakSidewaysMs": 2.6642880532856226,
+                      "meanSidewaysMs": -1.7870518374260458,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.062949076787438,
+                      "finYawNm": -2.320917054238833,
+                      "finSideN": 2.5805728354330215,
+                      "tailPitchNm": 0.33351735486039,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063803,
+                        "transferredTorqueNm": 0.27859226086882166,
+                        "swirlPowerW": 3.2751362787159177,
+                        "availablePowerW": 102.58650000000009
+                      },
+                      "peakTangentialMs": 2.8646191799283938,
+                      "peakSidewaysMs": 2.8638691132238896,
+                      "meanSidewaysMs": -1.6453169978000874,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6099999999998782,
+                    "speedMs": 7.931885309874328,
+                    "pitchDeg": 0.29841310757849815,
+                    "sideslipDeg": 2.1955793465405513,
+                    "yawRateDegS": -17.77155838010454,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015023162798737666,
+                        "normalN": 3.3921437434900783
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.003118124022715052,
+                        "normalN": 6.957534238412604
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.00018974835019749947,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.695277264347661,
+                      "rudderDeg": 4,
+                      "throttle": 0.9660000000000007
+                    },
+                    "finYawNm": -1.6162810890736665,
+                    "finSideN": 1.7946615959294432,
+                    "tailPitchNm": 0.2433925743963408,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.23598039034314006,
+                      "swirlPowerW": 1.5849423520232089,
+                      "availablePowerW": 110.84850000000012
+                    },
+                    "peakTangentialMs": 1.7731628218016593,
+                    "peakSidewaysMs": 1.753905800694504,
+                    "meanSidewaysMs": -1.1511634057170164,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5809999999998814,
+                        1.5814999999998813
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0114420554809676,
+                      "finYawNm": -1.067721031427029,
+                      "finSideN": 1.1866640554486456,
+                      "tailPitchNm": 0.12330294720727929,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.16552929188599413,
+                        "swirlPowerW": 1.1906716618183861,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.84239974159585,
+                      "peakSidewaysMs": 1.729286627854369,
+                      "meanSidewaysMs": -1.1226369350743122,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.007253100518233,
+                      "finYawNm": -1.2514430570458543,
+                      "finSideN": 1.389911276491619,
+                      "tailPitchNm": 0.14436920363893338,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.19796263417183405,
+                        "swirlPowerW": 1.3900685404792013,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 1.8361187358531745,
+                      "peakSidewaysMs": 1.7128130255774279,
+                      "meanSidewaysMs": -1.1119174691940692,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.011708717851877,
+                      "finYawNm": -1.4758641194739006,
+                      "finSideN": 1.6381755598093617,
+                      "tailPitchNm": 0.26329575248997833,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.22469984077211344,
+                        "swirlPowerW": 1.5304933541569723,
+                        "availablePowerW": 101.89800000000008
+                      },
+                      "peakTangentialMs": 1.7722365058227558,
+                      "peakSidewaysMs": 1.7036410857360558,
+                      "meanSidewaysMs": -1.1288351603259283,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fixedStateComparisons": []
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "variations": [
+            {
+              "fraction": 0.54,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.982125024017194
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6400000000001314,
+                    "speedMs": 7.990245574058442,
+                    "pitchDeg": 0.33189919840310894,
+                    "sideslipDeg": 1.223817419258373,
+                    "yawRateDegS": -12.163499719415631,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.001300110757989248,
+                        "normalN": 2.9096233104644975
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0028498795547131084,
+                        "normalN": 6.28855200520239
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0007055015158006495,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.12655031475170997,
+                      "rudderDeg": 4,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -1.3025030477252963,
+                    "finSideN": 1.448391099842456,
+                    "tailPitchNm": 0.17109332984594464,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.15783074171075204,
+                      "swirlPowerW": 0.99092789275375,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 1.5404132313277272,
+                    "peakSidewaysMs": 1.4981803808062468,
+                    "meanSidewaysMs": -1.0077860226823547,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5745000000001095,
+                        1.5747500000001096
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.022859030650851,
+                      "finYawNm": -0.9247802541327752,
+                      "finSideN": 1.0286569784847037,
+                      "tailPitchNm": 0.096137407415992,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063801,
+                        "transferredTorqueNm": 0.11495537955988147,
+                        "swirlPowerW": 0.7616277727820239,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.5628427018609872,
+                      "peakSidewaysMs": 1.4742687306193456,
+                      "meanSidewaysMs": -0.9880253826587057,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.021581635398956,
+                      "finYawNm": -1.0560479021464046,
+                      "finSideN": 1.1741350418731198,
+                      "tailPitchNm": 0.1203419461446827,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.13500824643909937,
+                        "swirlPowerW": 0.8800174538867244,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 1.5585973293524114,
+                      "peakSidewaysMs": 1.4602090801098975,
+                      "meanSidewaysMs": -0.9788234882133502,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.025643247125572,
+                      "finYawNm": -1.1770574706028945,
+                      "finSideN": 1.3081850950340383,
+                      "tailPitchNm": 0.15821696358682838,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.15094380828043502,
+                        "swirlPowerW": 0.9598337514136402,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 1.5491947558778694,
+                      "peakSidewaysMs": 1.4731229272126034,
+                      "meanSidewaysMs": -0.9882799485575995,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [],
+                  "terminal": {
+                    "timeS": 1.6400000000001314,
+                    "speedMs": 7.980047884879153,
+                    "pitchDeg": 0.31853662033969277,
+                    "sideslipDeg": 0.08240102632842332,
+                    "yawRateDegS": -6.586627584822459,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015490953018465758,
+                        "normalN": 3.622338763012367
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0025989057669044413,
+                        "normalN": 5.590225259421557
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0005945518691800322,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.397889400215029,
+                      "rudderDeg": 3.2790817488957846,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -0.880536524003515,
+                    "finSideN": 0.9775840115322744,
+                    "tailPitchNm": 0.17350738421989212,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.12861726174910956,
+                      "swirlPowerW": 0.46782245303870623,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 0.954323099452866,
+                    "peakSidewaysMs": 0.9116504217483067,
+                    "meanSidewaysMs": -0.6047423061143287,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5807500000001116,
+                        1.5810000000001116
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0155125582240228,
+                      "finYawNm": -0.627407015820262,
+                      "finSideN": 0.6969619447386279,
+                      "tailPitchNm": 0.10616658062277219,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.08939164112140262,
+                        "swirlPowerW": 0.34714899296736307,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 0.987431343168875,
+                      "peakSidewaysMs": 0.9406343095779097,
+                      "meanSidewaysMs": -0.6159108726728563,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.009462163153327,
+                      "finYawNm": -0.737071632027501,
+                      "finSideN": 0.8180789173554066,
+                      "tailPitchNm": 0.13186896971511558,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.10733236365204459,
+                        "swirlPowerW": 0.4077667262826744,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 0.984430645787741,
+                      "peakSidewaysMs": 0.9333439996483084,
+                      "meanSidewaysMs": -0.6125545645276801,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.01101582899531,
+                      "finYawNm": -0.8076271493319652,
+                      "finSideN": 0.8959754733063341,
+                      "tailPitchNm": 0.1548699522094453,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787343,
+                        "transferredTorqueNm": 0.12211839756040066,
+                        "swirlPowerW": 0.45070612731081233,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 0.9672377180860836,
+                      "peakSidewaysMs": 0.9149568342074648,
+                      "meanSidewaysMs": -0.6046354240333569,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fraction": 1,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.997925392330836
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated betaDeg outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6200000000001247,
+                    "speedMs": 7.9442427439773695,
+                    "pitchDeg": 0.3768495823142238,
+                    "sideslipDeg": 7.567337145179942,
+                    "yawRateDegS": -26.14351493615407,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0014458136767635799,
+                        "normalN": 3.2683820198535667
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0031528458287545524,
+                        "normalN": 7.014689401379689
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0008577351626141427,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.36194448176673144,
+                      "rudderDeg": 4,
+                      "throttle": 0.9720000000000008
+                    },
+                    "finYawNm": -2.0607872175646054,
+                    "finSideN": 2.292011311347472,
+                    "tailPitchNm": 0.3741089016072945,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.29049149447738803,
+                      "swirlPowerW": 3.3805702206913937,
+                      "availablePowerW": 111.53700000000009
+                    },
+                    "peakTangentialMs": 2.8521344781255826,
+                    "peakSidewaysMs": 2.7477228230166704,
+                    "meanSidewaysMs": -1.8476520886722896,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5512500000001017,
+                        1.5515000000001018
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.019393379777487,
+                      "finYawNm": -1.4974694189225248,
+                      "finSideN": 1.6666734487453652,
+                      "tailPitchNm": 0.009250267479311815,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.21288033251829905,
+                        "swirlPowerW": 2.6123251826484206,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 2.8570448059872895,
+                      "peakSidewaysMs": 2.6279100963559965,
+                      "meanSidewaysMs": -1.7654352126314403,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.025526927851711,
+                      "finYawNm": -1.8156372641788145,
+                      "finSideN": 2.0199923230383887,
+                      "tailPitchNm": 0.1374004500165066,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063801,
+                        "transferredTorqueNm": 0.24897136152529595,
+                        "swirlPowerW": 2.999030998766804,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 2.8682630727343787,
+                      "peakSidewaysMs": 2.6642880558282167,
+                      "meanSidewaysMs": -1.787051838457865,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.062949212231829,
+                      "finYawNm": -2.3209170461113784,
+                      "finSideN": 2.5805728266059718,
+                      "tailPitchNm": 0.33351738300359124,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.2785922608688216,
+                        "swirlPowerW": 3.275136262301317,
+                        "availablePowerW": 102.58650000000009
+                      },
+                      "peakTangentialMs": 2.864619170503907,
+                      "peakSidewaysMs": 2.8638691059679156,
+                      "meanSidewaysMs": -1.645316990756533,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6100000000001213,
+                    "speedMs": 7.931885444260482,
+                    "pitchDeg": 0.298413078715205,
+                    "sideslipDeg": 2.195579943528987,
+                    "yawRateDegS": -17.77156263181198,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.00150230957742431,
+                        "normalN": 3.39213366939617
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0031181308501022353,
+                        "normalN": 6.957544406028081
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0001897480459273626,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.6952808619683172,
+                      "rudderDeg": 4,
+                      "throttle": 0.9660000000000007
+                    },
+                    "finYawNm": -1.6162810725167691,
+                    "finSideN": 1.7946615776564852,
+                    "tailPitchNm": 0.24339256145302066,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.2359803906316919,
+                      "swirlPowerW": 1.5849423458860572,
+                      "availablePowerW": 110.84850000000012
+                    },
+                    "peakTangentialMs": 1.773162815248289,
+                    "peakSidewaysMs": 1.7539058020508946,
+                    "meanSidewaysMs": -1.1511634070236878,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5810000000001116,
+                        1.5812500000001117
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0114422282506537,
+                      "finYawNm": -1.0677210326050344,
+                      "finSideN": 1.1866640566907536,
+                      "tailPitchNm": 0.12330294658760967,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.16552929234316102,
+                        "swirlPowerW": 1.1906716544246854,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.8423997292698269,
+                      "peakSidewaysMs": 1.7292866160024762,
+                      "meanSidewaysMs": -1.1226369277758823,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.007253257515441,
+                      "finYawNm": -1.251443059351778,
+                      "finSideN": 1.3899112789897277,
+                      "tailPitchNm": 0.14436921600212052,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787346,
+                        "transferredTorqueNm": 0.19796263455930674,
+                        "swirlPowerW": 1.390068533389825,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 1.836118725541962,
+                      "peakSidewaysMs": 1.7128130166470354,
+                      "meanSidewaysMs": -1.111917463887037,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.01170885786474,
+                      "finYawNm": -1.4758641278890972,
+                      "finSideN": 1.638175569080146,
+                      "tailPitchNm": 0.2632957490901924,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.22469984109057878,
+                        "swirlPowerW": 1.5304933476825524,
+                        "availablePowerW": 101.89800000000008
+                      },
+                      "peakTangentialMs": 1.7722364933411328,
+                      "peakSidewaysMs": 1.7036410865690823,
+                      "meanSidewaysMs": -1.1288351594065296,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fixedStateComparisons": []
+        }
+      ],
+      "comparisons": [
+        {
+          "fraction": 0.54,
+          "mode": "advancing",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.0363411195868366e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 0.54,
+          "mode": "static",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.0473040568115266e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 1,
+          "mode": "advancing",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.2720346109773573e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 1,
+          "mode": "static",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.343861537606017e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        }
+      ]
+    },
+    {
+      "id": "combined",
+      "powerLimitW": 450,
+      "steps": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "variations": [
+            {
+              "fraction": 0.54,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.982124921641536
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.639999999999875,
+                    "speedMs": 7.99024547042433,
+                    "pitchDeg": 0.33189908304686805,
+                    "sideslipDeg": 1.2238171324413558,
+                    "yawRateDegS": -12.163498343559164,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0013001107363220799,
+                        "normalN": 2.9096296383310225
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0028498797448613944,
+                        "normalN": 6.288545917122487
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0007055004651701502,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.12654738215564146,
+                      "rudderDeg": 4,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -1.3025030409338496,
+                    "finSideN": 1.4483910923691397,
+                    "tailPitchNm": 0.17109331853029666,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.15783074171075204,
+                      "swirlPowerW": 0.9909278964772938,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 1.5404132358969118,
+                    "peakSidewaysMs": 1.4981803792528239,
+                    "meanSidewaysMs": -1.0077860196237016,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.574499999999882,
+                        1.574999999999882
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.022858892107961,
+                      "finYawNm": -0.924780254206218,
+                      "finSideN": 1.0286569786001685,
+                      "tailPitchNm": 0.09613740708601677,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.11495537955988148,
+                        "swirlPowerW": 0.7616277777965443,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.5628427098093487,
+                      "peakSidewaysMs": 1.474268738075854,
+                      "meanSidewaysMs": -0.9880253876608729,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.021581510922953,
+                      "finYawNm": -1.0560479025139435,
+                      "finSideN": 1.1741350423121286,
+                      "tailPitchNm": 0.12034194450966741,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.13500824643909937,
+                        "swirlPowerW": 0.8800174584563423,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 1.5585973354463938,
+                      "peakSidewaysMs": 1.4602090854614331,
+                      "meanSidewaysMs": -0.9788234918169328,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.025643136318455,
+                      "finYawNm": -1.1770574683829116,
+                      "finSideN": 1.308185092602594,
+                      "tailPitchNm": 0.15821696294234852,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.15094380828043502,
+                        "swirlPowerW": 0.9598337554476213,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 1.5491947604420724,
+                      "peakSidewaysMs": 1.4731229288554952,
+                      "meanSidewaysMs": -0.988279949421017,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [],
+                  "terminal": {
+                    "timeS": 1.639999999999875,
+                    "speedMs": 7.980047780148747,
+                    "pitchDeg": 0.318536736272353,
+                    "sideslipDeg": 0.08240060229682952,
+                    "yawRateDegS": -6.5866120715475525,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015490955412226504,
+                        "normalN": 3.6223373911769685
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0025989054942176515,
+                        "normalN": 5.590226578683258
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0005945528570555636,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.39789020609087833,
+                      "rudderDeg": 3.2790825654722555,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -0.8805365494164483,
+                    "finSideN": 0.9775840392413612,
+                    "tailPitchNm": 0.17350740524956684,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.12861726162439946,
+                      "swirlPowerW": 0.46782245447581045,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 0.9543230903282133,
+                    "peakSidewaysMs": 0.9116504450018796,
+                    "meanSidewaysMs": -0.604742317030165,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5804999999998814,
+                        1.5809999999998814
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0155124272241878,
+                      "finYawNm": -0.6274070150552346,
+                      "finSideN": 0.696961943922906,
+                      "tailPitchNm": 0.10616658056200384,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.08939164093427636,
+                        "swirlPowerW": 0.34714899460192805,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 0.9874313481437933,
+                      "peakSidewaysMs": 0.9406343143878493,
+                      "meanSidewaysMs": -0.6159108757154076,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.0094620455288466,
+                      "finYawNm": -0.7370716314774928,
+                      "finSideN": 0.8180789167781174,
+                      "tailPitchNm": 0.13186896861215897,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.10733236349492296,
+                        "swirlPowerW": 0.4077667278363852,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 0.9844306498634036,
+                      "peakSidewaysMs": 0.9333440035927444,
+                      "meanSidewaysMs": -0.6125545669466341,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.011015723911081,
+                      "finYawNm": -0.8076271500674024,
+                      "finSideN": 0.8959754741395157,
+                      "tailPitchNm": 0.15486995190675754,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.12211839743032225,
+                        "swirlPowerW": 0.45070612874015287,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 0.9672377217575602,
+                      "peakSidewaysMs": 0.9149568374728286,
+                      "meanSidewaysMs": -0.6046354257775522,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fraction": 1,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.997925294728285
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated betaDeg outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.619999999999877,
+                    "speedMs": 7.944242616773908,
+                    "pitchDeg": 0.37684948186287853,
+                    "sideslipDeg": 7.5673370768317385,
+                    "yawRateDegS": -26.143517920114522,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0014458116807856691,
+                        "normalN": 3.268378958111041
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0031528481790337737,
+                        "normalN": 7.0146931926140015
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0008577341439424679,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.36194293767555535,
+                      "rudderDeg": 4,
+                      "throttle": 0.9720000000000008
+                    },
+                    "finYawNm": -2.06078724907268,
+                    "finSideN": 2.292011346479878,
+                    "tailPitchNm": 0.3741088648474049,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.29049149447738803,
+                      "swirlPowerW": 3.3805702362046044,
+                      "availablePowerW": 111.53700000000009
+                    },
+                    "peakTangentialMs": 2.8521344897149077,
+                    "peakSidewaysMs": 2.747722859918265,
+                    "meanSidewaysMs": -1.8476521131303782,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5509999999998847,
+                        1.5514999999998846
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.019393211509172,
+                      "finYawNm": -1.49746941586642,
+                      "finSideN": 1.6666734454105838,
+                      "tailPitchNm": 0.009250262762846548,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.21288033251829905,
+                        "swirlPowerW": 2.612325203539889,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 2.8570448237170094,
+                      "peakSidewaysMs": 2.6279101112922674,
+                      "meanSidewaysMs": -1.7654352227209693,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.025526774265532,
+                      "finYawNm": -1.8156372499284452,
+                      "finSideN": 2.0199923073174615,
+                      "tailPitchNm": 0.1374004344264046,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.24897136152529598,
+                        "swirlPowerW": 2.999031017991148,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 2.8682630813134478,
+                      "peakSidewaysMs": 2.6642880532856226,
+                      "meanSidewaysMs": -1.7870518374260458,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.062949076787438,
+                      "finYawNm": -2.320917054238833,
+                      "finSideN": 2.5805728354330215,
+                      "tailPitchNm": 0.33351735486039,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063803,
+                        "transferredTorqueNm": 0.27859226086882166,
+                        "swirlPowerW": 3.2751362787159177,
+                        "availablePowerW": 102.58650000000009
+                      },
+                      "peakTangentialMs": 2.8646191799283938,
+                      "peakSidewaysMs": 2.8638691132238896,
+                      "meanSidewaysMs": -1.6453169978000874,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6099999999998782,
+                    "speedMs": 7.931885309874328,
+                    "pitchDeg": 0.29841310757849815,
+                    "sideslipDeg": 2.1955793465405513,
+                    "yawRateDegS": -17.77155838010454,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015023162798737666,
+                        "normalN": 3.3921437434900783
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.003118124022715052,
+                        "normalN": 6.957534238412604
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.00018974835019749947,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.695277264347661,
+                      "rudderDeg": 4,
+                      "throttle": 0.9660000000000007
+                    },
+                    "finYawNm": -1.6162810890736665,
+                    "finSideN": 1.7946615959294432,
+                    "tailPitchNm": 0.2433925743963408,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.23598039034314006,
+                      "swirlPowerW": 1.5849423520232089,
+                      "availablePowerW": 110.84850000000012
+                    },
+                    "peakTangentialMs": 1.7731628218016593,
+                    "peakSidewaysMs": 1.753905800694504,
+                    "meanSidewaysMs": -1.1511634057170164,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5809999999998814,
+                        1.5814999999998813
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0114420554809676,
+                      "finYawNm": -1.067721031427029,
+                      "finSideN": 1.1866640554486456,
+                      "tailPitchNm": 0.12330294720727929,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.16552929188599413,
+                        "swirlPowerW": 1.1906716618183861,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.84239974159585,
+                      "peakSidewaysMs": 1.729286627854369,
+                      "meanSidewaysMs": -1.1226369350743122,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.007253100518233,
+                      "finYawNm": -1.2514430570458543,
+                      "finSideN": 1.389911276491619,
+                      "tailPitchNm": 0.14436920363893338,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.19796263417183405,
+                        "swirlPowerW": 1.3900685404792013,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 1.8361187358531745,
+                      "peakSidewaysMs": 1.7128130255774279,
+                      "meanSidewaysMs": -1.1119174691940692,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.011708717851877,
+                      "finYawNm": -1.4758641194739006,
+                      "finSideN": 1.6381755598093617,
+                      "tailPitchNm": 0.26329575248997833,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.22469984077211344,
+                        "swirlPowerW": 1.5304933541569723,
+                        "availablePowerW": 101.89800000000008
+                      },
+                      "peakTangentialMs": 1.7722365058227558,
+                      "peakSidewaysMs": 1.7036410857360558,
+                      "meanSidewaysMs": -1.1288351603259283,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fixedStateComparisons": [
+            {
+              "targetSpeedMs": 3,
+              "airspeedMs": 3.027135655105071,
+              "fraction": 0.54,
+              "before": {
+                "mode": "unchanged",
+                "finYawNm": -1.097531599591364,
+                "finSideN": 1.2210791083227914,
+                "tailPitchNm": 0.08479800479539128,
+                "peakTangentialMs": 1.9303125510875003,
+                "peakSidewaysMs": null,
+                "meanSidewaysMs": null,
+                "immersedAreaFraction": null,
+                "stripsOutsideAxialWake": null,
+                "outsideSectionTable": 0
+              },
+              "others": [
+                {
+                  "mode": "advancing",
+                  "finYawNm": -0.9181482683001753,
+                  "finSideN": 1.0212767168609422,
+                  "tailPitchNm": 0.08597090059863045,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.8066728995063802,
+                    "achievedPeakSpeedRatio": 0.8066728995063802,
+                    "transferredTorqueNm": 0.11495537955988148,
+                    "swirlPowerW": 0.7614730294491472,
+                    "availablePowerW": 59.899500000000046
+                  },
+                  "peakTangentialMs": 1.556948874062752,
+                  "peakSidewaysMs": 1.4567242205627726,
+                  "meanSidewaysMs": -0.976788161146054,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static",
+                  "finYawNm": -0.639949759515194,
+                  "finSideN": 0.710654542845037,
+                  "tailPitchNm": 0.08711249793704859,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1.122501638292803,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787343,
+                    "transferredTorqueNm": 0.0894082329247155,
+                    "swirlPowerW": 0.34700402467893865,
+                    "availablePowerW": 59.899500000000046
+                  },
+                  "peakTangentialMs": 0.9958257502093114,
+                  "peakSidewaysMs": 0.9317219813420349,
+                  "meanSidewaysMs": -0.6036617541989417,
+                  "immersedAreaFraction": 0.57370657866369,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static-decay-only",
+                  "finYawNm": -0.6154318106044179,
+                  "finSideN": 0.6843169114585506,
+                  "tailPitchNm": 0.08733077762764463,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.07354732869540381,
+                    "swirlPowerW": 0.31169492631787127,
+                    "availablePowerW": 59.899500000000046
+                  },
+                  "peakTangentialMs": 0.9961206777885754,
+                  "peakSidewaysMs": 0.9319979237028811,
+                  "meanSidewaysMs": -0.6249395220009308,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                }
+              ]
+            },
+            {
+              "targetSpeedMs": 3,
+              "airspeedMs": 3.027135655105071,
+              "fraction": 1,
+              "before": {
+                "mode": "unchanged",
+                "finYawNm": -1.632351835551987,
+                "finSideN": 1.817717103711694,
+                "tailPitchNm": 0.10541536171871585,
+                "peakTangentialMs": 3.57465287238426,
+                "peakSidewaysMs": null,
+                "meanSidewaysMs": null,
+                "immersedAreaFraction": null,
+                "stripsOutsideAxialWake": null,
+                "outsideSectionTable": 0
+              },
+              "others": [
+                {
+                  "mode": "advancing",
+                  "finYawNm": -1.5123293413174679,
+                  "finSideN": 1.6831087976865786,
+                  "tailPitchNm": 0.10339173180067575,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.8066728995063802,
+                    "achievedPeakSpeedRatio": 0.8066728995063803,
+                    "transferredTorqueNm": 0.21288033251829908,
+                    "swirlPowerW": 2.6113615550382288,
+                    "availablePowerW": 59.899500000000046
+                  },
+                  "peakTangentialMs": 2.883238655671762,
+                  "peakSidewaysMs": 2.6976374454866154,
+                  "meanSidewaysMs": -1.8088669650852855,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static",
+                  "finYawNm": -1.0666371787796525,
+                  "finSideN": 1.1854333745008256,
+                  "tailPitchNm": 0.10688168553237233,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1.122501638292803,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.1655708017124361,
+                    "swirlPowerW": 1.1900000846328485,
+                    "availablePowerW": 59.899500000000046
+                  },
+                  "peakTangentialMs": 1.8441217596468726,
+                  "peakSidewaysMs": 1.7254110765593236,
+                  "meanSidewaysMs": -1.1178921374054476,
+                  "immersedAreaFraction": 0.57370657866369,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static-decay-only",
+                  "finYawNm": -1.056979960148494,
+                  "finSideN": 1.1759133975123692,
+                  "tailPitchNm": 0.10752309045302191,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.1361987568433404,
+                    "swirlPowerW": 1.0689126416936603,
+                    "availablePowerW": 59.899500000000046
+                  },
+                  "peakTangentialMs": 1.8446679218306947,
+                  "peakSidewaysMs": 1.725922080931261,
+                  "meanSidewaysMs": -1.1572954111128346,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                }
+              ]
+            },
+            {
+              "targetSpeedMs": 5,
+              "airspeedMs": 5.029499675510282,
+              "fraction": 0.54,
+              "before": {
+                "mode": "unchanged",
+                "finYawNm": -1.272120606721238,
+                "finSideN": 1.4147044678299479,
+                "tailPitchNm": 0.1103144370856456,
+                "peakTangentialMs": 1.925715767196466,
+                "peakSidewaysMs": null,
+                "meanSidewaysMs": null,
+                "immersedAreaFraction": null,
+                "stripsOutsideAxialWake": null,
+                "outsideSectionTable": 0
+              },
+              "others": [
+                {
+                  "mode": "advancing",
+                  "finYawNm": -1.0407470742162472,
+                  "finSideN": 1.1572242235017356,
+                  "tailPitchNm": 0.11142703332704454,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.8066728995063802,
+                    "achievedPeakSpeedRatio": 0.8066728995063802,
+                    "transferredTorqueNm": 0.13500824643909937,
+                    "swirlPowerW": 0.8797293740983434,
+                    "availablePowerW": 82.62000000000006
+                  },
+                  "peakTangentialMs": 1.5532581680545596,
+                  "peakSidewaysMs": 1.4448306215223392,
+                  "meanSidewaysMs": -0.9689405923505341,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static",
+                  "finYawNm": -0.7236774304893977,
+                  "finSideN": 0.8032755911256151,
+                  "tailPitchNm": 0.11249965440495903,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1.122501638292803,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.10735898843869818,
+                    "swirlPowerW": 0.40750332907937786,
+                    "availablePowerW": 82.62000000000006
+                  },
+                  "peakTangentialMs": 0.9931532049961148,
+                  "peakSidewaysMs": 0.9238246364663806,
+                  "meanSidewaysMs": -0.5995349440436356,
+                  "immersedAreaFraction": 0.57370657866369,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static-decay-only",
+                  "finYawNm": -0.663857022760022,
+                  "finSideN": 0.7380628786570935,
+                  "tailPitchNm": 0.11251154820036761,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.08637695700247018,
+                    "swirlPowerW": 0.36010097775572275,
+                    "availablePowerW": 82.62000000000006
+                  },
+                  "peakTangentialMs": 0.9937594001437896,
+                  "peakSidewaysMs": 0.9243885152406837,
+                  "meanSidewaysMs": -0.6199187241585536,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                }
+              ]
+            },
+            {
+              "targetSpeedMs": 5,
+              "airspeedMs": 5.029499675510282,
+              "fraction": 1,
+              "before": {
+                "mode": "unchanged",
+                "finYawNm": -2.1393770962011396,
+                "finSideN": 2.3803103160675168,
+                "tailPitchNm": 0.13183360789425483,
+                "peakTangentialMs": 3.5661403096230844,
+                "peakSidewaysMs": null,
+                "meanSidewaysMs": null,
+                "immersedAreaFraction": null,
+                "stripsOutsideAxialWake": null,
+                "outsideSectionTable": 0
+              },
+              "others": [
+                {
+                  "mode": "advancing",
+                  "finYawNm": -1.7987042280271295,
+                  "finSideN": 2.0009639425314476,
+                  "tailPitchNm": 0.1354773272712339,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.8066728995063802,
+                    "achievedPeakSpeedRatio": 0.8066728995063803,
+                    "transferredTorqueNm": 0.25001527118351735,
+                    "swirlPowerW": 3.0169045750972003,
+                    "availablePowerW": 82.62000000000006
+                  },
+                  "peakTangentialMs": 2.8764040149158507,
+                  "peakSidewaysMs": 2.6756122620784057,
+                  "meanSidewaysMs": -1.7943344302787667,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static",
+                  "finYawNm": -1.256768655975826,
+                  "finSideN": 1.395817934540209,
+                  "tailPitchNm": 0.13909061835821507,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1.122501638292803,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.19881294155314472,
+                    "swirlPowerW": 1.3974736936878516,
+                    "availablePowerW": 82.62000000000006
+                  },
+                  "peakTangentialMs": 1.8391726018446561,
+                  "peakSidewaysMs": 1.7107863638266299,
+                  "meanSidewaysMs": -1.1102498963771026,
+                  "immersedAreaFraction": 0.57370657866369,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static-decay-only",
+                  "finYawNm": -1.2199269621069753,
+                  "finSideN": 1.356612148481674,
+                  "tailPitchNm": 0.13966285655847338,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.15995732778235217,
+                    "swirlPowerW": 1.23491418983444,
+                    "availablePowerW": 82.62000000000006
+                  },
+                  "peakTangentialMs": 1.8402951854514618,
+                  "peakSidewaysMs": 1.7118305837790433,
+                  "meanSidewaysMs": -1.1479976373306549,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                }
+              ]
+            },
+            {
+              "targetSpeedMs": 7,
+              "airspeedMs": 7.028213313213798,
+              "fraction": 0.54,
+              "before": {
+                "mode": "unchanged",
+                "finYawNm": -1.5043489809851625,
+                "finSideN": 1.6720902410940006,
+                "tailPitchNm": 0.15694038419404358,
+                "peakTangentialMs": 1.9249545233868364,
+                "peakSidewaysMs": null,
+                "meanSidewaysMs": null,
+                "immersedAreaFraction": null,
+                "stripsOutsideAxialWake": null,
+                "outsideSectionTable": 0
+              },
+              "others": [
+                {
+                  "mode": "advancing",
+                  "finYawNm": -1.2049460614840175,
+                  "finSideN": 1.3393662272998934,
+                  "tailPitchNm": 0.15773209289413326,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.8066728995063802,
+                    "achievedPeakSpeedRatio": 0.8066728995063802,
+                    "transferredTorqueNm": 0.15094380828043502,
+                    "swirlPowerW": 0.9598976795797427,
+                    "availablePowerW": 103.27500000000009
+                  },
+                  "peakTangentialMs": 1.5526585248426703,
+                  "peakSidewaysMs": 1.5028605113690472,
+                  "meanSidewaysMs": -1.0103117969792912,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static",
+                  "finYawNm": -0.824034277763519,
+                  "finSideN": 0.9148186329176878,
+                  "tailPitchNm": 0.15851384213889047,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1.122501638292803,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.1221330938719775,
+                    "swirlPowerW": 0.4505445934578958,
+                    "availablePowerW": 103.27500000000009
+                  },
+                  "peakTangentialMs": 0.9578470892384823,
+                  "peakSidewaysMs": 0.9368810637105993,
+                  "meanSidewaysMs": -0.618483969783813,
+                  "immersedAreaFraction": 0.57370657866369,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static-decay-only",
+                  "finYawNm": -0.7694966262620554,
+                  "finSideN": 0.8554942302166044,
+                  "tailPitchNm": 0.15815126472778995,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.09657237377354988,
+                    "swirlPowerW": 0.39291639354021857,
+                    "availablePowerW": 103.27500000000009
+                  },
+                  "peakTangentialMs": 0.993375754275509,
+                  "peakSidewaysMs": 0.9615154717959503,
+                  "meanSidewaysMs": -0.6463876166715049,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                }
+              ]
+            },
+            {
+              "targetSpeedMs": 7,
+              "airspeedMs": 7.028213313213798,
+              "fraction": 1,
+              "before": {
+                "mode": "unchanged",
+                "finYawNm": -2.6440561106121,
+                "finSideN": 2.939697340063278,
+                "tailPitchNm": 0.246020480572929,
+                "peakTangentialMs": 3.564730598864512,
+                "peakSidewaysMs": null,
+                "meanSidewaysMs": null,
+                "immersedAreaFraction": null,
+                "stripsOutsideAxialWake": null,
+                "outsideSectionTable": 0
+              },
+              "others": [
+                {
+                  "mode": "advancing",
+                  "finYawNm": -2.1960547723227903,
+                  "finSideN": 2.4412511324438375,
+                  "tailPitchNm": 0.24982857583171303,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.8066728995063802,
+                    "achievedPeakSpeedRatio": 0.8066728995063802,
+                    "transferredTorqueNm": 0.2795255708896945,
+                    "swirlPowerW": 3.2918301768852625,
+                    "availablePowerW": 103.27500000000009
+                  },
+                  "peakTangentialMs": 2.8752935645234636,
+                  "peakSidewaysMs": 2.7830750210537913,
+                  "meanSidewaysMs": -1.8709477721838728,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static",
+                  "finYawNm": -1.5189916081239256,
+                  "finSideN": 1.6859930280374107,
+                  "tailPitchNm": 0.2536563165245609,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1.122501638292803,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.22617239605921757,
+                    "swirlPowerW": 1.5450774809941556,
+                    "availablePowerW": 103.27500000000009
+                  },
+                  "peakTangentialMs": 1.7737909059971892,
+                  "peakSidewaysMs": 1.734964932797406,
+                  "meanSidewaysMs": -1.145340684784839,
+                  "immersedAreaFraction": 0.57370657866369,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                },
+                {
+                  "mode": "static-decay-only",
+                  "finYawNm": -1.4351887578331628,
+                  "finSideN": 1.5952259278723504,
+                  "tailPitchNm": 0.2536328255841058,
+                  "finTransport": {
+                    "stationDiameters": 4.5765516473255055,
+                    "radiusRatio": 1,
+                    "peakSpeedRatio": 0.5161014396787345,
+                    "achievedPeakSpeedRatio": 0.5161014396787345,
+                    "transferredTorqueNm": 0.17883772921027755,
+                    "swirlPowerW": 1.3474499092600085,
+                    "availablePowerW": 103.27500000000009
+                  },
+                  "peakTangentialMs": 1.8395847301398316,
+                  "peakSidewaysMs": 1.7805842070295377,
+                  "meanSidewaysMs": -1.1970141049472312,
+                  "immersedAreaFraction": 0.487026703693646,
+                  "stripsOutsideAxialWake": 0,
+                  "outsideSectionTable": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "variations": [
+            {
+              "fraction": 0.54,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.982125024017194
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6400000000001314,
+                    "speedMs": 7.990245574058442,
+                    "pitchDeg": 0.33189919840310894,
+                    "sideslipDeg": 1.223817419258373,
+                    "yawRateDegS": -12.163499719415631,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.001300110757989248,
+                        "normalN": 2.9096233104644975
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0028498795547131084,
+                        "normalN": 6.28855200520239
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0007055015158006495,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.12655031475170997,
+                      "rudderDeg": 4,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -1.3025030477252963,
+                    "finSideN": 1.448391099842456,
+                    "tailPitchNm": 0.17109332984594464,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.15783074171075204,
+                      "swirlPowerW": 0.99092789275375,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 1.5404132313277272,
+                    "peakSidewaysMs": 1.4981803808062468,
+                    "meanSidewaysMs": -1.0077860226823547,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5745000000001095,
+                        1.5747500000001096
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.022859030650851,
+                      "finYawNm": -0.9247802541327752,
+                      "finSideN": 1.0286569784847037,
+                      "tailPitchNm": 0.096137407415992,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063801,
+                        "transferredTorqueNm": 0.11495537955988147,
+                        "swirlPowerW": 0.7616277727820239,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.5628427018609872,
+                      "peakSidewaysMs": 1.4742687306193456,
+                      "meanSidewaysMs": -0.9880253826587057,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.021581635398956,
+                      "finYawNm": -1.0560479021464046,
+                      "finSideN": 1.1741350418731198,
+                      "tailPitchNm": 0.1203419461446827,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.13500824643909937,
+                        "swirlPowerW": 0.8800174538867244,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 1.5585973293524114,
+                      "peakSidewaysMs": 1.4602090801098975,
+                      "meanSidewaysMs": -0.9788234882133502,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.025643247125572,
+                      "finYawNm": -1.1770574706028945,
+                      "finSideN": 1.3081850950340383,
+                      "tailPitchNm": 0.15821696358682838,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.15094380828043502,
+                        "swirlPowerW": 0.9598337514136402,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 1.5491947558778694,
+                      "peakSidewaysMs": 1.4731229272126034,
+                      "meanSidewaysMs": -0.9882799485575995,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [],
+                  "terminal": {
+                    "timeS": 1.6400000000001314,
+                    "speedMs": 7.980047884879153,
+                    "pitchDeg": 0.31853662033969277,
+                    "sideslipDeg": 0.08240102632842332,
+                    "yawRateDegS": -6.586627584822459,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015490953018465758,
+                        "normalN": 3.622338763012367
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0025989057669044413,
+                        "normalN": 5.590225259421557
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0005945518691800322,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.397889400215029,
+                      "rudderDeg": 3.2790817488957846,
+                      "throttle": 0.9840000000000008
+                    },
+                    "finYawNm": -0.880536524003515,
+                    "finSideN": 0.9775840115322744,
+                    "tailPitchNm": 0.17350738421989212,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.12861726174910956,
+                      "swirlPowerW": 0.46782245303870623,
+                      "availablePowerW": 112.9140000000001
+                    },
+                    "peakTangentialMs": 0.954323099452866,
+                    "peakSidewaysMs": 0.9116504217483067,
+                    "meanSidewaysMs": -0.6047423061143287,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5807500000001116,
+                        1.5810000000001116
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0155125582240228,
+                      "finYawNm": -0.627407015820262,
+                      "finSideN": 0.6969619447386279,
+                      "tailPitchNm": 0.10616658062277219,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.08939164112140262,
+                        "swirlPowerW": 0.34714899296736307,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 0.987431343168875,
+                      "peakSidewaysMs": 0.9406343095779097,
+                      "meanSidewaysMs": -0.6159108726728563,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.009462163153327,
+                      "finYawNm": -0.737071632027501,
+                      "finSideN": 0.8180789173554066,
+                      "tailPitchNm": 0.13186896971511558,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.10733236365204459,
+                        "swirlPowerW": 0.4077667262826744,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 0.984430645787741,
+                      "peakSidewaysMs": 0.9333439996483084,
+                      "meanSidewaysMs": -0.6125545645276801,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.01101582899531,
+                      "finYawNm": -0.8076271493319652,
+                      "finSideN": 0.8959754733063341,
+                      "tailPitchNm": 0.1548699522094453,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787343,
+                        "transferredTorqueNm": 0.12211839756040066,
+                        "swirlPowerW": 0.45070612731081233,
+                        "availablePowerW": 103.27500000000009
+                      },
+                      "peakTangentialMs": 0.9672377180860836,
+                      "peakSidewaysMs": 0.9149568342074648,
+                      "meanSidewaysMs": -0.6046354240333569,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fraction": 1,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.997925392330836
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated betaDeg outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6200000000001247,
+                    "speedMs": 7.9442427439773695,
+                    "pitchDeg": 0.3768495823142238,
+                    "sideslipDeg": 7.567337145179942,
+                    "yawRateDegS": -26.14351493615407,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0014458136767635799,
+                        "normalN": 3.2683820198535667
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0031528458287545524,
+                        "normalN": 7.014689401379689
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0008577351626141427,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.36194448176673144,
+                      "rudderDeg": 4,
+                      "throttle": 0.9720000000000008
+                    },
+                    "finYawNm": -2.0607872175646054,
+                    "finSideN": 2.292011311347472,
+                    "tailPitchNm": 0.3741089016072945,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.29049149447738803,
+                      "swirlPowerW": 3.3805702206913937,
+                      "availablePowerW": 111.53700000000009
+                    },
+                    "peakTangentialMs": 2.8521344781255826,
+                    "peakSidewaysMs": 2.7477228230166704,
+                    "meanSidewaysMs": -1.8476520886722896,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5512500000001017,
+                        1.5515000000001018
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.019393379777487,
+                      "finYawNm": -1.4974694189225248,
+                      "finSideN": 1.6666734487453652,
+                      "tailPitchNm": 0.009250267479311815,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.21288033251829905,
+                        "swirlPowerW": 2.6123251826484206,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 2.8570448059872895,
+                      "peakSidewaysMs": 2.6279100963559965,
+                      "meanSidewaysMs": -1.7654352126314403,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.025526927851711,
+                      "finYawNm": -1.8156372641788145,
+                      "finSideN": 2.0199923230383887,
+                      "tailPitchNm": 0.1374004500165066,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063801,
+                        "transferredTorqueNm": 0.24897136152529595,
+                        "swirlPowerW": 2.999030998766804,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 2.8682630727343787,
+                      "peakSidewaysMs": 2.6642880558282167,
+                      "meanSidewaysMs": -1.787051838457865,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.062949212231829,
+                      "finYawNm": -2.3209170461113784,
+                      "finSideN": 2.5805728266059718,
+                      "tailPitchNm": 0.33351738300359124,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.2785922608688216,
+                        "swirlPowerW": 3.275136262301317,
+                        "availablePowerW": 102.58650000000009
+                      },
+                      "peakTangentialMs": 2.864619170503907,
+                      "peakSidewaysMs": 2.8638691059679156,
+                      "meanSidewaysMs": -1.645316990756533,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6100000000001213,
+                    "speedMs": 7.931885444260482,
+                    "pitchDeg": 0.298413078715205,
+                    "sideslipDeg": 2.195579943528987,
+                    "yawRateDegS": -17.77156263181198,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.00150230957742431,
+                        "normalN": 3.39213366939617
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0031181308501022353,
+                        "normalN": 6.957544406028081
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.0001897480459273626,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.6952808619683172,
+                      "rudderDeg": 4,
+                      "throttle": 0.9660000000000007
+                    },
+                    "finYawNm": -1.6162810725167691,
+                    "finSideN": 1.7946615776564852,
+                    "tailPitchNm": 0.24339256145302066,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.2359803906316919,
+                      "swirlPowerW": 1.5849423458860572,
+                      "availablePowerW": 110.84850000000012
+                    },
+                    "peakTangentialMs": 1.773162815248289,
+                    "peakSidewaysMs": 1.7539058020508946,
+                    "meanSidewaysMs": -1.1511634070236878,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.5810000000001116,
+                        1.5812500000001117
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0114422282506537,
+                      "finYawNm": -1.0677210326050344,
+                      "finSideN": 1.1866640566907536,
+                      "tailPitchNm": 0.12330294658760967,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.16552929234316102,
+                        "swirlPowerW": 1.1906716544246854,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.8423997292698269,
+                      "peakSidewaysMs": 1.7292866160024762,
+                      "meanSidewaysMs": -1.1226369277758823,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.007253257515441,
+                      "finYawNm": -1.251443059351778,
+                      "finSideN": 1.3899112789897277,
+                      "tailPitchNm": 0.14436921600212052,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787346,
+                        "transferredTorqueNm": 0.19796263455930674,
+                        "swirlPowerW": 1.390068533389825,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 1.836118725541962,
+                      "peakSidewaysMs": 1.7128130166470354,
+                      "meanSidewaysMs": -1.111917463887037,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.01170885786474,
+                      "finYawNm": -1.4758641278890972,
+                      "finSideN": 1.638175569080146,
+                      "tailPitchNm": 0.2632957490901924,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.22469984109057878,
+                        "swirlPowerW": 1.5304933476825524,
+                        "availablePowerW": 101.89800000000008
+                      },
+                      "peakTangentialMs": 1.7722364933411328,
+                      "peakSidewaysMs": 1.7036410865690823,
+                      "meanSidewaysMs": -1.1288351594065296,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fixedStateComparisons": []
+        }
+      ],
+      "comparisons": [
+        {
+          "fraction": 0.54,
+          "mode": "advancing",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.0363411195868366e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 0.54,
+          "mode": "static",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.0473040568115266e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 1,
+          "mode": "advancing",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.2720346109773573e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 1,
+          "mode": "static",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.343861537606017e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        }
+      ]
+    },
+    {
+      "id": "combined-350w",
+      "powerLimitW": 350,
+      "steps": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "variations": [
+            {
+              "fraction": 0.54,
+              "previous": {
+                "reason": "Calibrated rHat outside supported range.",
+                "speedMs": 7.99171675839807
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6699999999998716,
+                    "speedMs": 7.946861595757337,
+                    "pitchDeg": 0.2644992719421724,
+                    "sideslipDeg": 0.8805989961662999,
+                    "yawRateDegS": -10.31717521720561,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0014079945618987733,
+                        "normalN": 3.2383803127329363
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0030607926472963065,
+                        "normalN": 6.92633102195071
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": -0.000018537555997094612,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.09720113894124104,
+                      "rudderDeg": 4,
+                      "throttle": 1
+                    },
+                    "finYawNm": -1.1560876946256673,
+                    "finSideN": 1.2854137012658726,
+                    "tailPitchNm": 0.14567686468353752,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.14032072293451459,
+                      "swirlPowerW": 0.8286415793048004,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 1.4541958967392692,
+                    "peakSidewaysMs": 1.4069800771244394,
+                    "meanSidewaysMs": -0.8038545549852485,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.022858892107961,
+                      "finYawNm": -0.924780254206218,
+                      "finSideN": 1.0286569786001685,
+                      "tailPitchNm": 0.09613740708601677,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.11495537955988148,
+                        "swirlPowerW": 0.7616277777965443,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.5628427098093487,
+                      "peakSidewaysMs": 1.474268738075854,
+                      "meanSidewaysMs": -0.9880253876608729,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.021581510922953,
+                      "finYawNm": -1.0560479025139435,
+                      "finSideN": 1.1741350423121286,
+                      "tailPitchNm": 0.12034194450966741,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.13500824643909937,
+                        "swirlPowerW": 0.8800174584563423,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 1.5585973354463938,
+                      "peakSidewaysMs": 1.4602090854614331,
+                      "meanSidewaysMs": -0.9788234918169328,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.007529245748692,
+                      "finYawNm": -1.0994993342033688,
+                      "finSideN": 1.2219240340483077,
+                      "tailPitchNm": 0.14815995934340026,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.14032072293451459,
+                        "swirlPowerW": 0.8599695661264434,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 1.4963609316274964,
+                      "peakSidewaysMs": 1.421884598207598,
+                      "meanSidewaysMs": -0.9539406759557688,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [],
+                  "terminal": {
+                    "timeS": 1.6799999999998705,
+                    "speedMs": 7.992238322900624,
+                    "pitchDeg": 0.26012039396021097,
+                    "sideslipDeg": 0.027741762451876918,
+                    "yawRateDegS": -5.008116099040655,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0018099001782283797,
+                        "normalN": 4.358552203713965
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0026068835491177,
+                        "normalN": 5.6925613622920626
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": -0.000029219833015931007,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.43372098863794634,
+                      "rudderDeg": 3.5588455978561595,
+                      "throttle": 1
+                    },
+                    "finYawNm": -0.7978504732702277,
+                    "finSideN": 0.8856856715090752,
+                    "tailPitchNm": 0.1477030067687278,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.11503528158155392,
+                      "swirlPowerW": 0.39220922447958867,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 0.8956181827476029,
+                    "peakSidewaysMs": 0.8630429614475612,
+                    "meanSidewaysMs": -0.570733882941566,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0155124272241878,
+                      "finYawNm": -0.6274070150552346,
+                      "finSideN": 0.696961943922906,
+                      "tailPitchNm": 0.10616658056200384,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.08939164093427636,
+                        "swirlPowerW": 0.34714899460192805,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 0.9874313481437933,
+                      "peakSidewaysMs": 0.9406343143878493,
+                      "meanSidewaysMs": -0.6159108757154076,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.0094620455288466,
+                      "finYawNm": -0.7370716314774928,
+                      "finSideN": 0.8180789167781174,
+                      "tailPitchNm": 0.13186896861215897,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.10733236349492296,
+                        "swirlPowerW": 0.4077667278363852,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 0.9844306498634036,
+                      "peakSidewaysMs": 0.9333440035927444,
+                      "meanSidewaysMs": -0.6125545669466341,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.0534752899039574,
+                      "finYawNm": -0.7586706676189254,
+                      "finSideN": 0.841579418669312,
+                      "tailPitchNm": 0.14600742369037187,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.11397118912049475,
+                        "swirlPowerW": 0.40407960266836596,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 0.9320330138562969,
+                      "peakSidewaysMs": 0.8813460158412005,
+                      "meanSidewaysMs": -0.5828195451741301,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fraction": 1,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.990501648225502
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated betaDeg outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6599999999998727,
+                    "speedMs": 7.97024233084279,
+                    "pitchDeg": 0.3066472686438692,
+                    "sideslipDeg": 7.427293382242065,
+                    "yawRateDegS": -20.08963128986782,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0015445596250275306,
+                        "normalN": 3.5480484975137956
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0033151950309742717,
+                        "normalN": 7.4990077656977325
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.00013907255825179599,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.35080179881427287,
+                      "rudderDeg": 4,
+                      "throttle": 0.9960000000000008
+                    },
+                    "finYawNm": -1.7581099336552322,
+                    "finSideN": 1.9553113640606075,
+                    "tailPitchNm": 0.30719748061578445,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063801,
+                      "transferredTorqueNm": 0.2598531906194714,
+                      "swirlPowerW": 2.8464597683297144,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 2.68896786300403,
+                    "peakSidewaysMs": 2.5393508363270665,
+                    "meanSidewaysMs": -1.706130349716825,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.6364999999998753,
+                        1.6369999999998752
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.019393211509172,
+                      "finYawNm": -1.49746941586642,
+                      "finSideN": 1.6666734454105838,
+                      "tailPitchNm": 0.009250262762846548,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.21288033251829905,
+                        "swirlPowerW": 2.612325203539889,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 2.8570448237170094,
+                      "peakSidewaysMs": 2.6279101112922674,
+                      "meanSidewaysMs": -1.7654352227209693,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.025526774265532,
+                      "finYawNm": -1.8156372499284452,
+                      "finSideN": 2.0199923073174615,
+                      "tailPitchNm": 0.1374004344264046,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.24897136152529598,
+                        "swirlPowerW": 2.999031017991148,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 2.8682630813134478,
+                      "peakSidewaysMs": 2.6642880532856226,
+                      "meanSidewaysMs": -1.7870518374260458,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.04956646342507,
+                      "finYawNm": -2.1576733127275873,
+                      "finSideN": 2.399098669004142,
+                      "tailPitchNm": 0.31107937485493276,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.25985319061947143,
+                        "swirlPowerW": 2.9488315680155837,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 2.770664633529104,
+                      "peakSidewaysMs": 2.7706642696109345,
+                      "meanSidewaysMs": -1.5922323207883964,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6499999999998738,
+                    "speedMs": 7.983826788817488,
+                    "pitchDeg": 0.26702544771748044,
+                    "sideslipDeg": 2.0008798475173766,
+                    "yawRateDegS": -15.234730812972087,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.001523308994764161,
+                        "normalN": 3.4562421155355825
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.003235877789763364,
+                        "normalN": 7.382079223412737
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": -0.00014257433064199243,
+                        "normalN": 0.062153108640101026
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.5501479723953243,
+                      "rudderDeg": 4,
+                      "throttle": 0.9900000000000008
+                    },
+                    "finYawNm": -1.4608488254877046,
+                    "finSideN": 1.6218449381510054,
+                    "tailPitchNm": 0.21484681480937054,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.2130013912371855,
+                      "swirlPowerW": 1.3455932233803316,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 1.680111502104996,
+                    "peakSidewaysMs": 1.6627265527075155,
+                    "meanSidewaysMs": -1.0896922499597326,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0114420554809676,
+                      "finYawNm": -1.067721031427029,
+                      "finSideN": 1.1866640554486456,
+                      "tailPitchNm": 0.12330294720727929,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.16552929188599413,
+                        "swirlPowerW": 1.1906716618183861,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.84239974159585,
+                      "peakSidewaysMs": 1.729286627854369,
+                      "meanSidewaysMs": -1.1226369350743122,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.007253100518233,
+                      "finYawNm": -1.2514430570458543,
+                      "finSideN": 1.389911276491619,
+                      "tailPitchNm": 0.14436920363893338,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.19796263417183405,
+                        "swirlPowerW": 1.3900685404792013,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 1.8361187358531745,
+                      "peakSidewaysMs": 1.7128130255774279,
+                      "meanSidewaysMs": -1.1119174691940692,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.008736475897049,
+                      "finYawNm": -1.3895082602857713,
+                      "finSideN": 1.5422499958868983,
+                      "tailPitchNm": 0.24648138692088475,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.21095489912073728,
+                        "swirlPowerW": 1.3878088185929405,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 1.7150815855212274,
+                      "peakSidewaysMs": 1.6518455089734576,
+                      "meanSidewaysMs": -1.0939079242671512,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fixedStateComparisons": []
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "variations": [
+            {
+              "fraction": 0.54,
+              "previous": {
+                "reason": "Calibrated rHat outside supported range.",
+                "speedMs": 7.9917168436617345
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6700000000001414,
+                    "speedMs": 7.946861683855629,
+                    "pitchDeg": 0.2644993060697649,
+                    "sideslipDeg": 0.8805988224227734,
+                    "yawRateDegS": -10.317175262330615,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0014079926504916018,
+                        "normalN": 3.238373065906951
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0030607944091889105,
+                        "normalN": 6.926337726146956
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": -0.000018537195336176815,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.09720773707363593,
+                      "rudderDeg": 4,
+                      "throttle": 1
+                    },
+                    "finYawNm": -1.1560876810894816,
+                    "finSideN": 1.2854136864411714,
+                    "tailPitchNm": 0.14567688376959737,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063801,
+                      "transferredTorqueNm": 0.14032072293451456,
+                      "swirlPowerW": 0.8286415764196781,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 1.4541958923235516,
+                    "peakSidewaysMs": 1.4069800676382223,
+                    "meanSidewaysMs": -0.8038545471056425,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.022859030650851,
+                      "finYawNm": -0.9247802541327752,
+                      "finSideN": 1.0286569784847037,
+                      "tailPitchNm": 0.096137407415992,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063801,
+                        "transferredTorqueNm": 0.11495537955988147,
+                        "swirlPowerW": 0.7616277727820239,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.5628427018609872,
+                      "peakSidewaysMs": 1.4742687306193456,
+                      "meanSidewaysMs": -0.9880253826587057,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.021581635398956,
+                      "finYawNm": -1.0560479021464046,
+                      "finSideN": 1.1741350418731198,
+                      "tailPitchNm": 0.1203419461446827,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.13500824643909937,
+                        "swirlPowerW": 0.8800174538867244,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 1.5585973293524114,
+                      "peakSidewaysMs": 1.4602090801098975,
+                      "meanSidewaysMs": -0.9788234882133502,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.007529339131723,
+                      "finYawNm": -1.0994993355108778,
+                      "finSideN": 1.2219240354720704,
+                      "tailPitchNm": 0.14815995963909734,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063803,
+                        "transferredTorqueNm": 0.14032072293451459,
+                        "swirlPowerW": 0.8599695629390935,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 1.49636092759342,
+                      "peakSidewaysMs": 1.4218845961324171,
+                      "meanSidewaysMs": -0.9539406747332827,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [],
+                  "terminal": {
+                    "timeS": 1.6800000000001447,
+                    "speedMs": 7.992238421609578,
+                    "pitchDeg": 0.26012040157615457,
+                    "sideslipDeg": 0.02774301975719577,
+                    "yawRateDegS": -5.008161407474454,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.0018098973909270455,
+                        "normalN": 4.358539509869329
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0026068863088583027,
+                        "normalN": 5.692574005602372
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": -0.000029219755433046446,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.4337181732208886,
+                      "rudderDeg": 3.5588433392037278,
+                      "throttle": 1
+                    },
+                    "finYawNm": -0.7978503857408529,
+                    "finSideN": 0.885685575945367,
+                    "tailPitchNm": 0.1477030228894086,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.11503528168932946,
+                      "swirlPowerW": 0.39220922324971713,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 0.8956182064296974,
+                    "peakSidewaysMs": 0.8630429105584984,
+                    "meanSidewaysMs": -0.5707338564217354,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0155125582240228,
+                      "finYawNm": -0.627407015820262,
+                      "finSideN": 0.6969619447386279,
+                      "tailPitchNm": 0.10616658062277219,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.08939164112140262,
+                        "swirlPowerW": 0.34714899296736307,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 0.987431343168875,
+                      "peakSidewaysMs": 0.9406343095779097,
+                      "meanSidewaysMs": -0.6159108726728563,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.009462163153327,
+                      "finYawNm": -0.737071632027501,
+                      "finSideN": 0.8180789173554066,
+                      "tailPitchNm": 0.13186896971511558,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.10733236365204459,
+                        "swirlPowerW": 0.4077667262826744,
+                        "availablePowerW": 82.62000000000006
+                      },
+                      "peakTangentialMs": 0.984430645787741,
+                      "peakSidewaysMs": 0.9333439996483084,
+                      "meanSidewaysMs": -0.6125545645276801,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.053475377060809,
+                      "finYawNm": -0.7586706674223853,
+                      "finSideN": 0.8415794184345298,
+                      "tailPitchNm": 0.1460074239490277,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.11397118922285432,
+                        "swirlPowerW": 0.4040796015513437,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 0.9320330107200296,
+                      "peakSidewaysMs": 0.8813460130984522,
+                      "meanSidewaysMs": -0.5828195437490996,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "fraction": 1,
+              "previous": {
+                "reason": "Calibrated betaDeg outside supported range.",
+                "speedMs": 7.990501736021575
+              },
+              "modes": [
+                {
+                  "mode": "advancing",
+                  "reason": "Calibrated betaDeg outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.660000000000138,
+                    "speedMs": 7.970242440289248,
+                    "pitchDeg": 0.30664721273183565,
+                    "sideslipDeg": 7.427293384152853,
+                    "yawRateDegS": -20.089628820037547,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.00154456002845893,
+                        "normalN": 3.5480547225690104
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.003315194534180471,
+                        "normalN": 7.499001161514514
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": 0.00013907213653216455,
+                        "normalN": 0
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": 0.35079807271704,
+                      "rudderDeg": 4,
+                      "throttle": 0.9960000000000008
+                    },
+                    "finYawNm": -1.758109917903922,
+                    "finSideN": 1.9553113466685321,
+                    "tailPitchNm": 0.3071974818019186,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1,
+                      "peakSpeedRatio": 0.8066728995063802,
+                      "achievedPeakSpeedRatio": 0.8066728995063802,
+                      "transferredTorqueNm": 0.25985319061947143,
+                      "swirlPowerW": 2.8464597561911273,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 2.6889678476387866,
+                    "peakSidewaysMs": 2.539350800763277,
+                    "meanSidewaysMs": -1.706130324783214,
+                    "immersedAreaFraction": 0.487026703693646,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [
+                    {
+                      "wheel": "nose",
+                      "type": "separation",
+                      "timeBracketS": [
+                        1.6365000000001302,
+                        1.6367500000001303
+                      ]
+                    }
+                  ],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.019393379777487,
+                      "finYawNm": -1.4974694189225248,
+                      "finSideN": 1.6666734487453652,
+                      "tailPitchNm": 0.009250267479311815,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.21288033251829905,
+                        "swirlPowerW": 2.6123251826484206,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 2.8570448059872895,
+                      "peakSidewaysMs": 2.6279100963559965,
+                      "meanSidewaysMs": -1.7654352126314403,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.025526927851711,
+                      "finYawNm": -1.8156372641788145,
+                      "finSideN": 2.0199923230383887,
+                      "tailPitchNm": 0.1374004500165066,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063801,
+                        "transferredTorqueNm": 0.24897136152529595,
+                        "swirlPowerW": 2.999030998766804,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 2.8682630727343787,
+                      "peakSidewaysMs": 2.6642880558282167,
+                      "meanSidewaysMs": -1.787051838457865,
+                      "immersedAreaFraction": 0.487026703693646,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.049566580040924,
+                      "finYawNm": -2.157673314575715,
+                      "finSideN": 2.3990986709470286,
+                      "tailPitchNm": 0.3110793525223111,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1,
+                        "peakSpeedRatio": 0.8066728995063802,
+                        "achievedPeakSpeedRatio": 0.8066728995063802,
+                        "transferredTorqueNm": 0.25985319061947143,
+                        "swirlPowerW": 2.9488315547219672,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 2.770664621251069,
+                      "peakSidewaysMs": 2.77066425729067,
+                      "meanSidewaysMs": -1.5922323160745604,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                },
+                {
+                  "mode": "static",
+                  "reason": "Calibrated rHat outside supported range.",
+                  "earlySeparation": false,
+                  "rotation": null,
+                  "liftoff": null,
+                  "site": "incomplete",
+                  "saturation": [
+                    "rudderDeg"
+                  ],
+                  "terminal": {
+                    "timeS": 1.6500000000001347,
+                    "speedMs": 7.983826900839764,
+                    "pitchDeg": 0.2670254525438443,
+                    "sideslipDeg": 2.000880034684617,
+                    "yawRateDegS": -15.234729360082085,
+                    "wheels": [
+                      {
+                        "id": "main-left",
+                        "gapM": -0.001523311315317133,
+                        "normalN": 3.456252715030755
+                      },
+                      {
+                        "id": "main-right",
+                        "gapM": -0.0032358753165815657,
+                        "normalN": 7.3820682019749135
+                      },
+                      {
+                        "id": "nose",
+                        "gapM": -0.00014257421389476943,
+                        "normalN": 0.062152972302131876
+                      }
+                    ],
+                    "allWheelsClear": false,
+                    "actuators": {
+                      "elevatorDeg": 0,
+                      "aileronDeg": -0.5501514570586062,
+                      "rudderDeg": 4,
+                      "throttle": 0.9900000000000008
+                    },
+                    "finYawNm": -1.4608488442415173,
+                    "finSideN": 1.621844958805729,
+                    "tailPitchNm": 0.214846829169821,
+                    "finTransport": {
+                      "stationDiameters": 4.5765516473255055,
+                      "radiusRatio": 1.122501638292803,
+                      "peakSpeedRatio": 0.5161014396787345,
+                      "achievedPeakSpeedRatio": 0.5161014396787345,
+                      "transferredTorqueNm": 0.21300139146220076,
+                      "swirlPowerW": 1.3455932186282082,
+                      "availablePowerW": 89.25
+                    },
+                    "peakTangentialMs": 1.6801115009331398,
+                    "peakSidewaysMs": 1.6627265577657417,
+                    "meanSidewaysMs": -1.089692251426812,
+                    "immersedAreaFraction": 0.57370657866369,
+                    "stripsOutsideAxialWake": 0,
+                    "outsideSectionTable": 0
+                  },
+                  "clearanceDistanceM": null,
+                  "separationEvents": [],
+                  "groundRoll": [
+                    {
+                      "targetSpeedMs": 3,
+                      "airspeedMs": 3.0114422282506537,
+                      "finYawNm": -1.0677210326050344,
+                      "finSideN": 1.1866640566907536,
+                      "tailPitchNm": 0.12330294658760967,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.16552929234316102,
+                        "swirlPowerW": 1.1906716544246854,
+                        "availablePowerW": 59.899500000000046
+                      },
+                      "peakTangentialMs": 1.8423997292698269,
+                      "peakSidewaysMs": 1.7292866160024762,
+                      "meanSidewaysMs": -1.1226369277758823,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 5,
+                      "airspeedMs": 5.007253257515441,
+                      "finYawNm": -1.251443059351778,
+                      "finSideN": 1.3899112789897277,
+                      "tailPitchNm": 0.14436921600212052,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787346,
+                        "transferredTorqueNm": 0.19796263455930674,
+                        "swirlPowerW": 1.390068533389825,
+                        "availablePowerW": 81.93150000000006
+                      },
+                      "peakTangentialMs": 1.836118725541962,
+                      "peakSidewaysMs": 1.7128130166470354,
+                      "meanSidewaysMs": -1.111917463887037,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    },
+                    {
+                      "targetSpeedMs": 7,
+                      "airspeedMs": 7.008736597560073,
+                      "finYawNm": -1.389508265858479,
+                      "finSideN": 1.542250002009799,
+                      "tailPitchNm": 0.24648138504382952,
+                      "finTransport": {
+                        "stationDiameters": 4.5765516473255055,
+                        "radiusRatio": 1.122501638292803,
+                        "peakSpeedRatio": 0.5161014396787345,
+                        "achievedPeakSpeedRatio": 0.5161014396787345,
+                        "transferredTorqueNm": 0.21095489938566242,
+                        "swirlPowerW": 1.3878088132509785,
+                        "availablePowerW": 89.25
+                      },
+                      "peakTangentialMs": 1.7150815751256079,
+                      "peakSidewaysMs": 1.6518455081800583,
+                      "meanSidewaysMs": -1.0939079225625545,
+                      "immersedAreaFraction": 0.57370657866369,
+                      "stripsOutsideAxialWake": 0,
+                      "outsideSectionTable": 0
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fixedStateComparisons": []
+        }
+      ],
+      "comparisons": [
+        {
+          "fraction": 0.54,
+          "mode": "advancing",
+          "classificationAgrees": true,
+          "speedDeltaMs": 8.809829221689824e-8,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 0.54,
+          "mode": "static",
+          "classificationAgrees": true,
+          "speedDeltaMs": 9.870895389951784e-8,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 1,
+          "mode": "advancing",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.0944645811861164e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        },
+        {
+          "fraction": 1,
+          "mode": "static",
+          "classificationAgrees": true,
+          "speedDeltaMs": 1.1202227589990343e-7,
+          "clearanceDeltaM": null,
+          "clearanceLimitM": 0.05,
+          "clearanceWithinLimit": null
+        }
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "docs/trainer-tail-swirl-verification.json": "9b8cbe9627cb8a0a477d0a833837c5ffd0c8eef42a0624331489cd131fcd04d4",
+    "docs/trainer-fin-swirl-audit.json": "9e77416fc5613b64573e0a3c3e1cf38e930396944ff2eb80545a99a758a7d430",
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/data/trainer-swirl-polar-v1.json": "84cc0295d5e162e65a6aa3b679e20ba5d2e3cbd2f3c56116103b74aac4c9be7e",
+    "simulation/data/trainer-tail-swirl-polar-v1.json": "fe47ee6e7d5ff5110b827d15dc893ca4cacd70b2517110c80a9dcaa356a36165",
+    "simulation/data/trainer-ground-effect-v1.json": "575f3a44105bcf92f2f7fbb626dc730784964f82a861f61e6c1fcaa45632d2c5",
+    "scripts/verify-trainer-fin-swirl-transport.mjs": "5d6753868249f10bb95c1dd7ac3ac9ec6958b275b6128cf03de6b8329520dea6",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "simulation/runtime/trainer-fin-swirl-transport.js": "c68d87b1a6c5c70d81bdeba5b87e828422460eae2d5ff168b2d5c73101918f8c",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/trainer-ground-effect.runtime.patch": "f02f4d952729b970b52e25fe9badc370376cb74961219033964609b0ca2a7516",
+    "simulation/trainer-installation.runtime.patch": "9fc77696fa84650e44d9733ab6153c31cf28943572568d5720bcc806093573c0",
+    "simulation/trainer-low-advance-wake.runtime.patch": "45e99c93b0f6a20908fb8de9ec6c48c3c18d3f68674890befc34fc99ec09b1de",
+    "simulation/trainer-wake-redirection.runtime.patch": "b2d5a03d2a0eaa5547368a9864e91f4f8a9b3308d6d583d2769987b31755fffd",
+    "simulation/trainer-wing-swirl.runtime.patch": "c0a45c3d3a7b3e1582e4ae943b6298308234f236688944d2dddf7ad3bbb22541",
+    "simulation/trainer-tail-swirl.runtime.patch": "c6cd5bdfd24fa7b9dbc6501895fa2b9ab2ebb87c82a94874f8d13731a52780a6",
+    "simulation/trainer-fin-swirl-transport.runtime.patch": "5eccd9ff45b4e237742acafe2ba592220ebccf6602c10e592a5e6f9801699144"
+  }
+}

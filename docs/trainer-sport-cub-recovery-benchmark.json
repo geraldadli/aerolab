@@ -1,0 +1,782 @@
+{
+  "source": "https://uavdb.org/cub-download.php",
+  "archiveSha256": "f8925a29d8ff1959c69e758a3c21cae885fc37a71d06a1edc42e1e949597b256",
+  "methodSha256": "16abb59cfc5bd1a93e43c58ee4135b11ace4dc73cd022ac88bf9588a841e64e9",
+  "sourceHeader": [
+    "Time",
+    "Euler_Angle_Phi",
+    "Euler_Angle_Theta",
+    "Euler_Angle_Psi",
+    "Accel_x",
+    "Accel_y",
+    "Accel_z",
+    "Rot_Rate_x",
+    "Rot_Rate_y",
+    "Rot_Rate_z",
+    "Mag_x",
+    "Mag_y",
+    "Mag_z",
+    "Vel_x",
+    "Vel_y",
+    "Vel_z",
+    "V_tot_mps",
+    "Lat",
+    "Long",
+    "Easting",
+    "Northing",
+    "Alt",
+    "Battery_Voltage",
+    "Battery_Current",
+    "Motor_Rotation_Rate",
+    "Motor_PWM_Throttle",
+    "Aileron_defl",
+    "Elevator_defl",
+    "Rudder_del",
+    "Flap_defl",
+    "Airspeed",
+    "Pressure",
+    "Temp",
+    "A_x",
+    "A_y",
+    "A_z",
+    "Rot_Rate_x_filt",
+    "Rot_Rate_y_filt",
+    "Rot_Rate_z_filt",
+    "u_mps",
+    "v_mps",
+    "w_mps",
+    "alpha_deg",
+    "beta_deg"
+  ],
+  "aircraft": "26% scale Cub Crafters CC11-100 Sport Cub S2",
+  "matchingTrainerAirframe": false,
+  "angleSource": "published ground-velocity angle from GPS with body axes rotation",
+  "timeOrigin": "first sustained return of logged elevator to within one degree of its late-clip reference",
+  "gridS": 0.02,
+  "holdS": 0.5,
+  "gpsInterpolationMaxGapS": 0.3,
+  "airspeedInterpolationMaxGapS": 0.03,
+  "elevatorHoldS": 0.15,
+  "clipResults": [
+    {
+      "file": "data_418_396-404_stall_no_flap_low_rate.mat",
+      "matSha256": "a2d09ae9cb9636e5455c358a422b58487e9ac9aa19387b5623481d22098447c0",
+      "samples": 3201,
+      "elevatorReturn": {
+        "timeS": 2.96,
+        "gpsAltitudeM": 410.77042746155166,
+        "gpsDerivedAlphaDeg": 17.860918648859013,
+        "pitotAirspeedMs": 19.186072247350186,
+        "rollDeg": 0.7650920000064233,
+        "pitchDeg": 31.69574900008147,
+        "filteredPitchRateDegS": 31.62849919662087,
+        "elevatorDeg": 2.9093577718005545,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 3777.9534149261726
+      },
+      "minimumPitchRate": {
+        "timeS": 5.7,
+        "gpsAltitudeM": 417.2979428936189,
+        "gpsDerivedAlphaDeg": 11.993436111313525,
+        "pitotAirspeedMs": 9.241404765623571,
+        "rollDeg": -1.3497949999836032,
+        "pitchDeg": -8.625322000164866,
+        "filteredPitchRateDegS": -31.629275765910073,
+        "elevatorDeg": 2.1975609174495334,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 1635.4467524285715
+      },
+      "analysisEnd": {
+        "timeS": 8.0,
+        "gpsAltitudeM": null,
+        "gpsDerivedAlphaDeg": null,
+        "pitotAirspeedMs": null,
+        "rollDeg": null,
+        "pitchDeg": null,
+        "filteredPitchRateDegS": null,
+        "elevatorDeg": null,
+        "motorCurrentA": null,
+        "propellerRpm": null
+      },
+      "entryAirspeedMs": 18.19255955785652,
+      "speedFloorMs": 16.37330360207087,
+      "gpsAngleSamples": 37,
+      "maxGpsGapS": 0.23499999999978627,
+      "maxAirspeedGapS": 0.009999999999990905,
+      "reference": {
+        "status": "window-not-observed",
+        "secondsObservedAfterRelease": 5.04
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-not-observed",
+          "secondsObservedAfterRelease": 5.04
+        },
+        "plus2Deg": {
+          "status": "window-not-observed",
+          "secondsObservedAfterRelease": 5.04
+        }
+      }
+    },
+    {
+      "file": "data_418_406-412_stall_no_flap_low_rate.mat",
+      "matSha256": "3deb30615c3ac8dcaf5809baf954dc2fb500090082e5015302545172d71a73c5",
+      "samples": 2401,
+      "elevatorReturn": {
+        "timeS": 1.96,
+        "gpsAltitudeM": 369.77585134408884,
+        "gpsDerivedAlphaDeg": 17.600537409829002,
+        "pitotAirspeedMs": 19.102356913916587,
+        "rollDeg": 8.06327994454415e-09,
+        "pitchDeg": 2.2499420547482032e-08,
+        "filteredPitchRateDegS": 29.15408561896466,
+        "elevatorDeg": 2.395229230722031,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 3839.3719392857142
+      },
+      "minimumPitchRate": {
+        "timeS": 4.26,
+        "gpsAltitudeM": 379.07951947827013,
+        "gpsDerivedAlphaDeg": 30.05095860896046,
+        "pitotAirspeedMs": 9.298260680223974,
+        "rollDeg": 18.408056000011165,
+        "pitchDeg": 7.450704999888162,
+        "filteredPitchRateDegS": -25.724680481594486,
+        "elevatorDeg": 2.2377747547813382,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 1845.4124052857144
+      },
+      "analysisEnd": {
+        "timeS": 6.0,
+        "gpsAltitudeM": null,
+        "gpsDerivedAlphaDeg": null,
+        "pitotAirspeedMs": null,
+        "rollDeg": null,
+        "pitchDeg": null,
+        "filteredPitchRateDegS": null,
+        "elevatorDeg": null,
+        "motorCurrentA": null,
+        "propellerRpm": null
+      },
+      "entryAirspeedMs": 22.731112449718324,
+      "speedFloorMs": 20.45800120474649,
+      "gpsAngleSamples": 28,
+      "maxGpsGapS": 0.237499999999784,
+      "maxAirspeedGapS": 0.009999999999990905,
+      "reference": {
+        "status": "window-not-observed",
+        "secondsObservedAfterRelease": 4.04
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-not-observed",
+          "secondsObservedAfterRelease": 4.04
+        },
+        "plus2Deg": {
+          "status": "window-not-observed",
+          "secondsObservedAfterRelease": 4.04
+        }
+      }
+    },
+    {
+      "file": "data_418_474-498_3_stall_no_flap_low_rate.mat",
+      "matSha256": "8e58b95a6e3463ee60dab6bfe65bd39859f7e8dddb8ddf200d3a2356ed7db9d5",
+      "samples": 9601,
+      "elevatorReturn": {
+        "timeS": 2.24,
+        "gpsAltitudeM": 415.64764260638464,
+        "gpsDerivedAlphaDeg": 18.358557281326288,
+        "pitotAirspeedMs": 19.355775412356014,
+        "rollDeg": 5.747799000033821,
+        "pitchDeg": 27.349396000077363,
+        "filteredPitchRateDegS": 37.462238812330945,
+        "elevatorDeg": 2.3369569540056703,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 3753.6716727142857
+      },
+      "minimumPitchRate": {
+        "timeS": 4.86,
+        "gpsAltitudeM": 422.3041065618022,
+        "gpsDerivedAlphaDeg": 16.55392533932441,
+        "pitotAirspeedMs": 9.284155861325662,
+        "rollDeg": 5.55250499994951,
+        "pitchDeg": -0.5399800001099865,
+        "filteredPitchRateDegS": -26.132339188262623,
+        "elevatorDeg": 2.1189828405020603,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 1875.4074985714285
+      },
+      "analysisEnd": {
+        "timeS": 10.26,
+        "gpsAltitudeM": 371.29139829023234,
+        "gpsDerivedAlphaDeg": 4.062016991196131,
+        "pitotAirspeedMs": 24.06125302084198,
+        "rollDeg": -2.392893000004524,
+        "pitchDeg": -15.074023999908976,
+        "filteredPitchRateDegS": 11.754189672823905,
+        "elevatorDeg": 5.510011694416473,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 4315.0084184285715
+      },
+      "entryAirspeedMs": 20.120644687026846,
+      "speedFloorMs": 18.108580218324164,
+      "gpsAngleSamples": 106,
+      "maxGpsGapS": 0.4299999999996089,
+      "maxAirspeedGapS": 0.012499999999988631,
+      "reference": {
+        "status": "window-observed",
+        "windowStart": {
+          "timeS": 7.66,
+          "gpsAltitudeM": 406.26163733324603,
+          "gpsDerivedAlphaDeg": -0.979508395833462,
+          "pitotAirspeedMs": 19.08862886666227,
+          "rollDeg": -10.565693000061904,
+          "pitchDeg": -37.75635899999868,
+          "filteredPitchRateDegS": 2.4217154756673565,
+          "elevatorDeg": 2.227989785445978,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 2146.7916758571428
+        },
+        "confirmation": {
+          "timeS": 8.16,
+          "gpsAltitudeM": 399.7423966275594,
+          "gpsDerivedAlphaDeg": -1.1078454737747863,
+          "pitotAirspeedMs": 20.247490601909245,
+          "rollDeg": -10.064503000006631,
+          "pitchDeg": -35.9627839999695,
+          "filteredPitchRateDegS": 4.0892455597824355,
+          "elevatorDeg": 2.411636953768438,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 2529.5861995714286
+        },
+        "secondsFromElevatorReturn": 5.92,
+        "gpsHeightLostM": 15.905245978825235
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 7.66,
+            "gpsAltitudeM": 406.26163733324603,
+            "gpsDerivedAlphaDeg": -0.979508395833462,
+            "pitotAirspeedMs": 19.08862886666227,
+            "rollDeg": -10.565693000061904,
+            "pitchDeg": -37.75635899999868,
+            "filteredPitchRateDegS": 2.4217154756673565,
+            "elevatorDeg": 2.227989785445978,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2146.7916758571428
+          },
+          "confirmation": {
+            "timeS": 8.16,
+            "gpsAltitudeM": 399.7423966275594,
+            "gpsDerivedAlphaDeg": -1.1078454737747863,
+            "pitotAirspeedMs": 20.247490601909245,
+            "rollDeg": -10.064503000006631,
+            "pitchDeg": -35.9627839999695,
+            "filteredPitchRateDegS": 4.0892455597824355,
+            "elevatorDeg": 2.411636953768438,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2529.5861995714286
+          },
+          "secondsFromElevatorReturn": 5.92,
+          "gpsHeightLostM": 15.905245978825235
+        },
+        "plus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 7.66,
+            "gpsAltitudeM": 406.26163733324603,
+            "gpsDerivedAlphaDeg": -0.979508395833462,
+            "pitotAirspeedMs": 19.08862886666227,
+            "rollDeg": -10.565693000061904,
+            "pitchDeg": -37.75635899999868,
+            "filteredPitchRateDegS": 2.4217154756673565,
+            "elevatorDeg": 2.227989785445978,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2146.7916758571428
+          },
+          "confirmation": {
+            "timeS": 8.16,
+            "gpsAltitudeM": 399.7423966275594,
+            "gpsDerivedAlphaDeg": -1.1078454737747863,
+            "pitotAirspeedMs": 20.247490601909245,
+            "rollDeg": -10.064503000006631,
+            "pitchDeg": -35.9627839999695,
+            "filteredPitchRateDegS": 4.0892455597824355,
+            "elevatorDeg": 2.411636953768438,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2529.5861995714286
+          },
+          "secondsFromElevatorReturn": 5.92,
+          "gpsHeightLostM": 15.905245978825235
+        }
+      }
+    },
+    {
+      "file": "data_418_856-864_stall_no_flap_high_rate.mat",
+      "matSha256": "8c7fa74caa04e44a0387932f132e161fdb2529b395850a20b6eb5c13aafa437a",
+      "samples": 3201,
+      "elevatorReturn": {
+        "timeS": 2.12,
+        "gpsAltitudeM": 340.6032221683564,
+        "gpsDerivedAlphaDeg": 27.824959259977568,
+        "pitotAirspeedMs": 17.273927209093088,
+        "rollDeg": 5.219573998973232,
+        "pitchDeg": 37.40841299893881,
+        "filteredPitchRateDegS": 25.771489103084235,
+        "elevatorDeg": 3.0937209192320636,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 3399.4439045714284
+      },
+      "minimumPitchRate": {
+        "timeS": 4.58,
+        "gpsAltitudeM": 349.61321223851337,
+        "gpsDerivedAlphaDeg": 11.429734545884747,
+        "pitotAirspeedMs": 8.817313555587196,
+        "rollDeg": 5.577732999897389,
+        "pitchDeg": -4.639058997177481,
+        "filteredPitchRateDegS": -27.515265495300675,
+        "elevatorDeg": 2.478461135939091,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 1695.436939
+      },
+      "analysisEnd": {
+        "timeS": 8.0,
+        "gpsAltitudeM": null,
+        "gpsDerivedAlphaDeg": null,
+        "pitotAirspeedMs": 20.660059879480833,
+        "rollDeg": -0.4493560009855721,
+        "pitchDeg": -30.379921001915964,
+        "filteredPitchRateDegS": 5.694177752025324,
+        "elevatorDeg": null,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 2708.128421428571
+      },
+      "entryAirspeedMs": 19.637224270710682,
+      "speedFloorMs": 17.673501843639613,
+      "gpsAngleSamples": 36,
+      "maxGpsGapS": 0.23500000000512955,
+      "maxAirspeedGapS": 0.010000000000218279,
+      "reference": {
+        "status": "window-observed",
+        "windowStart": {
+          "timeS": 7.0600000000000005,
+          "gpsAltitudeM": 335.26368456217915,
+          "gpsDerivedAlphaDeg": 3.0493223371391713,
+          "pitotAirspeedMs": 17.906795707526538,
+          "rollDeg": 2.096081000379836,
+          "pitchDeg": -35.257172000493746,
+          "filteredPitchRateDegS": 1.6033468209977035,
+          "elevatorDeg": 2.550853996139442,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 1943.9677118571428
+        },
+        "confirmation": {
+          "timeS": 7.5600000000000005,
+          "gpsAltitudeM": 328.97651957042484,
+          "gpsDerivedAlphaDeg": 3.711913796263244,
+          "pitotAirspeedMs": 19.61871269474035,
+          "rollDeg": 0.5876930015344715,
+          "pitchDeg": -33.06383100124641,
+          "filteredPitchRateDegS": 5.344316925003337,
+          "elevatorDeg": 2.517601010892948,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 2273.9137378571427
+        },
+        "secondsFromElevatorReturn": 5.44,
+        "gpsHeightLostM": 11.626702597931569
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 7.0600000000000005,
+            "gpsAltitudeM": 335.26368456217915,
+            "gpsDerivedAlphaDeg": 3.0493223371391713,
+            "pitotAirspeedMs": 17.906795707526538,
+            "rollDeg": 2.096081000379836,
+            "pitchDeg": -35.257172000493746,
+            "filteredPitchRateDegS": 1.6033468209977035,
+            "elevatorDeg": 2.550853996139442,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 1943.9677118571428
+          },
+          "confirmation": {
+            "timeS": 7.5600000000000005,
+            "gpsAltitudeM": 328.97651957042484,
+            "gpsDerivedAlphaDeg": 3.711913796263244,
+            "pitotAirspeedMs": 19.61871269474035,
+            "rollDeg": 0.5876930015344715,
+            "pitchDeg": -33.06383100124641,
+            "filteredPitchRateDegS": 5.344316925003337,
+            "elevatorDeg": 2.517601010892948,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2273.9137378571427
+          },
+          "secondsFromElevatorReturn": 5.44,
+          "gpsHeightLostM": 11.626702597931569
+        },
+        "plus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 7.0600000000000005,
+            "gpsAltitudeM": 335.26368456217915,
+            "gpsDerivedAlphaDeg": 3.0493223371391713,
+            "pitotAirspeedMs": 17.906795707526538,
+            "rollDeg": 2.096081000379836,
+            "pitchDeg": -35.257172000493746,
+            "filteredPitchRateDegS": 1.6033468209977035,
+            "elevatorDeg": 2.550853996139442,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 1943.9677118571428
+          },
+          "confirmation": {
+            "timeS": 7.5600000000000005,
+            "gpsAltitudeM": 328.97651957042484,
+            "gpsDerivedAlphaDeg": 3.711913796263244,
+            "pitotAirspeedMs": 19.61871269474035,
+            "rollDeg": 0.5876930015344715,
+            "pitchDeg": -33.06383100124641,
+            "filteredPitchRateDegS": 5.344316925003337,
+            "elevatorDeg": 2.517601010892948,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2273.9137378571427
+          },
+          "secondsFromElevatorReturn": 5.44,
+          "gpsHeightLostM": 11.626702597931569
+        }
+      }
+    },
+    {
+      "file": "data_418_924-930_stall_no_flap_high_rate.mat",
+      "matSha256": "b179e581b60e3257b3c550b7ca0eb491a297077775e254d8a28e4e3f53dc234b",
+      "samples": 2401,
+      "elevatorReturn": {
+        "timeS": 1.1,
+        "gpsAltitudeM": 436.00986747256036,
+        "gpsDerivedAlphaDeg": 6.09441504774504,
+        "pitotAirspeedMs": 16.27937336365307,
+        "rollDeg": 7.8149479998213325,
+        "pitchDeg": 22.272199999362474,
+        "filteredPitchRateDegS": 25.83857562153106,
+        "elevatorDeg": 3.7272380134469474,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 2893.812332142857
+      },
+      "minimumPitchRate": {
+        "timeS": 1.36,
+        "gpsAltitudeM": 436.22755513792515,
+        "gpsDerivedAlphaDeg": -3.804487488217585,
+        "pitotAirspeedMs": 14.804958429537953,
+        "rollDeg": 10.853884999601343,
+        "pitchDeg": 20.60921100064335,
+        "filteredPitchRateDegS": -21.809658621300926,
+        "elevatorDeg": 2.936684088584632,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 2830.9654701428567
+      },
+      "analysisEnd": {
+        "timeS": 6.0,
+        "gpsAltitudeM": null,
+        "gpsDerivedAlphaDeg": null,
+        "pitotAirspeedMs": null,
+        "rollDeg": 10.225903999657023,
+        "pitchDeg": -29.493812999615688,
+        "filteredPitchRateDegS": 1.9292290887688714,
+        "elevatorDeg": null,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 2358.1856665714286
+      },
+      "entryAirspeedMs": 16.637650320834126,
+      "speedFloorMs": 14.973885288750713,
+      "gpsAngleSamples": 27,
+      "maxGpsGapS": 0.23250000000507498,
+      "maxAirspeedGapS": 0.010000000000218279,
+      "reference": {
+        "status": "window-not-observed",
+        "secondsObservedAfterRelease": 4.9
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-not-observed",
+          "secondsObservedAfterRelease": 4.9
+        },
+        "plus2Deg": {
+          "status": "window-not-observed",
+          "secondsObservedAfterRelease": 4.9
+        }
+      }
+    },
+    {
+      "file": "data_420_642-654_stall_no_flap.mat",
+      "matSha256": "66c7612226931c55fa6f34da1c5a097bd47b54fb27386b0af4f9837512ba50b8",
+      "samples": 4801,
+      "elevatorReturn": {
+        "timeS": 2.2600000000000002,
+        "gpsAltitudeM": 284.4690361108556,
+        "gpsDerivedAlphaDeg": 17.873457846136432,
+        "pitotAirspeedMs": 14.160648582978176,
+        "rollDeg": 8.145951999518472,
+        "pitchDeg": 35.296668999597145,
+        "filteredPitchRateDegS": 8.639262452852886,
+        "elevatorDeg": 3.3271282320083064,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 3152.3414694285716
+      },
+      "minimumPitchRate": {
+        "timeS": 4.32,
+        "gpsAltitudeM": 294.65394450522774,
+        "gpsDerivedAlphaDeg": 2.134008733707759,
+        "pitotAirspeedMs": 7.758436711539343,
+        "rollDeg": 6.850956000336072,
+        "pitchDeg": -2.0100319967752234,
+        "filteredPitchRateDegS": -35.18154797561457,
+        "elevatorDeg": 2.6085296288941118,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 1628.3050635714285
+      },
+      "analysisEnd": {
+        "timeS": 12.0,
+        "gpsAltitudeM": null,
+        "gpsDerivedAlphaDeg": null,
+        "pitotAirspeedMs": null,
+        "rollDeg": -9.347826999558693,
+        "pitchDeg": 2.535245998245039,
+        "filteredPitchRateDegS": 1.976050674234132,
+        "elevatorDeg": null,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 3669.399744
+      },
+      "entryAirspeedMs": 19.33694617832847,
+      "speedFloorMs": 17.403251560495626,
+      "gpsAngleSamples": 54,
+      "maxGpsGapS": 0.23750000000518412,
+      "maxAirspeedGapS": 0.012500000000272848,
+      "reference": {
+        "status": "window-observed",
+        "windowStart": {
+          "timeS": 7.140000000000001,
+          "gpsAltitudeM": 273.0869307073799,
+          "gpsDerivedAlphaDeg": -3.9954538483263,
+          "pitotAirspeedMs": 19.07664908072825,
+          "rollDeg": -0.31375899997892903,
+          "pitchDeg": -36.5249750012473,
+          "filteredPitchRateDegS": 5.777159638933545,
+          "elevatorDeg": 2.6018670994017885,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 1678.2968857142857
+        },
+        "confirmation": {
+          "timeS": 7.640000000000001,
+          "gpsAltitudeM": 266.00728737330564,
+          "gpsDerivedAlphaDeg": -2.1075898333375087,
+          "pitotAirspeedMs": 20.392698663046257,
+          "rollDeg": -2.5221859995723497,
+          "pitchDeg": -32.531761000846366,
+          "filteredPitchRateDegS": 8.006970223223393,
+          "elevatorDeg": 2.4862175125891244,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 2089.6581648571428
+        },
+        "secondsFromElevatorReturn": 5.380000000000001,
+        "gpsHeightLostM": 18.461748737549954
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 7.68,
+            "gpsAltitudeM": 265.40305384522895,
+            "gpsDerivedAlphaDeg": -1.941671503097851,
+            "pitotAirspeedMs": 20.63548664188442,
+            "rollDeg": -2.671390999288744,
+            "pitchDeg": -32.167606001218665,
+            "filteredPitchRateDegS": 7.827049912347317,
+            "elevatorDeg": 2.522195173575358,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2089.6581648571428
+          },
+          "confirmation": {
+            "timeS": 8.18,
+            "gpsAltitudeM": 257.83753412346147,
+            "gpsDerivedAlphaDeg": 0.6508126022342995,
+            "pitotAirspeedMs": 21.839683896019796,
+            "rollDeg": -4.7565939995661175,
+            "pitchDeg": -27.194246001923506,
+            "filteredPitchRateDegS": 9.38574817713717,
+            "elevatorDeg": 2.542381644954559,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2650.994910428571
+          },
+          "secondsFromElevatorReturn": 5.92,
+          "gpsHeightLostM": 26.63150198739413
+        },
+        "plus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 6.7,
+            "gpsAltitudeM": 279.1141311241602,
+            "gpsDerivedAlphaDeg": -5.274794565763664,
+            "pitotAirspeedMs": 17.410894817126902,
+            "rollDeg": -1.8288050002019958,
+            "pitchDeg": -39.1126400001745,
+            "filteredPitchRateDegS": 3.252879353606432,
+            "elevatorDeg": 2.545285314304275,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 1415.482735
+          },
+          "confirmation": {
+            "timeS": 7.2,
+            "gpsAltitudeM": 272.2720048968714,
+            "gpsDerivedAlphaDeg": -3.837598689527022,
+            "pitotAirspeedMs": 19.22140812580681,
+            "rollDeg": -0.4528489994761526,
+            "pitchDeg": -36.14288700061463,
+            "filteredPitchRateDegS": 6.467032870202418,
+            "elevatorDeg": 2.599937949222513,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 1742.5720855714285
+          },
+          "secondsFromElevatorReturn": 4.9399999999999995,
+          "gpsHeightLostM": 12.19703121398419
+        }
+      }
+    },
+    {
+      "file": "data_420_709-730_stall_no_flap.mat",
+      "matSha256": "73c0ac05c78cd7cfed9475f9de86ecab14cae787336f2d7c7c24c60f93915cee",
+      "samples": 8401,
+      "elevatorReturn": {
+        "timeS": 2.2800000000000002,
+        "gpsAltitudeM": 412.7393786702122,
+        "gpsDerivedAlphaDeg": 24.4610890025982,
+        "pitotAirspeedMs": 11.708189713804774,
+        "rollDeg": 8.895607000809854,
+        "pitchDeg": 37.310782999201656,
+        "filteredPitchRateDegS": 7.468349023641764,
+        "elevatorDeg": 3.5707680008557525,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 2493.877755142857
+      },
+      "minimumPitchRate": {
+        "timeS": 4.0200000000000005,
+        "gpsAltitudeM": 416.4724059349182,
+        "gpsDerivedAlphaDeg": 7.740529972884074,
+        "pitotAirspeedMs": 7.346057713732703,
+        "rollDeg": 8.899655000255942,
+        "pitchDeg": -13.673151994881508,
+        "filteredPitchRateDegS": -55.29417455692477,
+        "elevatorDeg": 2.5590081382305834,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 1288.3606731428572
+      },
+      "analysisEnd": {
+        "timeS": 21.0,
+        "gpsAltitudeM": null,
+        "gpsDerivedAlphaDeg": null,
+        "pitotAirspeedMs": null,
+        "rollDeg": -10.668956000343789,
+        "pitchDeg": -8.95851499976384,
+        "filteredPitchRateDegS": 2.25334690679682,
+        "elevatorDeg": null,
+        "motorCurrentA": 0.0,
+        "propellerRpm": 2275.3420755714283
+      },
+      "entryAirspeedMs": 15.645523470361228,
+      "speedFloorMs": 14.080971123325105,
+      "gpsAngleSamples": 96,
+      "maxGpsGapS": 0.23750000000518412,
+      "maxAirspeedGapS": 0.010000000000218279,
+      "reference": {
+        "status": "window-observed",
+        "windowStart": {
+          "timeS": 13.26,
+          "gpsAltitudeM": 382.3402635236662,
+          "gpsDerivedAlphaDeg": -1.4036425923877458,
+          "pitotAirspeedMs": 14.152400723033013,
+          "rollDeg": -5.835379000125731,
+          "pitchDeg": -20.060965001768928,
+          "filteredPitchRateDegS": 5.167308933442181,
+          "elevatorDeg": 2.6103195627305773,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 1634.0184145714286
+        },
+        "confirmation": {
+          "timeS": 13.76,
+          "gpsAltitudeM": 378.9740053933998,
+          "gpsDerivedAlphaDeg": 1.319831713152571,
+          "pitotAirspeedMs": 14.839516974123109,
+          "rollDeg": -5.111039001413094,
+          "pitchDeg": -16.245333002610895,
+          "filteredPitchRateDegS": 8.82246980839543,
+          "elevatorDeg": 2.5810839850377536,
+          "motorCurrentA": 0.0,
+          "propellerRpm": 1699.7219522857142
+        },
+        "secondsFromElevatorReturn": 11.48,
+        "gpsHeightLostM": 33.7653732768124
+      },
+      "angleOffsetSensitivity": {
+        "minus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 8.08,
+            "gpsAltitudeM": 382.55387202139156,
+            "gpsDerivedAlphaDeg": 8.472641573689835,
+            "pitotAirspeedMs": 16.74963988004655,
+            "rollDeg": -1.6041559998344952,
+            "pitchDeg": 6.284724998675256,
+            "filteredPitchRateDegS": 11.678586294752312,
+            "elevatorDeg": 2.613839765114432,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2425.3175420000002
+          },
+          "confirmation": {
+            "timeS": 8.58,
+            "gpsAltitudeM": 382.7885191755333,
+            "gpsDerivedAlphaDeg": 7.797681657719353,
+            "pitotAirspeedMs": 14.922962037192503,
+            "rollDeg": -3.4039159996369706,
+            "pitchDeg": 11.747547998557096,
+            "filteredPitchRateDegS": 8.66628311897074,
+            "elevatorDeg": 2.482518317092546,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 2689.5600304285717
+          },
+          "secondsFromElevatorReturn": 6.3,
+          "gpsHeightLostM": 30.26831392836266
+        },
+        "plus2Deg": {
+          "status": "window-observed",
+          "windowStart": {
+            "timeS": 13.26,
+            "gpsAltitudeM": 382.3402635236662,
+            "gpsDerivedAlphaDeg": -1.4036425923877458,
+            "pitotAirspeedMs": 14.152400723033013,
+            "rollDeg": -5.835379000125731,
+            "pitchDeg": -20.060965001768928,
+            "filteredPitchRateDegS": 5.167308933442181,
+            "elevatorDeg": 2.6103195627305773,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 1634.0184145714286
+          },
+          "confirmation": {
+            "timeS": 13.76,
+            "gpsAltitudeM": 378.9740053933998,
+            "gpsDerivedAlphaDeg": 1.319831713152571,
+            "pitotAirspeedMs": 14.839516974123109,
+            "rollDeg": -5.111039001413094,
+            "pitchDeg": -16.245333002610895,
+            "filteredPitchRateDegS": 8.82246980839543,
+            "elevatorDeg": 2.5810839850377536,
+            "motorCurrentA": 0.0,
+            "propellerRpm": 1699.7219522857142
+          },
+          "secondsFromElevatorReturn": 11.48,
+          "gpsHeightLostM": 33.7653732768124
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1779 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.13831092",
+  "aircraft": "Princeton uncrewed Maule, baseline and covert-flap configurations",
+  "nominal_rate_hz": 20,
+  "benchmark_limits": {
+    "alpha_deg": [
+      -4,
+      8
+    ],
+    "minimum_entry_airspeed_fraction": 0.9,
+    "maximum_abs_bank_deg": 15,
+    "maximum_abs_body_rate_deg_s": 20,
+    "hold_s": 0.5,
+    "maximum_sample_gap_s": 0.1
+  },
+  "observed_return_count": 1,
+  "trials": [
+    {
+      "file": "NO_Coverts_flight_1_stall_01_start_139.csv",
+      "sha256": "322b5c94aed2cdd893f36f438c8f60fab884a006ccb8f89be467762b5b1a3c1e",
+      "has_covert_flaps": false,
+      "sample_count": 175,
+      "duration_s": 8.700852000000026,
+      "largest_sample_gap_s": 0.05561499999998887,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 139.17618,
+        "estimated_alpha_deg": 21.924495537443256,
+        "airspeed_mps": 10.184075134840013,
+        "bank_deg": 2.2226067634902638,
+        "pitch_deg": 19.022447462026417,
+        "body_rates_deg_s": [
+          -1.791596664006001,
+          2.2627963637512005,
+          -1.4095997872651211
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 139.17618,
+        "estimated_alpha_deg": 21.924495537443256,
+        "airspeed_mps": 10.184075134840013,
+        "bank_deg": 2.2226067634902638,
+        "pitch_deg": 19.022447462026417,
+        "body_rates_deg_s": [
+          -1.791596664006001,
+          2.2627963637512005,
+          -1.4095997872651211
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 5.2523940000000096,
+        "flight_time_s": 144.428574,
+        "estimated_alpha_deg": 33.451683077853914,
+        "airspeed_mps": 8.214829967479705,
+        "bank_deg": 2.615222311082213,
+        "pitch_deg": 25.97674103507623,
+        "body_rates_deg_s": [
+          -8.200550929772417,
+          -4.967860906454846,
+          1.0924834800730923
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 4.199866000000014,
+        "flight_time_s": 143.376046,
+        "estimated_alpha_deg": 29.734098522199897,
+        "airspeed_mps": 7.986785992126465,
+        "bank_deg": 4.879584748991344,
+        "pitch_deg": 25.12464278582003,
+        "body_rates_deg_s": [
+          5.1416306601681345,
+          -7.128635994444013,
+          6.045680239152598
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 7.252440000000007,
+        "flight_time_s": 146.42862,
+        "estimated_alpha_deg": 17.640880963149954,
+        "airspeed_mps": 8.535707770209763,
+        "bank_deg": 6.650144084124769,
+        "pitch_deg": 19.12792097070087,
+        "body_rates_deg_s": [
+          -3.510024371731586,
+          8.53050522502169,
+          -0.9878925757979231
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 8.700852000000026,
+        "flight_time_s": 147.877032,
+        "estimated_alpha_deg": 21.07374675631506,
+        "airspeed_mps": 8.64160981729086,
+        "bank_deg": 4.285273962751584,
+        "pitch_deg": 21.03109196047512,
+        "body_rates_deg_s": [
+          -11.844411097910665,
+          4.767968224975614,
+          3.457613029234705
+        ]
+      }
+    },
+    {
+      "file": "NO_Coverts_flight_1_stall_02_start_199.csv",
+      "sha256": "e1838b7f0eb9387efd03862835c0b5a21fd0f595077de35cc1c4e9f08f56c9d1",
+      "has_covert_flaps": false,
+      "sample_count": 75,
+      "duration_s": 3.6991629999999986,
+      "largest_sample_gap_s": 0.055112000000008265,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 199.979573,
+        "estimated_alpha_deg": -1.070259104958715,
+        "airspeed_mps": 10.090933050751692,
+        "bank_deg": 0.6590075761841049,
+        "pitch_deg": 7.579297708374728,
+        "body_rates_deg_s": [
+          -1.540028395787916,
+          2.1051564688308226,
+          2.589870405835782
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 1.5495140000000163,
+        "flight_time_s": 201.529087,
+        "estimated_alpha_deg": 9.07294538897066,
+        "airspeed_mps": 8.928513732628817,
+        "bank_deg": 1.1581069862264401,
+        "pitch_deg": 17.539034520289732,
+        "body_rates_deg_s": [
+          5.499820747606612,
+          21.261313754562302,
+          -3.753559599708683
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 3.498750000000001,
+        "flight_time_s": 203.478323,
+        "estimated_alpha_deg": 39.816105915756175,
+        "airspeed_mps": 6.478284123340852,
+        "bank_deg": -16.21487920841422,
+        "pitch_deg": 38.09366910227894,
+        "body_rates_deg_s": [
+          -54.883190729528614,
+          17.227412154337202,
+          -47.64747824264063
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 3.6991629999999986,
+        "flight_time_s": 203.678736,
+        "estimated_alpha_deg": 36.50447838446316,
+        "airspeed_mps": 6.054294273415461,
+        "bank_deg": -35.46327773357064,
+        "pitch_deg": 36.6322543021285,
+        "body_rates_deg_s": [
+          -70.48151601601064,
+          12.127469127751887,
+          -33.5284698180279
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 3.6991629999999986,
+        "flight_time_s": 203.678736,
+        "estimated_alpha_deg": 36.50447838446316,
+        "airspeed_mps": 6.054294273415461,
+        "bank_deg": -35.46327773357064,
+        "pitch_deg": 36.6322543021285,
+        "body_rates_deg_s": [
+          -70.48151601601064,
+          12.127469127751887,
+          -33.5284698180279
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 3.6991629999999986,
+        "flight_time_s": 203.678736,
+        "estimated_alpha_deg": 36.50447838446316,
+        "airspeed_mps": 6.054294273415461,
+        "bank_deg": -35.46327773357064,
+        "pitch_deg": 36.6322543021285,
+        "body_rates_deg_s": [
+          -70.48151601601064,
+          12.127469127751887,
+          -33.5284698180279
+        ]
+      }
+    },
+    {
+      "file": "NO_Coverts_flight_1_stall_03_start_269.csv",
+      "sha256": "6a6cce8b92876e6b3adc75e7630cab53936ab21ba56cb36dfd1d994fbd6d9130",
+      "has_covert_flaps": false,
+      "sample_count": 65,
+      "duration_s": 3.203033000000005,
+      "largest_sample_gap_s": 0.055130999999960295,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 269.977033,
+        "estimated_alpha_deg": 15.737428741385813,
+        "airspeed_mps": 10.0445353190422,
+        "bank_deg": 4.288739784454331,
+        "pitch_deg": 15.671211588728283,
+        "body_rates_deg_s": [
+          -7.128282958912903,
+          6.105665350664099,
+          7.61100909057635
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 269.977033,
+        "estimated_alpha_deg": 15.737428741385813,
+        "airspeed_mps": 10.0445353190422,
+        "bank_deg": 4.288739784454331,
+        "pitch_deg": 15.671211588728283,
+        "body_rates_deg_s": [
+          -7.128282958912903,
+          6.105665350664099,
+          7.61100909057635
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 3.002621999999974,
+        "flight_time_s": 272.979655,
+        "estimated_alpha_deg": 53.74797765541093,
+        "airspeed_mps": 7.043708506270959,
+        "bank_deg": -20.051249906005527,
+        "pitch_deg": 43.92119705345376,
+        "body_rates_deg_s": [
+          -49.046737271449736,
+          20.56144705437004,
+          -47.14356937610831
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 3.203033000000005,
+        "flight_time_s": 273.180066,
+        "estimated_alpha_deg": 52.07175126468132,
+        "airspeed_mps": 6.732460863739849,
+        "bank_deg": -37.69574131919366,
+        "pitch_deg": 43.548848971132095,
+        "body_rates_deg_s": [
+          -24.71358025011763,
+          30.85920560022932,
+          -50.00044063335664
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 3.203033000000005,
+        "flight_time_s": 273.180066,
+        "estimated_alpha_deg": 52.07175126468132,
+        "airspeed_mps": 6.732460863739849,
+        "bank_deg": -37.69574131919366,
+        "pitch_deg": 43.548848971132095,
+        "body_rates_deg_s": [
+          -24.71358025011763,
+          30.85920560022932,
+          -50.00044063335664
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 3.203033000000005,
+        "flight_time_s": 273.180066,
+        "estimated_alpha_deg": 52.07175126468132,
+        "airspeed_mps": 6.732460863739849,
+        "bank_deg": -37.69574131919366,
+        "pitch_deg": 43.548848971132095,
+        "body_rates_deg_s": [
+          -24.71358025011763,
+          30.85920560022932,
+          -50.00044063335664
+        ]
+      }
+    },
+    {
+      "file": "NO_Coverts_flight_1_stall_04_start_315.csv",
+      "sha256": "8585717ca84318b5a0f383a4f30ab6dbc57610785dd956df36354402fa3bdfa6",
+      "has_covert_flaps": false,
+      "sample_count": 48,
+      "duration_s": 2.3512999999999806,
+      "largest_sample_gap_s": 0.055141999999989366,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 315.177867,
+        "estimated_alpha_deg": 16.55081029791128,
+        "airspeed_mps": 10.029490049995822,
+        "bank_deg": 2.1616539089624207,
+        "pitch_deg": 17.280964016122496,
+        "body_rates_deg_s": [
+          9.62350612760837,
+          18.77351642523242,
+          -3.63828935130945
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 315.177867,
+        "estimated_alpha_deg": 16.55081029791128,
+        "airspeed_mps": 10.029490049995822,
+        "bank_deg": 2.1616539089624207,
+        "pitch_deg": 17.280964016122496,
+        "body_rates_deg_s": [
+          9.62350612760837,
+          18.77351642523242,
+          -3.63828935130945
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 2.3512999999999806,
+        "flight_time_s": 317.529167,
+        "estimated_alpha_deg": 52.47665550298476,
+        "airspeed_mps": 8.551455565519372,
+        "bank_deg": -16.387507381382573,
+        "pitch_deg": 38.3966864266008,
+        "body_rates_deg_s": [
+          -41.69285331811478,
+          47.457903085467315,
+          -48.80972224847208
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 2.3512999999999806,
+        "flight_time_s": 317.529167,
+        "estimated_alpha_deg": 52.47665550298476,
+        "airspeed_mps": 8.551455565519372,
+        "bank_deg": -16.387507381382573,
+        "pitch_deg": 38.3966864266008,
+        "body_rates_deg_s": [
+          -41.69285331811478,
+          47.457903085467315,
+          -48.80972224847208
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 2.3512999999999806,
+        "flight_time_s": 317.529167,
+        "estimated_alpha_deg": 52.47665550298476,
+        "airspeed_mps": 8.551455565519372,
+        "bank_deg": -16.387507381382573,
+        "pitch_deg": 38.3966864266008,
+        "body_rates_deg_s": [
+          -41.69285331811478,
+          47.457903085467315,
+          -48.80972224847208
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 2.3512999999999806,
+        "flight_time_s": 317.529167,
+        "estimated_alpha_deg": 52.47665550298476,
+        "airspeed_mps": 8.551455565519372,
+        "bank_deg": -16.387507381382573,
+        "pitch_deg": 38.3966864266008,
+        "body_rates_deg_s": [
+          -41.69285331811478,
+          47.457903085467315,
+          -48.80972224847208
+        ]
+      }
+    },
+    {
+      "file": "NO_Coverts_flight_1_stall_05_start_349.csv",
+      "sha256": "5846419221787522665973658269a179541bb6629206d5ffb965f6f38a119a23",
+      "has_covert_flaps": false,
+      "sample_count": 65,
+      "duration_s": 3.198240999999996,
+      "largest_sample_gap_s": 0.055223000000012235,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 349.179417,
+        "estimated_alpha_deg": 16.442741255298692,
+        "airspeed_mps": 10.059424864211069,
+        "bank_deg": 3.469774080208721,
+        "pitch_deg": 17.2987789928465,
+        "body_rates_deg_s": [
+          -6.982610569659667,
+          -0.009734063556359841,
+          2.682344248145484
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 349.179417,
+        "estimated_alpha_deg": 16.442741255298692,
+        "airspeed_mps": 10.059424864211069,
+        "bank_deg": 3.469774080208721,
+        "pitch_deg": 17.2987789928465,
+        "body_rates_deg_s": [
+          -6.982610569659667,
+          -0.009734063556359841,
+          2.682344248145484
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 2.3509940000000142,
+        "flight_time_s": 351.530411,
+        "estimated_alpha_deg": 53.431734715294,
+        "airspeed_mps": 6.756299807804448,
+        "bank_deg": -9.049278227562368,
+        "pitch_deg": 43.877576057637064,
+        "body_rates_deg_s": [
+          -44.769453337921526,
+          6.337201134330173,
+          -55.091904965441536
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 2.7974009999999794,
+        "flight_time_s": 351.976818,
+        "estimated_alpha_deg": 42.918021252338576,
+        "airspeed_mps": 6.136723492431625,
+        "bank_deg": -45.55903529900749,
+        "pitch_deg": 37.45926731319828,
+        "body_rates_deg_s": [
+          -21.107073140095043,
+          25.00157519139443,
+          -49.8975855256764
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 3.198240999999996,
+        "flight_time_s": 352.377658,
+        "estimated_alpha_deg": 26.393687417119942,
+        "airspeed_mps": 6.5259495223999275,
+        "bank_deg": -59.27279903307099,
+        "pitch_deg": 28.11217765584061,
+        "body_rates_deg_s": [
+          40.02972237561404,
+          50.63130353107765,
+          -57.64360874530631
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 3.198240999999996,
+        "flight_time_s": 352.377658,
+        "estimated_alpha_deg": 26.393687417119942,
+        "airspeed_mps": 6.5259495223999275,
+        "bank_deg": -59.27279903307099,
+        "pitch_deg": 28.11217765584061,
+        "body_rates_deg_s": [
+          40.02972237561404,
+          50.63130353107765,
+          -57.64360874530631
+        ]
+      }
+    },
+    {
+      "file": "NO_Coverts_flight_1_stall_06_start_383.csv",
+      "sha256": "282550edf5e49b78cc6fafe63ba78308b313b7d217efabc72a48e347a3fb5ead",
+      "has_covert_flaps": false,
+      "sample_count": 55,
+      "duration_s": 2.701779999999985,
+      "largest_sample_gap_s": 0.055136000000004515,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 383.977769,
+        "estimated_alpha_deg": 20.85266169776014,
+        "airspeed_mps": 10.055982065920418,
+        "bank_deg": -16.0939404229336,
+        "pitch_deg": 17.1271449016527,
+        "body_rates_deg_s": [
+          -3.139046482986427,
+          0.37967395112930286,
+          -17.32265831897649
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 383.977769,
+        "estimated_alpha_deg": 20.85266169776014,
+        "airspeed_mps": 10.055982065920418,
+        "bank_deg": -16.0939404229336,
+        "pitch_deg": 17.1271449016527,
+        "body_rates_deg_s": [
+          -3.139046482986427,
+          0.37967395112930286,
+          -17.32265831897649
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 2.250872999999956,
+        "flight_time_s": 386.228642,
+        "estimated_alpha_deg": 46.59998190418796,
+        "airspeed_mps": 8.468618219820382,
+        "bank_deg": -42.87405365749471,
+        "pitch_deg": 31.218342864385235,
+        "body_rates_deg_s": [
+          -43.12475808433666,
+          60.55142175634951,
+          -78.67507074279199
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 2.551463999999953,
+        "flight_time_s": 386.529233,
+        "estimated_alpha_deg": 18.608675693410852,
+        "airspeed_mps": 7.628927866594852,
+        "bank_deg": -82.97320395823544,
+        "pitch_deg": 11.431621842813657,
+        "body_rates_deg_s": [
+          -141.62936089800465,
+          52.55689313625721,
+          -117.13784738579702
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 2.701779999999985,
+        "flight_time_s": 386.679549,
+        "estimated_alpha_deg": -10.564760097229007,
+        "airspeed_mps": 7.960305980648973,
+        "bank_deg": -103.50198381971936,
+        "pitch_deg": -6.7548666743129235,
+        "body_rates_deg_s": [
+          -114.4618063699033,
+          97.71741981100867,
+          -104.52016616560262
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": {
+        "elapsed_s": 2.6516739999999572,
+        "flight_time_s": 386.629443,
+        "estimated_alpha_deg": -3.3914089563065954,
+        "airspeed_mps": 7.798783065008996,
+        "bank_deg": -97.56966475260408,
+        "pitch_deg": -0.4793568314081739,
+        "body_rates_deg_s": [
+          -136.45374706753987,
+          80.72242143540596,
+          -116.61081083609528
+        ]
+      },
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 2.701779999999985,
+        "flight_time_s": 386.679549,
+        "estimated_alpha_deg": -10.564760097229007,
+        "airspeed_mps": 7.960305980648973,
+        "bank_deg": -103.50198381971936,
+        "pitch_deg": -6.7548666743129235,
+        "body_rates_deg_s": [
+          -114.4618063699033,
+          97.71741981100867,
+          -104.52016616560262
+        ]
+      }
+    },
+    {
+      "file": "NO_Coverts_flight_1_stall_07_start_464.csv",
+      "sha256": "74d463d8006574d22ea33a88fbd5779b8dee4bf2b0d80f0e825d392db3a6a343",
+      "has_covert_flaps": false,
+      "sample_count": 54,
+      "duration_s": 2.651708000000042,
+      "largest_sample_gap_s": 0.05515900000000329,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 464.376584,
+        "estimated_alpha_deg": 11.671744467958677,
+        "airspeed_mps": 10.069278868666451,
+        "bank_deg": 1.7243023896844523,
+        "pitch_deg": 12.585972517735222,
+        "body_rates_deg_s": [
+          -2.3142050558141967,
+          1.5146648874589554,
+          -4.792758519833934
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 464.376584,
+        "estimated_alpha_deg": 11.671744467958677,
+        "airspeed_mps": 10.069278868666451,
+        "bank_deg": 1.7243023896844523,
+        "pitch_deg": 12.585972517735222,
+        "body_rates_deg_s": [
+          -2.3142050558141967,
+          1.5146648874589554,
+          -4.792758519833934
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 2.651708000000042,
+        "flight_time_s": 467.028292,
+        "estimated_alpha_deg": 37.56638375044491,
+        "airspeed_mps": 7.841250591964675,
+        "bank_deg": -7.263045631943139,
+        "pitch_deg": 34.05337413103364,
+        "body_rates_deg_s": [
+          -36.317643440260625,
+          17.73430289707462,
+          -42.6871857969099
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 2.651708000000042,
+        "flight_time_s": 467.028292,
+        "estimated_alpha_deg": 37.56638375044491,
+        "airspeed_mps": 7.841250591964675,
+        "bank_deg": -7.263045631943139,
+        "pitch_deg": 34.05337413103364,
+        "body_rates_deg_s": [
+          -36.317643440260625,
+          17.73430289707462,
+          -42.6871857969099
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 2.651708000000042,
+        "flight_time_s": 467.028292,
+        "estimated_alpha_deg": 37.56638375044491,
+        "airspeed_mps": 7.841250591964675,
+        "bank_deg": -7.263045631943139,
+        "pitch_deg": 34.05337413103364,
+        "body_rates_deg_s": [
+          -36.317643440260625,
+          17.73430289707462,
+          -42.6871857969099
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 2.651708000000042,
+        "flight_time_s": 467.028292,
+        "estimated_alpha_deg": 37.56638375044491,
+        "airspeed_mps": 7.841250591964675,
+        "bank_deg": -7.263045631943139,
+        "pitch_deg": 34.05337413103364,
+        "body_rates_deg_s": [
+          -36.317643440260625,
+          17.73430289707462,
+          -42.6871857969099
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_2_stall_01_start_158.csv",
+      "sha256": "c21f3a27d0df4b6ff8fe883acb0e406a74f6b8b537bdfed81705e603f541b7b8",
+      "has_covert_flaps": true,
+      "sample_count": 158,
+      "duration_s": 7.849571999999995,
+      "largest_sample_gap_s": 0.055607000000009066,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 158.658015,
+        "estimated_alpha_deg": 12.110546016990813,
+        "airspeed_mps": 10.017661139960282,
+        "bank_deg": 8.227044830419569,
+        "pitch_deg": 12.788231203078762,
+        "body_rates_deg_s": [
+          -3.758623278732074,
+          14.177577593374378,
+          7.357092255314493
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 158.658015,
+        "estimated_alpha_deg": 12.110546016990813,
+        "airspeed_mps": 10.017661139960282,
+        "bank_deg": 8.227044830419569,
+        "pitch_deg": 12.788231203078762,
+        "body_rates_deg_s": [
+          -3.758623278732074,
+          14.177577593374378,
+          7.357092255314493
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 3.198225000000008,
+        "flight_time_s": 161.85624,
+        "estimated_alpha_deg": 39.03916415384284,
+        "airspeed_mps": 8.398743020415303,
+        "bank_deg": 10.84804599382347,
+        "pitch_deg": 27.178239834001314,
+        "body_rates_deg_s": [
+          12.889030567048831,
+          -2.525666286668418,
+          -24.45103658008376
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 3.3485100000000045,
+        "flight_time_s": 162.006525,
+        "estimated_alpha_deg": 36.769414486776256,
+        "airspeed_mps": 8.316651220798487,
+        "bank_deg": 7.455104522617761,
+        "pitch_deg": 25.599844240819017,
+        "body_rates_deg_s": [
+          -28.755397339293186,
+          -20.82285976127473,
+          -15.299868376770062
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 5.098063999999994,
+        "flight_time_s": 163.756079,
+        "estimated_alpha_deg": 27.669492640825172,
+        "airspeed_mps": 8.783328532628989,
+        "bank_deg": -21.185416423720223,
+        "pitch_deg": 21.00196278617067,
+        "body_rates_deg_s": [
+          1.678513696630717,
+          -26.497626345446502,
+          -23.952626951910272
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": {
+        "elapsed_s": 7.79946799999999,
+        "flight_time_s": 166.457483,
+        "estimated_alpha_deg": 7.534493343260042,
+        "airspeed_mps": 9.928925423256553,
+        "bank_deg": 1.4383295284437003,
+        "pitch_deg": 9.467144941918203,
+        "body_rates_deg_s": [
+          -1.242704935702901,
+          -3.796354592190967,
+          6.628101586233422
+        ]
+      },
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 7.849571999999995,
+        "flight_time_s": 166.507587,
+        "estimated_alpha_deg": 7.2873154338032045,
+        "airspeed_mps": 9.921558237113716,
+        "bank_deg": 1.50980486747068,
+        "pitch_deg": 9.226302132734963,
+        "body_rates_deg_s": [
+          2.9199013310924498,
+          -3.3376295864166035,
+          6.421343318579681
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_2_stall_02_start_199.csv",
+      "sha256": "df058550849bb9171b9bbdcc9fe744f86a39c0f510987758db8c14e56e444d80",
+      "has_covert_flaps": true,
+      "sample_count": 119,
+      "duration_s": 5.904516000000001,
+      "largest_sample_gap_s": 0.05608599999999342,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 199.854954,
+        "estimated_alpha_deg": 4.654317232494351,
+        "airspeed_mps": 10.099702641536275,
+        "bank_deg": -9.484844754125387,
+        "pitch_deg": 6.350784178592345,
+        "body_rates_deg_s": [
+          12.948142162372344,
+          2.0399211302513787,
+          -1.1459265239771552
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 2.2053669999999954,
+        "flight_time_s": 202.060321,
+        "estimated_alpha_deg": 8.650397232657983,
+        "airspeed_mps": 9.73202339780331,
+        "bank_deg": -2.2922580340806653,
+        "pitch_deg": 10.65389122353426,
+        "body_rates_deg_s": [
+          7.398646024262219,
+          9.246950611792549,
+          -1.8361907128679633
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 5.7040520000000186,
+        "flight_time_s": 205.559006,
+        "estimated_alpha_deg": 64.43338745452574,
+        "airspeed_mps": 7.176938367452199,
+        "bank_deg": -35.8957084621209,
+        "pitch_deg": 37.005582715237644,
+        "body_rates_deg_s": [
+          -6.741641197837363,
+          31.44912459577782,
+          -56.44934392381079
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 5.904516000000001,
+        "flight_time_s": 205.75947,
+        "estimated_alpha_deg": 61.2832369101244,
+        "airspeed_mps": 6.74182692730403,
+        "bank_deg": -49.7403798743425,
+        "pitch_deg": 34.44729980391994,
+        "body_rates_deg_s": [
+          -26.207959357901675,
+          42.79135841061347,
+          -68.90324839335341
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 5.904516000000001,
+        "flight_time_s": 205.75947,
+        "estimated_alpha_deg": 61.2832369101244,
+        "airspeed_mps": 6.74182692730403,
+        "bank_deg": -49.7403798743425,
+        "pitch_deg": 34.44729980391994,
+        "body_rates_deg_s": [
+          -26.207959357901675,
+          42.79135841061347,
+          -68.90324839335341
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 5.904516000000001,
+        "flight_time_s": 205.75947,
+        "estimated_alpha_deg": 61.2832369101244,
+        "airspeed_mps": 6.74182692730403,
+        "bank_deg": -49.7403798743425,
+        "pitch_deg": 34.44729980391994,
+        "body_rates_deg_s": [
+          -26.207959357901675,
+          42.79135841061347,
+          -68.90324839335341
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_2_stall_03_start_253.csv",
+      "sha256": "78bea25c711fae7c21530cd5b6ece015607574c150b31808666fc0a43eed17ed",
+      "has_covert_flaps": true,
+      "sample_count": 50,
+      "duration_s": 2.445643000000018,
+      "largest_sample_gap_s": 0.05520400000000336,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 253.059295,
+        "estimated_alpha_deg": 12.862843928167647,
+        "airspeed_mps": 10.006239749622535,
+        "bank_deg": 1.3249926896930926,
+        "pitch_deg": 14.69872402051699,
+        "body_rates_deg_s": [
+          11.488684989245785,
+          21.488013392175166,
+          -2.050185650109469
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 253.059295,
+        "estimated_alpha_deg": 12.862843928167647,
+        "airspeed_mps": 10.006239749622535,
+        "bank_deg": 1.3249926896930926,
+        "pitch_deg": 14.69872402051699,
+        "body_rates_deg_s": [
+          11.488684989245785,
+          21.488013392175166,
+          -2.050185650109469
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 2.445643000000018,
+        "flight_time_s": 255.504938,
+        "estimated_alpha_deg": 44.604251692261634,
+        "airspeed_mps": 7.735651819220322,
+        "bank_deg": 29.285184982487227,
+        "pitch_deg": 29.360903646944944,
+        "body_rates_deg_s": [
+          19.64719183418731,
+          33.3423501754706,
+          34.3584233020402
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 2.445643000000018,
+        "flight_time_s": 255.504938,
+        "estimated_alpha_deg": 44.604251692261634,
+        "airspeed_mps": 7.735651819220322,
+        "bank_deg": 29.285184982487227,
+        "pitch_deg": 29.360903646944944,
+        "body_rates_deg_s": [
+          19.64719183418731,
+          33.3423501754706,
+          34.3584233020402
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 2.445643000000018,
+        "flight_time_s": 255.504938,
+        "estimated_alpha_deg": 44.604251692261634,
+        "airspeed_mps": 7.735651819220322,
+        "bank_deg": 29.285184982487227,
+        "pitch_deg": 29.360903646944944,
+        "body_rates_deg_s": [
+          19.64719183418731,
+          33.3423501754706,
+          34.3584233020402
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 2.445643000000018,
+        "flight_time_s": 255.504938,
+        "estimated_alpha_deg": 44.604251692261634,
+        "airspeed_mps": 7.735651819220322,
+        "bank_deg": 29.285184982487227,
+        "pitch_deg": 29.360903646944944,
+        "body_rates_deg_s": [
+          19.64719183418731,
+          33.3423501754706,
+          34.3584233020402
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_2_stall_04_start_380.csv",
+      "sha256": "4ba6a7a0dd17009766bd9fe4422803d6dbbd8485f7b24a46552e57d6db280932",
+      "has_covert_flaps": true,
+      "sample_count": 233,
+      "duration_s": 11.600443999999982,
+      "largest_sample_gap_s": 0.05561199999999644,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 380.408252,
+        "estimated_alpha_deg": 5.13312528873304,
+        "airspeed_mps": 9.313864423160554,
+        "bank_deg": -11.794882241546757,
+        "pitch_deg": 12.366615625869384,
+        "body_rates_deg_s": [
+          1.611228316689404,
+          -5.959244075807737,
+          -15.456190623748153
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 4.40184899999997,
+        "flight_time_s": 384.810101,
+        "estimated_alpha_deg": 8.447980080074403,
+        "airspeed_mps": 9.03930840435604,
+        "bank_deg": 3.204271396706167,
+        "pitch_deg": 13.42140858135122,
+        "body_rates_deg_s": [
+          -5.452673126965047,
+          9.16537962812087,
+          1.9335195788846073
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 7.449164999999994,
+        "flight_time_s": 387.857417,
+        "estimated_alpha_deg": 60.944587879400004,
+        "airspeed_mps": 7.106295295709092,
+        "bank_deg": 5.390663675205833,
+        "pitch_deg": 41.44488492205424,
+        "body_rates_deg_s": [
+          -1.339787989305858,
+          18.54478216672184,
+          -5.937897828207363
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 7.649597999999969,
+        "flight_time_s": 388.05785,
+        "estimated_alpha_deg": 52.31971439757871,
+        "airspeed_mps": 6.732116738843888,
+        "bank_deg": 2.8837842454360882,
+        "pitch_deg": 34.013118116347755,
+        "body_rates_deg_s": [
+          -7.022553620935979,
+          -49.411230985509064,
+          -6.092098814916285
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 0.10022800000001553,
+        "flight_time_s": 380.50848,
+        "estimated_alpha_deg": 3.48260210715168,
+        "airspeed_mps": 9.198231555254392,
+        "bank_deg": -11.898485043020106,
+        "pitch_deg": 10.177331285603017,
+        "body_rates_deg_s": [
+          1.2623991080518027,
+          -29.57767707983461,
+          -13.371099715802835
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": {
+        "elapsed_s": 10.953037999999992,
+        "flight_time_s": 391.36129,
+        "estimated_alpha_deg": 6.973624361202756,
+        "airspeed_mps": 9.618987736558921,
+        "bank_deg": -0.15911640722383438,
+        "pitch_deg": 8.355351853145574,
+        "body_rates_deg_s": [
+          0.3268263654992576,
+          -7.657690906108085,
+          -0.13817155007018675
+        ]
+      },
+      "observed_benchmark_return": {
+        "start": {
+          "elapsed_s": 10.953037999999992,
+          "flight_time_s": 391.36129,
+          "estimated_alpha_deg": 6.973624361202756,
+          "airspeed_mps": 9.618987736558921,
+          "bank_deg": -0.15911640722383438,
+          "pitch_deg": 8.355351853145574,
+          "body_rates_deg_s": [
+            0.3268263654992576,
+            -7.657690906108085,
+            -0.13817155007018675
+          ]
+        },
+        "confirmed": {
+          "elapsed_s": 11.500324999999975,
+          "flight_time_s": 391.908577,
+          "estimated_alpha_deg": -3.244413947289779,
+          "airspeed_mps": 9.541327320167975,
+          "bank_deg": 0.09738592291728358,
+          "pitch_deg": 4.471685781397398,
+          "body_rates_deg_s": [
+            -3.9306738918392794,
+            -7.479275551598142,
+            0.5325296212803817
+          ]
+        },
+        "start_after_peak_s": 3.5038729999999987
+      },
+      "last": {
+        "elapsed_s": 11.600443999999982,
+        "flight_time_s": 392.008696,
+        "estimated_alpha_deg": -5.55425121693778,
+        "airspeed_mps": 9.557187895099814,
+        "bank_deg": -0.34430743615471837,
+        "pitch_deg": 3.869884717901894,
+        "body_rates_deg_s": [
+          -0.8153792804895131,
+          -6.0253666328316955,
+          0.026905425497138504
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_2_stall_05_start_451.csv",
+      "sha256": "6a127549fefcdf197037b4d798205cd3d347b93c4f60b6ec7d5ac2e94313de7c",
+      "has_covert_flaps": true,
+      "sample_count": 140,
+      "duration_s": 6.948205999999971,
+      "largest_sample_gap_s": 0.055221000000017284,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 451.459801,
+        "estimated_alpha_deg": 11.87862786614289,
+        "airspeed_mps": 10.029360116504149,
+        "bank_deg": 1.7609693967416444,
+        "pitch_deg": 15.573393942112368,
+        "body_rates_deg_s": [
+          9.893975190193501,
+          4.74117303111135,
+          0.5213272903345828
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 451.459801,
+        "estimated_alpha_deg": 11.87862786614289,
+        "airspeed_mps": 10.029360116504149,
+        "bank_deg": 1.7609693967416444,
+        "pitch_deg": 15.573393942112368,
+        "body_rates_deg_s": [
+          9.893975190193501,
+          4.74117303111135,
+          0.5213272903345828
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 2.9974279999999567,
+        "flight_time_s": 454.457229,
+        "estimated_alpha_deg": 56.91072017257284,
+        "airspeed_mps": 7.788090225958667,
+        "bank_deg": 1.6696354551269892,
+        "pitch_deg": 41.448538673913795,
+        "body_rates_deg_s": [
+          -7.853632422549085,
+          -1.8529321509031735,
+          -10.710370315590911
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 3.1983899999999608,
+        "flight_time_s": 454.658191,
+        "estimated_alpha_deg": 47.79062068661182,
+        "airspeed_mps": 7.476625140721706,
+        "bank_deg": 1.011620012660933,
+        "pitch_deg": 33.56206855128691,
+        "body_rates_deg_s": [
+          23.08510325705636,
+          -26.519294201868117,
+          -5.522451474054248
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 1.9501569999999901,
+        "flight_time_s": 453.409958,
+        "estimated_alpha_deg": 28.06015544820877,
+        "airspeed_mps": 8.675257314069162,
+        "bank_deg": 6.81100061000904,
+        "pitch_deg": 25.32853726566867,
+        "body_rates_deg_s": [
+          -0.2818276355143483,
+          15.573493763361382,
+          2.510480796877558
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 6.948205999999971,
+        "flight_time_s": 458.408007,
+        "estimated_alpha_deg": 9.81299448176489,
+        "airspeed_mps": 9.37376528347969,
+        "bank_deg": -0.1646768938706436,
+        "pitch_deg": 15.645441093018889,
+        "body_rates_deg_s": [
+          -8.833976044446983,
+          -6.9101249388013875,
+          2.123258344075262
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_2_stall_06_start_493.csv",
+      "sha256": "08b03045e92ad6c805e377889aa5284251449008b1130965f0f00f2f6145b4b5",
+      "has_covert_flaps": true,
+      "sample_count": 182,
+      "duration_s": 9.048862999999983,
+      "largest_sample_gap_s": 0.055609000000004016,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 493.460149,
+        "estimated_alpha_deg": 14.359128222933547,
+        "airspeed_mps": 10.088888262973304,
+        "bank_deg": -1.6826990647433104,
+        "pitch_deg": 10.555031939646796,
+        "body_rates_deg_s": [
+          12.683949139605255,
+          -5.043122274924396,
+          -4.573675272540796
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 493.460149,
+        "estimated_alpha_deg": 14.359128222933547,
+        "airspeed_mps": 10.088888262973304,
+        "bank_deg": -1.6826990647433104,
+        "pitch_deg": 10.555031939646796,
+        "body_rates_deg_s": [
+          12.683949139605255,
+          -5.043122274924396,
+          -4.573675272540796
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 5.098293000000012,
+        "flight_time_s": 498.558442,
+        "estimated_alpha_deg": 37.9315423993863,
+        "airspeed_mps": 7.778020528634316,
+        "bank_deg": 6.9027405495173255,
+        "pitch_deg": 27.75274747996796,
+        "body_rates_deg_s": [
+          -1.8377841168653817,
+          -14.312113705299174,
+          4.281036857527351
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 4.346167999999977,
+        "flight_time_s": 497.806317,
+        "estimated_alpha_deg": 34.59880959858042,
+        "airspeed_mps": 7.653547770328526,
+        "bank_deg": 10.241680175574158,
+        "pitch_deg": 26.857811468201014,
+        "body_rates_deg_s": [
+          -4.990799445883641,
+          -25.540329092759343,
+          7.480918406052805
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 4.245980999999972,
+        "flight_time_s": 497.70613,
+        "estimated_alpha_deg": 34.828325099411764,
+        "airspeed_mps": 7.747403812146201,
+        "bank_deg": 10.940137500234847,
+        "pitch_deg": 28.33204963676427,
+        "body_rates_deg_s": [
+          -5.993172628787566,
+          3.9997452553478725,
+          5.527719341299071
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 9.048862999999983,
+        "flight_time_s": 502.509012,
+        "estimated_alpha_deg": 12.27918281672569,
+        "airspeed_mps": 8.641626927205904,
+        "bank_deg": 0.6162624609488264,
+        "pitch_deg": 14.810443342116164,
+        "body_rates_deg_s": [
+          2.0230568423881206,
+          4.603035245634673,
+          5.357594006960448
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_3_stall_07_start_95.csv",
+      "sha256": "228041de99595d36ea193a06e1c184c4df1c753e79efc6c175ec5e560ec49e2b",
+      "has_covert_flaps": true,
+      "sample_count": 275,
+      "duration_s": 13.696832,
+      "largest_sample_gap_s": 0.055222999999998024,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 95.728185,
+        "estimated_alpha_deg": 14.887369335591192,
+        "airspeed_mps": 10.037857418894768,
+        "bank_deg": 1.398458713283475,
+        "pitch_deg": 11.608295097815633,
+        "body_rates_deg_s": [
+          -0.8013887995034032,
+          -5.731838681306706,
+          -1.7209351709719691
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 95.728185,
+        "estimated_alpha_deg": 14.887369335591192,
+        "airspeed_mps": 10.037857418894768,
+        "bank_deg": 1.398458713283475,
+        "pitch_deg": 11.608295097815633,
+        "body_rates_deg_s": [
+          -0.8013887995034032,
+          -5.731838681306706,
+          -1.7209351709719691
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 7.4945980000000105,
+        "flight_time_s": 103.222783,
+        "estimated_alpha_deg": 36.579368860333076,
+        "airspeed_mps": 8.8634063117738,
+        "bank_deg": 9.131483920176558,
+        "pitch_deg": 31.0296982292118,
+        "body_rates_deg_s": [
+          -26.003395215663012,
+          -9.235859383178264,
+          15.699814701195962
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 6.54755200000001,
+        "flight_time_s": 102.275737,
+        "estimated_alpha_deg": 20.97985821048957,
+        "airspeed_mps": 8.428446951833681,
+        "bank_deg": 22.936330181974203,
+        "pitch_deg": 20.96806660301073,
+        "body_rates_deg_s": [
+          6.094953098050072,
+          8.45476468100319,
+          15.897985141239573
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 6.747979999999998,
+        "flight_time_s": 102.476165,
+        "estimated_alpha_deg": 22.07764421088244,
+        "airspeed_mps": 8.564142765080616,
+        "bank_deg": 24.82766271778546,
+        "pitch_deg": 22.688313941195926,
+        "body_rates_deg_s": [
+          -6.545917005921808,
+          20.87702691733889,
+          6.821302760474307
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 13.696832,
+        "flight_time_s": 109.425017,
+        "estimated_alpha_deg": 13.159229637918955,
+        "airspeed_mps": 8.818092407755852,
+        "bank_deg": -4.694860291052191,
+        "pitch_deg": 13.811009568799868,
+        "body_rates_deg_s": [
+          9.024608134786751,
+          -6.627478177955677,
+          -6.234044126981327
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_3_stall_08_start_161.csv",
+      "sha256": "b82b5fe1795ce3a33c62407d410de7900843d4ca7f88c4c98f182f5118bbdb1b",
+      "has_covert_flaps": true,
+      "sample_count": 243,
+      "duration_s": 12.100908000000004,
+      "largest_sample_gap_s": 0.055621999999999616,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 161.323598,
+        "estimated_alpha_deg": 1.1908420854843431,
+        "airspeed_mps": 9.993121162958143,
+        "bank_deg": -0.6043866501375909,
+        "pitch_deg": 7.417763717193496,
+        "body_rates_deg_s": [
+          3.3221284902754866,
+          -5.453265393185091,
+          -0.7127268386638632
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 1.2030189999999834,
+        "flight_time_s": 162.526617,
+        "estimated_alpha_deg": 8.863076990648826,
+        "airspeed_mps": 9.411002317095488,
+        "bank_deg": 2.576008850400341,
+        "pitch_deg": 12.197031004708768,
+        "body_rates_deg_s": [
+          3.2293608386746833,
+          12.933263438422408,
+          -3.9943270950810077
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 4.702019000000007,
+        "flight_time_s": 166.025617,
+        "estimated_alpha_deg": 57.134822510829196,
+        "airspeed_mps": 7.039910953934187,
+        "bank_deg": 7.719407088722635,
+        "pitch_deg": 36.02841465479792,
+        "body_rates_deg_s": [
+          13.015822167064254,
+          -5.021723065832625,
+          1.5852218160286013
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 5.002611999999999,
+        "flight_time_s": 166.32621,
+        "estimated_alpha_deg": 44.508618482573816,
+        "airspeed_mps": 6.937630374563509,
+        "bank_deg": 9.376236593353772,
+        "pitch_deg": 28.185369576421806,
+        "body_rates_deg_s": [
+          13.322568977393956,
+          14.07697847690586,
+          7.9500937819605415
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 5.303255000000007,
+        "flight_time_s": 166.626853,
+        "estimated_alpha_deg": 43.91794207409135,
+        "airspeed_mps": 6.955015558409692,
+        "bank_deg": 15.194075255255136,
+        "pitch_deg": 28.582639031000483,
+        "body_rates_deg_s": [
+          -9.526843605859854,
+          -27.92524812529945,
+          13.51117549301662
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": {
+        "elapsed_s": 8.30104399999999,
+        "flight_time_s": 169.624642,
+        "estimated_alpha_deg": 7.246354687350803,
+        "airspeed_mps": 8.954237091464998,
+        "bank_deg": 2.1517313685705655,
+        "pitch_deg": 10.915850392257047,
+        "body_rates_deg_s": [
+          3.5366603818411324,
+          4.111955483669202,
+          3.9971939171694495
+        ]
+      },
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 12.100908000000004,
+        "flight_time_s": 173.424506,
+        "estimated_alpha_deg": -5.180711806910998,
+        "airspeed_mps": 9.23800250041882,
+        "bank_deg": 0.03428902365076182,
+        "pitch_deg": 7.921437163905918,
+        "body_rates_deg_s": [
+          8.3273916036456,
+          8.114843729990586,
+          4.884286031549642
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_3_stall_09_start_272.csv",
+      "sha256": "ff191334bf6199958a3030dd6c03052915bf83f953fce88e294c0f3b0b662a06",
+      "has_covert_flaps": true,
+      "sample_count": 138,
+      "duration_s": 6.851486999999963,
+      "largest_sample_gap_s": 0.05518899999998439,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 272.527439,
+        "estimated_alpha_deg": -1.1625695533176392,
+        "airspeed_mps": 10.080626309068178,
+        "bank_deg": -2.826707335800746,
+        "pitch_deg": 6.432746134960486,
+        "body_rates_deg_s": [
+          6.348853231529418,
+          -4.240607179778377,
+          3.6756991307785074
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 3.1470919999999865,
+        "flight_time_s": 275.674531,
+        "estimated_alpha_deg": 8.067836158116187,
+        "airspeed_mps": 8.592560560663065,
+        "bank_deg": 7.980714231474563,
+        "pitch_deg": 15.07951921961227,
+        "body_rates_deg_s": [
+          12.82591889007668,
+          2.227521113831922,
+          7.519369071997877
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 6.2002579999999625,
+        "flight_time_s": 278.727697,
+        "estimated_alpha_deg": 52.51986563214783,
+        "airspeed_mps": 6.442970666372821,
+        "bank_deg": -11.373129727424342,
+        "pitch_deg": 39.186703552838985,
+        "body_rates_deg_s": [
+          -29.78412211495015,
+          -12.945580615377082,
+          -36.58064822610931
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 6.851486999999963,
+        "flight_time_s": 279.378926,
+        "estimated_alpha_deg": 36.39126783343191,
+        "airspeed_mps": 5.729625039688491,
+        "bank_deg": -50.42033008926267,
+        "pitch_deg": 27.756804594115287,
+        "body_rates_deg_s": [
+          -11.486366267102651,
+          19.711731354400904,
+          -89.42950646583675
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 6.851486999999963,
+        "flight_time_s": 279.378926,
+        "estimated_alpha_deg": 36.39126783343191,
+        "airspeed_mps": 5.729625039688491,
+        "bank_deg": -50.42033008926267,
+        "pitch_deg": 27.756804594115287,
+        "body_rates_deg_s": [
+          -11.486366267102651,
+          19.711731354400904,
+          -89.42950646583675
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 6.851486999999963,
+        "flight_time_s": 279.378926,
+        "estimated_alpha_deg": 36.39126783343191,
+        "airspeed_mps": 5.729625039688491,
+        "bank_deg": -50.42033008926267,
+        "pitch_deg": 27.756804594115287,
+        "body_rates_deg_s": [
+          -11.486366267102651,
+          19.711731354400904,
+          -89.42950646583675
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_3_stall_10_start_316.csv",
+      "sha256": "a0ffd1488095e37942bb44950d93c6814d06d87425f310ef80752bd7cbfcf7ea",
+      "has_covert_flaps": true,
+      "sample_count": 257,
+      "duration_s": 12.799525000000017,
+      "largest_sample_gap_s": 0.055723999999997886,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 316.929082,
+        "estimated_alpha_deg": 9.890499186415035,
+        "airspeed_mps": 10.021703897714618,
+        "bank_deg": 1.0413879776111752,
+        "pitch_deg": 11.450921353184844,
+        "body_rates_deg_s": [
+          18.388406479511048,
+          -3.6590993081510192,
+          6.186810665570219
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 316.929082,
+        "estimated_alpha_deg": 9.890499186415035,
+        "airspeed_mps": 10.021703897714618,
+        "bank_deg": 1.0413879776111752,
+        "pitch_deg": 11.450921353184844,
+        "body_rates_deg_s": [
+          18.388406479511048,
+          -3.6590993081510192,
+          6.186810665570219
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 5.495530000000031,
+        "flight_time_s": 322.424612,
+        "estimated_alpha_deg": 41.315293811304414,
+        "airspeed_mps": 6.548531134471824,
+        "bank_deg": 10.92322550499597,
+        "pitch_deg": 32.67301910790714,
+        "body_rates_deg_s": [
+          20.545855891375524,
+          -8.803874245306316,
+          -0.9347786078139771
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 6.548343999999986,
+        "flight_time_s": 323.477426,
+        "estimated_alpha_deg": 39.71209963144925,
+        "airspeed_mps": 6.2810395275449755,
+        "bank_deg": 7.388625375564321,
+        "pitch_deg": 32.76529625264414,
+        "body_rates_deg_s": [
+          -7.162930494505363,
+          -10.775526520714553,
+          6.719512461288906
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 5.996637000000021,
+        "flight_time_s": 322.925719,
+        "estimated_alpha_deg": 33.91890947270557,
+        "airspeed_mps": 6.478748987676126,
+        "bank_deg": 12.435910860485892,
+        "pitch_deg": 29.44498291154921,
+        "body_rates_deg_s": [
+          -6.035685613600522,
+          16.09235090835904,
+          10.932082004647002
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": {
+        "elapsed_s": 10.698887000000013,
+        "flight_time_s": 327.627969,
+        "estimated_alpha_deg": 7.953245635744052,
+        "airspeed_mps": 8.481160929416406,
+        "bank_deg": -5.1655162426792876,
+        "pitch_deg": 12.601708230620693,
+        "body_rates_deg_s": [
+          0.9203352453608367,
+          0.3610891900806844,
+          -4.361695248674569
+        ]
+      },
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 12.799525000000017,
+        "flight_time_s": 329.728607,
+        "estimated_alpha_deg": -3.3271362321454463,
+        "airspeed_mps": 8.321009215427301,
+        "bank_deg": -3.301121145718767,
+        "pitch_deg": 11.702935693457547,
+        "body_rates_deg_s": [
+          -2.196522720811258,
+          2.232536533492674,
+          -6.0352878347687176
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_3_stall_11_start_367.csv",
+      "sha256": "bf1b7fc6e9621a9532d4efab307915706a3badd5a12c41fdeadf3c15f85c1922",
+      "has_covert_flaps": true,
+      "sample_count": 217,
+      "duration_s": 10.803029999999978,
+      "largest_sample_gap_s": 0.055267999999955464,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 367.924732,
+        "estimated_alpha_deg": 10.120397160879701,
+        "airspeed_mps": 10.030916013309069,
+        "bank_deg": 3.5802876121280423,
+        "pitch_deg": 10.192863025513422,
+        "body_rates_deg_s": [
+          5.867943703862041,
+          -0.05879829978602668,
+          0.5811080838622223
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 367.924732,
+        "estimated_alpha_deg": 10.120397160879701,
+        "airspeed_mps": 10.030916013309069,
+        "bank_deg": 3.5802876121280423,
+        "pitch_deg": 10.192863025513422,
+        "body_rates_deg_s": [
+          5.867943703862041,
+          -0.05879829978602668,
+          0.5811080838622223
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 6.100965999999971,
+        "flight_time_s": 374.025698,
+        "estimated_alpha_deg": 51.74902282622809,
+        "airspeed_mps": 6.192758524107955,
+        "bank_deg": -24.46278256736553,
+        "pitch_deg": 40.435628360298224,
+        "body_rates_deg_s": [
+          -3.3272925776648052,
+          12.13528341498522,
+          -30.577385606623274
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 6.5523000000000025,
+        "flight_time_s": 374.477032,
+        "estimated_alpha_deg": 42.009114665750594,
+        "airspeed_mps": 6.070532082183745,
+        "bank_deg": -34.88524926195291,
+        "pitch_deg": 32.418937535909606,
+        "body_rates_deg_s": [
+          1.075522099393461,
+          -21.930038254115424,
+          -26.34770698276602
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 6.752722000000006,
+        "flight_time_s": 374.677454,
+        "estimated_alpha_deg": 37.694072437002205,
+        "airspeed_mps": 6.456677394956862,
+        "bank_deg": -36.42772269321168,
+        "pitch_deg": 31.288165220173266,
+        "body_rates_deg_s": [
+          23.278651266934077,
+          23.906416308104554,
+          -25.060808599236907
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 10.803029999999978,
+        "flight_time_s": 378.727762,
+        "estimated_alpha_deg": 13.641200203044404,
+        "airspeed_mps": 8.607221114661787,
+        "bank_deg": 3.859829881555143,
+        "pitch_deg": 17.459148733788027,
+        "body_rates_deg_s": [
+          13.76805057930155,
+          8.929944233049545,
+          4.2349323439167765
+        ]
+      }
+    },
+    {
+      "file": "YES_Coverts_flight_3_stall_12_start_412.csv",
+      "sha256": "d63260593a84d783c8745688b0071fa6a78b20c2032cd720a72b663083817a91",
+      "has_covert_flaps": true,
+      "sample_count": 130,
+      "duration_s": 6.447548999999981,
+      "largest_sample_gap_s": 0.05615099999999984,
+      "entry": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 412.927119,
+        "estimated_alpha_deg": 9.140751907160938,
+        "airspeed_mps": 10.00063124710432,
+        "bank_deg": -0.7472580308327046,
+        "pitch_deg": 14.808939327903946,
+        "body_rates_deg_s": [
+          -8.463653771353158,
+          7.479541967671768,
+          -3.281786095567727
+        ]
+      },
+      "first_above_8_deg": {
+        "elapsed_s": 0.0,
+        "flight_time_s": 412.927119,
+        "estimated_alpha_deg": 9.140751907160938,
+        "airspeed_mps": 10.00063124710432,
+        "bank_deg": -0.7472580308327046,
+        "pitch_deg": 14.808939327903946,
+        "body_rates_deg_s": [
+          -8.463653771353158,
+          7.479541967671768,
+          -3.281786095567727
+        ]
+      },
+      "peak_estimated_alpha": {
+        "elapsed_s": 6.1017590000000155,
+        "flight_time_s": 419.028878,
+        "estimated_alpha_deg": 51.16663907907217,
+        "airspeed_mps": 7.593714430502417,
+        "bank_deg": 2.608813205185879,
+        "pitch_deg": 38.86742855108028,
+        "body_rates_deg_s": [
+          -11.426738107428921,
+          -10.897597989897141,
+          -1.7120520673697928
+        ]
+      },
+      "minimum_airspeed": {
+        "elapsed_s": 4.346940000000018,
+        "flight_time_s": 417.274059,
+        "estimated_alpha_deg": 42.42972064850575,
+        "airspeed_mps": 7.513074858984852,
+        "bank_deg": 37.94881448547176,
+        "pitch_deg": 31.63607092295465,
+        "body_rates_deg_s": [
+          11.574096108965152,
+          5.056462166377931,
+          52.49776430466159
+        ]
+      },
+      "maximum_abs_bank": {
+        "elapsed_s": 4.652575000000013,
+        "flight_time_s": 417.579694,
+        "estimated_alpha_deg": 28.424887627361368,
+        "airspeed_mps": 7.849734219970745,
+        "bank_deg": 44.527352023234464,
+        "pitch_deg": 23.594115524589736,
+        "body_rates_deg_s": [
+          -11.375600693336343,
+          18.39542981551971,
+          21.55012475160618
+        ]
+      },
+      "first_post_peak_alpha_at_or_below_8_deg": null,
+      "observed_benchmark_return": null,
+      "last": {
+        "elapsed_s": 6.447548999999981,
+        "flight_time_s": 419.374668,
+        "estimated_alpha_deg": 32.04567470094619,
+        "airspeed_mps": 7.7277422297746705,
+        "bank_deg": 0.8018646329343405,
+        "pitch_deg": 25.18769908300536,
+        "body_rates_deg_s": [
+          -15.352466167982517,
+          3.7758663745964536,
+          -5.771231086738265
+        ]
+      }
+    }
+  ]
+}

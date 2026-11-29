@@ -1,0 +1,2690 @@
+{
+  "schemaVersion": 1,
+  "powerLimitW": 350,
+  "deliveredPowerLimitW": 325,
+  "rotationTriggerMs": 11,
+  "clearanceDistanceToleranceM": 0.05,
+  "trainerValidated": false,
+  "problem4Closed": false,
+  "scope": "Offline calm-air departures. UIUC thrust and shaft-power data blended inside measured operating range; APC predictions elsewhere in the supported forward-flow range. Existing 85% motor efficiency and higher-sag electrical pack retained.",
+  "data": {
+    "maps": {
+      "uiuc": [
+        {
+          "rpm": 5007,
+          "points": [
+            [
+              0.110537,
+              0.097582,
+              0.033852
+            ],
+            [
+              0.133985,
+              0.095204,
+              0.034134
+            ],
+            [
+              0.161521,
+              0.092652,
+              0.034687
+            ],
+            [
+              0.184751,
+              0.08916,
+              0.034638
+            ],
+            [
+              0.211592,
+              0.083813,
+              0.03419
+            ],
+            [
+              0.23455,
+              0.079471,
+              0.033758
+            ],
+            [
+              0.257871,
+              0.074531,
+              0.032994
+            ],
+            [
+              0.282818,
+              0.068357,
+              0.031691
+            ],
+            [
+              0.30555,
+              0.063388,
+              0.030607
+            ],
+            [
+              0.327614,
+              0.05769,
+              0.029017
+            ],
+            [
+              0.351896,
+              0.052765,
+              0.027621
+            ],
+            [
+              0.376204,
+              0.04766,
+              0.026051
+            ],
+            [
+              0.400254,
+              0.042722,
+              0.024486
+            ],
+            [
+              0.424357,
+              0.0377,
+              0.022793
+            ],
+            [
+              0.44842,
+              0.03272,
+              0.021055
+            ],
+            [
+              0.47289,
+              0.028048,
+              0.01943
+            ]
+          ]
+        },
+        {
+          "rpm": 6044,
+          "points": [
+            [
+              0.333913,
+              0.071653,
+              0.03451
+            ],
+            [
+              0.359762,
+              0.06577,
+              0.033095
+            ],
+            [
+              0.373361,
+              0.061892,
+              0.031991
+            ],
+            [
+              0.392495,
+              0.056601,
+              0.030368
+            ],
+            [
+              0.413002,
+              0.051841,
+              0.028904
+            ],
+            [
+              0.433129,
+              0.046902,
+              0.027258
+            ],
+            [
+              0.452355,
+              0.042453,
+              0.025746
+            ],
+            [
+              0.473059,
+              0.037347,
+              0.023903
+            ],
+            [
+              0.494232,
+              0.032514,
+              0.022177
+            ],
+            [
+              0.515098,
+              0.027579,
+              0.02035
+            ],
+            [
+              0.533862,
+              0.023112,
+              0.01863
+            ],
+            [
+              0.554337,
+              0.018253,
+              0.016692
+            ],
+            [
+              0.573423,
+              0.013719,
+              0.014801
+            ],
+            [
+              0.592478,
+              0.009348,
+              0.0129
+            ],
+            [
+              0.614674,
+              0.004821,
+              0.010874
+            ]
+          ]
+        }
+      ],
+      "apc": [
+        {
+          "rpm": 4000,
+          "points": [
+            [
+              0,
+              0.0921,
+              0.0331
+            ],
+            [
+              0.0221,
+              0.0906,
+              0.0334
+            ],
+            [
+              0.0443,
+              0.0889,
+              0.0337
+            ],
+            [
+              0.0664,
+              0.0871,
+              0.0339
+            ],
+            [
+              0.0885,
+              0.0852,
+              0.0341
+            ],
+            [
+              0.1107,
+              0.0832,
+              0.0342
+            ],
+            [
+              0.1328,
+              0.0811,
+              0.0343
+            ],
+            [
+              0.1549,
+              0.0788,
+              0.0343
+            ],
+            [
+              0.177,
+              0.0764,
+              0.0342
+            ],
+            [
+              0.1992,
+              0.0738,
+              0.034
+            ],
+            [
+              0.2213,
+              0.0711,
+              0.0338
+            ],
+            [
+              0.2434,
+              0.0683,
+              0.0335
+            ],
+            [
+              0.2656,
+              0.0653,
+              0.033
+            ],
+            [
+              0.2877,
+              0.0621,
+              0.0325
+            ],
+            [
+              0.3098,
+              0.0589,
+              0.0319
+            ],
+            [
+              0.332,
+              0.0555,
+              0.0311
+            ],
+            [
+              0.3541,
+              0.0519,
+              0.0302
+            ],
+            [
+              0.3762,
+              0.0483,
+              0.0292
+            ],
+            [
+              0.3984,
+              0.0445,
+              0.0281
+            ],
+            [
+              0.4205,
+              0.0406,
+              0.0269
+            ],
+            [
+              0.4426,
+              0.0367,
+              0.0256
+            ],
+            [
+              0.4647,
+              0.0327,
+              0.0242
+            ],
+            [
+              0.4869,
+              0.0286,
+              0.0227
+            ],
+            [
+              0.509,
+              0.0245,
+              0.0211
+            ],
+            [
+              0.5311,
+              0.0204,
+              0.0194
+            ],
+            [
+              0.5533,
+              0.0163,
+              0.0176
+            ],
+            [
+              0.5754,
+              0.0121,
+              0.0157
+            ],
+            [
+              0.5975,
+              0.008,
+              0.0138
+            ],
+            [
+              0.6197,
+              0.004,
+              0.0118
+            ]
+          ]
+        },
+        {
+          "rpm": 5000,
+          "points": [
+            [
+              0,
+              0.0924,
+              0.0325
+            ],
+            [
+              0.0222,
+              0.0908,
+              0.0328
+            ],
+            [
+              0.0443,
+              0.0892,
+              0.033
+            ],
+            [
+              0.0665,
+              0.0874,
+              0.0333
+            ],
+            [
+              0.0886,
+              0.0855,
+              0.0335
+            ],
+            [
+              0.1108,
+              0.0835,
+              0.0336
+            ],
+            [
+              0.1329,
+              0.0813,
+              0.0337
+            ],
+            [
+              0.1551,
+              0.079,
+              0.0337
+            ],
+            [
+              0.1772,
+              0.0766,
+              0.0336
+            ],
+            [
+              0.1994,
+              0.074,
+              0.0335
+            ],
+            [
+              0.2215,
+              0.0713,
+              0.0333
+            ],
+            [
+              0.2437,
+              0.0685,
+              0.0329
+            ],
+            [
+              0.2658,
+              0.0655,
+              0.0325
+            ],
+            [
+              0.288,
+              0.0623,
+              0.0319
+            ],
+            [
+              0.3101,
+              0.0591,
+              0.0313
+            ],
+            [
+              0.3323,
+              0.0556,
+              0.0305
+            ],
+            [
+              0.3544,
+              0.0521,
+              0.0297
+            ],
+            [
+              0.3766,
+              0.0484,
+              0.0287
+            ],
+            [
+              0.3987,
+              0.0446,
+              0.0275
+            ],
+            [
+              0.4209,
+              0.0408,
+              0.0263
+            ],
+            [
+              0.4431,
+              0.0368,
+              0.025
+            ],
+            [
+              0.4652,
+              0.0328,
+              0.0235
+            ],
+            [
+              0.4874,
+              0.0287,
+              0.022
+            ],
+            [
+              0.5095,
+              0.0246,
+              0.0204
+            ],
+            [
+              0.5317,
+              0.0205,
+              0.0186
+            ],
+            [
+              0.5538,
+              0.0163,
+              0.0168
+            ],
+            [
+              0.576,
+              0.0122,
+              0.0149
+            ],
+            [
+              0.5981,
+              0.008,
+              0.0129
+            ],
+            [
+              0.6203,
+              0.004,
+              0.0109
+            ]
+          ]
+        },
+        {
+          "rpm": 6000,
+          "points": [
+            [
+              0,
+              0.0927,
+              0.0321
+            ],
+            [
+              0.0225,
+              0.0911,
+              0.0324
+            ],
+            [
+              0.0449,
+              0.0894,
+              0.0327
+            ],
+            [
+              0.0674,
+              0.0876,
+              0.0329
+            ],
+            [
+              0.0898,
+              0.0857,
+              0.0331
+            ],
+            [
+              0.1123,
+              0.0836,
+              0.0332
+            ],
+            [
+              0.1347,
+              0.0815,
+              0.0333
+            ],
+            [
+              0.1572,
+              0.0791,
+              0.0333
+            ],
+            [
+              0.1796,
+              0.0766,
+              0.0333
+            ],
+            [
+              0.2021,
+              0.074,
+              0.0331
+            ],
+            [
+              0.2245,
+              0.0712,
+              0.0329
+            ],
+            [
+              0.247,
+              0.0683,
+              0.0325
+            ],
+            [
+              0.2694,
+              0.0652,
+              0.0321
+            ],
+            [
+              0.2919,
+              0.062,
+              0.0315
+            ],
+            [
+              0.3144,
+              0.0587,
+              0.0308
+            ],
+            [
+              0.3368,
+              0.0552,
+              0.03
+            ],
+            [
+              0.3593,
+              0.0515,
+              0.0291
+            ],
+            [
+              0.3817,
+              0.0478,
+              0.028
+            ],
+            [
+              0.4042,
+              0.0439,
+              0.0269
+            ],
+            [
+              0.4266,
+              0.0399,
+              0.0256
+            ],
+            [
+              0.4491,
+              0.0359,
+              0.0242
+            ],
+            [
+              0.4715,
+              0.0318,
+              0.0227
+            ],
+            [
+              0.494,
+              0.0276,
+              0.0211
+            ],
+            [
+              0.5164,
+              0.0235,
+              0.0193
+            ],
+            [
+              0.5389,
+              0.0192,
+              0.0175
+            ],
+            [
+              0.5613,
+              0.015,
+              0.0156
+            ],
+            [
+              0.5838,
+              0.0108,
+              0.0136
+            ],
+            [
+              0.6063,
+              0.0066,
+              0.0116
+            ],
+            [
+              0.6287,
+              0.0025,
+              0.0095
+            ]
+          ]
+        },
+        {
+          "rpm": 7000,
+          "points": [
+            [
+              0,
+              0.0931,
+              0.0318
+            ],
+            [
+              0.0224,
+              0.0915,
+              0.0321
+            ],
+            [
+              0.0449,
+              0.0898,
+              0.0324
+            ],
+            [
+              0.0673,
+              0.088,
+              0.0327
+            ],
+            [
+              0.0897,
+              0.0861,
+              0.0329
+            ],
+            [
+              0.1122,
+              0.084,
+              0.033
+            ],
+            [
+              0.1346,
+              0.0818,
+              0.0331
+            ],
+            [
+              0.157,
+              0.0795,
+              0.0331
+            ],
+            [
+              0.1795,
+              0.077,
+              0.033
+            ],
+            [
+              0.2019,
+              0.0744,
+              0.0329
+            ],
+            [
+              0.2243,
+              0.0716,
+              0.0326
+            ],
+            [
+              0.2468,
+              0.0687,
+              0.0323
+            ],
+            [
+              0.2692,
+              0.0656,
+              0.0318
+            ],
+            [
+              0.2916,
+              0.0624,
+              0.0313
+            ],
+            [
+              0.3141,
+              0.059,
+              0.0306
+            ],
+            [
+              0.3365,
+              0.0555,
+              0.0298
+            ],
+            [
+              0.3589,
+              0.0518,
+              0.0288
+            ],
+            [
+              0.3814,
+              0.0481,
+              0.0278
+            ],
+            [
+              0.4038,
+              0.0442,
+              0.0266
+            ],
+            [
+              0.4262,
+              0.0402,
+              0.0253
+            ],
+            [
+              0.4487,
+              0.0362,
+              0.0239
+            ],
+            [
+              0.4711,
+              0.0321,
+              0.0224
+            ],
+            [
+              0.4935,
+              0.0279,
+              0.0208
+            ],
+            [
+              0.516,
+              0.0237,
+              0.019
+            ],
+            [
+              0.5384,
+              0.0195,
+              0.0172
+            ],
+            [
+              0.5608,
+              0.0152,
+              0.0153
+            ],
+            [
+              0.5833,
+              0.011,
+              0.0132
+            ],
+            [
+              0.6057,
+              0.0068,
+              0.0112
+            ],
+            [
+              0.6281,
+              0.0027,
+              0.009
+            ]
+          ]
+        },
+        {
+          "rpm": 8000,
+          "points": [
+            [
+              0,
+              0.0935,
+              0.0317
+            ],
+            [
+              0.0222,
+              0.0919,
+              0.032
+            ],
+            [
+              0.0444,
+              0.0903,
+              0.0323
+            ],
+            [
+              0.0665,
+              0.0885,
+              0.0325
+            ],
+            [
+              0.0887,
+              0.0866,
+              0.0327
+            ],
+            [
+              0.1109,
+              0.0845,
+              0.0329
+            ],
+            [
+              0.1331,
+              0.0824,
+              0.033
+            ],
+            [
+              0.1552,
+              0.0801,
+              0.033
+            ],
+            [
+              0.1774,
+              0.0776,
+              0.0329
+            ],
+            [
+              0.1996,
+              0.075,
+              0.0328
+            ],
+            [
+              0.2218,
+              0.0723,
+              0.0326
+            ],
+            [
+              0.244,
+              0.0694,
+              0.0322
+            ],
+            [
+              0.2661,
+              0.0664,
+              0.0318
+            ],
+            [
+              0.2883,
+              0.0632,
+              0.0312
+            ],
+            [
+              0.3105,
+              0.0599,
+              0.0306
+            ],
+            [
+              0.3327,
+              0.0564,
+              0.0298
+            ],
+            [
+              0.3548,
+              0.0528,
+              0.0289
+            ],
+            [
+              0.377,
+              0.0491,
+              0.0278
+            ],
+            [
+              0.3992,
+              0.0452,
+              0.0267
+            ],
+            [
+              0.4214,
+              0.0413,
+              0.0254
+            ],
+            [
+              0.4436,
+              0.0373,
+              0.024
+            ],
+            [
+              0.4657,
+              0.0332,
+              0.0225
+            ],
+            [
+              0.4879,
+              0.0291,
+              0.0209
+            ],
+            [
+              0.5101,
+              0.0249,
+              0.0192
+            ],
+            [
+              0.5323,
+              0.0207,
+              0.0174
+            ],
+            [
+              0.5544,
+              0.0165,
+              0.0155
+            ],
+            [
+              0.5766,
+              0.0123,
+              0.0135
+            ],
+            [
+              0.5988,
+              0.0082,
+              0.0114
+            ],
+            [
+              0.621,
+              0.0041,
+              0.0093
+            ]
+          ]
+        },
+        {
+          "rpm": 9000,
+          "points": [
+            [
+              0,
+              0.094,
+              0.0316
+            ],
+            [
+              0.0222,
+              0.0924,
+              0.0319
+            ],
+            [
+              0.0444,
+              0.0908,
+              0.0322
+            ],
+            [
+              0.0666,
+              0.089,
+              0.0325
+            ],
+            [
+              0.0888,
+              0.0871,
+              0.0327
+            ],
+            [
+              0.111,
+              0.085,
+              0.0328
+            ],
+            [
+              0.1332,
+              0.0828,
+              0.0329
+            ],
+            [
+              0.1553,
+              0.0805,
+              0.033
+            ],
+            [
+              0.1775,
+              0.0781,
+              0.0329
+            ],
+            [
+              0.1997,
+              0.0754,
+              0.0327
+            ],
+            [
+              0.2219,
+              0.0727,
+              0.0325
+            ],
+            [
+              0.2441,
+              0.0698,
+              0.0322
+            ],
+            [
+              0.2663,
+              0.0667,
+              0.0317
+            ],
+            [
+              0.2885,
+              0.0635,
+              0.0312
+            ],
+            [
+              0.3107,
+              0.0602,
+              0.0305
+            ],
+            [
+              0.3329,
+              0.0567,
+              0.0297
+            ],
+            [
+              0.3551,
+              0.0531,
+              0.0288
+            ],
+            [
+              0.3773,
+              0.0493,
+              0.0277
+            ],
+            [
+              0.3995,
+              0.0455,
+              0.0266
+            ],
+            [
+              0.4217,
+              0.0415,
+              0.0253
+            ],
+            [
+              0.4438,
+              0.0375,
+              0.0239
+            ],
+            [
+              0.466,
+              0.0334,
+              0.0223
+            ],
+            [
+              0.4882,
+              0.0292,
+              0.0207
+            ],
+            [
+              0.5104,
+              0.025,
+              0.019
+            ],
+            [
+              0.5326,
+              0.0208,
+              0.0171
+            ],
+            [
+              0.5548,
+              0.0166,
+              0.0152
+            ],
+            [
+              0.577,
+              0.0123,
+              0.0132
+            ],
+            [
+              0.5992,
+              0.0082,
+              0.0111
+            ],
+            [
+              0.6214,
+              0.004,
+              0.0089
+            ]
+          ]
+        },
+        {
+          "rpm": 10000,
+          "points": [
+            [
+              0,
+              0.0945,
+              0.0316
+            ],
+            [
+              0.0222,
+              0.093,
+              0.0319
+            ],
+            [
+              0.0444,
+              0.0913,
+              0.0322
+            ],
+            [
+              0.0666,
+              0.0895,
+              0.0325
+            ],
+            [
+              0.0888,
+              0.0876,
+              0.0327
+            ],
+            [
+              0.111,
+              0.0855,
+              0.0329
+            ],
+            [
+              0.1332,
+              0.0834,
+              0.033
+            ],
+            [
+              0.1554,
+              0.081,
+              0.033
+            ],
+            [
+              0.1776,
+              0.0786,
+              0.0329
+            ],
+            [
+              0.1998,
+              0.0759,
+              0.0328
+            ],
+            [
+              0.222,
+              0.0732,
+              0.0325
+            ],
+            [
+              0.2442,
+              0.0703,
+              0.0322
+            ],
+            [
+              0.2664,
+              0.0672,
+              0.0317
+            ],
+            [
+              0.2886,
+              0.064,
+              0.0312
+            ],
+            [
+              0.3108,
+              0.0606,
+              0.0305
+            ],
+            [
+              0.3329,
+              0.0571,
+              0.0297
+            ],
+            [
+              0.3551,
+              0.0534,
+              0.0288
+            ],
+            [
+              0.3773,
+              0.0497,
+              0.0277
+            ],
+            [
+              0.3995,
+              0.0458,
+              0.0265
+            ],
+            [
+              0.4217,
+              0.0418,
+              0.0252
+            ],
+            [
+              0.4439,
+              0.0377,
+              0.0238
+            ],
+            [
+              0.4661,
+              0.0336,
+              0.0222
+            ],
+            [
+              0.4883,
+              0.0294,
+              0.0206
+            ],
+            [
+              0.5105,
+              0.0252,
+              0.0188
+            ],
+            [
+              0.5327,
+              0.0209,
+              0.017
+            ],
+            [
+              0.5549,
+              0.0167,
+              0.015
+            ],
+            [
+              0.5771,
+              0.0124,
+              0.0129
+            ],
+            [
+              0.5993,
+              0.0082,
+              0.0108
+            ],
+            [
+              0.6215,
+              0.004,
+              0.0086
+            ]
+          ]
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0632od_5007.txt",
+        "sha256": "ceca8efee96a894dff65eefff9da84e174de5174f71908d6f468687bc7da078b"
+      },
+      {
+        "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0635od_6044.txt",
+        "sha256": "7e969b7089fc74ac373cefde1fd7c1297938b79457dd1efb6e0876d9fbde6d85"
+      },
+      {
+        "url": "https://www.apcprop.com/files/PER3_12x6E.dat",
+        "sha256": "d1090a4dac00af6b5171391734479ac87451fe2cd6a990d473b87b1fc7ad8dd2"
+      }
+    ],
+    "apcVersion": "v2022-0915",
+    "apcDate": "Simulation Date: 09/22/2022"
+  },
+  "probe": {
+    "rotation": {
+      "weight": 1,
+      "measuredWeight": 1,
+      "rpm": 5802.4138168985955,
+      "thrustN": 5.84393941440664
+    },
+    "climb": {
+      "weight": 1,
+      "measuredWeight": 0,
+      "rpm": 6990.113998297602,
+      "thrustN": 5.862527378242624
+    }
+  },
+  "independentComparison": {
+    "reference": {
+      "speedMs": 15,
+      "jT": 0.40854,
+      "jQ": 0.408965,
+      "cq": 0.004715,
+      "rpm": 7223.823476337908,
+      "ct": 0.041249,
+      "cp": 0.029625218723351745,
+      "thrustN": 6.321805249438325,
+      "shaftW": 166.6172993906373,
+      "shaftTorqueNm": 0.2202542757820989
+    },
+    "apcAtSameShaftPower": {
+      "weight": 1,
+      "measuredWeight": 0,
+      "rpm": 7469.85021373257,
+      "thrustN": 7.44248884662763
+    }
+  },
+  "airspeedBlend": [
+    {
+      "variant": "airspeed-blend",
+      "mode": "advancing",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": null,
+      "liftoff": null,
+      "terminalAirspeedMs": 10.97301093543238,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Uncommanded liftoff before rotation.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 154.91409265672505,
+      "terminalTimeS": 2.6800000000000623,
+      "terminalMinimumHeightM": 0.00002260854298707926,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.163331461642098,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "advancing",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": null,
+      "liftoff": null,
+      "terminalAirspeedMs": 11.013164752199351,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Uncommanded liftoff before rotation.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 158.18047852064578,
+      "terminalTimeS": 2.960000000000156,
+      "terminalMinimumHeightM": 9.611153303501485e-7,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.16439974432116466,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "static",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": null,
+      "liftoff": null,
+      "terminalAirspeedMs": 10.994307902553942,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Uncommanded liftoff before rotation.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 154.95713664267083,
+      "terminalTimeS": 2.6900000000000657,
+      "terminalMinimumHeightM": 0.000013254680867824664,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.16370281882718948,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "static",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 641,
+          "fullForward": 481,
+          "withUiuc": 9,
+          "maxUiucWeight": 1,
+          "axialMs": [
+            6.8438890374841055,
+            14.274591666113496
+          ],
+          "rpm": [
+            5803.818062248174,
+            7220.737912226468
+          ],
+          "motorW": [
+            105,
+            180
+          ],
+          "thrustN": [
+            5.837087109338018,
+            9.370239341500326
+          ]
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": {
+        "timeS": 2.9200000000001425,
+        "positionWorldM": [
+          17.451811120858952,
+          -0.004852939269856773,
+          -0.18000869493877783
+        ],
+        "airspeedMs": 11.018287880802927
+      },
+      "liftoff": {
+        "timeBracketS": [
+          2.9200000000001425,
+          2.930000000000146
+        ],
+        "positionWorldM": [
+          17.56209542325013,
+          -0.004767065190332794,
+          -0.18003045254953928
+        ],
+        "airspeedMs": 11.03868747728422
+      },
+      "terminalAirspeedMs": 6.858964509416519,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 157.85552427504132,
+      "terminalTimeS": 9.319999999999899,
+      "terminalMinimumHeightM": 24.633116008131665,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.5130307505385611,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "advancing",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": null,
+      "liftoff": null,
+      "terminalAirspeedMs": 10.973011385224563,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Uncommanded liftoff before rotation.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 154.91413073671583,
+      "terminalTimeS": 2.6799999999998745,
+      "terminalMinimumHeightM": 0.000022604801257070095,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.163331461642098,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "advancing",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": null,
+      "liftoff": null,
+      "terminalAirspeedMs": 11.013203279731638,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Uncommanded liftoff before rotation.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 158.18055158330876,
+      "terminalTimeS": 2.9599999999997193,
+      "terminalMinimumHeightM": 0.0000010105541930205408,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.16439974432116466,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "static",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": null,
+      "liftoff": null,
+      "terminalAirspeedMs": 10.99430301939262,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Uncommanded liftoff before rotation.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 154.9571487287218,
+      "terminalTimeS": 2.689999999999869,
+      "terminalMinimumHeightM": 0.000013406055166087505,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.16370281882718948,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    },
+    {
+      "variant": "airspeed-blend",
+      "mode": "static",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 641,
+          "fullForward": 481,
+          "withUiuc": 9,
+          "maxUiucWeight": 1,
+          "axialMs": [
+            6.843876255723656,
+            14.274773575378903
+          ],
+          "rpm": [
+            5803.817686559167,
+            7220.756525639445
+          ],
+          "motorW": [
+            105,
+            180
+          ],
+          "thrustN": [
+            5.837088944389489,
+            9.370245155029592
+          ]
+        },
+        "climb": {
+          "samples": 0,
+          "fullForward": 0,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": null,
+          "rpm": null,
+          "motorW": null,
+          "thrustN": null
+        }
+      },
+      "rotation": {
+        "timeS": 2.9199999999997415,
+        "positionWorldM": [
+          17.451804173172828,
+          -0.0048534415735309675,
+          -0.18000869039514503
+        ],
+        "airspeedMs": 11.018282988094999
+      },
+      "liftoff": {
+        "timeBracketS": [
+          2.9199999999997415,
+          2.929999999999736
+        ],
+        "positionWorldM": [
+          17.562088426670456,
+          -0.00476759240848006,
+          -0.18003044701715804
+        ],
+        "airspeedMs": 11.038682587348923
+      },
+      "terminalAirspeedMs": 6.8589500994094985,
+      "climb": null,
+      "solverOk": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "siteStatus": "incomplete",
+      "siteFailure": null,
+      "clearanceDistanceM": null,
+      "interpolatedDistanceM": null,
+      "obstaclePassDistanceM": null,
+      "previousDistanceM": 157.8555491710197,
+      "terminalTimeS": 9.320000000000954,
+      "terminalMinimumHeightM": 24.63317194687451,
+      "minimumSampleOverheadMarginM": null,
+      "storedEnergyWh": 0.5130307505385611,
+      "rotationAndLiftoff": false,
+      "appliedInBothPhases": false,
+      "passed": false
+    }
+  ],
+  "handoffS": 0.2,
+  "runs": [
+    {
+      "variant": "rotation-handoff",
+      "mode": "advancing",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 61,
+          "fullForward": 41,
+          "withUiuc": 2,
+          "maxUiucWeight": 0.0012828661479846674,
+          "axialMs": [
+            11.012738422145148,
+            12.366266258516292
+          ],
+          "rpm": [
+            5217.4919474995095,
+            7042.494700755924
+          ],
+          "motorW": [
+            122.49999999999999,
+            180
+          ],
+          "thrustN": [
+            5.47485010584202,
+            8.180710311587484
+          ]
+        },
+        "climb": {
+          "samples": 1063,
+          "fullForward": 1063,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.384354340573019,
+            16.12769287190557
+          ],
+          "rpm": [
+            6396.424900274724,
+            8125.8306675590575
+          ],
+          "motorW": [
+            101.93411329376704,
+            284.02945206874773
+          ],
+          "thrustN": [
+            3.6683829090931197,
+            11.265424523240744
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.04344501412998,
+          -0.7683471836660735,
+          -0.17996865393620107
+        ],
+        "airspeedMs": 11.01285933242916
+      },
+      "liftoff": {
+        "timeBracketS": [
+          2.8600000000001224,
+          2.870000000000126
+        ],
+        "positionWorldM": [
+          17.154500798473144,
+          -0.7981295454696361,
+          -0.1811153150047415
+        ],
+        "airspeedMs": 11.223517944056775
+      },
+      "terminalAirspeedMs": 15.326308426427149,
+      "climb": {
+        "timeS": 7.500000000000664,
+        "fromTimeS": 4.500000000000321,
+        "positionWorldM": [
+          85.51879432080891,
+          -0.6413553298107852,
+          -7.970538963159454
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 153.68578814380075,
+      "interpolatedDistanceM": 153.53458138766015,
+      "obstaclePassDistanceM": 168.11787495662676,
+      "previousDistanceM": 154.91409265672505,
+      "terminalTimeS": 13.999999999999853,
+      "terminalMinimumHeightM": 18.474092866201968,
+      "minimumSampleOverheadMarginM": 1.1428803392674993,
+      "storedEnergyWh": 0.6148883932513157,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "advancing",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 63,
+          "fullForward": 43,
+          "withUiuc": 8,
+          "maxUiucWeight": 0.13806763027016447,
+          "axialMs": [
+            11.007529095825534,
+            12.341691482192331
+          ],
+          "rpm": [
+            4830.45891539648,
+            7040.330489631742
+          ],
+          "motorW": [
+            105,
+            180
+          ],
+          "thrustN": [
+            4.784668929530693,
+            8.149147769070426
+          ]
+        },
+        "climb": {
+          "samples": 1033,
+          "fullForward": 1033,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.359806236697658,
+            16.128194780921543
+          ],
+          "rpm": [
+            6398.2635964639485,
+            8135.3092468343675
+          ],
+          "motorW": [
+            101.84585775580152,
+            285.3000000000001
+          ],
+          "thrustN": [
+            3.6718012894717384,
+            11.3183992186873
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 3.050000000000186,
+        "positionWorldM": [
+          18.732107233471744,
+          -0.6658137581383419,
+          -0.17992575558078786
+        ],
+        "airspeedMs": 11.007561005428427
+      },
+      "liftoff": {
+        "timeBracketS": [
+          3.1500000000002193,
+          3.1600000000002226
+        ],
+        "positionWorldM": [
+          19.95361809845276,
+          -0.6703237389976757,
+          -0.18145971412668463
+        ],
+        "airspeedMs": 11.210622623450083
+      },
+      "terminalAirspeedMs": 15.349550242098449,
+      "climb": {
+        "timeS": 7.770000000000808,
+        "fromTimeS": 4.77000000000046,
+        "positionWorldM": [
+          87.9418899772495,
+          0.09973660271248319,
+          -7.909347899452567
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 156.60970936308308,
+      "interpolatedDistanceM": 156.58432161803242,
+      "obstaclePassDistanceM": 168.1178037573461,
+      "previousDistanceM": 158.18047852064578,
+      "terminalTimeS": 13.999999999999956,
+      "terminalMinimumHeightM": 17.980347617311075,
+      "minimumSampleOverheadMarginM": 0.8234538451755977,
+      "storedEnergyWh": 0.6061312276973883,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "static",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 62,
+          "fullForward": 42,
+          "withUiuc": 2,
+          "maxUiucWeight": 0.0012923073772382844,
+          "axialMs": [
+            11.010876189541955,
+            12.381987586816512
+          ],
+          "rpm": [
+            5217.4919474995095,
+            7043.87811338529
+          ],
+          "motorW": [
+            122.49999999999999,
+            180
+          ],
+          "thrustN": [
+            5.475419275844931,
+            8.181597366219401
+          ]
+        },
+        "climb": {
+          "samples": 1062,
+          "fullForward": 1062,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.399892734081007,
+            16.123320203920443
+          ],
+          "rpm": [
+            6396.385292056948,
+            8121.478181798011
+          ],
+          "motorW": [
+            101.88768425896819,
+            283.44969319157923
+          ],
+          "thrustN": [
+            3.6737822639671727,
+            11.241361134923238
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 2.7700000000000924,
+        "positionWorldM": [
+          16.06865476875017,
+          -0.006046345218109127,
+          -0.1799654885755463
+        ],
+        "airspeedMs": 11.010877829208818
+      },
+      "liftoff": {
+        "timeBracketS": [
+          2.8600000000001224,
+          2.870000000000126
+        ],
+        "positionWorldM": [
+          17.17989089072271,
+          -0.005134459584806306,
+          -0.18109514771392124
+        ],
+        "airspeedMs": 11.22114738563565
+      },
+      "terminalAirspeedMs": 15.327808354782084,
+      "climb": {
+        "timeS": 7.530000000000664,
+        "fromTimeS": 4.530000000000326,
+        "positionWorldM": [
+          85.99325824732674,
+          -0.0074490638740611365,
+          -8.050242559150465
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 153.39235670441465,
+      "interpolatedDistanceM": 153.31530293620457,
+      "obstaclePassDistanceM": 168.1177771217925,
+      "previousDistanceM": 154.95713664267083,
+      "terminalTimeS": 13.999999999999833,
+      "terminalMinimumHeightM": 18.49470534292661,
+      "minimumSampleOverheadMarginM": 1.1659238812408184,
+      "storedEnergyWh": 0.6153409293530605,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "static",
+      "step": 0.0005,
+      "airStepS": 0.0025,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 63,
+          "fullForward": 43,
+          "withUiuc": 8,
+          "maxUiucWeight": 0.13767904834134928,
+          "axialMs": [
+            11.01057621531733,
+            12.343930783796457
+          ],
+          "rpm": [
+            4830.45891539648,
+            7040.5277837999165
+          ],
+          "motorW": [
+            105,
+            180
+          ],
+          "thrustN": [
+            4.783819255621478,
+            8.148275680799307
+          ]
+        },
+        "climb": {
+          "samples": 1037,
+          "fullForward": 1037,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.362054700235502,
+            16.126546178590935
+          ],
+          "rpm": [
+            6398.448005784303,
+            8134.281766135246
+          ],
+          "motorW": [
+            101.8771956905475,
+            285.16148927587795
+          ],
+          "thrustN": [
+            3.6727286619946575,
+            11.312595897976728
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 3.0100000000001725,
+        "positionWorldM": [
+          18.40626445308491,
+          -0.004500276211240832,
+          -0.17992755711110442
+        ],
+        "airspeedMs": 11.01058183790674
+      },
+      "liftoff": {
+        "timeBracketS": [
+          3.1000000000002026,
+          3.110000000000206
+        ],
+        "positionWorldM": [
+          19.516062049938395,
+          -0.0038122801538413207,
+          -0.18095964734160996
+        ],
+        "airspeedMs": 11.192784740671398
+      },
+      "terminalAirspeedMs": 15.3464853990476,
+      "climb": {
+        "timeS": 7.720000000000758,
+        "fromTimeS": 4.720000000000425,
+        "positionWorldM": [
+          87.46297527036896,
+          -0.006524726898084381,
+          -7.891896155371022
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 156.2902371960872,
+      "interpolatedDistanceM": 156.27851037188688,
+      "obstaclePassDistanceM": 168.11776282393097,
+      "previousDistanceM": 157.85552427504132,
+      "terminalTimeS": 13.999999999999932,
+      "terminalMinimumHeightM": 18.042022286655115,
+      "minimumSampleOverheadMarginM": 0.853962611505585,
+      "storedEnergyWh": 0.6062225816302463,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "advancing",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 61,
+          "fullForward": 41,
+          "withUiuc": 2,
+          "maxUiucWeight": 0.0012828660585701198,
+          "axialMs": [
+            11.012738438387055,
+            12.366270919120893
+          ],
+          "rpm": [
+            5217.4919474995095,
+            7042.495111469179
+          ],
+          "motorW": [
+            122.49999999999999,
+            180
+          ],
+          "thrustN": [
+            5.474850100878163,
+            8.180710135612506
+          ]
+        },
+        "climb": {
+          "samples": 1063,
+          "fullForward": 1063,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.384359274890807,
+            16.1277097448587
+          ],
+          "rpm": [
+            6396.416116971523,
+            8125.821720343083
+          ],
+          "motorW": [
+            101.9336990327818,
+            284.0282419500331
+          ],
+          "thrustN": [
+            3.668332083644852,
+            11.265373443654003
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.04344803776631,
+          -0.7682838782992569,
+          -0.17996862443183564
+        ],
+        "airspeedMs": 11.012859404258137
+      },
+      "liftoff": {
+        "timeBracketS": [
+          2.8599999999997747,
+          2.869999999999769
+        ],
+        "positionWorldM": [
+          17.154504089250224,
+          -0.7980566266087395,
+          -0.18111525724588753
+        ],
+        "airspeedMs": 11.223518089504077
+      },
+      "terminalAirspeedMs": 15.326302683746391,
+      "climb": {
+        "timeS": 7.49999999999899,
+        "fromTimeS": 4.499999999999499,
+        "positionWorldM": [
+          85.51894199686299,
+          -0.6407002288805127,
+          -7.970301480599594
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 153.6859492885579,
+      "interpolatedDistanceM": 153.53793656208492,
+      "obstaclePassDistanceM": 168.11787457197323,
+      "previousDistanceM": 154.91413073671583,
+      "terminalTimeS": 14.000000000001625,
+      "terminalMinimumHeightM": 18.473722420951837,
+      "minimumSampleOverheadMarginM": 1.1425364361178083,
+      "storedEnergyWh": 0.6148840009039067,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "advancing",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 63,
+          "fullForward": 43,
+          "withUiuc": 8,
+          "maxUiucWeight": 0.1380636589556708,
+          "axialMs": [
+            11.007558351189115,
+            12.341729069544138
+          ],
+          "rpm": [
+            4830.45891539648,
+            7040.333801414818
+          ],
+          "motorW": [
+            105,
+            180
+          ],
+          "thrustN": [
+            4.78466077089885,
+            8.149136378188253
+          ]
+        },
+        "climb": {
+          "samples": 1033,
+          "fullForward": 1033,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.359844236351082,
+            16.12821488228434
+          ],
+          "rpm": [
+            6398.261814843863,
+            8135.30025491491
+          ],
+          "motorW": [
+            101.8450824764252,
+            285.2985012115455
+          ],
+          "thrustN": [
+            3.6717558673155324,
+            11.318322433663996
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 3.0499999999996694,
+        "positionWorldM": [
+          18.732142005331735,
+          -0.66581324953041,
+          -0.17992576601340432
+        ],
+        "airspeedMs": 11.007590269419815
+      },
+      "liftoff": {
+        "timeBracketS": [
+          3.149999999999614,
+          3.1599999999996085
+        ],
+        "positionWorldM": [
+          19.953656064768076,
+          -0.6703238960071866,
+          -0.18145964593359684
+        ],
+        "airspeedMs": 11.210651506528537
+      },
+      "terminalAirspeedMs": 15.349529535922143,
+      "climb": {
+        "timeS": 7.769999999998788,
+        "fromTimeS": 4.769999999999256,
+        "positionWorldM": [
+          87.94211736606118,
+          0.0997387656441076,
+          -7.909085684345738
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 156.60993457971003,
+      "interpolatedDistanceM": 156.58831305326683,
+      "obstaclePassDistanceM": 168.11780399675817,
+      "previousDistanceM": 158.18055158330876,
+      "terminalTimeS": 14.000000000001458,
+      "terminalMinimumHeightM": 17.979961138869296,
+      "minimumSampleOverheadMarginM": 0.8230584028456711,
+      "storedEnergyWh": 0.6061258822201844,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "static",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 62,
+          "fullForward": 42,
+          "withUiuc": 2,
+          "maxUiucWeight": 0.0012923280728194845,
+          "axialMs": [
+            11.010872061276983,
+            12.381988235564103
+          ],
+          "rpm": [
+            5217.4919474995095,
+            7043.878170195967
+          ],
+          "motorW": [
+            122.49999999999999,
+            180
+          ],
+          "thrustN": [
+            5.47542053768194,
+            8.181598672767455
+          ]
+        },
+        "climb": {
+          "samples": 1062,
+          "fullForward": 1062,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.399893617003865,
+            16.123305468783343
+          ],
+          "rpm": [
+            6396.383692976087,
+            8121.471853461117
+          ],
+          "motorW": [
+            101.88756431916651,
+            283.44883818584634
+          ],
+          "thrustN": [
+            3.673804836889335,
+            11.241325017013315
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 2.7699999999998246,
+        "positionWorldM": [
+          16.06864851742113,
+          -0.006046945760204041,
+          -0.17996545658470342
+        ],
+        "airspeedMs": 11.010873703364126
+      },
+      "liftoff": {
+        "timeBracketS": [
+          2.8599999999997747,
+          2.869999999999769
+        ],
+        "positionWorldM": [
+          17.17988423156765,
+          -0.005135403167654862,
+          -0.18109506754035473
+        ],
+        "airspeedMs": 11.221143400371382
+      },
+      "terminalAirspeedMs": 15.327805726985039,
+      "climb": {
+        "timeS": 7.529999999999011,
+        "fromTimeS": 4.529999999999485,
+        "positionWorldM": [
+          85.99335533503283,
+          -0.007445436020975751,
+          -8.050098999444325
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 153.39238598677454,
+      "interpolatedDistanceM": 153.31654504340185,
+      "obstaclePassDistanceM": 168.11777696106483,
+      "previousDistanceM": 154.9571487287218,
+      "terminalTimeS": 14.000000000001627,
+      "terminalMinimumHeightM": 18.494563880597404,
+      "minimumSampleOverheadMarginM": 1.165787804243788,
+      "storedEnergyWh": 0.6153389903944657,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    },
+    {
+      "variant": "rotation-handoff",
+      "mode": "static",
+      "step": 0.00025,
+      "airStepS": 0.00125,
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "coverage": {
+        "rotation": {
+          "samples": 63,
+          "fullForward": 43,
+          "withUiuc": 8,
+          "maxUiucWeight": 0.13767959261650295,
+          "axialMs": [
+            11.010572215489727,
+            12.343942901559643
+          ],
+          "rpm": [
+            4830.45891539648,
+            7040.52885202691
+          ],
+          "motorW": [
+            105,
+            180
+          ],
+          "thrustN": [
+            4.783820370826143,
+            8.148276031638217
+          ]
+        },
+        "climb": {
+          "samples": 1037,
+          "fullForward": 1037,
+          "withUiuc": 0,
+          "maxUiucWeight": 0,
+          "axialMs": [
+            12.36206736094341,
+            16.126526458645245
+          ],
+          "rpm": [
+            6398.445947561413,
+            8134.267083834857
+          ],
+          "motorW": [
+            101.87705537659164,
+            285.1595017080675
+          ],
+          "thrustN": [
+            3.6727352886474285,
+            11.312512207111412
+          ]
+        }
+      },
+      "rotation": {
+        "timeS": 3.0099999999996916,
+        "positionWorldM": [
+          18.406257474215693,
+          -0.0045011625642355346,
+          -0.17992754864373156
+        ],
+        "airspeedMs": 11.010577830546728
+      },
+      "liftoff": {
+        "timeBracketS": [
+          3.0999999999996417,
+          3.109999999999636
+        ],
+        "positionWorldM": [
+          19.516054681415234,
+          -0.003813536329535478,
+          -0.180959529305754
+        ],
+        "airspeedMs": 11.192781041347283
+      },
+      "terminalAirspeedMs": 15.346483451738543,
+      "climb": {
+        "timeS": 7.719999999998815,
+        "fromTimeS": 4.719999999999297,
+        "positionWorldM": [
+          87.46305749736061,
+          -0.006520481991197384,
+          -7.891778849640158
+        ]
+      },
+      "solverOk": true,
+      "reason": null,
+      "siteStatus": "passed",
+      "siteFailure": null,
+      "clearanceDistanceM": 156.29027149120995,
+      "interpolatedDistanceM": 156.27972239997968,
+      "obstaclePassDistanceM": 168.11776274832403,
+      "previousDistanceM": 157.8555491710197,
+      "terminalTimeS": 14.000000000001496,
+      "terminalMinimumHeightM": 18.041890413380436,
+      "minimumSampleOverheadMarginM": 0.8538362386960312,
+      "storedEnergyWh": 0.6062206763996948,
+      "rotationAndLiftoff": true,
+      "appliedInBothPhases": true,
+      "passed": true
+    }
+  ],
+  "comparisons": [
+    {
+      "mode": "advancing",
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "differencesM": {
+        "clearanceDistanceM": 0.00016114475715767185,
+        "interpolatedDistanceM": 0.0033551744247688475,
+        "obstaclePassDistanceM": 3.8465353213723574e-7
+      },
+      "passes": true
+    },
+    {
+      "mode": "advancing",
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "differencesM": {
+        "clearanceDistanceM": 0.00022521662694430233,
+        "interpolatedDistanceM": 0.003991435234411256,
+        "obstaclePassDistanceM": 2.3941205995470227e-7
+      },
+      "passes": true
+    },
+    {
+      "mode": "static",
+      "schedule": {
+        "startMs": 6.5,
+        "powerFraction": 0.35
+      },
+      "differencesM": {
+        "clearanceDistanceM": 0.000029282359889748477,
+        "interpolatedDistanceM": 0.0012421071972710251,
+        "obstaclePassDistanceM": 1.6072766584329656e-7
+      },
+      "passes": true
+    },
+    {
+      "mode": "static",
+      "schedule": {
+        "startMs": 6,
+        "powerFraction": 0.3
+      },
+      "differencesM": {
+        "clearanceDistanceM": 0.00003429512275943125,
+        "interpolatedDistanceM": 0.001212028092794526,
+        "obstaclePassDistanceM": 7.560694825770042e-8
+      },
+      "passes": true
+    }
+  ],
+  "passes": true,
+  "sourceSha256": {
+    "docs/trainer-rotation-sideslip-feedback.json": "f808fdf7412f10714269daeb8712bbf7624e94570a3857db493eac7e34045b5d",
+    "docs/trainer-late-throttle-earlier-verification.json": "ddf76727071beb485464900e6a846988c0da8e3d78f06f0878dd0602e0113b86",
+    "scripts/verify-trainer-rotation-pitch-handoff.mjs": "69072630709353ed7677e3664cfe6a1e21bda11764222d4397f578b81848768f",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "simulation/data/trainer-ground-effect-v1.json": "575f3a44105bcf92f2f7fbb626dc730784964f82a861f61e6c1fcaa45632d2c5",
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/data/trainer-swirl-polar-v1.json": "84cc0295d5e162e65a6aa3b679e20ba5d2e3cbd2f3c56116103b74aac4c9be7e",
+    "simulation/data/trainer-tail-swirl-polar-v1.json": "fe47ee6e7d5ff5110b827d15dc893ca4cacd70b2517110c80a9dcaa356a36165",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/trainer-ground-effect.runtime.patch": "f02f4d952729b970b52e25fe9badc370376cb74961219033964609b0ca2a7516",
+    "simulation/trainer-installation.runtime.patch": "9fc77696fa84650e44d9733ab6153c31cf28943572568d5720bcc806093573c0",
+    "simulation/trainer-low-advance-wake.runtime.patch": "45e99c93b0f6a20908fb8de9ec6c48c3c18d3f68674890befc34fc99ec09b1de",
+    "simulation/trainer-wake-redirection.runtime.patch": "b2d5a03d2a0eaa5547368a9864e91f4f8a9b3308d6d583d2769987b31755fffd",
+    "simulation/trainer-wing-swirl.runtime.patch": "c0a45c3d3a7b3e1582e4ae943b6298308234f236688944d2dddf7ad3bbb22541",
+    "simulation/trainer-tail-swirl.runtime.patch": "c6cd5bdfd24fa7b9dbc6501895fa2b9ab2ebb87c82a94874f8d13731a52780a6",
+    "simulation/trainer-fin-swirl-transport.runtime.patch": "5eccd9ff45b4e237742acafe2ba592220ebccf6602c10e592a5e6f9801699144",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/wheel-contact.js": "289c2bb1f356af02a63f9e0e50a761108b3ba6bff2e66b5e2a60cb321876f234",
+    "simulation/runtime/rigid-body.js": "fa1e272336cbbea11483a5cb757fe5f52d0dac8dc03d9f80d122467a6e0f0716",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/calibrated-ground.js": "dbade0253710ff58a21626818cd749be48f88c57ba94edea61683686e0043937",
+    "simulation/runtime/trainer-3d.js": "5ff2b2adf457b4b9d022e471d7943e0c4d4800b9c448ba150624550c09ff122a",
+    "simulation/runtime/trainer-propulsion.js": "18d3aad88f6c89a94cf552b941ad40899f5a2580643cae460a60a2f8a752ffa2",
+    "simulation/runtime/trainer-fin-swirl-transport.js": "c68d87b1a6c5c70d81bdeba5b87e828422460eae2d5ff168b2d5c73101918f8c",
+    "simulation/runtime/flight-actuators.js": "caaebc4a2998538bb61a72df2681039f8c5e12915e09abde4ee4b967196c123d",
+    "docs/trainer-rotation-pitch-handoff.json": "58192f1d12769be0ad385094687000edd68b4d47aa62211f12626d27c3d8e456",
+    "scripts/verify-trainer-350w-initial-climb.mjs": "281eb96bc2e7d7289c74fa29504245cc7c79c46331f43cdeeb16bd29700fd2e1",
+    "simulation/runtime/calm-climb.js": "c932cd1fa2dc9c06025a5b14f736da5cf3f8882bde6c2d569e51adf79172f3f8",
+    "simulation/runtime/aircraft-clearance.js": "46ac1ea4fb03c53b85201a6968d71b6f6944f43a876a16dee514437c383e2f3c",
+    "simulation/runtime/flight-site.js": "1879a64a75d28101e643c46bcbfbab7cc5487745bd81071f8c4a0cdf393d204c",
+    "simulation/runtime/path-guidance.js": "ac5bb6efc910be8a483324bd49f58a8a5da291e64fff036a2bf8828fe764dc75",
+    "simulation/runtime/lateral-allocation.js": "7a332abdcc77f77bf37fba0e55d1263a085f2c9959d31ff26f05eefc2a5ddff8",
+    "simulation/runtime/wind-compensation.js": "2927b2855691174f5d99b0184bfea3fb9720fb10217984ecac98ec87b7441563",
+    "docs/trainer-350w-initial-climb-verification.json": "e1e537a742fb98d6ba225fb48ac2fe47db83e4b9022498d37aa66b278d15e988",
+    "scripts/verify-trainer-350w-centerline.mjs": "8aacb97e2e5207dd54e8272384c9d88ecba49264ad9bab5b10516bb28dea9430",
+    "simulation/trainer-350w-liftoff.runtime.patch": "01ff44c51fa02d52fbea8f058adfb91f4961082461e763801355d438003e8f69",
+    "scripts/stage-trainer-centerline-steering.mjs": "d0da65443670577ed6cf4fbf23288ddf59c81dcb03338e605250c5090975d043",
+    "docs/trainer-350w-centerline-verification.json": "ecf2f31e649e61461c022571e663fbc70528568bc18fd55d6eab54cee14d8a42",
+    "scripts/verify-trainer-350w-obstacle.mjs": "024c6f52d16cc062fd6a682de02d451445e4eb52ae736380a8fe907118c5c91c",
+    "simulation/trainer-350w-centerline.runtime.patch": "53592237c451d53b2f9378abd592dc8d4335596326a1cad15d011f8a02ffbb60",
+    "scripts/benchmark-trainer-high-rpm.mjs": "f68f5ca998abffbb4d1382f477782c0c17bfa4a8a10e29dba803d5a9dbef8933",
+    "docs/trainer-propwash-strength-benchmark.json": "c2e140862f33dc964de5f11dda81b761fd1103a3ba10220e88260edeccc9bdda",
+    "scripts/benchmark-trainer-power-coverage.mjs": "17325a16e56208d99c49e79ef01e045439b914babcdc55b2ecaaf06ebee63af3",
+    "docs/trainer-350w-high-rpm-propeller.json": "9827a804ed7ebf6ce67daedaa81fc20f3a3a0df359462fd4912c18016bbb6ce4",
+    "docs/trainer-350w-power-coverage.json": "44eaaa9ca9d50cee78da04efad1ebbf6b05ac84feb869e54b9d839c28fd26c99",
+    "scripts/benchmark-trainer-installed-power.mjs": "2ca7e036e5769a65ca7d26eef59b14eac864288d6b9586f1ca131991f893c01e",
+    "simulation/runtime/trainer-installation.js": "1b7d4169b94283237f5210c2f738bfe8480cc62042043f9602e3a79b9eb0582e",
+    "simulation/runtime/trainer-propwash-profile.js": "10c0e3983c5a815547e9dcf746ae6869575e2a5be332e537e65215ebfa94f780",
+    "simulation/runtime/trainer-propwash-swirl.js": "968db55e6cdeb756c2d85ea08a170855580e13c61d9b7a4bc1aa780fb09cbcba",
+    "simulation/runtime/trainer-wake-redirection.js": "8ae8aab107b0de8d05f6beaee885730065717a37ac80f913f7253440eb2c25b5",
+    "docs/trainer-350w-obstacle-verification.json": "a9d215e809d58c2b19c1efc3d9ca44dfeb1d0d647d3e892829a3e5aac73d0063",
+    "docs/trainer-350w-installed-power.json": "ba76c47fe03549c11d8aaeb0b8cb89e5bd7b77e5e9526a199be57320a1d18018",
+    "scripts/verify-trainer-350w-bench-power.mjs": "652b3d8bbc83885a74dfc05b231c8093f8c82e9103cad92cc23bc9950e1c6e59",
+    "scripts/stage-trainer-bench-power.mjs": "ef2ae8ed35b924f3e30a1bd3e99dce13bec97fa34a85bc162915ceb9d0a99cf7",
+    "simulation/trainer-bench-power.mjs": "1c721b2feb1c3a448c3650904a4e76384179097278720f98eb92ea959fa78768",
+    "docs/trainer-350w-bench-power-replays.json": "f409ae533dc5cfe5402db0c3e716dc05f8af057fe9a9f020473d876ec1043767",
+    "simulation/trainer-forward-propeller.mjs": "3c8bc948049223036e672c11ab49c62c09cb5f09abb41b7abd8abecd12efc4e7",
+    "scripts/verify-trainer-350w-forward-propeller.mjs": "b8f9f544bc4efcdd7ca48cd837f74fe60a03afc6e0a0ac2241651d7d0a52c8b9"
+  }
+}

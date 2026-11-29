@@ -1,0 +1,721 @@
+{
+  "schemaVersion": 1,
+  "problem4Closed": false,
+  "trainerValidated": false,
+  "comparisonSource": "https://m-selig.ae.illinois.edu/pubs/DetersAnandaSelig-2015-AIAA-2015-2265-LRN-PropSlipstream.pdf#page=16",
+  "replay": {
+    "rotationTriggerMs": 11,
+    "finStationRangeDiameters": [
+      4.5002333204675,
+      4.669617532292477
+    ],
+    "finAreaM2": 0.057299739583333335,
+    "snapshots": [
+      {
+        "targetSpeedMs": 3,
+        "timeS": 0.8699999999999596,
+        "airspeedMs": 3.027135655105071,
+        "reduced": {
+          "rpm": 7224.95674727538,
+          "advanceRatio": 0.08247721884331981,
+          "tipSpeedMs": 115.30518488190125,
+          "shaftTorqueNm": 0.2638991995994472,
+          "carriedTorqueNm": 0.1425055677837015,
+          "swirlPowerW": 1.1703308087143591,
+          "availablePowerW": 59.899500000000046,
+          "stripsImmersed": 8,
+          "immersedAreaFraction": 0.487026703693646,
+          "meanSignedSidewaysSwirlMs": -1.2110265652421894,
+          "peakSidewaysSwirlMs": 1.806053553375795,
+          "peakTangentialMs": 1.9303125510875003,
+          "peakTangentialOverTipSpeed": 0.016740899839539563,
+          "meanAxialIncreaseMs": 10.264411947128417,
+          "meanLocalAheadSpeedMs": 13.291348523214337,
+          "effectiveLeverArmM": 0.8988210445258328,
+          "sideForceN": 1.2210791083227914,
+          "yawNm": -1.097531599591364,
+          "sensitivity": [
+            {
+              "retainedSpeedFraction": 0,
+              "sideForceN": 0,
+              "yawNm": 0
+            },
+            {
+              "retainedSpeedFraction": 0.25,
+              "sideForceN": 0.33728596953610573,
+              "yawNm": -0.3033724056917787
+            },
+            {
+              "retainedSpeedFraction": 0.5,
+              "sideForceN": 0.6650809018075616,
+              "yawNm": -0.5981439004032472
+            },
+            {
+              "retainedSpeedFraction": 0.75,
+              "sideForceN": 0.9587331265468991,
+              "yawNm": -0.8619811871841898
+            },
+            {
+              "retainedSpeedFraction": 1,
+              "sideForceN": 1.2210791083227914,
+              "yawNm": -1.097531599591364
+            }
+          ],
+          "noAxialSpeedup": {
+            "sideForceN": 0.15584102151531484,
+            "yawNm": -0.14028418274414406
+          }
+        },
+        "fullAtSameState": {
+          "rpm": 7224.95674727538,
+          "advanceRatio": 0.08247721884331981,
+          "tipSpeedMs": 115.30518488190125,
+          "shaftTorqueNm": 0.2638991995994472,
+          "carriedTorqueNm": 0.2638991995994472,
+          "swirlPowerW": 4.013480139624002,
+          "availablePowerW": 59.899500000000046,
+          "stripsImmersed": 8,
+          "immersedAreaFraction": 0.487026703693646,
+          "meanSignedSidewaysSwirlMs": -2.2426417874855358,
+          "peakSidewaysSwirlMs": 3.3445436173625835,
+          "peakTangentialMs": 3.57465287238426,
+          "peakTangentialOverTipSpeed": 0.03100166636951771,
+          "meanAxialIncreaseMs": 10.264411947128417,
+          "meanLocalAheadSpeedMs": 13.291348523214337,
+          "effectiveLeverArmM": 0.8980230379187171,
+          "sideForceN": 1.817717103711694,
+          "yawNm": -1.632351835551987,
+          "sensitivity": [
+            {
+              "retainedSpeedFraction": 0,
+              "sideForceN": 0,
+              "yawNm": 0
+            },
+            {
+              "retainedSpeedFraction": 0.25,
+              "sideForceN": 0.6184744553973269,
+              "yawNm": -0.556251984615785
+            },
+            {
+              "retainedSpeedFraction": 0.5,
+              "sideForceN": 1.1455870485620963,
+              "yawNm": -1.0297520315667854
+            },
+            {
+              "retainedSpeedFraction": 0.75,
+              "sideForceN": 1.593084977665638,
+              "yawNm": -1.431512908173757
+            },
+            {
+              "retainedSpeedFraction": 1,
+              "sideForceN": 1.817717103711694,
+              "yawNm": -1.632351835551987
+            }
+          ],
+          "noAxialSpeedup": {
+            "sideForceN": 0.2525209712315181,
+            "yawNm": -0.2272532739705624
+          }
+        }
+      },
+      {
+        "targetSpeedMs": 5,
+        "timeS": 1.1999999999999234,
+        "airspeedMs": 5.029499675510282,
+        "reduced": {
+          "rpm": 8485.281374238573,
+          "advanceRatio": 0.11667735933820947,
+          "tipSpeedMs": 135.41907195506707,
+          "shaftTorqueNm": 0.3099338918370839,
+          "carriedTorqueNm": 0.16736430159202534,
+          "swirlPowerW": 1.3520662020109218,
+          "availablePowerW": 82.62000000000006,
+          "stripsImmersed": 8,
+          "immersedAreaFraction": 0.487026703693646,
+          "meanSignedSidewaysSwirlMs": -1.2012839942140034,
+          "peakSidewaysSwirlMs": 1.791288252022317,
+          "peakTangentialMs": 1.925715767196466,
+          "peakTangentialOverTipSpeed": 0.014220417695931567,
+          "meanAxialIncreaseMs": 10.42948292998467,
+          "meanLocalAheadSpeedMs": 15.45862008566865,
+          "effectiveLeverArmM": 0.8992129703757684,
+          "sideForceN": 1.4147044678299479,
+          "yawNm": -1.272120606721238,
+          "sensitivity": [
+            {
+              "retainedSpeedFraction": 0,
+              "sideForceN": 0,
+              "yawNm": 0
+            },
+            {
+              "retainedSpeedFraction": 0.25,
+              "sideForceN": 0.3527471614951235,
+              "yawNm": -0.3172479834075558
+            },
+            {
+              "retainedSpeedFraction": 0.5,
+              "sideForceN": 0.7145267922734021,
+              "yawNm": -0.6426853422613684
+            },
+            {
+              "retainedSpeedFraction": 0.75,
+              "sideForceN": 1.0778913478567302,
+              "yawNm": -0.9694417208238331
+            },
+            {
+              "retainedSpeedFraction": 1,
+              "sideForceN": 1.4147044678299479,
+              "yawNm": -1.272120606721238
+            }
+          ],
+          "noAxialSpeedup": {
+            "sideForceN": 0.30916745418416414,
+            "yawNm": -0.278140756527048
+          }
+        },
+        "fullAtSameState": {
+          "rpm": 8485.281374238573,
+          "advanceRatio": 0.11667735933820947,
+          "tipSpeedMs": 135.41907195506707,
+          "shaftTorqueNm": 0.3099338918370839,
+          "carriedTorqueNm": 0.3099338918370839,
+          "swirlPowerW": 4.636715370407823,
+          "availablePowerW": 82.62000000000006,
+          "stripsImmersed": 8,
+          "immersedAreaFraction": 0.487026703693646,
+          "meanSignedSidewaysSwirlMs": -2.224599989285191,
+          "peakSidewaysSwirlMs": 3.3172004667079937,
+          "peakTangentialMs": 3.5661403096230844,
+          "peakTangentialOverTipSpeed": 0.026334106844317712,
+          "meanAxialIncreaseMs": 10.42948292998467,
+          "meanLocalAheadSpeedMs": 15.45862008566865,
+          "effectiveLeverArmM": 0.8987807521397377,
+          "sideForceN": 2.3803103160675168,
+          "yawNm": -2.1393770962011396,
+          "sensitivity": [
+            {
+              "retainedSpeedFraction": 0,
+              "sideForceN": 0,
+              "yawNm": 0
+            },
+            {
+              "retainedSpeedFraction": 0.25,
+              "sideForceN": 0.6593345219325619,
+              "yawNm": -0.593035987312981
+            },
+            {
+              "retainedSpeedFraction": 0.5,
+              "sideForceN": 1.3173019155746282,
+              "yawNm": -1.1846070786623142
+            },
+            {
+              "retainedSpeedFraction": 0.75,
+              "sideForceN": 1.8832149486695937,
+              "yawNm": -1.6929384799786442
+            },
+            {
+              "retainedSpeedFraction": 1,
+              "sideForceN": 2.3803103160675168,
+              "yawNm": -2.1393770962011396
+            }
+          ],
+          "noAxialSpeedup": {
+            "sideForceN": 0.46016313490989175,
+            "yawNm": -0.41428101923051247
+          }
+        }
+      },
+      {
+        "targetSpeedMs": 7,
+        "timeS": 1.4999999999998903,
+        "airspeedMs": 7.028213313213798,
+        "reduced": {
+          "rpm": 9486.832980505142,
+          "advanceRatio": 0.14572189744030922,
+          "tipSpeedMs": 151.40312517073266,
+          "shaftTorqueNm": 0.34651662533939337,
+          "carriedTorqueNm": 0.18711897768327243,
+          "swirlPowerW": 1.4752631094637274,
+          "availablePowerW": 103.27500000000009,
+          "stripsImmersed": 8,
+          "immersedAreaFraction": 0.487026703693646,
+          "meanSignedSidewaysSwirlMs": -1.2525640586834348,
+          "peakSidewaysSwirlMs": 1.8632159570775169,
+          "peakTangentialMs": 1.9249545233868364,
+          "peakTangentialOverTipSpeed": 0.012714100327956402,
+          "meanAxialIncreaseMs": 10.792120740342282,
+          "meanLocalAheadSpeedMs": 17.814692080219352,
+          "effectiveLeverArmM": 0.8996816942134117,
+          "sideForceN": 1.6720902410940006,
+          "yawNm": -1.5043489809851625,
+          "sensitivity": [
+            {
+              "retainedSpeedFraction": 0,
+              "sideForceN": 0,
+              "yawNm": 0
+            },
+            {
+              "retainedSpeedFraction": 0.25,
+              "sideForceN": 0.4346225729752411,
+              "yawNm": -0.390878549830299
+            },
+            {
+              "retainedSpeedFraction": 0.5,
+              "sideForceN": 0.830404489485293,
+              "yawNm": -0.7469220576557646
+            },
+            {
+              "retainedSpeedFraction": 0.75,
+              "sideForceN": 1.242145052698214,
+              "yawNm": -1.1174554838787791
+            },
+            {
+              "retainedSpeedFraction": 1,
+              "sideForceN": 1.6720902410940006,
+              "yawNm": -1.5043489809851625
+            }
+          ],
+          "noAxialSpeedup": {
+            "sideForceN": 0.5631824184310324,
+            "yawNm": -0.5068510492873425
+          }
+        },
+        "fullAtSameState": {
+          "rpm": 9486.832980505142,
+          "advanceRatio": 0.14572189744030922,
+          "tipSpeedMs": 151.40312517073266,
+          "shaftTorqueNm": 0.34651662533939337,
+          "carriedTorqueNm": 0.34651662533939337,
+          "swirlPowerW": 5.05920133560949,
+          "availablePowerW": 103.27500000000009,
+          "stripsImmersed": 8,
+          "immersedAreaFraction": 0.487026703693646,
+          "meanSignedSidewaysSwirlMs": -2.3195630716359905,
+          "peakSidewaysSwirlMs": 3.45039992051392,
+          "peakTangentialMs": 3.564730598864512,
+          "peakTangentialOverTipSpeed": 0.023544630236956302,
+          "meanAxialIncreaseMs": 10.792120740342282,
+          "meanLocalAheadSpeedMs": 17.814692080219352,
+          "effectiveLeverArmM": 0.8994314056001376,
+          "sideForceN": 2.939697340063278,
+          "yawNm": -2.6440561106121,
+          "sensitivity": [
+            {
+              "retainedSpeedFraction": 0,
+              "sideForceN": 0,
+              "yawNm": 0
+            },
+            {
+              "retainedSpeedFraction": 0.25,
+              "sideForceN": 0.772749280855635,
+              "yawNm": -0.6950500996137283
+            },
+            {
+              "retainedSpeedFraction": 0.5,
+              "sideForceN": 1.5434586629496034,
+              "yawNm": -1.388608638930433
+            },
+            {
+              "retainedSpeedFraction": 0.75,
+              "sideForceN": 2.2885024026144385,
+              "yawNm": -2.0587248659641983
+            },
+            {
+              "retainedSpeedFraction": 1,
+              "sideForceN": 2.939697340063278,
+              "yawNm": -2.6440561106121
+            }
+          ],
+          "noAxialSpeedup": {
+            "sideForceN": 0.7291039731927866,
+            "yawNm": -0.6562988291526423
+          }
+        }
+      }
+    ]
+  },
+  "archive": [
+    {
+      "id": "propwash",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.027135655105071,
+      "peakTangentialMs": 1.9303125510875003,
+      "finSideForceN": 1.2210791083227914,
+      "finYawNm": -1.097531599591364
+    },
+    {
+      "id": "propwash",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.029499675510282,
+      "peakTangentialMs": 1.925715767196466,
+      "finSideForceN": 1.4147044678299479,
+      "finYawNm": -1.272120606721238
+    },
+    {
+      "id": "propwash",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.028213313213798,
+      "peakTangentialMs": 1.9249545233868364,
+      "finSideForceN": 1.6720902410940006,
+      "finYawNm": -1.5043489809851625
+    },
+    {
+      "id": "propwash",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.027135792719041,
+      "peakTangentialMs": 1.9303125415163296,
+      "finSideForceN": 1.2210791086722899,
+      "finYawNm": -1.0975315999396444
+    },
+    {
+      "id": "propwash",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.02949979905439,
+      "peakTangentialMs": 1.9257157602933146,
+      "finSideForceN": 1.4147044694378232,
+      "finYawNm": -1.2721206082087861
+    },
+    {
+      "id": "propwash",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.028213422680282,
+      "peakTangentialMs": 1.9249545171629243,
+      "finSideForceN": 1.6720902470922483,
+      "finYawNm": -1.504348986437368
+    },
+    {
+      "id": "propwash",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.0153614354758296,
+      "peakTangentialMs": 3.519467574867738,
+      "finSideForceN": 1.910416469210426,
+      "finYawNm": -1.7159260286379587
+    },
+    {
+      "id": "propwash",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.021464530810028,
+      "peakTangentialMs": 3.5745426345107827,
+      "finSideForceN": 2.508387450988358,
+      "finYawNm": -2.2543337480168413
+    },
+    {
+      "id": "propwash",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.016082819372746,
+      "peakTangentialMs": 3.5711827017143256,
+      "finSideForceN": 2.9831162684274015,
+      "finYawNm": -2.682169165207661
+    },
+    {
+      "id": "propwash",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.015361608576987,
+      "peakTangentialMs": 3.5194675535270474,
+      "finSideForceN": 1.910416485672214,
+      "finYawNm": -1.7159260435648402
+    },
+    {
+      "id": "propwash",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.021464687348476,
+      "peakTangentialMs": 3.574542624273232,
+      "finSideForceN": 2.5083874845620677,
+      "finYawNm": -2.2543337783045962
+    },
+    {
+      "id": "propwash",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.016082952711313,
+      "peakTangentialMs": 3.5711826884509597,
+      "finSideForceN": 2.9831162028807965,
+      "finYawNm": -2.682169106133167
+    },
+    {
+      "id": "combined",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.027135655105071,
+      "peakTangentialMs": 1.9303125510875003,
+      "finSideForceN": 1.2210791083227914,
+      "finYawNm": -1.097531599591364
+    },
+    {
+      "id": "combined",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.029499675510282,
+      "peakTangentialMs": 1.925715767196466,
+      "finSideForceN": 1.4147044678299479,
+      "finYawNm": -1.272120606721238
+    },
+    {
+      "id": "combined",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.028213313213798,
+      "peakTangentialMs": 1.9249545233868364,
+      "finSideForceN": 1.6720902410940006,
+      "finYawNm": -1.5043489809851625
+    },
+    {
+      "id": "combined",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.027135792719041,
+      "peakTangentialMs": 1.9303125415163296,
+      "finSideForceN": 1.2210791086722899,
+      "finYawNm": -1.0975315999396444
+    },
+    {
+      "id": "combined",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.02949979905439,
+      "peakTangentialMs": 1.9257157602933146,
+      "finSideForceN": 1.4147044694378232,
+      "finYawNm": -1.2721206082087861
+    },
+    {
+      "id": "combined",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.028213422680282,
+      "peakTangentialMs": 1.9249545171629243,
+      "finSideForceN": 1.6720902470922483,
+      "finYawNm": -1.504348986437368
+    },
+    {
+      "id": "combined",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.0153614354758296,
+      "peakTangentialMs": 3.519467574867738,
+      "finSideForceN": 1.910416469210426,
+      "finYawNm": -1.7159260286379587
+    },
+    {
+      "id": "combined",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.021464530810028,
+      "peakTangentialMs": 3.5745426345107827,
+      "finSideForceN": 2.508387450988358,
+      "finYawNm": -2.2543337480168413
+    },
+    {
+      "id": "combined",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.016082819372746,
+      "peakTangentialMs": 3.5711827017143256,
+      "finSideForceN": 2.9831162684274015,
+      "finYawNm": -2.682169165207661
+    },
+    {
+      "id": "combined",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.015361608576987,
+      "peakTangentialMs": 3.5194675535270474,
+      "finSideForceN": 1.910416485672214,
+      "finYawNm": -1.7159260435648402
+    },
+    {
+      "id": "combined",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.021464687348476,
+      "peakTangentialMs": 3.574542624273232,
+      "finSideForceN": 2.5083874845620677,
+      "finYawNm": -2.2543337783045962
+    },
+    {
+      "id": "combined",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.016082952711313,
+      "peakTangentialMs": 3.5711826884509597,
+      "finSideForceN": 2.9831162028807965,
+      "finYawNm": -2.682169106133167
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.027135655105071,
+      "peakTangentialMs": 1.9303125510875003,
+      "finSideForceN": 1.2210791083227914,
+      "finYawNm": -1.097531599591364
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.029499675510282,
+      "peakTangentialMs": 1.925715767196466,
+      "finSideForceN": 1.4147044678299479,
+      "finYawNm": -1.272120606721238
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 0.54,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.009487240300559,
+      "peakTangentialMs": 1.8593954956392946,
+      "finSideForceN": 1.5608324602871142,
+      "finYawNm": -1.4042839211964138
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.027135792719041,
+      "peakTangentialMs": 1.9303125415163296,
+      "finSideForceN": 1.2210791086722899,
+      "finYawNm": -1.0975315999396444
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.02949979905439,
+      "peakTangentialMs": 1.9257157602933146,
+      "finSideForceN": 1.4147044694378232,
+      "finYawNm": -1.2721206082087861
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 0.54,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.009487332550025,
+      "peakTangentialMs": 1.8593954902256753,
+      "finSideForceN": 1.560832464186811,
+      "finYawNm": -1.404283924751383
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.0153614354758296,
+      "peakTangentialMs": 3.519467574867738,
+      "finSideForceN": 1.910416469210426,
+      "finYawNm": -1.7159260286379587
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.021464530810028,
+      "peakTangentialMs": 3.5745426345107827,
+      "finSideForceN": 2.508387450988358,
+      "finYawNm": -2.2543337480168413
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 1,
+      "contactStepS": 0.0005,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.000056378090348,
+      "peakTangentialMs": 3.4549507294977033,
+      "finSideForceN": 2.7058217363948844,
+      "finYawNm": -2.4327973832922822
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 3,
+      "airspeedMs": 3.015361608576987,
+      "peakTangentialMs": 3.5194675535270474,
+      "finSideForceN": 1.910416485672214,
+      "finYawNm": -1.7159260435648402
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 5,
+      "airspeedMs": 5.021464687348476,
+      "peakTangentialMs": 3.574542624273232,
+      "finSideForceN": 2.5083874845620677,
+      "finYawNm": -2.2543337783045962
+    },
+    {
+      "id": "combined-350w",
+      "fraction": 1,
+      "contactStepS": 0.00025,
+      "targetSpeedMs": 7,
+      "airspeedMs": 7.000056488970582,
+      "peakTangentialMs": 3.4549507157314236,
+      "finSideForceN": 2.7058216634474612,
+      "finYawNm": -2.4327973175906163
+    }
+  ],
+  "sourceSha256": {
+    "docs/trainer-tail-swirl-verification.json": "9b8cbe9627cb8a0a477d0a833837c5ffd0c8eef42a0624331489cd131fcd04d4",
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/data/trainer-swirl-polar-v1.json": "84cc0295d5e162e65a6aa3b679e20ba5d2e3cbd2f3c56116103b74aac4c9be7e",
+    "simulation/data/trainer-tail-swirl-polar-v1.json": "fe47ee6e7d5ff5110b827d15dc893ca4cacd70b2517110c80a9dcaa356a36165",
+    "scripts/audit-trainer-fin-swirl.mjs": "03ed8a100e0b9459c7f38ccba503837a6ab820745df1f7a1fe3daebf343242b0",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "simulation/data/trainer-ground-effect-v1.json": "575f3a44105bcf92f2f7fbb626dc730784964f82a861f61e6c1fcaa45632d2c5",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/trainer-ground-effect.runtime.patch": "f02f4d952729b970b52e25fe9badc370376cb74961219033964609b0ca2a7516",
+    "simulation/trainer-installation.runtime.patch": "9fc77696fa84650e44d9733ab6153c31cf28943572568d5720bcc806093573c0",
+    "simulation/trainer-low-advance-wake.runtime.patch": "45e99c93b0f6a20908fb8de9ec6c48c3c18d3f68674890befc34fc99ec09b1de",
+    "simulation/trainer-wake-redirection.runtime.patch": "b2d5a03d2a0eaa5547368a9864e91f4f8a9b3308d6d583d2769987b31755fffd",
+    "simulation/trainer-wing-swirl.runtime.patch": "c0a45c3d3a7b3e1582e4ae943b6298308234f236688944d2dddf7ad3bbb22541",
+    "simulation/trainer-tail-swirl.runtime.patch": "c6cd5bdfd24fa7b9dbc6501895fa2b9ab2ebb87c82a94874f8d13731a52780a6",
+    "simulation/runtime/trainer-installation.js": "1b7d4169b94283237f5210c2f738bfe8480cc62042043f9602e3a79b9eb0582e",
+    "simulation/runtime/trainer-tail-swirl.js": "ec7f29742cedb45dfb1467cbcc18a616f39d9e98f7e9da449cb89ec4b03a04ea",
+    "simulation/runtime/trainer-propwash-swirl.js": "968db55e6cdeb756c2d85ea08a170855580e13c61d9b7a4bc1aa780fb09cbcba",
+    "simulation/runtime/trainer-propwash-profile.js": "10c0e3983c5a815547e9dcf746ae6869575e2a5be332e537e65215ebfa94f780",
+    "simulation/runtime/trainer-wake-redirection.js": "8ae8aab107b0de8d05f6beaee885730065717a37ac80f913f7253440eb2c25b5"
+  }
+}

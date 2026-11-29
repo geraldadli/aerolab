@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "component": "APC Thin Electric 12 x 6",
+  "dataset": "UIUC Propeller Database Volume 4",
+  "scope": "Shaft-driven propeller coefficient interpolation in forward flow under wind-tunnel conditions",
+  "training": [
+    {
+      "rpm": 3040,
+      "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0630od_3040.txt",
+      "sourceSha256": "9c4a5f792437654f53e3f82f21dbc9e03aca8fb2ac9161b215d24d9143a101f7",
+      "uniqueMeasurements": 14
+    },
+    {
+      "rpm": 5007,
+      "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0632od_5007.txt",
+      "sourceSha256": "ceca8efee96a894dff65eefff9da84e174de5174f71908d6f468687bc7da078b",
+      "uniqueMeasurements": 16
+    },
+    {
+      "rpm": 6044,
+      "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0635od_6044.txt",
+      "sourceSha256": "7e969b7089fc74ac373cefde1fd7c1297938b79457dd1efb6e0876d9fbde6d85",
+      "uniqueMeasurements": 18
+    }
+  ],
+  "heldOut": {
+    "rpm": 4030,
+    "url": "https://m-selig.ae.illinois.edu/props/volume-4/data/apce_12x6_0631od_4030.txt",
+    "sourceSha256": "9cd03ff9d82859758b8c8ebcfc3808dd7df5fbae5f0ca44b49346a6b3c100991",
+    "uniqueMeasurements": 17
+  },
+  "interpolationBracketsRpm": [
+    3040,
+    5007
+  ],
+  "advanceRatioDomain": [
+    0.151095,
+    0.47289
+  ],
+  "holdoutPointsCompared": 11,
+  "outsideDomain": 6,
+  "errors": {
+    "thrustCoefficient": {
+      "meanAbsolute": 0.0006563665447863329,
+      "maximumAbsolute": 0.001675013325989294,
+      "meanPercentage": 1.203155476560472
+    },
+    "powerCoefficient": {
+      "meanAbsolute": 0.00027368359773978187,
+      "maximumAbsolute": 0.0004955120110152755,
+      "meanPercentage": 1.0659255782864305
+    }
+  },
+  "results": [
+    {
+      "advanceRatio": 0.17154,
+      "absoluteError": {
+        "thrustCoefficient": 0.001675013325989294,
+        "powerCoefficient": 0.0004955120110152755
+      }
+    },
+    {
+      "advanceRatio": 0.200697,
+      "absoluteError": {
+        "thrustCoefficient": 0.00114539644871961,
+        "powerCoefficient": 0.00040065890057093545
+      }
+    },
+    {
+      "advanceRatio": 0.231072,
+      "absoluteError": {
+        "thrustCoefficient": 0.0004689955853914435,
+        "powerCoefficient": 0.0002199476751957724
+      }
+    },
+    {
+      "advanceRatio": 0.260973,
+      "absoluteError": {
+        "thrustCoefficient": 0.0004975601850046862,
+        "powerCoefficient": 0.00003583709148156228
+      }
+    },
+    {
+      "advanceRatio": 0.292675,
+      "absoluteError": {
+        "thrustCoefficient": 0.0009652158764785201,
+        "powerCoefficient": 0.00028978038138259207
+      }
+    },
+    {
+      "advanceRatio": 0.322648,
+      "absoluteError": {
+        "thrustCoefficient": 0.00014370860010095438,
+        "powerCoefficient": 0.00007456007743761317
+      }
+    },
+    {
+      "advanceRatio": 0.350825,
+      "absoluteError": {
+        "thrustCoefficient": 0.0002499799876026776,
+        "powerCoefficient": 0.00014037779924875107
+      }
+    },
+    {
+      "advanceRatio": 0.383269,
+      "absoluteError": {
+        "thrustCoefficient": 0.0005882495403668891,
+        "powerCoefficient": 0.00034875418661085844
+      }
+    },
+    {
+      "advanceRatio": 0.413065,
+      "absoluteError": {
+        "thrustCoefficient": 0.0007545019912305537,
+        "powerCoefficient": 0.0003966148933398188
+      }
+    },
+    {
+      "advanceRatio": 0.444427,
+      "absoluteError": {
+        "thrustCoefficient": 0.0002948004118932951,
+        "powerCoefficient": 0.0002632267429201196
+      }
+    },
+    {
+      "advanceRatio": 0.470744,
+      "absoluteError": {
+        "thrustCoefficient": 0.0004366100398717383,
+        "powerCoefficient": 0.0003452498159343016
+      }
+    }
+  ],
+  "trainerValidated": false
+}

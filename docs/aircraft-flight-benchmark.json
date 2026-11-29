@@ -1,0 +1,1423 @@
+{
+  "generatedAt": "2026-11-16T11:09:28.259Z",
+  "caseId": "trainer-takeoff",
+  "provenance": {
+    "aerosandboxVersion": "4.2.10",
+    "neuralfoilVersion": "0.3.3",
+    "repository": "https://github.com/peterdsharpe/AeroSandbox",
+    "example": "https://github.com/peterdsharpe/AeroSandbox/blob/master/docs/book/06-aircraft-aerodynamics.qmd",
+    "modelSourceSha256": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4",
+    "solver": "AeroBuildup; incompressible whole-aircraft coefficients; log(Re)/angle/elevator interpolation",
+    "designSourceSha256": "04a1c797c51c3b7e1051bc93b910968d616032ca515de9ba2a3a2ab0e7a86edf"
+  },
+  "conditions": {
+    "temperatureC": 15,
+    "altitudeM": 0,
+    "headwindMs": 0,
+    "payloadKg": 0,
+    "airspeedMs": 15,
+    "availableDistanceM": 100
+  },
+  "optimization": {
+    "caseId": "trainer-takeoff",
+    "conditions": {
+      "temperatureC": 15,
+      "altitudeM": 0,
+      "headwindMs": 0,
+      "payloadKg": 0,
+      "airspeedMs": 15,
+      "availableDistanceM": 100
+    },
+    "selectedId": "s2.0-c0.9-p450",
+    "feasible": true,
+    "feasibleCount": 27,
+    "evaluations": [
+      {
+        "id": "s1.6-c0.9-p300",
+        "distanceM": 53.078227979297935,
+        "energyWh": 0.43087162669515644,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c0.9-p350",
+        "distanceM": 51.003185515500654,
+        "energyWh": 0.46293001820536545,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c0.9-p450",
+        "distanceM": 48.31061270753198,
+        "energyWh": 0.5261402384788777,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c1.0-p300",
+        "distanceM": 53.84524384044413,
+        "energyWh": 0.44194301651300477,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c1.0-p350",
+        "distanceM": 51.6288748669098,
+        "energyWh": 0.4739649854489385,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c1.0-p450",
+        "distanceM": 48.42780763573558,
+        "energyWh": 0.5361616758409928,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c1.1-p300",
+        "distanceM": 54.42297982981072,
+        "energyWh": 0.45308474282925243,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c1.1-p350",
+        "distanceM": 52.78784574023723,
+        "energyWh": 0.4869018856585892,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.6-c1.1-p450",
+        "distanceM": 49.56764335719829,
+        "energyWh": 0.5501492589030793,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c0.9-p300",
+        "distanceM": 51.82525059301121,
+        "energyWh": 0.4357163371517978,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c0.9-p350",
+        "distanceM": 49.69873344055642,
+        "energyWh": 0.4675344155869592,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c0.9-p450",
+        "distanceM": 47.45090306053118,
+        "energyWh": 0.5318888230936113,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c1.0-p300",
+        "distanceM": 52.68093703544103,
+        "energyWh": 0.4480257589894579,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "original",
+        "distanceM": 50.580398622633254,
+        "energyWh": 0.48025991529388884,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c1.0-p450",
+        "distanceM": 47.59262179347373,
+        "energyWh": 0.5431430240604137,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c1.1-p300",
+        "distanceM": 53.187170424718445,
+        "energyWh": 0.46012617982168086,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c1.1-p350",
+        "distanceM": 51.67024628402118,
+        "energyWh": 0.4940067044523957,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s1.8-c1.1-p450",
+        "distanceM": 48.66916531751316,
+        "energyWh": 0.5579659224702943,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c0.9-p300",
+        "distanceM": 51.26583231436771,
+        "energyWh": 0.4424999661599772,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c0.9-p350",
+        "distanceM": 49.499350114760574,
+        "energyWh": 0.47524401194726484,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c0.9-p450",
+        "distanceM": 46.8620575679964,
+        "energyWh": 0.5387509307292124,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c1.0-p300",
+        "distanceM": 51.79788821390474,
+        "energyWh": 0.4552589248809161,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c1.0-p350",
+        "distanceM": 49.73781022442794,
+        "energyWh": 0.4875536522348788,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c1.0-p450",
+        "distanceM": 47.00042712275888,
+        "energyWh": 0.5513239735861649,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c1.1-p300",
+        "distanceM": 52.38438833231347,
+        "energyWh": 0.4687360623848351,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c1.1-p350",
+        "distanceM": 51.03170867123847,
+        "energyWh": 0.5028634612094327,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      },
+      {
+        "id": "s2.0-c1.1-p450",
+        "distanceM": 48.004502876180844,
+        "energyWh": 0.5670023203004609,
+        "passes": true,
+        "flightEligible": true,
+        "reason": "All model checks met."
+      }
+    ],
+    "message": "Best of the checked designs."
+  },
+  "original": {
+    "id": "original",
+    "model": {
+      "name": "Original trainer",
+      "emptyMassKg": 2.2,
+      "components": [
+        {
+          "name": "Wing",
+          "mass": 0.55,
+          "x": 0.12,
+          "z": 0.05,
+          "iyy": 0.006
+        },
+        {
+          "name": "Fuselage",
+          "mass": 0.52,
+          "x": 0.28,
+          "z": 0,
+          "iyy": 0.09
+        },
+        {
+          "name": "Tail and boom",
+          "mass": 0.13,
+          "x": 1,
+          "z": 0.08,
+          "iyy": 0.001
+        },
+        {
+          "name": "Battery",
+          "mass": 0.55,
+          "x": -0.05000000000000013,
+          "z": -0.014999999999999998,
+          "iyy": 0.002
+        },
+        {
+          "name": "Motor and propeller",
+          "mass": 0.18,
+          "x": -0.35,
+          "z": 0,
+          "iyy": 0.0004
+        },
+        {
+          "name": "Landing gear",
+          "mass": 0.16,
+          "x": 0.17,
+          "z": -0.12,
+          "iyy": 0.001
+        },
+        {
+          "name": "Avionics",
+          "mass": 0.11,
+          "x": 0.1,
+          "z": 0.01,
+          "iyy": 0.00020000000000000004
+        }
+      ],
+      "cgM": [
+        0.13149999999999998,
+        0,
+        0.005250000000000003
+      ],
+      "pitchInertiaKgM2": 0.27497916250000004,
+      "wingAreaM2": 0.54083285346619,
+      "spanM": 1.803105277101007,
+      "chordM": 0.3017777777777778,
+      "gearXMetres": 0.17,
+      "cgHeightM": 0.18,
+      "gearDragCoefficient": 0.012,
+      "maxElectricalPowerW": 350,
+      "motorEfficiency": 0.85,
+      "propellerFigureOfMerit": 0.7,
+      "propellerDiameterM": 0.3048,
+      "batteryWh": 74,
+      "usableBatteryFraction": 0.8,
+      "avionicsPowerW": 5,
+      "rollingFriction": 0.035,
+      "geometry": {
+        "wing": [
+          [
+            0,
+            0,
+            0.05,
+            0.34
+          ],
+          [
+            0.04,
+            0.9,
+            0.1,
+            0.26
+          ]
+        ],
+        "horizontalTail": [
+          [
+            0.92,
+            0,
+            0.03,
+            0.18
+          ],
+          [
+            0.97,
+            0.35,
+            0.045,
+            0.14
+          ]
+        ],
+        "verticalTail": [
+          [
+            0.96,
+            0,
+            0.03,
+            0.22
+          ],
+          [
+            1.04,
+            0,
+            0.30000000000000004,
+            0.12
+          ]
+        ],
+        "fuselage": [
+          [
+            -0.45,
+            0.004
+          ],
+          [
+            -0.3,
+            0.055
+          ],
+          [
+            0,
+            0.075
+          ],
+          [
+            0.4,
+            0.055
+          ],
+          [
+            0.8,
+            0.025
+          ],
+          [
+            1.15,
+            0.008
+          ]
+        ]
+      },
+      "pitchDampingCmq": -14.100911937825497,
+      "structure": {
+        "loadFactor": 3.8,
+        "allowableStressPa": 200000000,
+        "sparOuterM": 0.014,
+        "sparInnerM": 0.012,
+        "sectionModulusM3": 1.2398071007916866e-7
+      },
+      "batteryPlacementOK": true,
+      "minimumCnb": 0.07454894851432269
+    },
+    "conditions": {
+      "temperatureC": 15,
+      "altitudeM": 0,
+      "headwindMs": 0,
+      "payloadKg": 0,
+      "airspeedMs": 15,
+      "availableDistanceM": 100
+    },
+    "takeoff": {
+      "ok": true,
+      "timeS": 4.870241394529481,
+      "distanceM": 50.580398622633254,
+      "liftoff": {
+        "timeS": 1.490000000000001,
+        "distanceM": 8.344773791965292,
+        "airspeedMs": 10.303404639762256,
+        "groundspeedMs": 10.303404639762256
+      },
+      "rotation": {
+        "timeS": 1.1600000000000008,
+        "distanceM": 5.236646263608016,
+        "airspeedMs": 8.438365816888068
+      },
+      "rotationSpeed": 8.438144302368164,
+      "climbSpeed": 9.53877182006836,
+      "minSpeed": 7.337516784667969,
+      "energyWh": 0.48025991529388884,
+      "peakAlpha": 4.665352557018323,
+      "fitsDistance": true,
+      "distanceMarginM": 49.419601377366746
+    },
+    "balanced": {
+      "ok": true,
+      "elevatorDeg": 1.2512881652849193,
+      "CL": 0.29018718450654063,
+      "CD": 0.03336892662757743,
+      "Cm": -1.734723475976807e-18,
+      "saturated": false,
+      "alphaDeg": -1.2448433397803456,
+      "liftN": 21.628674850901195,
+      "dragN": 2.4871038511874186,
+      "thrustN": 2.4876909801268643,
+      "residualN": -9.652865173848113e-10,
+      "airspeedMs": 15,
+      "groundspeedMs": 15,
+      "reynolds": 309907.4557538469,
+      "weightN": 21.57463,
+      "pitchMomentNm": -3.901837649397849e-17,
+      "motorPowerW": 66.3795699911103,
+      "batteryPowerW": 71.3795699911103,
+      "poweredFeasible": true,
+      "throttle": 0.18965591426031514,
+      "enduranceMinutes": 49.762137827985946
+    },
+    "assessment": {
+      "state": "good",
+      "passes": true,
+      "flightEligible": true,
+      "reason": "All model checks met.",
+      "checks": [
+        {
+          "name": "Balanced flight",
+          "ok": true,
+          "reason": "Level-flight power limit exceeded."
+        },
+        {
+          "name": "Wing strength",
+          "ok": true,
+          "reason": "Payload exceeds the simplified wing bending limit."
+        },
+        {
+          "name": "Stability & balance",
+          "ok": true,
+          "reason": "Stability or battery-position limit exceeded."
+        },
+        {
+          "name": "Controlled takeoff",
+          "ok": true,
+          "reason": "Takeoff did not complete."
+        },
+        {
+          "name": "Obstacle clearance",
+          "ok": true,
+          "reason": "Needs more distance to clear 15 m."
+        }
+      ],
+      "staticMargin": 0.4104239472244324,
+      "strengthMargin": 0.3419182663254492,
+      "stressPa": 149040373.7834618,
+      "climbRateMs": 5.506137996569138
+    }
+  },
+  "optimized": {
+    "id": "s2.0-c0.9-p450",
+    "model": {
+      "name": "Trainer 2.0 m / 450 W",
+      "emptyMassKg": 2.250517965175449,
+      "components": [
+        {
+          "name": "Wing",
+          "mass": 0.5621236107930221,
+          "x": 0.12,
+          "z": 0.05,
+          "iyy": 0.006132257572287513
+        },
+        {
+          "name": "Fuselage",
+          "mass": 0.52,
+          "x": 0.28,
+          "z": 0,
+          "iyy": 0.09
+        },
+        {
+          "name": "Tail and boom",
+          "mass": 0.1169657829538558,
+          "x": 1,
+          "z": 0.08,
+          "iyy": 0.0008997367919527369
+        },
+        {
+          "name": "Battery",
+          "mass": 0.55,
+          "x": 0.01585908394827827,
+          "z": -0.01372404337961537,
+          "iyy": 0.002
+        },
+        {
+          "name": "Motor and propeller",
+          "mass": 0.23142857142857143,
+          "x": -0.35,
+          "z": 0,
+          "iyy": 0.0005142857142857144
+        },
+        {
+          "name": "Landing gear",
+          "mass": 0.16,
+          "x": 0.17,
+          "z": -0.12,
+          "iyy": 0.001
+        },
+        {
+          "name": "Avionics",
+          "mass": 0.11,
+          "x": 0.1,
+          "z": 0.01,
+          "iyy": 0.00020000000000000004
+        }
+      ],
+      "cgM": [
+        0.13149999999999998,
+        0,
+        0.005250000000000003
+      ],
+      "pitchInertiaKgM2": 0.2663809068316685,
+      "wingAreaM2": 0.5406746850670161,
+      "spanM": 2.002765481629314,
+      "chordM": 0.2716,
+      "gearXMetres": 0.17,
+      "cgHeightM": 0.18,
+      "gearDragCoefficient": 0.012,
+      "maxElectricalPowerW": 450,
+      "motorEfficiency": 0.85,
+      "propellerFigureOfMerit": 0.7,
+      "propellerDiameterM": 0.3048,
+      "batteryWh": 74,
+      "usableBatteryFraction": 0.8,
+      "avionicsPowerW": 5,
+      "rollingFriction": 0.035,
+      "geometry": {
+        "wing": [
+          [
+            0,
+            0,
+            0.05,
+            0.30600000000000005
+          ],
+          [
+            0.04,
+            1,
+            0.1,
+            0.234
+          ]
+        ],
+        "horizontalTail": [
+          [
+            0.92,
+            0,
+            0.03,
+            0.17076299364909248
+          ],
+          [
+            0.97,
+            0.3320391543176798,
+            0.045,
+            0.13281566172707193
+          ]
+        ],
+        "verticalTail": [
+          [
+            0.96,
+            0,
+            0.03,
+            0.23190036174568116
+          ],
+          [
+            1.04,
+            0,
+            0.31460498941515413,
+            0.12649110640673517
+          ]
+        ],
+        "fuselage": [
+          [
+            -0.45,
+            0.004
+          ],
+          [
+            -0.3,
+            0.055
+          ],
+          [
+            0,
+            0.075
+          ],
+          [
+            0.4,
+            0.055
+          ],
+          [
+            0.8,
+            0.025
+          ],
+          [
+            1.15,
+            0.008
+          ]
+        ]
+      },
+      "pitchDampingCmq": -15.973619839933882,
+      "structure": {
+        "loadFactor": 3.8,
+        "allowableStressPa": 200000000,
+        "sparOuterM": 0.014,
+        "sparInnerM": 0.012,
+        "sectionModulusM3": 1.2398071007916866e-7
+      },
+      "batteryPlacementOK": true,
+      "minimumCnb": 0.07352622298498848
+    },
+    "conditions": {
+      "temperatureC": 15,
+      "altitudeM": 0,
+      "headwindMs": 0,
+      "payloadKg": 0,
+      "airspeedMs": 15,
+      "availableDistanceM": 100
+    },
+    "takeoff": {
+      "ok": true,
+      "timeS": 4.26264472664866,
+      "distanceM": 46.8620575679964,
+      "liftoff": {
+        "timeS": 1.310000000000001,
+        "distanceM": 7.578100310686188,
+        "airspeedMs": 10.671090148595795,
+        "groundspeedMs": 10.671090148595795
+      },
+      "rotation": {
+        "timeS": 0.9800000000000006,
+        "distanceM": 4.403691990580201,
+        "airspeedMs": 8.441597976188266
+      },
+      "rotationSpeed": 8.376131057739258,
+      "climbSpeed": 9.468669891357422,
+      "minSpeed": 7.283592224121094,
+      "energyWh": 0.5387509307292124,
+      "peakAlpha": 6.075812660827269,
+      "fitsDistance": true,
+      "distanceMarginM": 53.1379424320036
+    },
+    "balanced": {
+      "ok": true,
+      "elevatorDeg": 1.5331651796152033,
+      "CL": 0.2969668331578681,
+      "CD": 0.0329571825355081,
+      "Cm": -1.5612511283791264e-17,
+      "saturated": false,
+      "alphaDeg": -1.3406520651187748,
+      "liftN": 22.127512829228987,
+      "dragN": 2.4556967241591616,
+      "thrustN": 2.4563691288248006,
+      "residualN": -1.3190906145155168e-9,
+      "airspeedMs": 15,
+      "groundspeedMs": 15,
+      "reynolds": 278916.7101784622,
+      "weightN": 22.07004200318782,
+      "pitchMomentNm": -3.1595642004506655e-16,
+      "motorPowerW": 65.50059932429062,
+      "batteryPowerW": 70.50059932429062,
+      "poweredFeasible": true,
+      "throttle": 0.14555688738731248,
+      "enduranceMinutes": 50.382550418634196
+    },
+    "assessment": {
+      "state": "good",
+      "passes": true,
+      "flightEligible": true,
+      "reason": "All model checks met.",
+      "checks": [
+        {
+          "name": "Balanced flight",
+          "ok": true,
+          "reason": "Level-flight power limit exceeded."
+        },
+        {
+          "name": "Wing strength",
+          "ok": true,
+          "reason": "Payload exceeds the simplified wing bending limit."
+        },
+        {
+          "name": "Stability & balance",
+          "ok": true,
+          "reason": "Stability or battery-position limit exceeded."
+        },
+        {
+          "name": "Controlled takeoff",
+          "ok": true,
+          "reason": "Takeoff did not complete."
+        },
+        {
+          "name": "Obstacle clearance",
+          "ok": true,
+          "reason": "Needs more distance to clear 15 m."
+        }
+      ],
+      "staticMargin": 0.36376810595884035,
+      "strengthMargin": 0.18101998884014336,
+      "stressPa": 169345143.93479156,
+      "climbRateMs": 6.203514761427615
+    }
+  },
+  "scenarios": [
+    {
+      "id": "selected",
+      "name": "Your conditions",
+      "conditions": {
+        "temperatureC": 15,
+        "altitudeM": 0,
+        "headwindMs": 0,
+        "payloadKg": 0,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 50.580398622633254,
+        "energyWh": 0.48025991529388884,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.4104239472244324,
+          "strengthMargin": 0.3419182663254492,
+          "stressPa": 149040373.7834618,
+          "climbRateMs": 5.506137996569138
+        }
+      },
+      "optimized": {
+        "distanceM": 46.8620575679964,
+        "energyWh": 0.5387509307292124,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.36376810595884035,
+          "strengthMargin": 0.18101998884014336,
+          "stressPa": 169345143.93479156,
+          "climbRateMs": 6.203514761427615
+        }
+      }
+    },
+    {
+      "id": "cool",
+      "name": "Cool · 5°C",
+      "conditions": {
+        "temperatureC": 5,
+        "altitudeM": 0,
+        "headwindMs": 0,
+        "payloadKg": 0,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 49.97454961965016,
+        "energyWh": 0.47636983099384217,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.40349290650243397,
+          "strengthMargin": 0.3419182663254492,
+          "stressPa": 149040373.7834618,
+          "climbRateMs": 5.505564701628882
+        }
+      },
+      "optimized": {
+        "distanceM": 46.38949380047466,
+        "energyWh": 0.534767786170221,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.35523383400325476,
+          "strengthMargin": 0.18101998884014336,
+          "stressPa": 169345143.93479156,
+          "climbRateMs": 6.203313418255931
+        }
+      }
+    },
+    {
+      "id": "hot",
+      "name": "Hot · 40°C",
+      "conditions": {
+        "temperatureC": 40,
+        "altitudeM": 0,
+        "headwindMs": 0,
+        "payloadKg": 0,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 51.96521765723639,
+        "energyWh": 0.48938633591254216,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.4279707524057439,
+          "strengthMargin": 0.3419182663254492,
+          "stressPa": 149040373.7834618,
+          "climbRateMs": 5.520725581656914
+        }
+      },
+      "optimized": {
+        "distanceM": 48.6987323566459,
+        "energyWh": 0.5507412556387605,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.3820719618958007,
+          "strengthMargin": 0.18101998884014336,
+          "stressPa": 169345143.93479156,
+          "climbRateMs": 6.291390954044603
+        }
+      }
+    },
+    {
+      "id": "high",
+      "name": "High · 2,500 m",
+      "conditions": {
+        "temperatureC": 15,
+        "altitudeM": 2500,
+        "headwindMs": 0,
+        "payloadKg": 0,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 56.85755782714452,
+        "energyWh": 0.5174124556228041,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.4846671512773406,
+          "strengthMargin": 0.3419182663254492,
+          "stressPa": 149040373.7834618,
+          "climbRateMs": 5.599006386941601
+        }
+      },
+      "optimized": {
+        "distanceM": 53.12224008093358,
+        "energyWh": 0.581860822983223,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.4161847550040654,
+          "strengthMargin": 0.18101998884014336,
+          "stressPa": 169345143.93479156,
+          "climbRateMs": 6.404358460182375
+        }
+      }
+    },
+    {
+      "id": "tailwind",
+      "name": "Tailwind · 4 m/s",
+      "conditions": {
+        "temperatureC": 15,
+        "altitudeM": 0,
+        "headwindMs": -4,
+        "payloadKg": 0,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 71.0036218867448,
+        "energyWh": 0.5253734891141727,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.4104239472244324,
+          "strengthMargin": 0.3419182663254492,
+          "stressPa": 149040373.7834618,
+          "climbRateMs": 5.510762956485823
+        }
+      },
+      "optimized": {
+        "distanceM": 65.09720435262986,
+        "energyWh": 0.5896893744609357,
+        "assessment": {
+          "state": "good",
+          "passes": true,
+          "flightEligible": true,
+          "reason": "All model checks met.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": true,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.36376810595884035,
+          "strengthMargin": 0.18101998884014336,
+          "stressPa": 169345143.93479156,
+          "climbRateMs": 6.2362557742270965
+        }
+      }
+    },
+    {
+      "id": "payload",
+      "name": "Payload · 1.2 kg",
+      "conditions": {
+        "temperatureC": 15,
+        "altitudeM": 0,
+        "headwindMs": 0,
+        "payloadKg": 1.2,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 70.61351492031488,
+        "energyWh": 0.7051155295131121,
+        "assessment": {
+          "state": "bad",
+          "passes": false,
+          "flightEligible": false,
+          "reason": "Payload exceeds the simplified wing bending limit.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": false,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.4477418770315205,
+          "strengthMargin": -0.131699945318827,
+          "stressPa": 230335123.11989552,
+          "climbRateMs": 3.9683671632451825
+        }
+      },
+      "optimized": {
+        "distanceM": 64.15432002839613,
+        "energyWh": 0.7678611521253077,
+        "assessment": {
+          "state": "bad",
+          "passes": false,
+          "flightEligible": false,
+          "reason": "Payload exceeds the simplified wing bending limit.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": false,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.40568447093247556,
+          "strengthMargin": -0.229707907931178,
+          "stressPa": 259641767.14166623,
+          "climbRateMs": 4.988651730506416
+        }
+      }
+    },
+    {
+      "id": "combined",
+      "name": "Hot + high + loaded",
+      "conditions": {
+        "temperatureC": 40,
+        "altitudeM": 2500,
+        "headwindMs": 0,
+        "payloadKg": 1.2,
+        "airspeedMs": 15,
+        "availableDistanceM": 100
+      },
+      "original": {
+        "distanceM": 97.19795345300209,
+        "energyWh": 0.8506214357655569,
+        "assessment": {
+          "state": "bad",
+          "passes": false,
+          "flightEligible": false,
+          "reason": "Payload exceeds the simplified wing bending limit.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": false,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.5817389505564986,
+          "strengthMargin": -0.131699945318827,
+          "stressPa": 230335123.11989552,
+          "climbRateMs": 3.460536311150532
+        }
+      },
+      "optimized": {
+        "distanceM": 79.19465738528685,
+        "energyWh": 0.8743478056686523,
+        "assessment": {
+          "state": "bad",
+          "passes": false,
+          "flightEligible": false,
+          "reason": "Payload exceeds the simplified wing bending limit.",
+          "checks": [
+            {
+              "name": "Balanced flight",
+              "ok": true,
+              "reason": "Level-flight power limit exceeded."
+            },
+            {
+              "name": "Wing strength",
+              "ok": false,
+              "reason": "Payload exceeds the simplified wing bending limit."
+            },
+            {
+              "name": "Stability & balance",
+              "ok": true,
+              "reason": "Stability or battery-position limit exceeded."
+            },
+            {
+              "name": "Controlled takeoff",
+              "ok": true,
+              "reason": "Takeoff did not complete."
+            },
+            {
+              "name": "Obstacle clearance",
+              "ok": true,
+              "reason": "Needs more distance to clear 15 m."
+            }
+          ],
+          "staticMargin": 0.5097502268460063,
+          "strengthMargin": -0.229707907931178,
+          "stressPa": 259641767.14166623,
+          "climbRateMs": 5.163759881422533
+        }
+      }
+    }
+  ],
+  "sourceSha256": {
+    "dist/flight-physics.js": "6e5ebfa7685f30023d2e3641055b8270194880dac49a50f914ad680174b07255",
+    "dist/flight-designs.js": "2b2282e46c80ac0ec2cf8771e6cc1313e370522c39ccf0d60e0675ccd6161e18",
+    "dist/flight-design-worker.js": "6ce780a06bf0d30400632ecb8141360575af36727ae6849a28d3d6d7c782d582",
+    "dist/flight-3d.js": "19d731db629447d15747fe4047fc1d36f4dc319e10a5e4f483469aa99dd5638b",
+    "dist/flight.js": "af66e127db28bf95ea9d4a47fa8428384abdf477f38eee9088b1394fa133ce03",
+    "dist/flight.html": "c1462687777e7588b359c6bb8a52b59df8322293c02ca967b46c08ae0c6a23bf",
+    "dist/flight.css": "0ec67ab926862509bd15905ae43d0e991035af7f44aef4f191c1a490033baca5",
+    "dist/aircraft-data/trainer-designs-v1.json": "c1133319a9621adb7553d04ffe3ac5a6d74f3b5aec4cd8fae857ad5f2d55c8a0",
+    "simulation/generate_designs.py": "04a1c797c51c3b7e1051bc93b910968d616032ca515de9ba2a3a2ab0e7a86edf"
+  }
+}

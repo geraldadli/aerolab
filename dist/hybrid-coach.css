@@ -1,0 +1,36 @@
+.hybrid-coach {
+  margin-top: 14px;
+  border-top: 3px solid var(--green);
+  scroll-margin-top: 16px;
+  padding: 18px;
+}
+.hybrid-coach .panel-heading { gap: 8px; margin-bottom: 12px; }
+.hybrid-coach .panel-heading h2 { font-size: 14px; }
+.coach-reading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: #101d1b;
+}
+.coach-reading > div { flex: 1 1 15rem; }
+.hybrid-coach .coach-kind { color: var(--mint); font: 11px var(--mono); }
+.hybrid-coach #coach-text { color: var(--ink); margin: 6px 0 0; min-height: 0; font-size: 13px; line-height: 1.5; }
+.coach-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.hybrid-coach .coach-fallback { margin: 12px 0 6px; align-items: flex-start; }
+.hybrid-coach .coach-fallback input { accent-color: var(--green); flex: none; }
+.hybrid-coach .coach-status { font: 11px/1.6 var(--mono); color: var(--muted); margin: 0; min-height: 1.7em; overflow-wrap: anywhere; }
+.coach-progress { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.coach-elapsed { color: var(--mint); font: 11px/1.6 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.coach-progress:has(.coach-elapsed:not([hidden])) .coach-status { color: var(--ink); }
+.coach-answer { margin-top: 12px; padding: 12px; border: 1px solid #445942; background: #13231d; }
+.coach-answer #coach-context { color: var(--muted); font: 11px/1.4 var(--mono); }
+.hybrid-coach #coach-generated { color: var(--ink); font-size: 14px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+@media (max-width: 700px) {
+  .hybrid-coach { padding: 12px; }
+  .coach-controls .button { min-height: 40px; }
+  .coach-controls .text-button { min-height: 36px; }
+}

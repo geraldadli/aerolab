@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "sparOuterM": 0.014,
+  "sparInnerM": 0.012,
+  "referenceLoadFactor": 3.8,
+  "wingMassReliefIncluded": false,
+  "baseStripCountsPerHalf": [
+    128,
+    256
+  ],
+  "method": "Chord and ellipse blend for an untwisted wing, scaled to the saved static load",
+  "methodSource": "https://ntrs.nasa.gov/citations/19930094469",
+  "assumptions": [
+    "Uses planform geometry",
+    "Omits geometric twist and airplane interference"
+  ],
+  "referenceMaterialSource": "https://fibrolux.com/en/products/grp-profiles/carbon-profiles/pultruded-carbon.html",
+  "candidateResults": [
+    {
+      "id": "s205-c875",
+      "spanM": 2.05,
+      "chordScale": 0.875,
+      "totalWingReferenceLoadN": 83.7863977235442,
+      "legacyUniformStressMPa": 173.40154538900399,
+      "distributedStressMPa": 156.23656174863453,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 19.370319865923587,
+      "tipBendMm": 50.548656405649666,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.00012320402133170205,
+        "tipBendM": 5.828732560497762e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": true,
+      "worstClearanceDistanceM": 159.05616401157084
+    },
+    {
+      "id": "span-205",
+      "spanM": 2.05,
+      "chordScale": 0.9,
+      "totalWingReferenceLoadN": 84.49754332516798,
+      "legacyUniformStressMPa": 174.8739261529604,
+      "distributedStressMPa": 157.5626355114302,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 19.53472743265235,
+      "tipBendMm": 50.97769328571072,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.00012424972802804746,
+        "tipBendM": 5.878204523135366e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": true,
+      "worstClearanceDistanceM": 158.94632842982426
+    },
+    {
+      "id": "s205-c925",
+      "spanM": 2.05,
+      "chordScale": 0.925,
+      "totalWingReferenceLoadN": 85.2155831793584,
+      "legacyUniformStressMPa": 176.36058557788658,
+      "distributedStressMPa": 158.90156499241073,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 19.70072886045025,
+      "tipBendMm": 51.410889494894896,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.0001253055723893226,
+        "tipBendM": 5.928156094625603e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": true,
+      "worstClearanceDistanceM": 158.8581829446851
+    },
+    {
+      "id": "s210-c875",
+      "spanM": 2.1,
+      "chordScale": 0.875,
+      "totalWingReferenceLoadN": 84.40050709581014,
+      "legacyUniformStressMPa": 178.92176041642807,
+      "distributedStressMPa": 161.22026983133682,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 19.988203532844313,
+      "tipBendMm": 54.736554256951166,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.00012713404173680942,
+        "tipBendM": 6.311636326986059e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": true,
+      "worstClearanceDistanceM": 158.5417309833819
+    },
+    {
+      "id": "s210-c900",
+      "spanM": 2.1,
+      "chordScale": 0.9,
+      "totalWingReferenceLoadN": 85.1289570094936,
+      "legacyUniformStressMPa": 180.46661838934708,
+      "distributedStressMPa": 162.6117412298362,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 20.16071914488512,
+      "tipBendMm": 55.20897841168453,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.00012823131926609221,
+        "tipBendM": 6.366111247324557e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": true,
+      "worstClearanceDistanceM": 158.44792183618554
+    },
+    {
+      "id": "s210-c925",
+      "spanM": 2.1,
+      "chordScale": 0.925,
+      "totalWingReferenceLoadN": 85.86446893273816,
+      "legacyUniformStressMPa": 182.02645775455056,
+      "distributedStressMPa": 164.01670234689493,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 20.33490722181168,
+      "tipBendMm": 55.68598251602725,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.0001293392344692279,
+        "tipBendM": 6.421114280077966e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": false,
+      "worstClearanceDistanceM": null
+    },
+    {
+      "id": "s215-c875",
+      "spanM": 2.15,
+      "chordScale": 0.875,
+      "totalWingReferenceLoadN": 85.01464341993452,
+      "legacyUniformStressMPa": 184.50412515455017,
+      "distributedStressMPa": 166.25989063395795,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 20.613019298483028,
+      "tipBendMm": 59.1675561568743,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.00013110815342542992,
+        "tipBendM": 6.822572262699111e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": true,
+      "worstClearanceDistanceM": 158.02607570402546
+    },
+    {
+      "id": "s215-c900",
+      "spanM": 2.15,
+      "chordScale": 0.9,
+      "totalWingReferenceLoadN": 85.7603985787523,
+      "legacyUniformStressMPa": 186.1232074911954,
+      "distributedStressMPa": 167.71833551071066,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 20.793838329914156,
+      "tipBendMm": 59.686578627164224,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.0001322582444664988,
+        "tipBendM": 6.882420404349943e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": false,
+      "worstClearanceDistanceM": null
+    },
+    {
+      "id": "s215-c925",
+      "spanM": 2.15,
+      "chordScale": 0.925,
+      "totalWingReferenceLoadN": 86.51338351319238,
+      "legacyUniformStressMPa": 187.75799088478348,
+      "distributedStressMPa": 169.1909193834751,
+      "assumedStressLimitMPa": 200.0,
+      "rootMomentNm": 20.976410324110624,
+      "tipBendMm": 60.21063279714639,
+      "stripCountPerHalf": 256,
+      "meshChange": {
+        "rootMomentNm": 0.00013341948518430513,
+        "tipBendM": 6.942848748484054e-07
+      },
+      "sparScreenPassed": true,
+      "flightAccepted": false,
+      "worstClearanceDistanceM": null
+    }
+  ],
+  "winnerComparison": {
+    "id": "s215-c875",
+    "priorLiftingLineStressMPa": 168.41324086884893,
+    "priorLiftingLineTipBendMm": 59.964503795554805,
+    "geometryOnlyStressMPa": 166.25989063395795,
+    "geometryOnlyTipBendMm": 59.1675561568743
+  },
+  "priorAcceptedOrder": [
+    "s215-c875",
+    "s210-c900",
+    "s210-c875",
+    "s205-c925",
+    "span-205",
+    "s205-c875"
+  ],
+  "acceptedOrderWithStaticSparScreen": [
+    "s215-c875",
+    "s210-c900",
+    "s210-c875",
+    "s205-c925",
+    "span-205",
+    "s205-c875"
+  ],
+  "sourceSha256": {
+    "docs/trainer-climb-limit-ranking.json": "15eef29797567390ce9fc66b02093d2e72029c45396a3a055b78e7014aa10210",
+    "docs/trainer-wing-bending-results.json": "7450620804e9b9fb569ea51b45a8ccf19ff4ca123a295d57144892e14985fced",
+    "simulation/screen_trainer_candidate_spars.py": "e1e855f73aebaa4b418cc73ff47658d901e1c0396b0996f811de66bcb8c41129",
+    "simulation/analyze_trainer_wing_bending.py": "4ae980e82ca22b6716a8c5089fd5b38e729c61befdd8e533aa8feaefbde7305e"
+  }
+}

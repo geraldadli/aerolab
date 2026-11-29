@@ -1,0 +1,15 @@
+{
+  "name": "aerolab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A virtual aerodynamics learning lab with Firebase hybrid AI integration.",
+  "scripts": {
+    "data:fetch": "node scripts/fetch-airfoil-data.mjs",
+    "data:restore-reports": "node scripts/restore-verification-reports.mjs",
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

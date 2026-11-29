@@ -1,0 +1,220 @@
+diff --git a/runtime/calm-takeoff.js b/runtime/calm-takeoff.js
+index 0b1d2db..6f8d62a 100644
+--- a/runtime/calm-takeoff.js
++++ b/runtime/calm-takeoff.js
+@@ -14,8 +14,13 @@ export const CROSSWIND_TAKEOFF_VERSION='trainer-steady-crosswind-takeoff-1';
+ export const CALM_ENVIRONMENT=freeze({densityKgM3:1.225,dynamicViscosityPaS:1.789e-5,windWorldMs:[0,0,0]});
+ const rad=Math.PI/180,known=new WeakSet(),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+ export function createCalmTakeoff(bench,options={}){
+-  for(const key of Object.keys(options))if(!['powerLimitW','groundEffectTable','installationTable','installationOptions'].includes(key))throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
+-  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350,groundEffectTable=null,installationTable=null,installationOptions=null}=options;
++  for(const key of Object.keys(options))if(!['powerLimitW','groundEffectTable','installationTable','installationOptions','lateThrottle','holdRotationPower','pitchHandoffMode','pitchRateTaper'].includes(key))throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
++  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350,groundEffectTable=null,installationTable=null,installationOptions=null,lateThrottle=null,holdRotationPower=false,pitchHandoffMode='smooth',pitchRateTaper=false}=options;
++  if(!["smooth","full-nose-up","bounded-ramp"].includes(pitchHandoffMode))throw new RangeError('Unsupported pitch handoff.');
++  if (lateThrottle!==null&&(!Number.isFinite(lateThrottle.startMs)||lateThrottle.startMs<3||lateThrottle.startMs>=11||
++      !Number.isFinite(lateThrottle.powerFraction)||lateThrottle.powerFraction<=0||lateThrottle.powerFraction>=1)) {
++    throw new RangeError('Invalid late ground-roll throttle schedule.');
++  }
+   initializeCalibratedGround(bench); // Require a validated calibrated bench.
+   const groundEffect=groundEffectTable===null?null:createTrainerGroundEffect(bench.air.trainer.data.model,groundEffectTable);
+   const propulsion=createTrainerPropulsion(bench.air.trainer,{powerLimitW});
+@@ -26,7 +31,7 @@ export function createCalmTakeoff(bench,options={}){
+   const model=freeze({version:TAKEOFF_VERSION,bench,propulsion,
+     controller:{periodS:.01,rotationSpeedMs:11,rotationPitchDeg:5,climbAlphaDeg:3,maxPitchRateRadS:.15,
+       pitchRateGain:3,pitchAttitudeGain:2,rollAttitudeGain:4,rollRateGain:3,yawAttitudeGain:2,yawRateGain:2,
+-      rotationThrottle:.45,airborneThrottle:.40,lateralControlEnableMs:7},
++      rotationThrottle:.45,airborneThrottle:.40,lateralControlEnableMs:7,lateThrottle,holdRotationPower,pitchHandoffMode,pitchRateTaper,groundPitch:{"enableMs":3,"loadTargetN":0.25,"loadGainDegPerN":2,"pitchTargetLimitDeg":0.5,"elevatorLimitDeg":2.5}},
+     mission:{cgHeightM:.5,wheelGapM:.1,continuousAirborneS:.25,maxRunwayDistanceM:150},environment});
+   known.add(model);return model;
+ }
+@@ -43,17 +48,47 @@ export function takeoffCommand(model,state,actuators,phase,guidance=null,environ
+   if(guidance!==null&&(phase!=='airborne'||Object.keys(guidance).some(k=>!['pitchTargetDeg','throttle'].includes(k))||!Number.isFinite(guidance.pitchTargetDeg)||!Number.isFinite(guidance.throttle)||guidance.throttle<0||guidance.throttle>1||Math.abs(guidance.pitchTargetDeg)>20))throw new RangeError('Unsupported airborne guidance.');
+   return commandForEnvironment(model,state,actuators,phase,guidance,environment);
+ }
+-function commandForEnvironment(model,state,actuators,phase,guidance,environment){
++function commandForEnvironment(model,state,actuators,phase,guidance,environment,handoff=null){
+   const v=snapshot(model,state,actuators,environment),c=model.controller,[roll,pitch,yaw]=v.euler,w=state.angularVelocityBodyRadS;
+-  const pitchTarget=guidance?guidance.pitchTargetDeg*rad:phase==='accelerate'?0:phase==='rotate'?c.rotationPitchDeg*rad:v.gamma+c.climbAlphaDeg*rad;
+-  const desiredQ=clamp(c.pitchAttitudeGain*(pitchTarget-pitch),-c.maxPitchRateRadS,c.maxPitchRateRadS);
+-  const acceleration=[-c.rollAttitudeGain*roll-c.rollRateGain*w[0],c.pitchRateGain*(desiredQ-w[1]),-c.yawAttitudeGain*yaw-c.yawRateGain*w[2]];
++  const g=c.groundPitch, groundFeedback=phase==='accelerate'&&v.speed>=g.enableMs;
++  let loadBiasDeg=0;
++  if(groundFeedback){
++    const nose=v.wheel.contacts.find(w=>w.id==='nose').normalN;
++    const main=Math.min(...v.wheel.contacts.filter(w=>w.id!=='nose').map(w=>w.normalN));
++    const shortage=load=>Math.max(0,g.loadTargetN-load);
++    loadBiasDeg=clamp(g.loadGainDegPerN*(shortage(main)-shortage(nose)),-g.pitchTargetLimitDeg,g.pitchTargetLimitDeg);
++  }
++  const nominalPitchTarget=guidance?guidance.pitchTargetDeg*rad:phase==='accelerate'?loadBiasDeg*rad:phase==='rotate'?c.rotationPitchDeg*rad:v.gamma+c.climbAlphaDeg*rad;
++  const blendProgress=handoff&&c.pitchHandoffMode!=='full-nose-up'?
++    clamp((state.timeS-handoff.timeS)/0.06,0,1):1;
++  const handoffBlend=blendProgress**2*(3-2*blendProgress);
++  const pitchTarget=handoff&&handoffBlend<1?
++    handoff.pitchRad+handoffBlend*(nominalPitchTarget-handoff.pitchRad):nominalPitchTarget;
++  const rateScale=2*v.speed/model.bench.air.trainer.data.model.chordM;
++  if(c.pitchRateTaper&&phase==='rotate'&&handoff&&w[1]>=rateScale*0.0015)handoff.releasedRamp=true;
++  const pitchRateLimit=c.pitchRateTaper&&phase==='rotate'?
++    Math.min(c.maxPitchRateRadS,rateScale*0.0015):c.maxPitchRateRadS;
++  const desiredQ=clamp(c.pitchAttitudeGain*(pitchTarget-pitch),-pitchRateLimit,pitchRateLimit);
++  const relativeAir=airRelativeVelocityBody(state,environment.windWorldMs);
++  const beta=Math.atan2(relativeAir[1],Math.hypot(relativeAir[0],relativeAir[2]));
++  // Positive sideslip means the air-relative path lies to the right of the nose.
++  // A rightward correction aligns the nose with that path.
++  const betaFeedbackRadS2=phase==='accelerate'?0:
++    clamp(12*beta,-0.35,0.35);
++  const acceleration=[-c.rollAttitudeGain*roll-c.rollRateGain*w[0],c.pitchRateGain*(desiredQ-w[1]),-c.yawAttitudeGain*yaw-c.yawRateGain*w[2]+betaFeedbackRadS2];
+   const I=model.bench.body.inertiaBodyKgM2,momentum=I.map(row=>dot(row,w));
+   const target=add(I.map(row=>dot(row,acceleration)),cross(w,momentum)).map((x,i)=>x-v.prop.momentBodyNm[i]);
+   // During rotation use actual wheel torque, not a guessed ground pivot inertia.
+-  if(phase!=='accelerate')target[1]-=v.wheel.momentBodyNm[1];
++  if(phase!=='accelerate'||groundFeedback)target[1]-=v.wheel.momentBodyNm[1];
+   const requested={elevatorDeg:0,aileronDeg:0,rudderDeg:0,throttle:phase==='accelerate'?1:phase==='rotate'?c.rotationThrottle:c.airborneThrottle};
+   if(guidance)requested.throttle=guidance.throttle;
++  if(phase!=='accelerate'&&c.holdRotationPower)requested.throttle=
++    c.lateThrottle.powerFraction*model.propulsion.powerLimitW/model.propulsion.ratedElectricalPowerW;
++  if(phase==='accelerate'&&c.lateThrottle){
++    const available=model.propulsion.powerLimitW/model.propulsion.ratedElectricalPowerW;
++    // At a capped power setting, avoid hidden throttle travel above the cap.
++    requested.throttle=available*(v.speed>=c.lateThrottle.startMs?c.lateThrottle.powerFraction:1);
++  }
+   const aero=values=>calibratedAirLoads(model.bench.air,state,environment,{...actuators,...values}).momentBodyNm;
+   if(phase!=='accelerate'){
+     let lo=-12,hi=5;const low=aero({elevatorDeg:lo})[1],high=aero({elevatorDeg:hi})[1];
+@@ -61,6 +96,20 @@ function commandForEnvironment(model,state,actuators,phase,guidance,environment)
+     if(target[1]>=low||target[1]<=high)requested.elevatorDeg=lo+(target[1]-low)*(hi-lo)/(high-low);
+     else{for(let i=0;i<18;i++){const mid=(lo+hi)/2;if(aero({elevatorDeg:mid})[1]>target[1])lo=mid;else hi=mid;}requested.elevatorDeg=(lo+hi)/2;}
+   }
++  if(c.pitchHandoffMode==='full-nose-up'&&phase==='rotate')requested.elevatorDeg=ACTUATOR_LIMITS.elevatorDeg.min;
++  if(handoff&&handoffBlend<1)requested.elevatorDeg=handoff.elevatorDeg+handoffBlend*
++    (clamp(requested.elevatorDeg,ACTUATOR_LIMITS.elevatorDeg.min,ACTUATOR_LIMITS.elevatorDeg.max)-handoff.elevatorDeg);
++  if(c.pitchHandoffMode==='bounded-ramp'&&phase==='rotate'&&!handoff?.releasedRamp){
++    // Request only the next reachable increment while the nose rises.
++    const increment=ACTUATOR_LIMITS.elevatorDeg.rate*c.periodS;
++    requested.elevatorDeg=Math.max(-2.5,actuators.elevatorDeg-increment);
++  }
++  if(groundFeedback){
++    const trim={aileronDeg:actuators.aileronDeg,rudderDeg:actuators.rudderDeg};
++    const m0=aero({...trim,elevatorDeg:0})[1], slope=aero({...trim,elevatorDeg:1})[1]-m0;
++    if(slope>=-1e-9)throw new RangeError('Insufficient ground elevator authority.');
++    requested.elevatorDeg=clamp((target[1]-m0)/slope,-g.elevatorLimitDeg,g.elevatorLimitDeg);
++  }
+   if(v.speed>=c.lateralControlEnableMs){
+     const elevatorDeg=clamp(requested.elevatorDeg,-12,5);
+     const base=aero({elevatorDeg,aileronDeg:0,rudderDeg:0});
+@@ -69,8 +118,13 @@ function commandForEnvironment(model,state,actuators,phase,guidance,environment)
+     const det=a[0]*r[2]-r[0]*a[2];if(Math.abs(det)<1e-9)throw new RangeError('Insufficient lateral control authority.');
+     const mx=target[0]-base[0],mz=target[2]-base[2];
+     requested.aileronDeg=(mx*r[2]-r[0]*mz)/det;requested.rudderDeg=(a[0]*mz-mx*a[2])/det;
++  }else if(phase==='accelerate'&&v.speed>=g.enableMs){
++    const neutral={elevatorDeg:requested.elevatorDeg,aileronDeg:0,rudderDeg:0};
++    const yaw0=aero(neutral)[2], yawPerDeg=aero({...neutral,rudderDeg:1})[2]-yaw0;
++    if(Math.abs(yawPerDeg)<1e-9)throw new RangeError('Insufficient ground rudder authority.');
++    requested.rudderDeg=(target[2]-yaw0)/yawPerDeg;
+   }
+-  return {requested,pitchTargetDeg:pitchTarget/rad,desiredPitchRateRadS:desiredQ,targetAeroMomentBodyNm:target};
++  return {requested,commandPhase:phase,betaFeedbackRadS2,handoffBlend,pitchTargetDeg:pitchTarget/rad,desiredPitchRateRadS:desiredQ,targetAeroMomentBodyNm:target};
+ }
+ // Integrate motor draw exactly for a clipped linear throttle ramp. The power
+ // ceiling can be crossed within the step, independently of actuator saturation.
+@@ -95,7 +149,8 @@ export function runCalmTakeoff(model,options={}){
+   if(!Number.isFinite(maxSubstepS)||maxSubstepS<=0||maxSubstepS>.0005)throw new RangeError('Unsupported contact substep.');
+   if(!['acceleration','rotation','liftoff'].includes(stopAfter))throw new RangeError('Unsupported takeoff checkpoint.');
+   let s=initializeCalibratedGround(model.bench),actuators=createActuatorState(),phase='accelerate',energyWh=0,airborneSince=null;
+-  let rotation=null,liftoff=null,rotationEstablished=null,reason=null,completed=false,calibratedRotation=true;
++  let rotation=null,handoff=null,liftoff=null,rotationEstablished=null,reason=null,completed=false,calibratedRotation=true;
++  let rejectedAirStage=null;
+   const trace=[],events=[];let partialAirStages=0,peakElectricalPowerW=0,minimumNormalN=Infinity;
+   function record(command=null,ramp=null){
+     const v=snapshot(model,s,actuators,environment);
+@@ -111,12 +166,16 @@ export function runCalmTakeoff(model,options={}){
+     const dt=model.controller.periodS,startTime=s.timeS;let command,ramp,result,substats={partial:0,power:0};
+     try{
+       const before=snapshot(model,s,actuators,environment);
+-      if(phase==='accelerate'&&before.speed>=model.controller.rotationSpeedMs){phase='rotate';rotation={timeS:s.timeS,positionWorldM:[...s.positionWorldM],airspeedMs:before.speed};}
+-      command=commandForEnvironment(model,s,actuators,phase,null,environment);ramp=actuatorRamp(actuators,command.requested,dt);
++      if(phase==='accelerate'&&before.speed>=model.controller.rotationSpeedMs){phase='rotate';rotation={timeS:s.timeS,positionWorldM:[...s.positionWorldM],airspeedMs:before.speed};
++        handoff={timeS:s.timeS,pitchRad:before.euler[1],elevatorDeg:actuators.elevatorDeg};}
++      command=commandForEnvironment(model,s,actuators,phase,null,environment,handoff);ramp=actuatorRamp(actuators,command.requested,dt);
+       const initialActuators=actuators;
+       result=stepWithWheelContacts(model.bench.body,model.bench.gearProfile.gear,s,dt,stage=>{
+         const achieved=actuatorRamp(initialActuators,command.requested,Math.max(0,Math.min(dt,stage.timeS-startTime))).achieved;
+-        const air=calibratedAirLoads(model.bench.air,stage,environment,achieved),prop=propulsionLoads(model.propulsion,stage,environment,achieved.throttle);
++        let air;
++        try { air=calibratedAirLoads(model.bench.air,stage,environment,achieved); }
++        catch(error){ rejectedAirStage={state:stage,actuators:achieved,phase,requested:command.requested,reason:error.message};throw error; }
++        const prop=propulsionLoads(model.propulsion,stage,environment,achieved.throttle);
+         if(phase!=='accelerate'&&air.calibrationWeight!==1)throw new RangeError('Rotation left fully calibrated aerodynamic conditions.');
+         if(air.calibrationWeight!==1)substats.partial++;
+         substats.power=Math.max(substats.power,prop.electricalPowerW);
+@@ -127,7 +186,7 @@ export function runCalmTakeoff(model,options={}){
+       }
+       const increment=batteryEnergyIncrementWh(model,actuators,command.requested,dt);
+       if(energyWh+increment>model.propulsion.usableBatteryWh)throw new RangeError('Usable battery energy exhausted.');
+-      s=result.state;actuators=ramp.achieved;energyWh+=increment;events.push(...result.events);partialAirStages+=substats.partial;peakElectricalPowerW=Math.max(peakElectricalPowerW,substats.power);
++      s=result.state;actuators=ramp.achieved;energyWh+=increment;events.push(...result.events.map(event=>({...event,phase})));partialAirStages+=substats.partial;peakElectricalPowerW=Math.max(peakElectricalPowerW,substats.power);
+       const now=snapshot(model,s,actuators,environment);minimumNormalN=Math.min(minimumNormalN,...now.wheel.contacts.map(c=>c.normalN));
+       const clear=now.wheel.contacts.every(c=>c.gapM>0&&c.normalN===0);
+       if(clear){
+@@ -146,7 +205,7 @@ export function runCalmTakeoff(model,options={}){
+   }
+   if(!completed&&!reason)reason='Time limit before requested takeoff checkpoint.';
+   return {ok:completed,checkpoint:stopAfter,reason,modelVersion:model.version,state:s,actuators,phase,energyWh,rotation,rotationEstablished,liftoff,
+-    trace,events,diagnostics:{partialAirStages,calibratedRotation,peakElectricalPowerW,minimumNormalN},
++    trace,events,rejectedAirStage,diagnostics:{partialAirStages,calibratedRotation,peakElectricalPowerW,minimumNormalN},
+     environment,controller:model.controller,mission:model.mission,propulsionModel:model.propulsion,actuatorLimits:ACTUATOR_LIMITS,
+     ...(windy?{crosswindTakeoff:{version:CROSSWIND_TAKEOFF_VERSION,crosswindMs:takeoffCrosswindMs}}:{}),
+     integration:{controllerPeriodS:model.controller.periodS,maxSubstepS,rigidBodyVersion:RIGID_BODY_VERSION,contactVersion:WHEEL_CONTACT_VERSION},
+diff --git a/runtime/wheel-contact.js b/runtime/wheel-contact.js
+index cc2e305..b8eba38 100644
+--- a/runtime/wheel-contact.js
++++ b/runtime/wheel-contact.js
+@@ -100,7 +100,10 @@ export function stepWithWheelContacts(body,model,state,dtS,otherLoads,options={}
+         momentBodyNm:add(wheel.momentBodyNm,vector(extra.momentBodyNm,'Other body moment'))};
+     });
+     const current=wheelContactLoads(model,s,datum);
+-    current.contacts.forEach((c,j)=>{if(c.geometricContact!==previous.contacts[j].geometricContact)events.push({wheel:c.id,type:c.geometricContact?'contact':'separation',timeBracketS:[before,s.timeS]});});
++    current.contacts.forEach((c,j)=>{
++      if(previous.contacts[j].loaded&&!c.loaded)events.push({wheel:c.id,type:'unload',timeBracketS:[before,s.timeS],state:s});
++    });
++    current.contacts.forEach((c,j)=>{if(c.geometricContact!==previous.contacts[j].geometricContact)events.push({wheel:c.id,type:c.geometricContact?'contact':'separation',timeBracketS:[before,s.timeS],state:s});});
+     previous=current;
+   }
+   return {state:s,contact:previous,events,substeps:n,substepS:h};
+diff --git a/runtime/calm-climb.js b/runtime/calm-climb.js
+index 983e902..0dac9e0 100644
+--- a/runtime/calm-climb.js
++++ b/runtime/calm-climb.js
+@@ -63,7 +63,7 @@ export function runCalmClimb(model,options={}){
+   let s=baseline.state,actuators=baseline.actuators,energyWh=baseline.energyWh,ok=false,reason=baseline.reason,climbSince=null,sustained=null,clearanceSince=null,clearanceEvent=null;
+   const trace=baseline.trace.map(row=>({...row,clearance:aircraftClearance(model.envelope,row.state,m.planeHeightM)}));
+   const stabilizeClimbLimit=model.controller.climbIntegral==='projected';
+-  let fullyCalibrated=true,integrals={path:0,speed:0},appliedImpulseBodyNms=[0,0,0],trimBiasRad=0;
++  let rejectedClimbState=null,fullyCalibrated=true,integrals={path:0,speed:0},appliedImpulseBodyNms=[0,0,0],trimBiasRad=0;
+   if(baseline.ok)while(s.timeS+dt<=maxTimeS+1e-8){
+     // Loop bound uses absolute mission time, including the takeoff phase.
+     if(s.timeS+dt>maxTimeS+1e-8)break;
+@@ -77,6 +77,7 @@ export function runCalmClimb(model,options={}){
+       let next=s,intervalGood=true,intervalClear=true;
+       const evaluate=stage=>{
+         const achieved=actuatorRamp(initial,command.requested,clamp(stage.timeS-start,0,dt)).achieved;
++        try {
+         const air=calibratedAirLoads(bench.air,stage,environment,achieved),prop=propulsionLoads(t.propulsion,stage,environment,achieved.throttle);
+         if(air.calibrationWeight!==1){fullyCalibrated=false;throw new RangeError('Climb left calibrated airflow.');}
+         const contacts=wheelContactLoads(bench.gearProfile.gear,stage);
+@@ -87,6 +88,7 @@ export function runCalmClimb(model,options={}){
+         intervalClear&&=aircraftClearance(model.envelope,stage,m.planeHeightM).cleared;
+         const moment=add(air.momentBodyNm,prop.momentBodyNm);
+         return {forceBodyN:add(air.forceBodyN,prop.forceBodyN),momentBodyNm:pulse?add(moment,disturbanceMomentBodyNm(pulse,stage.timeS)):moment,forceWorldN:[0,0,bench.body.massKg*bench.gravityMs2]};
++        }catch(error){rejectedClimbState={state:stage,actuators:achieved,reason:error.message};throw error;}
+       };
+       if(stabilizeClimbLimit){
+         const rampEnds=Object.entries(ACTUATOR_LIMITS).map(([key,{rate}])=>Math.abs(ramp.limited[key]-initial[key])/rate);
+@@ -129,7 +131,7 @@ export function runCalmClimb(model,options={}){
+     }catch(error){reason=error.message;break;}
+   }
+   if(!ok&&!reason)reason='Time limit before requested climb checkpoint.';
+-  return {ok,reason,checkpoint:stopAfter,modelVersion:model.version,state:s,actuators,energyWh,trace,sustained,clearanceEvent,
++  return {ok,reason,rejectedClimbState,checkpoint:stopAfter,modelVersion:model.version,state:s,actuators,energyWh,trace,sustained,clearanceEvent,
+     clearance:aircraftClearance(model.envelope,s,m.planeHeightM),fullyCalibrated,controller:model.controller,pathGuidance:model.pathGuidance,windCompensation:model.windCompensation,mission:m,envelope:model.envelope,
+     ...(pulse?{disturbance:pulse,appliedImpulseBodyNms}:{}),...(observationEndS===null?{}:{observationEndS}),
+     ...(climbCrosswindMs===0?{}:{climbEnvironment:environment,crosswindExperiment:{version:CLIMB_CROSSWIND_VERSION,crosswindMs:climbCrosswindMs,entryTimeS:baseline.state.timeS,scope:'Constant wind in an airborne continuation from the calm first-liftoff state; ground takeoff and wind-entry transient are not validated.'}}),

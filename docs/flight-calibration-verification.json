@@ -1,0 +1,2153 @@
+{
+  "schemaVersion": 1,
+  "stage": "1D model-to-model airflow calibration and virtual gear tuning",
+  "model": "trainer-ground-calibrated-1",
+  "passes": true,
+  "gates": {
+    "ledgerForceN": 0.1,
+    "ledgerMomentNm": 0.02,
+    "settledVerticalSpeedMs": 0.0001,
+    "weightBalanceErrorN": 0.02,
+    "energyIncreaseFraction": 0.002,
+    "positionRefinementM": 0.0001,
+    "velocityRefinementMs": 0.001
+  },
+  "lowRe": {
+    "points": 1512,
+    "freshPoints": 500,
+    "failedPoints": 0,
+    "worstByField": {
+      "CX_body": {
+        "absoluteError": 0.0005810551276572559,
+        "case": "random-20261119-266",
+        "input": {
+          "reynolds": 38352.42350277059,
+          "alphaDeg": 7.332751055763625,
+          "elevatorDeg": -0.9167337278792811,
+          "betaDeg": -2.903858313203871,
+          "aileronDeg": 2.0301410994520666,
+          "rudderDeg": -2.248715908006382,
+          "pHat": -0.00505132562181796,
+          "qHat": 0.001907656589346331,
+          "rHat": 0.00511885217881205
+        },
+        "gate": 0.004
+      },
+      "CY_body": {
+        "absoluteError": 0.0015283204285791302,
+        "case": "random-20261119-471",
+        "input": {
+          "reynolds": 77254.5904983205,
+          "alphaDeg": -2.9150429076733753,
+          "elevatorDeg": -7.404496442731469,
+          "betaDeg": -2.8879644918570913,
+          "aileronDeg": 2.6236364429337646,
+          "rudderDeg": -3.1704510906541117,
+          "pHat": 0.004053261678610996,
+          "qHat": 0.0005818265458045835,
+          "rHat": 0.004944443790699608
+        },
+        "gate": 0.008
+      },
+      "CZ_body": {
+        "absoluteError": 0.0041587757116019475,
+        "case": "random-20261119-266",
+        "input": {
+          "reynolds": 38352.42350277059,
+          "alphaDeg": 7.332751055763625,
+          "elevatorDeg": -0.9167337278792811,
+          "betaDeg": -2.903858313203871,
+          "aileronDeg": 2.0301410994520666,
+          "rudderDeg": -2.248715908006382,
+          "pHat": -0.00505132562181796,
+          "qHat": 0.001907656589346331,
+          "rHat": 0.00511885217881205
+        },
+        "gate": 0.035
+      },
+      "Cl_body": {
+        "absoluteError": 0.0010270000817921843,
+        "case": "random-20261119-169",
+        "input": {
+          "reynolds": 77009.6922511479,
+          "alphaDeg": -2.13985170055019,
+          "elevatorDeg": -3.6891214375955634,
+          "betaDeg": -1.4299241706459005,
+          "aileronDeg": 2.868757917906562,
+          "rudderDeg": -0.7998398532805018,
+          "pHat": -0.007546105464265816,
+          "qHat": 0.0017620620196479603,
+          "rHat": -0.004555830538908681
+        },
+        "gate": 0.004
+      },
+      "Cm_body": {
+        "absoluteError": 0.0036445414450223534,
+        "case": "random-20261119-203",
+        "input": {
+          "reynolds": 91099.08996676897,
+          "alphaDeg": -2.919018994313276,
+          "elevatorDeg": -11.427417652352098,
+          "betaDeg": 1.9243053785299482,
+          "aileronDeg": 0.28630126925399324,
+          "rudderDeg": 0.5079245401337253,
+          "pHat": 0.006452433595545539,
+          "qHat": -0.001639306743004012,
+          "rHat": 0.0037051543348393494
+        },
+        "gate": 0.008
+      },
+      "Cn_body": {
+        "absoluteError": 0.0007798000966107912,
+        "case": "random-20261119-471",
+        "input": {
+          "reynolds": 77254.5904983205,
+          "alphaDeg": -2.9150429076733753,
+          "elevatorDeg": -7.404496442731469,
+          "betaDeg": -2.8879644918570913,
+          "aileronDeg": 2.6236364429337646,
+          "rudderDeg": -3.1704510906541117,
+          "pHat": 0.004053261678610996,
+          "qHat": 0.0005818265458045835,
+          "rHat": 0.004944443790699608
+        },
+        "gate": 0.004
+      }
+    },
+    "provenance": {
+      "aerosandboxVersion": "4.2.10",
+      "neuralfoilVersion": "0.3.3",
+      "sourceSha256": {
+        "simulation/generate_low_re.py": "4c1b069296d68b85fad701e18f33265288e97e4c4b3a0b385ef661e6c27aed5f",
+        "simulation/trainer_3d_model.py": "f554ffeb151bdf1c43d3c538dc99eac7647790e49978de8407278871f74dcdf4",
+        "simulation/generate_trainer_3d.py": "2efcb9b1a6e4d661da7b09b1e1a83dcf8fadf26b982e19e32c26189d7a56ec1d",
+        "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4"
+      },
+      "repository": "https://github.com/peterdsharpe/AeroSandbox",
+      "scope": "Direct AeroBuildup low-Re extension; numerical agreement, not measured validation."
+    }
+  },
+  "originalLedger": {
+    "before": {
+      "forceN": 3.0550511522521777,
+      "momentNm": 0.5408461417436516
+    },
+    "after": {
+      "forceN": 0.03484514078005074,
+      "momentNm": 0.0068312461083119835
+    },
+    "comparisons": [
+      {
+        "speedMs": 1,
+        "alphaDeg": 0,
+        "reynolds": 20663.933917148002,
+        "forceBodyN": [
+          -0.017587652965143065,
+          -2.0710517654070083e-18,
+          -0.015796012039818747
+        ],
+        "momentBodyNm": [
+          -3.0343954027573565e-19,
+          0.0006471315206711385,
+          1.9884165545857093e-18
+        ],
+        "before": {
+          "forceN": [
+            -0.005584003002841547,
+            2.287892199904109e-18,
+            -0.08980027580865457
+          ],
+          "momentNm": [
+            3.0343954027573565e-19,
+            0.004148078346166232,
+            -1.9884165545857093e-18
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.0014721557465347292,
+            2.1280613604526446e-18,
+            -0.023687422774648668
+          ],
+          "momentNm": [
+            3.0343954027573565e-19,
+            0.0010917440461672145,
+            -1.9884165545857093e-18
+          ]
+        },
+        "regime": "partly-calibrated",
+        "calibrationWeight": 0.7370896476118324
+      },
+      {
+        "speedMs": 1,
+        "alphaDeg": 4,
+        "reynolds": 20663.933917148002,
+        "forceBodyN": [
+          -0.019589554301866378,
+          -2.0710517654070083e-18,
+          -0.0858691214689039
+        ],
+        "momentBodyNm": [
+          -3.129763750693371e-19,
+          -0.0010211419752519262,
+          1.988083520976201e-18
+        ],
+        "before": {
+          "forceN": [
+            -0.0036216745971034796,
+            2.0710517654070083e-18,
+            -0.13165625050552499
+          ],
+          "momentNm": [
+            5.517146802999758e-18,
+            -0.008192562425300679,
+            -1.7712430864791002e-18
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.0009403273919839361,
+            2.0710517654070083e-18,
+            -0.03484514078005074
+          ],
+          "momentNm": [
+            1.6812066561646301e-18,
+            -0.0021549029758144503,
+            -1.931073925930564e-18
+          ]
+        },
+        "regime": "partly-calibrated",
+        "calibrationWeight": 0.7370896476118276
+      },
+      {
+        "speedMs": 2,
+        "alphaDeg": 0,
+        "reynolds": 41327.867834296005,
+        "forceBodyN": [
+          -0.05957482428845373,
+          6.56819274171937e-17,
+          -0.2123789323869975
+        ],
+        "momentBodyNm": [
+          9.623368277316188e-18,
+          0.003143512672254756,
+          -6.036595549040338e-17
+        ],
+        "before": {
+          "forceN": [
+            -0.033111799583484716,
+            -6.48145656792053e-17,
+            -0.21000621900689576
+          ],
+          "momentNm": [
+            -9.623368277316188e-18,
+            0.016037326795094727,
+            6.036595549040338e-17
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.000021230932140015035,
+            -6.56819274171937e-17,
+            -0.0006867962861307475
+          ],
+          "momentNm": [
+            -9.623368277316188e-18,
+            -0.000014071145964151838,
+            6.036595549040338e-17
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 2,
+        "alphaDeg": 4,
+        "reynolds": 41327.867834296005,
+        "forceBodyN": [
+          -0.04724364922979348,
+          6.56819274171937e-17,
+          -0.7662074473348931
+        ],
+        "momentBodyNm": [
+          9.737810679335773e-18,
+          -0.007352291755902686,
+          -6.036195907366237e-17
+        ],
+        "before": {
+          "forceN": [
+            -0.04560126636608595,
+            -6.56819274171937e-17,
+            -0.10389404056282237
+          ],
+          "momentNm": [
+            1.1078871032385912e-17,
+            -0.029502525846307734,
+            6.122932081165077e-17
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.00009092246622251221,
+            -6.56819274171937e-17,
+            0.0011688465571638718
+          ],
+          "momentNm": [
+            -9.737810679335773e-18,
+            -0.0001298925600973621,
+            6.036195907366237e-17
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 4,
+        "alphaDeg": 0,
+        "reynolds": 82655.73566859201,
+        "forceBodyN": [
+          -0.21826908363129388,
+          1.1716235701445358e-16,
+          -2.122588828598017
+        ],
+        "momentBodyNm": [
+          1.7166008278455902e-17,
+          0.00462629495582438,
+          -1.0475335439716265e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.1524774118564599,
+            -1.1369291006249997e-16,
+            0.4330482230224437
+          ],
+          "momentNm": [
+            -1.7166008278455902e-17,
+            0.07209706291357355,
+            1.0475335439716265e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            0.00010304943732392102,
+            -1.1716235701445358e-16,
+            0.004192177769639649
+          ],
+          "momentNm": [
+            -1.7166008278455902e-17,
+            0.00005596666960068757,
+            1.0475335439716265e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 4,
+        "alphaDeg": 4,
+        "reynolds": 82655.73566859201,
+        "forceBodyN": [
+          -0.08997913436537952,
+          1.1716235701445363e-16,
+          -4.1040247701549815
+        ],
+        "momentBodyNm": [
+          1.7166009381793304e-17,
+          -0.1730990403684645,
+          -1.0475335435863326e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.2814005280181382,
+            -1.1716235701445363e-16,
+            0.6236188185641196
+          ],
+          "momentNm": [
+            6.610071746509343e-17,
+            0.025679769959622817,
+            1.0822280131058687e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.00013495376314341667,
+            -1.1716235701445363e-16,
+            0.0012639120397794912
+          ],
+          "momentNm": [
+            -1.7166009381793304e-17,
+            0.00018102181989337884,
+            1.0475335435863326e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 6,
+        "alphaDeg": 0,
+        "reynolds": 123983.60350288801,
+        "forceBodyN": [
+          -0.45014703694500113,
+          4.872888939464775e-16,
+          -5.289975728723256
+        ],
+        "momentBodyNm": [
+          7.139498897630523e-17,
+          0.010159160272155044,
+          -4.508914689652016e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.3840325779024447,
+            -4.9422778785038475e-16,
+            1.4885093661782167
+          ],
+          "momentNm": [
+            -7.139498897630523e-17,
+            0.16246839493399023,
+            4.543609159171552e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            0.00011722469025632343,
+            -4.872888939464775e-16,
+            0.0036060411993528163
+          ],
+          "momentNm": [
+            -7.139498897630523e-17,
+            0.00006337057931726613,
+            4.508914689652016e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 6,
+        "alphaDeg": 4,
+        "reynolds": 123983.60350288801,
+        "forceBodyN": [
+          -0.12669605313364282,
+          4.872888939464775e-16,
+          -9.418534474592663
+        ],
+        "momentBodyNm": [
+          7.245618101201841e-17,
+          -0.5813930744637246,
+          -4.508544113227359e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.7089081872292715,
+            -5.01166681754292e-16,
+            1.5876210835132216
+          ],
+          "momentNm": [
+            -1.8347848347453406e-16,
+            0.24969971604383084,
+            4.508544113227359e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.00021287248927570612,
+            -4.872888939464775e-16,
+            0.00004538815210430869
+          ],
+          "momentNm": [
+            -7.245618101201841e-17,
+            0.001042071911040221,
+            4.508544113227359e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 8,
+        "alphaDeg": 0,
+        "reynolds": 165311.47133718402,
+        "forceBodyN": [
+          -0.7243765298292357,
+          5.775275780106401e-16,
+          -9.308533880237247
+        ],
+        "momentBodyNm": [
+          8.46162832311766e-17,
+          0.029968009047284985,
+          -5.290869714985624e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.7586094521217794,
+            -5.636497902028256e-16,
+            2.550371457934955
+          ],
+          "momentNm": [
+            -8.46162832311766e-17,
+            0.27692542243030677,
+            5.290869714985624e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            0.00014038322064502395,
+            -5.775275780106401e-16,
+            0.01287594783915047
+          ],
+          "momentNm": [
+            -8.46162832311766e-17,
+            0.00015144125947559595,
+            5.290869714985624e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 8,
+        "alphaDeg": 4,
+        "reynolds": 165311.47133718402,
+        "forceBodyN": [
+          -0.16680204621495984,
+          5.775275780106401e-16,
+          -16.976674958615625
+        ],
+        "momentBodyNm": [
+          8.550407947504314e-17,
+          -1.1305232233790183,
+          -5.290559689705748e-16
+        ],
+        "before": {
+          "forceN": [
+            -1.3187166033191111,
+            -5.775275780106401e-16,
+            3.0550511522521777
+          ],
+          "momentNm": [
+            2.475628279125038e-16,
+            0.5408461417436516,
+            5.429337567783892e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.00087395694541062,
+            -5.775275780106401e-16,
+            0.0072721530590769135
+          ],
+          "momentNm": [
+            -8.550407947504314e-17,
+            0.006627116547753165,
+            5.290559689705748e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 9,
+        "alphaDeg": 0,
+        "reynolds": 185975.40525433203,
+        "forceBodyN": [
+          -0.8755213434370821,
+          9.106710477032532e-16,
+          -11.634795630567961
+        ],
+        "momentBodyNm": [
+          1.3342670070981636e-16,
+          0.045502279931757386,
+          -8.484479308716556e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.5007352575370467,
+            -9.03732153799346e-16,
+            1.5415963094212604
+          ],
+          "momentNm": [
+            -1.3342670070981636e-16,
+            0.17144510801704005,
+            8.588562717275164e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.00008772510442223158,
+            -9.106710477032532e-16,
+            0.0016963040008999286
+          ],
+          "momentNm": [
+            -1.3342670070981636e-16,
+            -0.000019503247989646755,
+            8.484479308716556e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 9,
+        "alphaDeg": 4,
+        "reynolds": 185975.40525433203,
+        "forceBodyN": [
+          -0.18714339042274641,
+          9.106710477032534e-16,
+          -21.573461733039426
+        ],
+        "momentBodyNm": [
+          1.358143810411305e-16,
+          -1.4391632204477256,
+          -8.4836455123718615e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.8465480426202068,
+            -9.106710477032534e-16,
+            1.9783018289759333
+          ],
+          "momentNm": [
+            -1.0805880542550151e-16,
+            0.3471217822034056,
+            8.553034451410934e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.0001299348465976513,
+            -9.106710477032534e-16,
+            0.0026970548411675566
+          ],
+          "momentNm": [
+            -1.358143810411305e-16,
+            0.0013904004038447493,
+            8.4836455123718615e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 10,
+        "alphaDeg": 0,
+        "reynolds": 206639.33917148004,
+        "forceBodyN": [
+          -1.0358732156045904,
+          5.473493951432809e-16,
+          -14.17315330617735
+        ],
+        "momentBodyNm": [
+          8.019473564430158e-17,
+          0.0645637290107112,
+          -5.117497283486467e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.0005820971716861134,
+            -5.473493951432809e-16,
+            0.007232650579741318
+          ],
+          "momentNm": [
+            -8.019473564430158e-17,
+            -0.00016197423084156337,
+            5.117497283486467e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.0005820971716861134,
+            -5.473493951432809e-16,
+            0.007232650579741318
+          ],
+          "momentNm": [
+            -8.019473564430158e-17,
+            -0.00016197423084156337,
+            5.117497283486467e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      },
+      {
+        "speedMs": 10,
+        "alphaDeg": 4,
+        "reynolds": 206639.33917148004,
+        "forceBodyN": [
+          -0.20666217866544723,
+          5.47349395143281e-16,
+          -26.698386140293085
+        ],
+        "momentBodyNm": [
+          8.175531057353575e-17,
+          -1.7663251438099687,
+          -5.116952318712684e-16
+        ],
+        "before": {
+          "forceN": [
+            -0.0005926341397228252,
+            -5.47349395143281e-16,
+            0.014459788587895872
+          ],
+          "momentNm": [
+            -8.175531057353575e-17,
+            0.0068312461083119835,
+            5.116952318712684e-16
+          ]
+        },
+        "after": {
+          "forceN": [
+            -0.0005926341397228252,
+            -5.47349395143281e-16,
+            0.014459788587895872
+          ],
+          "momentNm": [
+            -8.175531057353575e-17,
+            0.0068312461083119835,
+            5.116952318712684e-16
+          ]
+        },
+        "regime": "aerosandbox-calibrated",
+        "calibrationWeight": 1
+      }
+    ]
+  },
+  "gearSensitivity": [
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 23.601799946072852,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 25.111418514952895,
+      "maxCompressionM": 0.006272575749984133,
+      "dropTransientState": {
+        "timeS": 0.2500000000000024,
+        "positionWorldM": [
+          4.1730267369303757e-19,
+          0,
+          -0.17598957359859993
+        ],
+        "velocityWorldMs": [
+          1.5788732278825476e-18,
+          0,
+          -0.00006923990050867196
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.2803980230746949e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -2.207582798404642e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 6.186672553149909e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 2.1667223315438583e-16,
+      "dropFinalState": {
+        "timeS": 2.0000000000001092,
+        "positionWorldM": [
+          7.238693671507895e-19,
+          0,
+          -0.17600000000000016
+        ],
+        "velocityWorldMs": [
+          -4.393187034737916e-19,
+          0,
+          6.186672553149909e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.3153141271329617e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          2.4462403982321816e-18,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 0.999999999999953,
+        "positionWorldM": [
+          2.828383627044486,
+          0,
+          -0.17599994158595353
+        ],
+        "velocityWorldMs": [
+          2.656767249978594,
+          0,
+          -6.113745371912577e-10
+        ],
+        "orientationBodyToWorld": [
+          0.9999999188683358,
+          0,
+          -0.0004028192172473033,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          0.0000030952183462470366,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958684,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.003,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2996.4763888888892,
+          "damperNsPerM": 68.1325277611243,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2996.4763888888892,
+          "damperNsPerM": 68.1325277611243,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 1198.5905555555555,
+          "damperNsPerM": 27.253011104449712,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 28.411914752814774,
+      "maxCompressionM": 0.005101601204927919,
+      "dropTransientState": {
+        "timeS": 0.25000000000000305,
+        "positionWorldM": [
+          7.468355954233498e-19,
+          0,
+          -0.17699683333572605
+        ],
+        "velocityWorldMs": [
+          4.756122835542959e-18,
+          0,
+          -0.0002267688086600977
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -3.4143654528669526e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -3.001357975431017e-17,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 7.182142213268932e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 2.1667223315438583e-16,
+      "dropFinalState": {
+        "timeS": 1.999999999999845,
+        "positionWorldM": [
+          5.121519290060105e-18,
+          0,
+          -0.17700000000000016
+        ],
+        "velocityWorldMs": [
+          -1.5424850365316827e-18,
+          0,
+          7.182142213268932e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.3017576873332362e-17,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          8.648951417749568e-18,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 0.9999999999999551,
+        "positionWorldM": [
+          2.8283836261370214,
+          0,
+          -0.1769999675135705
+        ],
+        "velocityWorldMs": [
+          2.6567672500017916,
+          0,
+          5.078553561637896e-11
+        ],
+        "orientationBodyToWorld": [
+          0.9999999548809377,
+          0,
+          -0.00030039660870385157,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -3.4607750822054324e-7,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958688,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.006,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 1498.2381944444446,
+          "damperNsPerM": 48.17697239927168,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 1498.2381944444446,
+          "damperNsPerM": 48.17697239927168,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 599.2952777777778,
+          "damperNsPerM": 19.270788959708675,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 21.16599935845462,
+      "maxCompressionM": 0.008446036903229343,
+      "dropTransientState": {
+        "timeS": 0.24999999999999842,
+        "positionWorldM": [
+          2.8651204147956147e-19,
+          0,
+          -0.17402713750474424
+        ],
+        "velocityWorldMs": [
+          4.24995338378753e-18,
+          0,
+          0.0020303489634631677
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -2.6635270897348855e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -4.2709333951744e-17,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 4.11142331024192e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 0,
+      "dropFinalState": {
+        "timeS": 2.0000000000000773,
+        "positionWorldM": [
+          6.1895583856167665e-18,
+          0,
+          -0.17400000000000013
+        ],
+        "velocityWorldMs": [
+          1.669495075983854e-20,
+          0,
+          4.11142331024192e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.7346166710791417e-17,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -2.3658231635075123e-18,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 1.0000000000000322,
+        "positionWorldM": [
+          2.8283836296979525,
+          0,
+          -0.17399986577281445
+        ],
+        "velocityWorldMs": [
+          2.656767250128865,
+          0,
+          3.6817326598672856e-9
+        ],
+        "orientationBodyToWorld": [
+          0.9999998134662893,
+          0,
+          -0.0006107924250941091,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -0.000012160187530430287,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958688,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.45,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 40.84926913743379,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 40.84926913743379,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 16.339707654973513,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 22.015263161009415,
+      "maxCompressionM": 0.0076204049792704676,
+      "dropTransientState": {
+        "timeS": 0.24999999999999842,
+        "positionWorldM": [
+          2.900717557062928e-19,
+          0,
+          -0.17593120229698714
+        ],
+        "velocityWorldMs": [
+          1.783180265117397e-18,
+          0,
+          -0.004308225871795085
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.266486856551673e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -9.587809662636419e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 2.806804915368889e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 0,
+      "dropFinalState": {
+        "timeS": 2.0000000000000773,
+        "positionWorldM": [
+          3.0993901023940412e-18,
+          0,
+          -0.17600000000000005
+        ],
+        "velocityWorldMs": [
+          4.257267501424774e-18,
+          0,
+          2.806804915368889e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.0071043931686343e-17,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -2.421855817380238e-17,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 1.0000000000000322,
+        "positionWorldM": [
+          2.8283836270332574,
+          0,
+          -0.17599994190698323
+        ],
+        "velocityWorldMs": [
+          2.6567672498968355,
+          0,
+          -2.9475803839575177e-9
+        ],
+        "orientationBodyToWorld": [
+          0.9999999191941386,
+          0,
+          -0.00040200959753294537,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          0.000015174712668669833,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958684,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.85,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 77.15973059293049,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 77.15973059293049,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 30.863892237172188,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 29.054330655586792,
+      "maxCompressionM": 0.0053412493408415695,
+      "dropTransientState": {
+        "timeS": 0.25000000000000305,
+        "positionWorldM": [
+          4.0252299485618443e-19,
+          0,
+          -0.17600195187976866
+        ],
+        "velocityWorldMs": [
+          1.442534517797956e-18,
+          0,
+          0.00009602541007974097
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.1970606984757168e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -2.1192794864684185e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 5.5575358506977174e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 2.1667223315438583e-16,
+      "dropFinalState": {
+        "timeS": 1.999999999999845,
+        "positionWorldM": [
+          -4.007266080222478e-18,
+          0,
+          -0.17600000000000018
+        ],
+        "velocityWorldMs": [
+          -4.843530978522316e-18,
+          0,
+          5.5575358506977174e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          1.3595979795231067e-17,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          2.69205772605454e-17,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 0.9999999999999551,
+        "positionWorldM": [
+          2.8283836270446243,
+          0,
+          -0.1759999415817994
+        ],
+        "velocityWorldMs": [
+          2.6567672499987243,
+          0,
+          -3.597103016745833e-11
+        ],
+        "orientationBodyToWorld": [
+          0.9999999188642513,
+          0,
+          -0.0004028293565339111,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          1.8035692849179475e-7,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958684,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.02,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.02,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.02,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 23.601799946072852,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.02,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 25.111418514952895,
+      "maxCompressionM": 0.006272575749984133,
+      "dropTransientState": {
+        "timeS": 0.2500000000000024,
+        "positionWorldM": [
+          3.0089329319412884e-19,
+          0,
+          -0.17598957359859993
+        ],
+        "velocityWorldMs": [
+          1.4130200334672147e-18,
+          0,
+          -0.00006923990050867196
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.2803980230746949e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -2.207582798404642e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 6.186672553149909e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 2.1667223315438583e-16,
+      "dropFinalState": {
+        "timeS": 2.0000000000001092,
+        "positionWorldM": [
+          7.806768592937923e-19,
+          0,
+          -0.17600000000000016
+        ],
+        "velocityWorldMs": [
+          -4.1969576212711153e-19,
+          0,
+          6.186672553149909e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.3153141271329617e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          2.4462403982321816e-18,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 0.999999999999953,
+        "positionWorldM": [
+          2.9019335003814692,
+          0,
+          -0.1759999809267734
+        ],
+        "velocityWorldMs": [
+          2.803866999996006,
+          0,
+          -1.9953767078561308e-10
+        ],
+        "orientationBodyToWorld": [
+          0.9999999735090659,
+          0,
+          -0.00023017790437542625,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          0.0000017678475340772476,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958684,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.05,
+        "lateralCoefficient": 0.6
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.05,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.05,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 23.601799946072852,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.05,
+          "lateralCoefficient": 0.6,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 25.111418514952895,
+      "maxCompressionM": 0.006272575749984133,
+      "dropTransientState": {
+        "timeS": 0.2500000000000024,
+        "positionWorldM": [
+          4.832844202686758e-19,
+          0,
+          -0.17598957359859993
+        ],
+        "velocityWorldMs": [
+          1.480815749307279e-18,
+          0,
+          -0.00006923990050867196
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.2803980230746949e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -2.207582798404642e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 6.186672553149909e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 2.1667223315438583e-16,
+      "dropFinalState": {
+        "timeS": 2.0000000000001092,
+        "positionWorldM": [
+          6.917480205369321e-19,
+          0,
+          -0.17600000000000016
+        ],
+        "velocityWorldMs": [
+          -4.402725618834079e-19,
+          0,
+          6.186672553149909e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.3153141271329617e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          2.4462403982321816e-18,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 0.999999999999953,
+        "positionWorldM": [
+          2.75483375596097,
+          0,
+          -0.17599988078043594
+        ],
+        "velocityWorldMs": [
+          2.509667499937561,
+          0,
+          -1.2486347489067285e-9
+        ],
+        "orientationBodyToWorld": [
+          0.9999998344151496,
+          0,
+          -0.0005754734339620892,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          0.00000442501846063321,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -12.479123009958684,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.4
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.4,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.4,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 23.601799946072852,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.4,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 25.131346535122614,
+      "maxCompressionM": 0.0062758458041300424,
+      "dropTransientState": {
+        "timeS": 0.25000000000000017,
+        "positionWorldM": [
+          3.731042054754828e-19,
+          0,
+          -0.17598955953026707
+        ],
+        "velocityWorldMs": [
+          1.6968922732288193e-18,
+          0,
+          -0.00006961791412354236
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.2982018800218323e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -5.369795996119433e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 8.294575349204027e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 6.500166994631574e-16,
+      "dropFinalState": {
+        "timeS": 1.9999999999998352,
+        "positionWorldM": [
+          4.691301716210569e-19,
+          0,
+          -0.1760000000000002
+        ],
+        "velocityWorldMs": [
+          -5.145929681478738e-19,
+          0,
+          8.294575349204027e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -6.700431443957325e-19,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          2.8638911979303453e-18,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 0.9999999999999453,
+        "positionWorldM": [
+          2.828383627044494,
+          0,
+          -0.17599994158595353
+        ],
+        "velocityWorldMs": [
+          2.656767249978601,
+          0,
+          -6.113747933499879e-10
+        ],
+        "orientationBodyToWorld": [
+          0.9999999188683358,
+          0,
+          -0.0004028192172472512,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          0.0000030952183543282273,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -8.319415339972457,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    },
+    {
+      "targets": {
+        "staticSagM": 0.004,
+        "heaveDampingRatio": 0.65,
+        "rollingCoefficient": 0.035,
+        "lateralCoefficient": 0.8
+      },
+      "wheelParameters": [
+        {
+          "id": "main-left",
+          "offsetBodyM": [
+            -0.08,
+            -0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.8,
+          "headingRad": 0
+        },
+        {
+          "id": "main-right",
+          "offsetBodyM": [
+            -0.08,
+            0.22,
+            0.18
+          ],
+          "springNPerM": 2247.3572916666667,
+          "damperNsPerM": 59.00449986518214,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.8,
+          "headingRad": 0
+        },
+        {
+          "id": "nose",
+          "offsetBodyM": [
+            0.4,
+            0,
+            0.18
+          ],
+          "springNPerM": 898.9429166666666,
+          "damperNsPerM": 23.601799946072852,
+          "maxCompressionM": 0.035,
+          "slipRegularizationMs": 0.05,
+          "rollingCoefficient": 0.035,
+          "lateralCoefficient": 0.8,
+          "headingRad": 0
+        }
+      ],
+      "sampleIntervalS": 0.01,
+      "peakNormalN": 25.16664493590881,
+      "maxCompressionM": 0.006281626804448437,
+      "dropTransientState": {
+        "timeS": 0.2500000000000041,
+        "positionWorldM": [
+          3.528115108511363e-19,
+          0,
+          -0.17598953463998676
+        ],
+        "velocityWorldMs": [
+          1.2626070816015834e-18,
+          0,
+          -0.00007028033882462024
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.0468773977033915e-18,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -1.4781373924801698e-18,
+          0
+        ]
+      },
+      "settledVerticalSpeedMs": 2.9970848378136847e-15,
+      "weightBalanceErrorN": 0,
+      "maxEnergyIncreaseFraction": 2.1667223315438583e-16,
+      "dropFinalState": {
+        "timeS": 1.9999999999998321,
+        "positionWorldM": [
+          3.3753488389480227e-18,
+          0,
+          -0.17600000000000007
+        ],
+        "velocityWorldMs": [
+          3.0396893957044203e-18,
+          0,
+          2.9970848378136847e-15
+        ],
+        "orientationBodyToWorld": [
+          1,
+          0,
+          -1.0161918912598743e-17,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          -1.6906196426492085e-17,
+          0
+        ]
+      },
+      "rollFinalState": {
+        "timeS": 1.0000000000000533,
+        "positionWorldM": [
+          2.8283836270444898,
+          0,
+          -0.17599994158595364
+        ],
+        "velocityWorldMs": [
+          2.6567672499786035,
+          0,
+          -6.113733258106362e-10
+        ],
+        "orientationBodyToWorld": [
+          0.9999999188683358,
+          0,
+          -0.0004028192172473292,
+          0
+        ],
+        "angularVelocityBodyRadS": [
+          0,
+          0.0000030952183412719352,
+          0
+        ]
+      },
+      "lateralForceAtPointOneMsN": -16.638830679944913,
+      "evidence": "Assumed engineering targets, not measured aircraft properties."
+    }
+  ],
+  "gearRefinement": [
+    {
+      "positionM": 7.830062609404109e-8,
+      "velocityMs": 0.0000020884952602038035
+    },
+    {
+      "positionM": 6.423360007778989e-8,
+      "velocityMs": 0.0000017104461755790767
+    }
+  ],
+  "acceleration": {
+    "coarse": {
+      "state": {
+        "timeS": 4.599999999999876,
+        "positionWorldM": [
+          19.931745274424475,
+          6.882619514085156e-19,
+          -0.17790855644275283
+        ],
+        "velocityWorldMs": [
+          8.50179825881492,
+          3.601168334001154e-19,
+          -0.0007545357633900756
+        ],
+        "orientationBodyToWorld": [
+          0.9999999962799689,
+          -7.946783555932704e-22,
+          -0.00008625579667287282,
+          2.1296090028572392e-20
+        ],
+        "angularVelocityBodyRadS": [
+          -1.0611157737256134e-20,
+          0.0002855566419384844,
+          1.113230680857718e-22
+        ]
+      },
+      "partialSteps": 52,
+      "fullSteps": 408,
+      "minimumWheelLoadN": 1.9216131402543284,
+      "peakPitchRateRadS": 0.012216377184121578,
+      "samples": [
+        {
+          "timeS": 0.009999999999999997,
+          "speedMs": 0.02199195666435866,
+          "regime": "assumed-outside-calibration",
+          "calibrationWeight": 0
+        },
+        {
+          "timeS": 0.510000000000007,
+          "speedMs": 0.9882457418090841,
+          "regime": "partly-calibrated",
+          "calibrationWeight": 0.3825514662821343
+        },
+        {
+          "timeS": 1.0099999999999545,
+          "speedMs": 1.9455234918016369,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 1.5100000000000326,
+          "speedMs": 2.894602189869169,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 2.010000000000111,
+          "speedMs": 3.834093497701958,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 2.510000000000189,
+          "speedMs": 4.762303063288052,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 3.010000000000267,
+          "speedMs": 5.678077256480629,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 3.5100000000003453,
+          "speedMs": 6.580784096275507,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 4.010000000000413,
+          "speedMs": 7.470066002103932,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 4.509999999999958,
+          "speedMs": 8.345655573475875,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        }
+      ],
+      "scope": "Synthetic 5 N forward CG force; no propulsion validation, controller, rotation or takeoff claim."
+    },
+    "fine": {
+      "state": {
+        "timeS": 4.599999999999876,
+        "positionWorldM": [
+          19.931745274412187,
+          -5.777873178436078e-20,
+          -0.17790855644275072
+        ],
+        "velocityWorldMs": [
+          8.50179825880988,
+          2.7334995170604013e-19,
+          -0.000754535763380204
+        ],
+        "orientationBodyToWorld": [
+          0.9999999962799688,
+          1.0708060835485024e-20,
+          -0.0000862557966732712,
+          -3.422108936285338e-21
+        ],
+        "angularVelocityBodyRadS": [
+          1.074068991283935e-18,
+          0.00028555664193637365,
+          6.6321636024556724e-21
+        ]
+      },
+      "partialSteps": 52,
+      "fullSteps": 408,
+      "minimumWheelLoadN": 1.9216131402567769,
+      "peakPitchRateRadS": 0.012216377183090037,
+      "samples": [
+        {
+          "timeS": 0.010000000000000007,
+          "speedMs": 0.02199195666468625,
+          "regime": "assumed-outside-calibration",
+          "calibrationWeight": 0
+        },
+        {
+          "timeS": 0.5099999999999716,
+          "speedMs": 0.9882457418084448,
+          "regime": "partly-calibrated",
+          "calibrationWeight": 0.38255146626283015
+        },
+        {
+          "timeS": 1.009999999999921,
+          "speedMs": 1.9455234918036002,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 1.510000000000088,
+          "speedMs": 2.894602189865241,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 2.010000000000246,
+          "speedMs": 3.8340934976967276,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 2.5099999999999687,
+          "speedMs": 4.762303063284595,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 3.0099999999996916,
+          "speedMs": 5.678077256477117,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 3.5099999999994145,
+          "speedMs": 6.580784096272727,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 4.009999999999155,
+          "speedMs": 7.470066002098787,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        },
+        {
+          "timeS": 4.509999999999766,
+          "speedMs": 8.345655573470802,
+          "regime": "aerosandbox-calibrated",
+          "calibrationWeight": 1
+        }
+      ],
+      "scope": "Synthetic 5 N forward CG force; no propulsion validation, controller, rotation or takeoff claim."
+    },
+    "difference": {
+      "positionM": 1.2288836614970933e-11,
+      "velocityMs": 5.041300710217911e-12
+    }
+  },
+  "sourceSha256": {
+    "simulation/generate_low_re.py": "4c1b069296d68b85fad701e18f33265288e97e4c4b3a0b385ef661e6c27aed5f",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/calibrated-gear.js": "c51937bc8b9a7ae249de8b0796bdee36858cafc78be9035001fc6443f8854d3a",
+    "simulation/runtime/calibrated-ground.js": "dbade0253710ff58a21626818cd749be48f88c57ba94edea61683686e0043937",
+    "simulation/data/trainer-low-re-v1.json": "889e0d47db228f00137e774a07a3c5c9d861c0a3c93323d779b24ce3be19910c",
+    "tests/fixtures/trainer-low-re-reference-v1.json": "870d7237647e603597eeaafa1b93048abf5c993b2529e6369762576075d5e886",
+    "tests/fixtures/trainer-low-re-holdout-v1.json": "12fa8eff3faf5e19299bfc845f9ff6595c2625a12ce38a8286b9286f8a45030f",
+    "tests/calibration.test.mjs": "666fc10e1fc37ef7654959718277d0c1961cc5c8fdbc21d8a0f94021563771b3",
+    "tests/helpers/calibration-cases.mjs": "c3203dd5a9c457ea34d18f5b6c025f222587108c4419205d6432552ae53f9815",
+    "scripts/verify-calibration.mjs": "354f60f718f4f644e2047c39b59bd07cbf68bb7fbdb32396ef0b231a6ce1c2ca"
+  },
+  "limitations": [
+    "Agreement with AeroSandbox is not measured validation.",
+    "Gear sag/damping targets and friction sensitivity ranges are assumed, not measured.",
+    "Partial/fallback low-flow states retain explicit calibration weight and reason.",
+    "Acceleration uses a synthetic CG force; propulsion, actuators and a takeoff controller are not implemented."
+  ]
+}

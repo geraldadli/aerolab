@@ -1,0 +1,39 @@
+.wing-comparison {
+  margin-top: 20px;
+  padding: 14px clamp(10px, 2vw, 20px);
+}
+.wing-comparison summary { cursor: pointer; color: var(--green); }
+.wing-comparison h2 { display: inline; color: var(--ink); font-size: 15px; }
+.wing-comparison-controls {
+  display: flex;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.wing-comparison-controls label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+.wing-comparison-controls label span { color: var(--muted); white-space: nowrap; }
+.wing-comparison-controls label[hidden] { display: none; }
+.wing-comparison-controls select,
+.wing-comparison-controls input {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  padding: 4px;
+}
+.wing-comparison .table-wrap { margin-top: 12px; }
+.wing-comparison table { width: 100%; min-width: 0; font: 12px var(--mono); }
+.wing-comparison th, .wing-comparison td {
+  padding: 8px clamp(4px, 1.2vw, 14px);
+  vertical-align: top;
+  text-align: left;
+}
+.wing-comparison th { color: var(--muted); }
+.wing-comparison small { display: block; margin-top: 4px; color: var(--muted); }
+.wing-comparison .comparison-best { background: #1a2b19; color: var(--mint); }
+.wing-comparison .comparison-best small { color: inherit; }
+.wing-comparison .comparison-attention, .wing-comparison .comparison-attention small { color: var(--orange); }

@@ -1,0 +1,188 @@
+diff --git a/runtime/calm-takeoff.js b/runtime/calm-takeoff.js
+index 6f8d62a..9dc3b85 100644
+--- a/runtime/calm-takeoff.js
++++ b/runtime/calm-takeoff.js
+@@ -13,9 +13,10 @@ export const TAKEOFF_VERSION='trainer-calm-takeoff-1';
+ export const CROSSWIND_TAKEOFF_VERSION='trainer-steady-crosswind-takeoff-1';
+ export const CALM_ENVIRONMENT=freeze({densityKgM3:1.225,dynamicViscosityPaS:1.789e-5,windWorldMs:[0,0,0]});
+ const rad=Math.PI/180,known=new WeakSet(),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
++const centerlineSteering={"minSpeedMs":0.5,"maxSteeringDeg":4,"steeringRateDegS":40,"headingGain":1.6,"yawDampingS":0.24};
+ export function createCalmTakeoff(bench,options={}){
+-  for(const key of Object.keys(options))if(!['powerLimitW','groundEffectTable','installationTable','installationOptions','lateThrottle','holdRotationPower','pitchHandoffMode','pitchRateTaper'].includes(key))throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
+-  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350,groundEffectTable=null,installationTable=null,installationOptions=null,lateThrottle=null,holdRotationPower=false,pitchHandoffMode='smooth',pitchRateTaper=false}=options;
++  for(const key of Object.keys(options))if(!['powerLimitW','groundEffectTable','installationTable','installationOptions','lateThrottle','holdRotationPower','pitchHandoffMode','pitchRateTaper','centerlineGuidance'].includes(key))throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
++  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350,groundEffectTable=null,installationTable=null,installationOptions=null,lateThrottle=null,holdRotationPower=false,pitchHandoffMode='smooth',pitchRateTaper=false,centerlineGuidance=null}=options;
+   if(!["smooth","full-nose-up","bounded-ramp"].includes(pitchHandoffMode))throw new RangeError('Unsupported pitch handoff.');
+   if (lateThrottle!==null&&(!Number.isFinite(lateThrottle.startMs)||lateThrottle.startMs<3||lateThrottle.startMs>=11||
+       !Number.isFinite(lateThrottle.powerFraction)||lateThrottle.powerFraction<=0||lateThrottle.powerFraction>=1)) {
+@@ -31,14 +32,14 @@ export function createCalmTakeoff(bench,options={}){
+   const model=freeze({version:TAKEOFF_VERSION,bench,propulsion,
+     controller:{periodS:.01,rotationSpeedMs:11,rotationPitchDeg:5,climbAlphaDeg:3,maxPitchRateRadS:.15,
+       pitchRateGain:3,pitchAttitudeGain:2,rollAttitudeGain:4,rollRateGain:3,yawAttitudeGain:2,yawRateGain:2,
+-      rotationThrottle:.45,airborneThrottle:.40,lateralControlEnableMs:7,lateThrottle,holdRotationPower,pitchHandoffMode,pitchRateTaper,groundPitch:{"enableMs":3,"loadTargetN":0.25,"loadGainDegPerN":2,"pitchTargetLimitDeg":0.5,"elevatorLimitDeg":2.5}},
++      rotationThrottle:.45,airborneThrottle:.40,lateralControlEnableMs:7,lateThrottle,holdRotationPower,pitchHandoffMode,pitchRateTaper,centerlineGuidance,groundPitch:{"enableMs":3,"loadTargetN":0.25,"loadGainDegPerN":2,"pitchTargetLimitDeg":0.5,"elevatorLimitDeg":2.5}},
+     mission:{cgHeightM:.5,wheelGapM:.1,continuousAirborneS:.25,maxRunwayDistanceM:150},environment});
+   known.add(model);return model;
+ }
+ function requireModel(model){if(!known.has(model))throw new TypeError('Use createCalmTakeoff.');}
+-function snapshot(model,state,actuators,environment=model.environment){
++function snapshot(model,state,actuators,environment=model.environment,noseSteeringRad=0){
+   const air=calibratedAirLoads(model.bench.air,state,environment,actuators),prop=propulsionLoads(model.propulsion,state,environment,actuators.throttle);
+-  const wheel=wheelContactLoads(model.bench.gearProfile.gear,state),euler=eulerFromQuaternion(state.orientationBodyToWorld);
++  const wheel=wheelContactLoads(model.bench.gearProfile.gear,state,0,noseSteeringRad),euler=eulerFromQuaternion(state.orientationBodyToWorld);
+   return {air,prop,wheel,euler,speed:Math.hypot(...airRelativeVelocityBody(state,environment.windWorldMs)),
+     gamma:Math.atan2(-state.velocityWorldMs[2],Math.hypot(state.velocityWorldMs[0],state.velocityWorldMs[1]))};
+ }
+@@ -48,8 +49,8 @@ export function takeoffCommand(model,state,actuators,phase,guidance=null,environ
+   if(guidance!==null&&(phase!=='airborne'||Object.keys(guidance).some(k=>!['pitchTargetDeg','throttle'].includes(k))||!Number.isFinite(guidance.pitchTargetDeg)||!Number.isFinite(guidance.throttle)||guidance.throttle<0||guidance.throttle>1||Math.abs(guidance.pitchTargetDeg)>20))throw new RangeError('Unsupported airborne guidance.');
+   return commandForEnvironment(model,state,actuators,phase,guidance,environment);
+ }
+-function commandForEnvironment(model,state,actuators,phase,guidance,environment,handoff=null){
+-  const v=snapshot(model,state,actuators,environment),c=model.controller,[roll,pitch,yaw]=v.euler,w=state.angularVelocityBodyRadS;
++function commandForEnvironment(model,state,actuators,phase,guidance,environment,handoff=null,noseSteeringRad=0){
++  const v=snapshot(model,state,actuators,environment,noseSteeringRad),c=model.controller,[roll,pitch,yaw]=v.euler,w=state.angularVelocityBodyRadS;
+   const g=c.groundPitch, groundFeedback=phase==='accelerate'&&v.speed>=g.enableMs;
+   let loadBiasDeg=0;
+   if(groundFeedback){
+@@ -75,7 +76,27 @@ function commandForEnvironment(model,state,actuators,phase,guidance,environment,
+   // A rightward correction aligns the nose with that path.
+   const betaFeedbackRadS2=phase==='accelerate'?0:
+     clamp(12*beta,-0.35,0.35);
+-  const acceleration=[-c.rollAttitudeGain*roll-c.rollRateGain*w[0],c.pitchRateGain*(desiredQ-w[1]),-c.yawAttitudeGain*yaw-c.yawRateGain*w[2]+betaFeedbackRadS2];
++  const line=c.centerlineGuidance;
++  let centerline=null,noseSteeringTargetRad=0;
++  let yawAcceleration=-c.yawAttitudeGain*yaw-c.yawRateGain*w[2]+betaFeedbackRadS2;
++  if(line&&phase==='accelerate'&&v.speed>=(line.noseWheel?centerlineSteering.minSpeedMs:line.minSpeedMs)){
++    const crossTrackM=state.positionWorldM[1];
++    const lateralMs=state.velocityWorldMs[1];
++    const lookaheadM=line.minLookaheadM+line.lookaheadS*Math.max(0,state.velocityWorldMs[0]);
++    const headingLimit=line.maxHeadingDeg*rad;
++    const headingTargetRad=clamp(Math.atan2(-crossTrackM-line.lateralPredictionS*lateralMs,lookaheadM),-headingLimit,headingLimit);
++    const yawRateLimit=2*v.speed/model.bench.air.trainer.data.model.spanM*line.maxDesiredRHat;
++    const targetYawRateRadS=clamp(line.headingGainPerS*(headingTargetRad-yaw),-yawRateLimit,yawRateLimit);
++    if(line.noseWheel){
++      const steering=centerlineSteering;
++      const limit=steering.maxSteeringDeg*rad;
++      noseSteeringTargetRad=clamp(steering.headingGain*(headingTargetRad-yaw)-steering.yawDampingS*w[2],-limit,limit);
++    }else{
++      yawAcceleration=clamp(line.rateGainPerS*(targetYawRateRadS-w[2]),-line.maxYawAccelerationRadS2,line.maxYawAccelerationRadS2);
++    }
++    centerline={crossTrackM,lateralMs,headingTargetDeg:headingTargetRad/rad,targetYawRateRadS,yawAcceleration};
++  }
++  const acceleration=[-c.rollAttitudeGain*roll-c.rollRateGain*w[0],c.pitchRateGain*(desiredQ-w[1]),yawAcceleration];
+   const I=model.bench.body.inertiaBodyKgM2,momentum=I.map(row=>dot(row,w));
+   const target=add(I.map(row=>dot(row,acceleration)),cross(w,momentum)).map((x,i)=>x-v.prop.momentBodyNm[i]);
+   // During rotation use actual wheel torque, not a guessed ground pivot inertia.
+@@ -124,7 +145,7 @@ function commandForEnvironment(model,state,actuators,phase,guidance,environment,
+     if(Math.abs(yawPerDeg)<1e-9)throw new RangeError('Insufficient ground rudder authority.');
+     requested.rudderDeg=(target[2]-yaw0)/yawPerDeg;
+   }
+-  return {requested,commandPhase:phase,betaFeedbackRadS2,handoffBlend,pitchTargetDeg:pitchTarget/rad,desiredPitchRateRadS:desiredQ,targetAeroMomentBodyNm:target};
++  return {requested,commandPhase:phase,centerline,noseSteeringTargetRad,betaFeedbackRadS2,handoffBlend,pitchTargetDeg:pitchTarget/rad,desiredPitchRateRadS:desiredQ,targetAeroMomentBodyNm:target};
+ }
+ // Integrate motor draw exactly for a clipped linear throttle ramp. The power
+ // ceiling can be crossed within the step, independently of actuator saturation.
+@@ -149,12 +170,13 @@ export function runCalmTakeoff(model,options={}){
+   if(!Number.isFinite(maxSubstepS)||maxSubstepS<=0||maxSubstepS>.0005)throw new RangeError('Unsupported contact substep.');
+   if(!['acceleration','rotation','liftoff'].includes(stopAfter))throw new RangeError('Unsupported takeoff checkpoint.');
+   let s=initializeCalibratedGround(model.bench),actuators=createActuatorState(),phase='accelerate',energyWh=0,airborneSince=null;
++  let noseSteeringRad=0;
+   let rotation=null,handoff=null,liftoff=null,rotationEstablished=null,reason=null,completed=false,calibratedRotation=true;
+   let rejectedAirStage=null;
+   const trace=[],events=[];let partialAirStages=0,peakElectricalPowerW=0,minimumNormalN=Infinity;
+   function record(command=null,ramp=null){
+-    const v=snapshot(model,s,actuators,environment);
+-    trace.push({timeS:s.timeS,phase,state:s,actuators,command,actuatorStatus:ramp?{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited}:null,
++    const v=snapshot(model,s,actuators,environment,noseSteeringRad);
++    trace.push({timeS:s.timeS,phase,state:s,actuators,command,noseSteeringRad,actuatorStatus:ramp?{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited}:null,
+       air:{conditions:v.air.conditions,calibrationWeight:v.air.calibrationWeight,regime:v.air.regime,
+         ...(v.air.groundEffect?{groundEffect:v.air.groundEffect}:{}),
+         ...(v.air.installation?{installation:v.air.installation}:{})},propulsion:v.prop,
+@@ -165,10 +187,15 @@ export function runCalmTakeoff(model,options={}){
+   for(let tick=0;tick<Math.floor(maxTimeS/model.controller.periodS);tick++){
+     const dt=model.controller.periodS,startTime=s.timeS;let command,ramp,result,substats={partial:0,power:0};
+     try{
+-      const before=snapshot(model,s,actuators,environment);
++      const before=snapshot(model,s,actuators,environment,noseSteeringRad);
+       if(phase==='accelerate'&&before.speed>=model.controller.rotationSpeedMs){phase='rotate';rotation={timeS:s.timeS,positionWorldM:[...s.positionWorldM],airspeedMs:before.speed};
+         handoff={timeS:s.timeS,pitchRad:before.euler[1],elevatorDeg:actuators.elevatorDeg};}
+-      command=commandForEnvironment(model,s,actuators,phase,null,environment,handoff);ramp=actuatorRamp(actuators,command.requested,dt);
++      command=commandForEnvironment(model,s,actuators,phase,null,environment,handoff,noseSteeringRad);ramp=actuatorRamp(actuators,command.requested,dt);
++      const initialNoseSteeringRad=noseSteeringRad;
++      const noseSteeringAtTime=timeS=>{
++        const reach=centerlineSteering.steeringRateDegS*rad*clamp(timeS-startTime,0,dt);
++        return initialNoseSteeringRad+clamp(command.noseSteeringTargetRad-initialNoseSteeringRad,-reach,reach);
++      };
+       const initialActuators=actuators;
+       result=stepWithWheelContacts(model.bench.body,model.bench.gearProfile.gear,s,dt,stage=>{
+         const achieved=actuatorRamp(initialActuators,command.requested,Math.max(0,Math.min(dt,stage.timeS-startTime))).achieved;
+@@ -180,14 +207,14 @@ export function runCalmTakeoff(model,options={}){
+         if(air.calibrationWeight!==1)substats.partial++;
+         substats.power=Math.max(substats.power,prop.electricalPowerW);
+         return {forceBodyN:add(air.forceBodyN,prop.forceBodyN),momentBodyNm:add(air.momentBodyNm,prop.momentBodyNm),forceWorldN:[0,0,model.bench.body.massKg*model.bench.gravityMs2]};
+-      },{maxSubstepS});
++      },{maxSubstepS,noseSteeringAtTime});
+       if((windy||environment.groundEffect)&&airborneSince!==null&&result.events.some(event=>event.type==='contact')){
+         throw new RangeError('Recontact after first all-wheel separation.');
+       }
+       const increment=batteryEnergyIncrementWh(model,actuators,command.requested,dt);
+       if(energyWh+increment>model.propulsion.usableBatteryWh)throw new RangeError('Usable battery energy exhausted.');
+-      s=result.state;actuators=ramp.achieved;energyWh+=increment;events.push(...result.events.map(event=>({...event,phase})));partialAirStages+=substats.partial;peakElectricalPowerW=Math.max(peakElectricalPowerW,substats.power);
+-      const now=snapshot(model,s,actuators,environment);minimumNormalN=Math.min(minimumNormalN,...now.wheel.contacts.map(c=>c.normalN));
++      s=result.state;actuators=ramp.achieved;noseSteeringRad=noseSteeringAtTime(startTime+dt);energyWh+=increment;events.push(...result.events.map(event=>({...event,phase})));partialAirStages+=substats.partial;peakElectricalPowerW=Math.max(peakElectricalPowerW,substats.power);
++      const now=snapshot(model,s,actuators,environment,noseSteeringRad);minimumNormalN=Math.min(minimumNormalN,...now.wheel.contacts.map(c=>c.normalN));
+       const clear=now.wheel.contacts.every(c=>c.gapM>0&&c.normalN===0);
+       if(clear){
+         if(!rotation)throw new RangeError('Uncommanded liftoff before rotation.');
+diff --git a/runtime/wheel-contact.js b/runtime/wheel-contact.js
+index b8eba38..575e651 100644
+--- a/runtime/wheel-contact.js
++++ b/runtime/wheel-contact.js
+@@ -1,4 +1,4 @@
+-// Compliant flat-runway contact. No tyre spin/static friction/steering/controller.
++// Compliant flat-runway contact with an optional nose-wheel steering angle.
+ import {bodyToWorld,worldToBody,createState,stepRigidBody} from './rigid-body.js';
+ import {dot,add,scale,cross,vector,positive,finite,freeze} from './ground-math.js';
+ export const WHEEL_CONTACT_VERSION='trainer-wheel-contact-1';
+@@ -37,8 +37,8 @@ export function createTrainerWheelContacts(){
+     evidence:'Assumed tricycle contact stations, compliance and dry-runway friction. Fixed empty trainer; guards are discrete points, not complete collision geometry.'});
+ }
+ function requireModel(model){if(!known.has(model))throw new TypeError('Use createWheelContacts.');}
+-export function wheelContactLoads(model,input,runwayDownM=0){
+-  requireModel(model);finite(runwayDownM,'Runway datum');
++export function wheelContactLoads(model,input,runwayDownM=0,noseSteeringRad=0){
++  requireModel(model);finite(runwayDownM,'Runway datum');finite(noseSteeringRad,'Nose steering');
+   const state=createState(input),q=state.orientationBodyToWorld;
+   function station(p){
+     const r=bodyToWorld(q,p.offsetBodyM),position=add(state.positionWorldM,r);
+@@ -53,7 +53,8 @@ export function wheelContactLoads(model,input,runwayDownM=0){
+     const normal=compression>0?Math.max(0,w.springNPerM*compression+w.damperNsPerM*rate):0;
+     let f=[0,0,-normal],frictionPowerW=0,rollingVelocityMs=0,lateralVelocityMs=0;
+     if(normal>0){
+-      const direction=bodyToWorld(q,[Math.cos(w.headingRad),Math.sin(w.headingRad),0]),length=Math.hypot(direction[0],direction[1]);
++      const heading=w.headingRad+(w.id==='nose'?noseSteeringRad:0);
++      const direction=bodyToWorld(q,[Math.cos(heading),Math.sin(heading),0]),length=Math.hypot(direction[0],direction[1]);
+       if(length<.1)throw new RangeError('Wheel heading nearly perpendicular to runway.');
+       const forward=[direction[0]/length,direction[1]/length,0],side=[-forward[1],forward[0],0];
+       rollingVelocityMs=dot(p.velocity,forward);lateralVelocityMs=dot(p.velocity,side);
+@@ -90,16 +91,17 @@ export function stepWithWheelContacts(body,model,state,dtS,otherLoads,options={}
+   const damping=model.wheels.reduce((sum,w)=>sum+(w.damperNsPerM+w.lateralCoefficient*body.massKg*9.80665/w.slipRegularizationMs)*(1/body.massKg+dot(w.offsetBodyM,w.offsetBodyM)*inverseBound),0);
+   const maxStep=Math.min(requested,.5/(Math.sqrt(stiffness)+damping)),n=Math.ceil(dtS/maxStep);
+   if(n>10000)throw new RangeError('Contact step exceeds supported stiffness/substep budget.');
+-  const h=dtS/n,events=[];let s=state,previous=wheelContactLoads(model,s,datum);
++  const steer=options.noseSteeringAtTime??(()=>0);
++  const h=dtS/n,events=[];let s=state,previous=wheelContactLoads(model,s,datum,steer(s.timeS));
+   for(let i=0;i<n;i++){
+     const before=s.timeS;
+     s=stepRigidBody(body,s,h,stage=>{
+-      const wheel=wheelContactLoads(model,stage,datum),extra=otherLoads(stage);
++      const wheel=wheelContactLoads(model,stage,datum,steer(stage.timeS)),extra=otherLoads(stage);
+       return {forceBodyN:vector(extra.forceBodyN,'Other body force'),
+         forceWorldN:add(wheel.forceWorldN,vector(extra.forceWorldN,'Other world force')),
+         momentBodyNm:add(wheel.momentBodyNm,vector(extra.momentBodyNm,'Other body moment'))};
+     });
+-    const current=wheelContactLoads(model,s,datum);
++    const current=wheelContactLoads(model,s,datum,steer(s.timeS));
+     current.contacts.forEach((c,j)=>{
+       if(previous.contacts[j].loaded&&!c.loaded)events.push({wheel:c.id,type:'unload',timeBracketS:[before,s.timeS],state:s});
+     });

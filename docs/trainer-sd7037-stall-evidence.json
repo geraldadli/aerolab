@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "evidenceSource": "UIUC Low-Speed Airfoil Test program, Volume 3",
+  "sourceTerms": "https://m-selig.ae.illinois.edu/pd.html",
+  "versions": {
+    "aerosandbox": "4.2.10",
+    "neuralfoil": "0.3.3"
+  },
+  "coordinateSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+  "aircraftAuditSha256": "d8a17f3c7b0f02c1dc0961507c8605119d54871625b9b596fb16b2e8895066ca",
+  "methodSha256": "9f2cd573dceb7301d491cc3400bbb2d6949e28605b4b94afdba83b859d78b7b7",
+  "sectionModel": "NeuralFoil small, steady 2D, natural transition, Mach 0",
+  "trainerWholeAircraftStallMeasured": false,
+  "sectionComparison": [
+    {
+      "sourceUrl": "https://m-selig.ae.illinois.edu/pd/pub/lsat/vol3/SD7037D.LFT",
+      "sha256": "6aa017eff3759b1e195ec190411f82a8b97b83e94a6af4c85784a4636b2ca17a",
+      "surface": "clean",
+      "sweeps": [
+        {
+          "reynolds": 59200,
+          "runId": "AB01099.DAT",
+          "increasingSweepPoints": 25,
+          "measuredPeakAlphaDeg": [
+            12.79
+          ],
+          "measuredPeakCl": 1.188,
+          "firstSampleAfterPeak": {
+            "alphaDeg": 13.87,
+            "cl": 0.923
+          },
+          "predictedPeakSampleAlphaDeg": 9.89,
+          "predictedPeakSampleCl": 1.2752695581109694,
+          "sampledPeakClBias": 0.08726955811096948,
+          "liftRmseFromMinus4To8Deg": 0.13672501616308036,
+          "liftRmseAbove8Deg": 0.1039199223050487,
+          "momentRmseAbove8Deg": 0.025676431713775486
+        },
+        {
+          "reynolds": 99100,
+          "runId": "AB01101.DAT",
+          "increasingSweepPoints": 25,
+          "measuredPeakAlphaDeg": [
+            12.06
+          ],
+          "measuredPeakCl": 1.201,
+          "firstSampleAfterPeak": {
+            "alphaDeg": 12.65,
+            "cl": 1.194
+          },
+          "predictedPeakSampleAlphaDeg": 12.06,
+          "predictedPeakSampleCl": 1.3092715541682431,
+          "sampledPeakClBias": 0.10827155416824308,
+          "liftRmseFromMinus4To8Deg": 0.09717901304541346,
+          "liftRmseAbove8Deg": 0.09580119098438349,
+          "momentRmseAbove8Deg": 0.035963420492504006
+        },
+        {
+          "reynolds": 197400,
+          "runId": "PG01103.DAT",
+          "increasingSweepPoints": 25,
+          "measuredPeakAlphaDeg": [
+            10.84,
+            11.94
+          ],
+          "measuredPeakCl": 1.25,
+          "firstSampleAfterPeak": {
+            "alphaDeg": 13.01,
+            "cl": 1.235
+          },
+          "predictedPeakSampleAlphaDeg": 11.94,
+          "predictedPeakSampleCl": 1.3160180934389136,
+          "sampledPeakClBias": 0.06601809343891363,
+          "liftRmseFromMinus4To8Deg": 0.07235028311880841,
+          "liftRmseAbove8Deg": 0.08655687169736502,
+          "momentRmseAbove8Deg": 0.043196514167655894
+        },
+        {
+          "reynolds": 296000,
+          "runId": "PG01105.DAT",
+          "increasingSweepPoints": 25,
+          "measuredPeakAlphaDeg": [
+            11.0
+          ],
+          "measuredPeakCl": 1.275,
+          "firstSampleAfterPeak": {
+            "alphaDeg": 11.64,
+            "cl": 1.274
+          },
+          "predictedPeakSampleAlphaDeg": 11.64,
+          "predictedPeakSampleCl": 1.3329208947362472,
+          "sampledPeakClBias": 0.057920894736247286,
+          "liftRmseFromMinus4To8Deg": 0.06289164402863377,
+          "liftRmseAbove8Deg": 0.08761939331270072,
+          "momentRmseAbove8Deg": 0.02984202786662489
+        }
+      ]
+    },
+    {
+      "sourceUrl": "https://m-selig.ae.illinois.edu/pd/pub/lsat/vol3/SD7037D2.LFT",
+      "sha256": "23c465b2dcee2c8245d9a89ed78a7e3ffe239cfbcd352d357b91760f4837d290",
+      "surface": "upper surface covering",
+      "sweeps": [
+        {
+          "reynolds": 197500,
+          "runId": "CL02017.DAT",
+          "increasingSweepPoints": 25,
+          "measuredPeakAlphaDeg": [
+            11.67
+          ],
+          "measuredPeakCl": 1.256,
+          "firstSampleAfterPeak": {
+            "alphaDeg": 12.91,
+            "cl": 1.243
+          },
+          "predictedPeakSampleAlphaDeg": 11.67,
+          "predictedPeakSampleCl": 1.3149337048733563,
+          "sampledPeakClBias": 0.05893370487335625,
+          "liftRmseFromMinus4To8Deg": 0.08785328663680068,
+          "liftRmseAbove8Deg": 0.08367327873379496,
+          "momentRmseAbove8Deg": 0.029405212410157235
+        }
+      ]
+    }
+  ],
+  "rotationToClimbReynoldsRange": [
+    198894.92429830486,
+    288588.56492417236
+  ],
+  "replays": [
+    {
+      "windFrom": "calm",
+      "integration": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "airspeedAtRotationMs": 11.000276440598432,
+      "clearanceDistanceM": 159.76126636993715,
+      "clearanceStepDifferenceM": 3.321038036574464e-06,
+      "reynoldsRange": [
+        198895.36193844228,
+        288584.19980659283
+      ]
+    },
+    {
+      "windFrom": "calm",
+      "integration": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "airspeedAtRotationMs": 11.000276545971955,
+      "clearanceDistanceM": 159.76126969097518,
+      "clearanceStepDifferenceM": 3.321038036574464e-06,
+      "reynoldsRange": [
+        198895.3638437012,
+        288584.2003879243
+      ]
+    },
+    {
+      "windFrom": "right",
+      "integration": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "airspeedAtRotationMs": 11.000252397895133,
+      "clearanceDistanceM": 159.75683428287007,
+      "clearanceStepDifferenceM": 5.809926079791694e-06,
+      "reynoldsRange": [
+        198894.92429830486,
+        288586.864978338
+      ]
+    },
+    {
+      "windFrom": "right",
+      "integration": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "airspeedAtRotationMs": 11.000252524175506,
+      "clearanceDistanceM": 159.75684009279615,
+      "clearanceStepDifferenceM": 5.809926079791694e-06,
+      "reynoldsRange": [
+        198894.9265823699,
+        288586.87598699715
+      ]
+    },
+    {
+      "windFrom": "left",
+      "integration": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "airspeedAtRotationMs": 11.000462296850229,
+      "clearanceDistanceM": 159.7569593979594,
+      "clearanceStepDifferenceM": 5.958215297141578e-06,
+      "reynoldsRange": [
+        198898.71663187654,
+        288588.46867723204
+      ]
+    },
+    {
+      "windFrom": "left",
+      "integration": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "airspeedAtRotationMs": 11.000462427752472,
+      "clearanceDistanceM": 159.7569653561747,
+      "clearanceStepDifferenceM": 5.958215297141578e-06,
+      "reynoldsRange": [
+        198898.7189998819,
+        288588.56492417236
+      ]
+    }
+  ]
+}

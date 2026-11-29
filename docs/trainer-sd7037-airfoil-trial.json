@@ -1,0 +1,5818 @@
+{
+  "schemaVersion": 1,
+  "study": "trainer-sd7037-airfoil-trial",
+  "reference": "trainer-climb-limit-ranking.json",
+  "profileSource": "https://m-selig.ae.illinois.edu/ads/coord/sd7037.dat",
+  "modelSource": "https://github.com/peterdsharpe/AeroSandbox",
+  "refinementLimits": {
+    "liftoffTimeS": 0.02,
+    "relativeLiftoffDistance": 0.005,
+    "clearanceTimeS": 0.02,
+    "clearanceDistanceM": 0.05,
+    "terminalPositionM": 0.02,
+    "terminalRateRadS": 0.002,
+    "obstacleTimeS": 0.02
+  },
+  "input": {
+    "candidateId": "s215-c875",
+    "originalMainWing": "NACA 2412",
+    "mainWing": "SD7037",
+    "coordinateSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+    "generatorSha256": "9b31ee379797e5a99d32b185b53aaa4caa6794212cb4917fcc9391c49a6adee1",
+    "aerodynamicSha256": [
+      "241e22173bc40ef0ab403b45d222c1a59fb6718c4db2a2a0304db74f1734f9f0",
+      "9661e915d47873aeec1ca34dbb605f2a18052005881c7b16975a0a54ca40fcd2"
+    ]
+  },
+  "baseline": {
+    "id": "s215-c875",
+    "model": {
+      "id": "trainer-span-search-v1",
+      "massProperties": {
+        "massKg": 2.281337111469594,
+        "cgBodyM": [
+          -0.13149999999999998,
+          0,
+          -0.00525
+        ],
+        "inertiaBodyKgM2": [
+          [
+            0.2412043452483885,
+            0,
+            -0.008202416179294661
+          ],
+          [
+            0,
+            0.2514414378503437,
+            0
+          ],
+          [
+            -0.008202416179294661,
+            0,
+            0.4787538363000332
+          ]
+        ],
+        "components": [
+          {
+            "name": "Wing",
+            "massKg": 0.591078722141731,
+            "cgBodyM": [
+              -0.12,
+              0,
+              -0.05
+            ],
+            "dimensionsM": [
+              0.2625,
+              2.15,
+              0.035
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.22774878871123122,
+                0,
+                0
+              ],
+              [
+                0,
+                0.003454424136016856,
+                0
+              ],
+              [
+                0,
+                0,
+                0.23108253427481082
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Fuselage",
+            "massKg": 0.52,
+            "cgBodyM": [
+              -0.28,
+              0,
+              0
+            ],
+            "dimensionsM": [
+              1.3,
+              0.12,
+              0.12
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.001248,
+                0,
+                0
+              ],
+              [
+                0,
+                0.07385733333333334,
+                0
+              ],
+              [
+                0,
+                0,
+                0.07385733333333334
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Tail and boom",
+            "massKg": 0.11882981789929195,
+            "cgBodyM": [
+              -1,
+              0,
+              -0.08
+            ],
+            "dimensionsM": [
+              0.6145152583139147,
+              0.6694051826891625,
+              0.30167112680864905
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.005338516387786047,
+                0,
+                0
+              ],
+              [
+                0,
+                0.004640645741983982,
+                0
+              ],
+              [
+                0,
+                0,
+                0.008176801583202995
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Battery",
+            "massKg": 0.55,
+            "cgBodyM": [
+              -0.013521028367185287,
+              0,
+              0.01633327582511733
+            ],
+            "dimensionsM": [
+              0.15,
+              0.045,
+              0.045
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.000185625,
+                0,
+                0
+              ],
+              [
+                0,
+                0.0011240625,
+                0
+              ],
+              [
+                0,
+                0,
+                0.0011240625
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Motor and propeller",
+            "massKg": 0.23142857142857143,
+            "cgBodyM": [
+              0.35,
+              0,
+              0
+            ],
+            "dimensionsM": [
+              0.09,
+              0.1,
+              0.1
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.0003857142857142858,
+                0,
+                0
+              ],
+              [
+                0,
+                0.00034907142857142857,
+                0
+              ],
+              [
+                0,
+                0,
+                0.00034907142857142857
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Landing gear",
+            "massKg": 0.16,
+            "cgBodyM": [
+              -0.17,
+              0,
+              0.12
+            ],
+            "dimensionsM": [
+              0.06,
+              0.3,
+              0.18
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.001632,
+                0,
+                0
+              ],
+              [
+                0,
+                0.00048,
+                0
+              ],
+              [
+                0,
+                0,
+                0.0012480000000000002
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Avionics",
+            "massKg": 0.11,
+            "cgBodyM": [
+              -0.1,
+              0,
+              -0.01
+            ],
+            "dimensionsM": [
+              0.08,
+              0.05,
+              0.025
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.00002864583333333334,
+                0,
+                0
+              ],
+              [
+                0,
+                0.00006439583333333334,
+                0
+              ],
+              [
+                0,
+                0,
+                0.00008158333333333334
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          }
+        ],
+        "evidence": "Rebuilt component masses, battery placement and assumed uniform-cuboid inertia."
+      },
+      "momentReferenceBodyM": [
+        -0.13149999999999998,
+        0,
+        -0.00525
+      ],
+      "wingAreaM2": 0.5649852262975104,
+      "spanM": 2.1525658666782705,
+      "chordM": 0.26405555555555554,
+      "controls": {
+        "elevator": "degrees; positive trailing edge down, nominal nose-down moment",
+        "aileron": "degrees; positive right trailing edge up / left down, nominal right-roll moment",
+        "rudder": "degrees; positive AeroSandbox vertical-tail deflection gives nominal nose-right yaw",
+        "hingeFractions": {
+          "elevator": 0.7,
+          "aileron": 0.75,
+          "rudder": 0.7
+        },
+        "aileronSemispanM": [
+          0.5375,
+          1.075
+        ],
+        "actuatorDynamics": "Not implemented; inputs are achieved surface positions."
+      },
+      "geometry": {
+        "wing": [
+          [
+            0,
+            0,
+            0.05,
+            0.29750000000000004,
+            2
+          ],
+          [
+            0.02,
+            0.5375,
+            0.075,
+            0.2625,
+            2
+          ],
+          [
+            0.04,
+            1.075,
+            0.1,
+            0.2275,
+            2
+          ]
+        ],
+        "horizontalTail": [
+          [
+            0.92,
+            0,
+            0.03,
+            0.1721327612629275,
+            0
+          ],
+          [
+            0.97,
+            0.33470259134458125,
+            0.045,
+            0.1338810365378325,
+            0
+          ]
+        ],
+        "verticalTail": [
+          [
+            0.96,
+            0,
+            0.03,
+            0.24580610332556588,
+            0
+          ],
+          [
+            1.04,
+            0,
+            0.3316711268086491,
+            0.13407605635939956,
+            0
+          ]
+        ]
+      },
+      "limitations": [
+        "New trainer revision: extra wing segmentation and explicit lateral control surfaces can change neutral coefficients.",
+        "Mass/inertia assumptions are not measurements; control servo mass is included in existing component budgets, not separately measured.",
+        "Rigid incompressible AeroBuildup; no landing-gear aerodynamic increment, propwash, propeller torque or thrust model in stage 1C.",
+        "Small-disturbance bounded aero surrogate; no stall, reverse flow, ground contact or actuator/controller model."
+      ],
+      "search": {
+        "candidateId": "s215-c875",
+        "nominalSpanM": 2.15,
+        "spanScale": 1.1944444444444444,
+        "chordScale": 0.875,
+        "horizontalScale": 0.956293118127375,
+        "verticalScale": 1.117300469661663,
+        "ratedElectricalPowerW": 450,
+        "batteryPlacementOK": true,
+        "assumedSparStressPa": 184504125.15455016,
+        "assumedSparStressLimitPa": 200000000
+      }
+    },
+    "checks": [
+      {
+        "regime": "high",
+        "points": 160,
+        "failed": 0,
+        "worst": {
+          "CX_body": 0.0002230321181744023,
+          "CY_body": 0.0008679310783942587,
+          "CZ_body": 0.0028262463140309724,
+          "Cl_body": 0.0013982169392711893,
+          "Cm_body": 0.0027610496805818285,
+          "Cn_body": 0.00039675046038976057
+        },
+        "sha256": "424f527626ce58ed4d32488e8c75c789b5756594432709cc20e7306529f6d75a"
+      },
+      {
+        "regime": "low",
+        "points": 160,
+        "failed": 0,
+        "worst": {
+          "CX_body": 0.0007651415746192797,
+          "CY_body": 0.002085933688358417,
+          "CZ_body": 0.004701499954142263,
+          "Cl_body": 0.0008321045475629119,
+          "Cm_body": 0.004813030533521889,
+          "Cn_body": 0.0009507022047398079
+        },
+        "sha256": "1ee58ad19bbcae171c8cfb39099a5e86400ece289c5fd866ac84317c190b78f6"
+      }
+    ],
+    "cases": [
+      {
+        "wind": 0,
+        "accepted": true,
+        "filters": {
+          "aeroHoldout": true,
+          "battery": true,
+          "provisionalSpar": true,
+          "model": true,
+          "groundGeometry": true,
+          "site": true,
+          "controls": true,
+          "path": true
+        },
+        "liftoffDistanceM": 10.70974759387989,
+        "liftoffS": 2.199999999999902,
+        "distanceTo15mM": 158.02607570402546,
+        "clearanceS": 11.799999999999997,
+        "energyTo15mWh": 0.5435777822944533,
+        "energyAtEndWh": 0.6405973911531342,
+        "obstacleMarginM": 0.6770368171263179,
+        "minimumGroundGeometryM": 0.017953577996340758,
+        "obstaclePassedS": 12.469999999999898,
+        "siteStatus": "passed",
+        "reason": null,
+        "pathReasons": [],
+        "end": {
+          "timeS": 14.999999999999515,
+          "positionWorldM": [
+            206.50367031577605,
+            0.00001999809735410838,
+            -20.235561651261328
+          ],
+          "velocityWorldMs": [
+            15.070487411559567,
+            -0.00017866019285840554,
+            -1.5680673433134331
+          ],
+          "orientationBodyToWorld": [
+            0.9992571520730319,
+            -0.00011566252764093754,
+            0.03853739256665385,
+            0.000005218871312729827
+          ],
+          "angularVelocityBodyRadS": [
+            -0.000007200066920579087,
+            0.00031801196423927815,
+            -5.579060923330033e-7
+          ]
+        },
+        "integration": {
+          "controllerPeriodS": 0.01,
+          "maxSubstepS": 0.0005,
+          "rigidBodyVersion": "aerolab-rigid-body-1",
+          "contactVersion": "trainer-wheel-contact-1",
+          "airStepS": 0.0025
+        },
+        "rotation": {
+          "timeS": 2.0699999999998586,
+          "positionWorldM": [
+            9.225067713284345,
+            -0.010906287108868236,
+            -0.1793595188942586
+          ],
+          "airspeedMs": 11.011619550807007
+        },
+        "rotationEstablished": {
+          "timeS": 2.169999999999892,
+          "positionWorldM": [
+            10.357954134638057,
+            -0.01236982029571622,
+            -0.1801451525029009
+          ],
+          "pitchDeg": 0.2723422822720266
+        },
+        "liftoffAirspeedMs": 11.814721741489615,
+        "clearance": {
+          "timeBracketS": [
+            11.789999999999997,
+            11.799999999999997
+          ],
+          "positionWorldM": [
+            158.02607570402546,
+            0.0019528678566716343,
+            -15.19850955116878
+          ],
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 15.19850955116878,
+          "minimumHeightM": 15.012828167132621,
+          "marginM": 0.01282816713262136,
+          "cleared": true,
+          "limitingPart": "main-left-wheel",
+          "lowestPointWorldM": [
+            157.9576860304522,
+            -0.21801567356034843,
+            -15.012828167132621
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 15.144283972503828,
+              "pointWorldM": [
+                157.78098552637027,
+                -1.0969292887273991,
+                -15.144283972503828
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 15.091785787777939,
+              "pointWorldM": [
+                157.02278119859412,
+                -0.36804373509934085,
+                -15.091785787777939
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 15.111033236832675,
+              "pointWorldM": [
+                156.94529126976917,
+                -0.0427412688034004,
+                -15.111033236832675
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 15.020684370931892,
+              "pointWorldM": [
+                157.01013612097708,
+                -0.0730290057474939,
+                -15.020684370931892
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 15.077450556575851,
+              "pointWorldM": [
+                158.51315936448427,
+                0.00195543016631909,
+                -15.077450556575851
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 15.012828167132621,
+              "pointWorldM": [
+                157.9576860304522,
+                -0.21801567356034843,
+                -15.012828167132621
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 15.04206767879058,
+              "pointWorldM": [
+                157.94771501914312,
+                -0.22801570310809163,
+                -15.04206767879058
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 15.01292076279835,
+              "pointWorldM": [
+                157.9576776741578,
+                0.22198431661716853,
+                -15.01292076279835
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 15.042160274456307,
+              "pointWorldM": [
+                157.9477066628487,
+                0.21198428706942535,
+                -15.042160274456307
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 15.04927689192997,
+              "pointWorldM": [
+                158.43629951109858,
+                0.00198575053551927,
+                -15.04927689192997
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 15.078516403587928,
+              "pointWorldM": [
+                158.4263284997895,
+                -0.008014279012223922,
+                -15.078516403587928
+              ]
+            }
+          ]
+        },
+        "finalClearance": {
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 20.235561651261328,
+          "minimumHeightM": 20.049795026728766,
+          "marginM": 5.049795026728766,
+          "cleared": true,
+          "limitingPart": "main-left-wheel",
+          "lowestPointWorldM": [
+            206.43546482186656,
+            -0.2199453839114818,
+            -20.049795026728766
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 20.181023927656934,
+              "pointWorldM": [
+                206.25864455123548,
+                -1.0988610755583965,
+                -20.181023927656934
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 20.12764394409978,
+              "pointWorldM": [
+                205.50050276207978,
+                -0.36997451563502143,
+                -20.12764394409978
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 20.146806353082162,
+              "pointWorldM": [
+                205.4229900914925,
+                -0.044672446900361124,
+                -20.146806353082162
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 20.056533620230265,
+              "pointWorldM": [
+                205.48794174714627,
+                -0.07495834193769305,
+                -20.056533620230265
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 20.11507876685419,
+              "pointWorldM": [
+                206.99089680009135,
+                0.000021953654707104308,
+                -20.11507876685419
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 20.049795026728766,
+              "pointWorldM": [
+                206.43546482186656,
+                -0.2199453839114818,
+                -20.049795026728766
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 20.079022543904077,
+              "pointWorldM": [
+                206.42549471792614,
+                -0.2299453987966257,
+                -20.079022543904077
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 20.049896557156693,
+              "pointWorldM": [
+                206.43545631021905,
+                0.2200546042920681,
+                -20.049896557156693
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 20.079124074332004,
+              "pointWorldM": [
+                206.42548620627863,
+                0.2100545894069242,
+                -20.079124074332004
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 20.086814207060907,
+              "pointWorldM": [
+                206.91403484061584,
+                0.000055337546055118944,
+                -20.086814207060907
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 20.11604172423622,
+              "pointWorldM": [
+                206.90406473667545,
+                -0.009944677339088784,
+                -20.11604172423622
+              ]
+            }
+          ]
+        },
+        "lastSample": {
+          "timeS": 14.999999999999515,
+          "phase": "climb",
+          "airspeedMs": 15.15184563170642
+        },
+        "envelope": {
+          "version": "trainer-clearance-envelope-1",
+          "parts": [
+            {
+              "id": "main-wing",
+              "kind": "box",
+              "centerBodyM": [
+                -0.04350000000000001,
+                0,
+                -0.06974999999999999
+              ],
+              "halfSizeM": [
+                0.20500000000000002,
+                1.0988888888888888,
+                0.105
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.8835,
+                0,
+                -0.02725
+              ],
+              "halfSizeM": [
+                0.12499999999999994,
+                0.37,
+                0.057499999999999996
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.9414030516627829,
+                0,
+                -0.17734507044924946
+              ],
+              "halfSizeM": [
+                0.1429030516627829,
+                0.044692018786466524,
+                0.18259507044924947
+              ]
+            },
+            {
+              "id": "fuselage",
+              "kind": "box",
+              "centerBodyM": [
+                -0.2205,
+                0,
+                0.02525
+              ],
+              "halfSizeM": [
+                0.8059999999999999,
+                0.075,
+                0.075
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "kind": "disk",
+              "centerBodyM": [
+                0.4815,
+                0,
+                0.00525
+              ],
+              "radiusM": 0.1524,
+              "halfThicknessM": 0.005
+            },
+            {
+              "id": "main-left-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-left-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-right-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "nose-strut",
+              "kind": "box",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            }
+          ],
+          "cgBodyM": [
+            -0.13149999999999998,
+            0,
+            -0.00525
+          ],
+          "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+        }
+      },
+      {
+        "wind": -0.1,
+        "accepted": true,
+        "filters": {
+          "aeroHoldout": true,
+          "battery": true,
+          "provisionalSpar": true,
+          "model": true,
+          "groundGeometry": true,
+          "site": true,
+          "controls": true,
+          "path": true
+        },
+        "liftoffDistanceM": 10.708527183593034,
+        "liftoffS": 2.199999999999902,
+        "distanceTo15mM": 158.02178185717102,
+        "clearanceS": 11.800000000000043,
+        "energyTo15mWh": 0.5435785122621756,
+        "energyAtEndWh": 0.640597677909239,
+        "obstacleMarginM": 0.6769853428614265,
+        "minimumGroundGeometryM": 0.01795364548890102,
+        "obstaclePassedS": 12.469999999999946,
+        "siteStatus": "passed",
+        "reason": null,
+        "pathReasons": [],
+        "end": {
+          "timeS": 14.99999999999956,
+          "positionWorldM": [
+            206.49828247753968,
+            0.0008359654276714706,
+            -20.235819140937505
+          ],
+          "velocityWorldMs": [
+            15.070163528415874,
+            0.0008322026166184024,
+            -1.568041780366582
+          ],
+          "orientationBodyToWorld": [
+            0.9992566290349932,
+            0.0007825235066387108,
+            0.0385431699323613,
+            -0.000032220313486932024
+          ],
+          "angularVelocityBodyRadS": [
+            0.000010578756462072916,
+            0.00031605529941508787,
+            9.988383839744795e-7
+          ]
+        },
+        "integration": {
+          "controllerPeriodS": 0.01,
+          "maxSubstepS": 0.0005,
+          "rigidBodyVersion": "aerolab-rigid-body-1",
+          "contactVersion": "trainer-wheel-contact-1",
+          "airStepS": 0.0025
+        },
+        "rotation": {
+          "timeS": 2.0699999999998586,
+          "positionWorldM": [
+            9.22392000539994,
+            0.011690114729830569,
+            -0.17935931328650515
+          ],
+          "airspeedMs": 11.011700240250857
+        },
+        "rotationEstablished": {
+          "timeS": 2.169999999999892,
+          "positionWorldM": [
+            10.356750290830671,
+            0.013751255751827974,
+            -0.1801447719262108
+          ],
+          "pitchDeg": 0.2722671236724036
+        },
+        "liftoffAirspeedMs": 11.814782986296295,
+        "clearance": {
+          "timeBracketS": [
+            11.790000000000042,
+            11.800000000000043
+          ],
+          "positionWorldM": [
+            158.02178185717102,
+            -0.007189943773050049,
+            -15.198744542928493
+          ],
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 15.198744542928493,
+          "minimumHeightM": 15.012761623156916,
+          "marginM": 0.012761623156915647,
+          "cleared": true,
+          "limitingPart": "main-right-wheel",
+          "lowestPointWorldM": [
+            157.95341774012985,
+            0.21257282887217396,
+            -15.012761623156916
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 15.143013556254221,
+              "pointWorldM": [
+                157.77680724535207,
+                1.0916426637299894,
+                -15.143013556254221
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 15.091498450752239,
+              "pointWorldM": [
+                157.01852774830692,
+                0.3627651633146204,
+                -15.091498450752239
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 15.111189011551572,
+              "pointWorldM": [
+                156.94100355587,
+                0.037497382332489164,
+                -15.111189011551572
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 15.02079994418473,
+              "pointWorldM": [
+                157.00585307853441,
+                0.06765488915378817,
+                -15.02079994418473
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 15.077693740869355,
+              "pointWorldM": [
+                158.50886755160406,
+                -0.007199896796945537,
+                -15.077693740869355
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 15.013455358737634,
+              "pointWorldM": [
+                157.95336347273866,
+                -0.2274266208842937,
+                -15.013455358737634
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 15.0426810405456,
+              "pointWorldM": [
+                157.94339351761067,
+                -0.2174265995801535,
+                -15.0426810405456
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 15.012761623156916,
+              "pointWorldM": [
+                157.95341774012985,
+                0.21257282887217396,
+                -15.012761623156916
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 15.041987304964884,
+              "pointWorldM": [
+                157.94344778500187,
+                0.22257285017631415,
+                -15.041987304964884
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 15.049518961713149,
+              "pointWorldM": [
+                158.4320076533684,
+                -0.007428518870460484,
+                -15.049518961713149
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 15.078744643521116,
+              "pointWorldM": [
+                158.42203769824042,
+                0.002571502433679702,
+                -15.078744643521116
+              ]
+            }
+          ]
+        },
+        "finalClearance": {
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 20.235819140937505,
+          "minimumHeightM": 20.049759162532933,
+          "marginM": 5.049759162532933,
+          "cleared": true,
+          "limitingPart": "main-right-wheel",
+          "lowestPointWorldM": [
+            206.43010195492252,
+            0.22060106610568428,
+            -20.049759162532933
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 20.17981638425215,
+              "pointWorldM": [
+                206.2533731285322,
+                1.099669303398371,
+                -20.17981638425215
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 20.12739750360235,
+              "pointWorldM": [
+                205.49515515753956,
+                0.37079223436622055,
+                -20.12739750360235
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 20.146991855129393,
+              "pointWorldM": [
+                205.41760799052312,
+                0.045524120007327175,
+                -20.146991855129393
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 20.056679659363095,
+              "pointWorldM": [
+                205.48256387650346,
+                0.07568302382201714,
+                -20.056679659363095
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 20.11534190951711,
+              "pointWorldM": [
+                206.98551035763558,
+                0.000825754307658091,
+                -20.11534190951711
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 20.050446178469894,
+              "pointWorldM": [
+                206.4300470805,
+                -0.21939839411887113,
+                -20.050446178469894
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 20.079660273605885,
+              "pointWorldM": [
+                206.42007803918568,
+                -0.2093983656779879,
+                -20.079660273605885
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 20.049759162532933,
+              "pointWorldM": [
+                206.43010195492252,
+                0.22060106610568428,
+                -20.049759162532933
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 20.078973257668924,
+              "pointWorldM": [
+                206.42013291360823,
+                0.23060109454656752,
+                -20.078973257668924
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 20.087076632042617,
+              "pointWorldM": [
+                206.90864836380413,
+                0.0005993819850715709,
+                -20.087076632042617
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 20.116290727178608,
+              "pointWorldM": [
+                206.89867932248984,
+                0.01059941042595481,
+                -20.116290727178608
+              ]
+            }
+          ]
+        },
+        "lastSample": {
+          "timeS": 14.99999999999956,
+          "phase": "climb",
+          "airspeedMs": 15.151856352647211
+        },
+        "envelope": {
+          "version": "trainer-clearance-envelope-1",
+          "parts": [
+            {
+              "id": "main-wing",
+              "kind": "box",
+              "centerBodyM": [
+                -0.04350000000000001,
+                0,
+                -0.06974999999999999
+              ],
+              "halfSizeM": [
+                0.20500000000000002,
+                1.0988888888888888,
+                0.105
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.8835,
+                0,
+                -0.02725
+              ],
+              "halfSizeM": [
+                0.12499999999999994,
+                0.37,
+                0.057499999999999996
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.9414030516627829,
+                0,
+                -0.17734507044924946
+              ],
+              "halfSizeM": [
+                0.1429030516627829,
+                0.044692018786466524,
+                0.18259507044924947
+              ]
+            },
+            {
+              "id": "fuselage",
+              "kind": "box",
+              "centerBodyM": [
+                -0.2205,
+                0,
+                0.02525
+              ],
+              "halfSizeM": [
+                0.8059999999999999,
+                0.075,
+                0.075
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "kind": "disk",
+              "centerBodyM": [
+                0.4815,
+                0,
+                0.00525
+              ],
+              "radiusM": 0.1524,
+              "halfThicknessM": 0.005
+            },
+            {
+              "id": "main-left-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-left-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-right-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "nose-strut",
+              "kind": "box",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            }
+          ],
+          "cgBodyM": [
+            -0.13149999999999998,
+            0,
+            -0.00525
+          ],
+          "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+        }
+      },
+      {
+        "wind": 0.1,
+        "accepted": true,
+        "filters": {
+          "aeroHoldout": true,
+          "battery": true,
+          "provisionalSpar": true,
+          "model": true,
+          "groundGeometry": true,
+          "site": true,
+          "controls": true,
+          "path": true
+        },
+        "liftoffDistanceM": 10.708420438302586,
+        "liftoffS": 2.199999999999902,
+        "distanceTo15mM": 158.0212575554511,
+        "clearanceS": 11.800000000000045,
+        "energyTo15mWh": 0.5435909593902328,
+        "energyAtEndWh": 0.6406111199070375,
+        "obstacleMarginM": 0.6784017506604343,
+        "minimumGroundGeometryM": 0.017953622592572438,
+        "obstaclePassedS": 12.469999999999958,
+        "siteStatus": "passed",
+        "reason": null,
+        "pathReasons": [],
+        "end": {
+          "timeS": 14.999999999999606,
+          "positionWorldM": [
+            206.49783549102258,
+            -0.0007346064492107145,
+            -20.237396389720665
+          ],
+          "velocityWorldMs": [
+            15.070197110913709,
+            -0.001293499677977678,
+            -1.5680671632017271
+          ],
+          "orientationBodyToWorld": [
+            0.9992563465043349,
+            -0.0010117655321287488,
+            0.0385451484082501,
+            0.00004284276325336036
+          ],
+          "angularVelocityBodyRadS": [
+            -0.000025849475306369793,
+            0.0003163527605580512,
+            -0.000002228450497075343
+          ]
+        },
+        "integration": {
+          "controllerPeriodS": 0.01,
+          "maxSubstepS": 0.0005,
+          "rigidBodyVersion": "aerolab-rigid-body-1",
+          "contactVersion": "trainer-wheel-contact-1",
+          "airStepS": 0.0025
+        },
+        "rotation": {
+          "timeS": 2.0699999999998586,
+          "positionWorldM": [
+            9.22382166394095,
+            -0.0338137364160487,
+            -0.1793598510850472
+          ],
+          "airspeedMs": 11.01200569110848
+        },
+        "rotationEstablished": {
+          "timeS": 2.169999999999892,
+          "positionWorldM": [
+            10.356645273768375,
+            -0.03895813448835703,
+            -0.18014569114509119
+          ],
+          "pitchDeg": 0.27241858270592945
+        },
+        "liftoffAirspeedMs": 11.815080517479279,
+        "clearance": {
+          "timeBracketS": [
+            11.790000000000045,
+            11.800000000000045
+          ],
+          "positionWorldM": [
+            158.0212575554511,
+            0.01190394353210698,
+            -15.200235703382091
+          ],
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 15.200235703382091,
+          "minimumHeightM": 15.014160330204536,
+          "marginM": 0.014160330204536109,
+          "cleared": true,
+          "limitingPart": "main-left-wheel",
+          "lowestPointWorldM": [
+            157.95290263748464,
+            -0.20779604071297225,
+            -15.014160330204536
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 15.14404290124573,
+              "pointWorldM": [
+                157.77632504016168,
+                -1.0869145285393833,
+                -15.14404290124573
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 15.092829162139587,
+              "pointWorldM": [
+                157.0180180967805,
+                -0.3580443446984199,
+                -15.092829162139587
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 15.112655615332415,
+              "pointWorldM": [
+                156.94048142617493,
+                -0.032787793022942685,
+                -15.112655615332415
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 15.022254267761978,
+              "pointWorldM": [
+                157.00533258260623,
+                -0.06290495048998182,
+                -15.022254267761978
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 15.079187533261315,
+              "pointWorldM": [
+                158.50834390259647,
+                0.011919100391385202,
+                -15.079187533261315
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 15.014160330204536,
+              "pointWorldM": [
+                157.95290263748464,
+                -0.20779604071297225,
+                -15.014160330204536
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 15.043381767440753,
+              "pointWorldM": [
+                157.9429330669039,
+                -0.21779611583560868,
+                -15.043381767440753
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 15.015038459830754,
+              "pointWorldM": [
+                157.95283163011482,
+                0.2322030772933176,
+                -15.015038459830754
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 15.04425989706697,
+              "pointWorldM": [
+                157.94286205953406,
+                0.22220300217068117,
+                -15.04425989706697
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 15.051012448087004,
+              "pointWorldM": [
+                158.4314839842608,
+                0.012208086351676401,
+                -15.051012448087004
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 15.08023388532322,
+              "pointWorldM": [
+                158.4215144136801,
+                0.0022080112290400015,
+                -15.08023388532322
+              ]
+            }
+          ]
+        },
+        "finalClearance": {
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 20.237396389720665,
+          "minimumHeightM": 20.051235651788605,
+          "marginM": 5.0512356517886055,
+          "cleared": true,
+          "limitingPart": "main-left-wheel",
+          "lowestPointWorldM": [
+            206.42966413632342,
+            -0.22043096583414545,
+            -20.051235651788605
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 20.18089013874784,
+              "pointWorldM": [
+                206.25296910728412,
+                -1.099551743346564,
+                -20.18089013874784
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 20.128801574521667,
+              "pointWorldM": [
+                205.49472299278156,
+                -0.3706802706819139,
+                -20.128801574521667
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 20.148544368050374,
+              "pointWorldM": [
+                205.41716309566132,
+                -0.0454241678874999,
+                -20.148544368050374
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 20.05821864826147,
+              "pointWorldM": [
+                205.48212051315036,
+                -0.07553923993950327,
+                -20.05821864826147
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 20.116921101936736,
+              "pointWorldM": [
+                206.9850638502621,
+                -0.000720250619965699,
+                -20.116921101936736
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 20.051235651788605,
+              "pointWorldM": [
+                206.42966413632342,
+                -0.22043096583414545,
+                -20.051235651788605
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 20.080445134003224,
+              "pointWorldM": [
+                206.41969548712055,
+                -0.23043102156905543,
+                -20.080445134003224
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 20.052123890127273,
+              "pointWorldM": [
+                206.42959214391442,
+                0.2195681317214595,
+                -20.052123890127273
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 20.08133337234189,
+              "pointWorldM": [
+                206.41962349471154,
+                0.20956807598654953,
+                -20.08133337234189
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 20.088655637377837,
+              "pointWorldM": [
+                206.90820183902966,
+                -0.0004277572958702134,
+                -20.088655637377837
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 20.117865119592455,
+              "pointWorldM": [
+                206.89823318982678,
+                -0.010427813030780175,
+                -20.117865119592455
+              ]
+            }
+          ]
+        },
+        "lastSample": {
+          "timeS": 14.999999999999606,
+          "phase": "climb",
+          "airspeedMs": 15.151895457769646
+        },
+        "envelope": {
+          "version": "trainer-clearance-envelope-1",
+          "parts": [
+            {
+              "id": "main-wing",
+              "kind": "box",
+              "centerBodyM": [
+                -0.04350000000000001,
+                0,
+                -0.06974999999999999
+              ],
+              "halfSizeM": [
+                0.20500000000000002,
+                1.0988888888888888,
+                0.105
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.8835,
+                0,
+                -0.02725
+              ],
+              "halfSizeM": [
+                0.12499999999999994,
+                0.37,
+                0.057499999999999996
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.9414030516627829,
+                0,
+                -0.17734507044924946
+              ],
+              "halfSizeM": [
+                0.1429030516627829,
+                0.044692018786466524,
+                0.18259507044924947
+              ]
+            },
+            {
+              "id": "fuselage",
+              "kind": "box",
+              "centerBodyM": [
+                -0.2205,
+                0,
+                0.02525
+              ],
+              "halfSizeM": [
+                0.8059999999999999,
+                0.075,
+                0.075
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "kind": "disk",
+              "centerBodyM": [
+                0.4815,
+                0,
+                0.00525
+              ],
+              "radiusM": 0.1524,
+              "halfThicknessM": 0.005
+            },
+            {
+              "id": "main-left-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-left-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-right-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "nose-strut",
+              "kind": "box",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            }
+          ],
+          "cgBodyM": [
+            -0.13149999999999998,
+            0,
+            -0.00525
+          ],
+          "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+        }
+      }
+    ],
+    "refinement": [
+      {
+        "wind": 0,
+        "finer": {
+          "wind": 0,
+          "accepted": true,
+          "filters": {
+            "aeroHoldout": true,
+            "battery": true,
+            "provisionalSpar": true,
+            "model": true,
+            "groundGeometry": true,
+            "site": true,
+            "controls": true,
+            "path": true
+          },
+          "liftoffDistanceM": 10.709747822934546,
+          "liftoffS": 2.2000000000001405,
+          "distanceTo15mM": 158.026018390301,
+          "clearanceS": 11.800000000000944,
+          "energyTo15mWh": 0.5435795693688933,
+          "energyAtEndWh": 0.6405998261244649,
+          "obstacleMarginM": 0.6772011366899751,
+          "minimumGroundGeometryM": 0.01795357817229931,
+          "obstaclePassedS": 12.470000000001233,
+          "siteStatus": "passed",
+          "reason": null,
+          "pathReasons": [],
+          "end": {
+            "timeS": 15.000000000002364,
+            "positionWorldM": [
+              206.50359730386862,
+              0.000020595054440598617,
+              -20.23575542687497
+            ],
+            "velocityWorldMs": [
+              15.070490324048565,
+              -0.00017954291353218199,
+              -1.5680715928693025
+            ],
+            "orientationBodyToWorld": [
+              0.9992571479663656,
+              -0.00011564581464728504,
+              0.03853749910045021,
+              0.00000522047829036331
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000007208001376491748,
+              0.00031533267123328416,
+              -5.589220511629967e-7
+            ]
+          },
+          "integration": {
+            "controllerPeriodS": 0.01,
+            "maxSubstepS": 0.00025,
+            "rigidBodyVersion": "aerolab-rigid-body-1",
+            "contactVersion": "trainer-wheel-contact-1",
+            "airStepS": 0.00125
+          },
+          "rotation": {
+            "timeS": 2.0700000000002126,
+            "positionWorldM": [
+              9.225067934096364,
+              -0.010906419150469252,
+              -0.17935951923545593
+            ],
+            "airspeedMs": 11.01161963051472
+          },
+          "rotationEstablished": {
+            "timeS": 2.170000000000157,
+            "positionWorldM": [
+              10.35795436228571,
+              -0.012370020772874003,
+              -0.18014516680786757
+            ],
+            "pitchDeg": 0.272350612376659
+          },
+          "liftoffAirspeedMs": 11.81472177697464,
+          "clearance": {
+            "timeBracketS": [
+              11.790000000000939,
+              11.800000000000944
+            ],
+            "positionWorldM": [
+              158.026018390301,
+              0.001959711429002135,
+              -15.19866592501661
+            ],
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 15.19866592501661,
+            "minimumHeightM": 15.012984448576365,
+            "marginM": 0.012984448576364827,
+            "cleared": true,
+            "limitingPart": "main-left-wheel",
+            "lowestPointWorldM": [
+              157.95762893588878,
+              -0.21800883272807786,
+              -15.012984448576365
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 15.144440020672118,
+                "pointWorldM": [
+                  157.78092828893662,
+                  -1.0969224460995848,
+                  -15.144440020672118
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 15.09194075569088,
+                "pointWorldM": [
+                  157.0227240351016,
+                  -0.3680368933627012,
+                  -15.09194075569088
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 15.111188089922168,
+                "pointWorldM": [
+                  156.9452340791944,
+                  -0.04273442672416073,
+                  -15.111188089922168
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 15.020839315844785,
+                "pointWorldM": [
+                  157.01007905759548,
+                  -0.07302216526309988,
+                  -15.020839315844785
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 15.077607616148068,
+                "pointWorldM": [
+                  158.51310222118815,
+                  0.001962274277534685,
+                  -15.077607616148068
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 15.012984448576365,
+                "pointWorldM": [
+                  157.95762893588878,
+                  -0.21800883272807786,
+                  -15.012984448576365
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 15.042223946373172,
+                "pointWorldM": [
+                  157.9476579256499,
+                  -0.22800886228877582,
+                  -15.042223946373172
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 15.01307703647751,
+                "pointWorldM": [
+                  157.95762057948366,
+                  0.22199115745107095,
+                  -15.01307703647751
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 15.042316534274317,
+                "pointWorldM": [
+                  157.94764956924476,
+                  0.211991127890373,
+                  -15.042316534274317
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 15.049433843297098,
+                "pointWorldM": [
+                  158.4362423652314,
+                  0.0019925919886528663,
+                  -15.049433843297098
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 15.078673341093905,
+                "pointWorldM": [
+                  158.4262713549925,
+                  -0.00800743757204506,
+                  -15.078673341093905
+                ]
+              }
+            ]
+          },
+          "finalClearance": {
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 20.23575542687497,
+            "minimumHeightM": 20.04998879517309,
+            "marginM": 5.049988795173089,
+            "cleared": true,
+            "limitingPart": "main-left-wheel",
+            "lowestPointWorldM": [
+              206.43539184359034,
+              -0.21994479230566225,
+              -20.04998879517309
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 20.181217687862357,
+                "pointWorldM": [
+                  206.2585715530435,
+                  -1.0988604808948346,
+                  -20.181217687862357
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 20.127837518214942,
+                "pointWorldM": [
+                  205.50042977388583,
+                  -0.3699739242004894,
+                  -20.127837518214942
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 20.14699989976449,
+                "pointWorldM": [
+                  205.42291709859492,
+                  -0.04467185497063134,
+                  -20.14699989976449
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 20.056727181777276,
+                "pointWorldM": [
+                  205.4878687735547,
+                  -0.07495775291084025,
+                  -20.056727181777276
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 20.115272646357308,
+                "pointWorldM": [
+                  206.99082381387404,
+                  0.000022552622174526597,
+                  -20.115272646357308
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 20.04998879517309,
+                "pointWorldM": [
+                  206.43539184359034,
+                  -0.21994479230566225,
+                  -20.04998879517309
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 20.079216310557744,
+                "pointWorldM": [
+                  206.42542173983364,
+                  -0.22994480723563349,
+                  -20.079216310557744
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 20.050090310849104,
+                "pointWorldM": [
+                  206.43538333108572,
+                  0.22005519590127487,
+                  -20.050090310849104
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 20.079317826233755,
+                "pointWorldM": [
+                  206.42541322732902,
+                  0.21005518097130363,
+                  -20.079317826233755
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 20.087008070173912,
+                "pointWorldM": [
+                  206.91396185402843,
+                  0.000055931301585038705,
+                  -20.087008070173912
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 20.116235585558563,
+                "pointWorldM": [
+                  206.90399175027173,
+                  -0.009944083628386195,
+                  -20.116235585558563
+                ]
+              }
+            ]
+          },
+          "lastSample": {
+            "timeS": 15.000000000002364,
+            "phase": "climb",
+            "airspeedMs": 15.15184896835501
+          },
+          "envelope": {
+            "version": "trainer-clearance-envelope-1",
+            "parts": [
+              {
+                "id": "main-wing",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.04350000000000001,
+                  0,
+                  -0.06974999999999999
+                ],
+                "halfSizeM": [
+                  0.20500000000000002,
+                  1.0988888888888888,
+                  0.105
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.8835,
+                  0,
+                  -0.02725
+                ],
+                "halfSizeM": [
+                  0.12499999999999994,
+                  0.37,
+                  0.057499999999999996
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.9414030516627829,
+                  0,
+                  -0.17734507044924946
+                ],
+                "halfSizeM": [
+                  0.1429030516627829,
+                  0.044692018786466524,
+                  0.18259507044924947
+                ]
+              },
+              {
+                "id": "fuselage",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.2205,
+                  0,
+                  0.02525
+                ],
+                "halfSizeM": [
+                  0.8059999999999999,
+                  0.075,
+                  0.075
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "kind": "disk",
+                "centerBodyM": [
+                  0.4815,
+                  0,
+                  0.00525
+                ],
+                "radiusM": 0.1524,
+                "halfThicknessM": 0.005
+              },
+              {
+                "id": "main-left-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-left-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-right-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "nose-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              }
+            ],
+            "cgBodyM": [
+              -0.13149999999999998,
+              0,
+              -0.00525
+            ],
+            "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+          }
+        },
+        "comparison": {
+          "liftoffTimeS": 2.384759056894836e-13,
+          "relativeLiftoffDistance": 2.138749295671545e-8,
+          "clearanceTimeS": 9.467981954003335e-13,
+          "clearanceDistanceM": 0.00005731372445438865,
+          "terminalPositionM": 0.00019377561364208873,
+          "terminalRateRadS": 0.0000026792930059939854,
+          "obstacleTimeS": 1.3358203432289883e-12,
+          "energyTo15mWh": 0.000001787074439985048,
+          "obstacleMarginM": 0.00016431956365714484,
+          "classificationAgrees": true,
+          "passed": true
+        }
+      },
+      {
+        "wind": -0.1,
+        "finer": {
+          "wind": -0.1,
+          "accepted": true,
+          "filters": {
+            "aeroHoldout": true,
+            "battery": true,
+            "provisionalSpar": true,
+            "model": true,
+            "groundGeometry": true,
+            "site": true,
+            "controls": true,
+            "path": true
+          },
+          "liftoffDistanceM": 10.708527410593492,
+          "liftoffS": 2.2000000000001405,
+          "distanceTo15mM": 158.0216175036708,
+          "clearanceS": 11.800000000000955,
+          "energyTo15mWh": 0.5435832958123429,
+          "energyAtEndWh": 0.6406028550901892,
+          "obstacleMarginM": 0.6773738850442772,
+          "minimumGroundGeometryM": 0.01795364566489341,
+          "obstaclePassedS": 12.470000000001258,
+          "siteStatus": "passed",
+          "reason": null,
+          "pathReasons": [],
+          "end": {
+            "timeS": 15.000000000002384,
+            "positionWorldM": [
+              206.49815626927753,
+              0.0008364296810458575,
+              -20.236229887800036
+            ],
+            "velocityWorldMs": [
+              15.070173796051975,
+              0.0008315139662667765,
+              -1.568054333199375
+            ],
+            "orientationBodyToWorld": [
+              0.999256616425763,
+              0.0007825368480806251,
+              0.03854349656372045,
+              -0.00003221892931717732
+            ],
+            "angularVelocityBodyRadS": [
+              0.000010568271974470678,
+              0.0003150932409498223,
+              9.977396639172208e-7
+            ]
+          },
+          "integration": {
+            "controllerPeriodS": 0.01,
+            "maxSubstepS": 0.00025,
+            "rigidBodyVersion": "aerolab-rigid-body-1",
+            "contactVersion": "trainer-wheel-contact-1",
+            "airStepS": 0.00125
+          },
+          "rotation": {
+            "timeS": 2.0700000000002126,
+            "positionWorldM": [
+              9.223920226472012,
+              0.011690392586716572,
+              -0.17935931390482002
+            ],
+            "airspeedMs": 11.01170034136217
+          },
+          "rotationEstablished": {
+            "timeS": 2.170000000000157,
+            "positionWorldM": [
+              10.356750518562825,
+              0.013751753269806974,
+              -0.18014479686509693
+            ],
+            "pitchDeg": 0.2722875095865093
+          },
+          "liftoffAirspeedMs": 11.814782935017119,
+          "clearance": {
+            "timeBracketS": [
+              11.79000000000095,
+              11.800000000000955
+            ],
+            "positionWorldM": [
+              158.0216175036708,
+              -0.0071844241773159605,
+              -15.199124996536904
+            ],
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 15.199124996536904,
+            "minimumHeightM": 15.013142001444313,
+            "marginM": 0.013142001444313323,
+            "cleared": true,
+            "limitingPart": "main-right-wheel",
+            "lowestPointWorldM": [
+              157.95325355378037,
+              0.21257834700407302,
+              -15.013142001444313
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 15.143393737163384,
+                "pointWorldM": [
+                  157.77664295062615,
+                  1.091648182598017,
+                  -15.143393737163384
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 15.09187782464428,
+                "pointWorldM": [
+                  157.01836350952865,
+                  0.36277068101638615,
+                  -15.09187782464428
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 15.111568305187802,
+                "pointWorldM": [
+                  156.94083929626757,
+                  0.03750290013908186,
+                  -15.111568305187802
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 15.021179307127559,
+                "pointWorldM": [
+                  157.00568891588273,
+                  0.06766040620907247,
+                  -15.021179307127559
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 15.078074717073967,
+                "pointWorldM": [
+                  158.50870332797942,
+                  -0.007194376464296051,
+                  -15.078074717073967
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 15.01383574091704,
+                "pointWorldM": [
+                  157.9531992860532,
+                  -0.22742110274621674,
+                  -15.01383574091704
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 15.043061411938428,
+                "pointWorldM": [
+                  157.94322933174672,
+                  -0.21742108145828146,
+                  -15.043061411938428
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 15.013142001444313,
+                "pointWorldM": [
+                  157.95325355378037,
+                  0.21257834700407302,
+                  -15.013142001444313
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 15.042367672465701,
+                "pointWorldM": [
+                  157.94328359947386,
+                  0.2225783682920083,
+                  -15.042367672465701
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 15.049899855456543,
+                "pointWorldM": [
+                  158.43184342778574,
+                  -0.007422999964375444,
+                  -15.049899855456543
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 15.079125526477931,
+                "pointWorldM": [
+                  158.42187347347925,
+                  0.0025770213235598166,
+                  -15.079125526477931
+                ]
+              }
+            ]
+          },
+          "finalClearance": {
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 20.236229887800036,
+            "minimumHeightM": 20.05016985893073,
+            "marginM": 5.05016985893073,
+            "cleared": true,
+            "limitingPart": "main-right-wheel",
+            "lowestPointWorldM": [
+              206.4299758481899,
+              0.22060152602172234,
+              -20.05016985893073
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 20.18022694154586,
+                "pointWorldM": [
+                  206.25324695441128,
+                  1.0996697655996694,
+                  -20.18022694154586
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 20.12780758475563,
+                "pointWorldM": [
+                  205.4950290193261,
+                  0.3707926934574939,
+                  -20.12780758475563
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 20.147401894307126,
+                "pointWorldM": [
+                  205.41748184023123,
+                  0.04552457944959187,
+                  -20.147401894307126
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 20.057089740196925,
+                "pointWorldM": [
+                  205.482437785185,
+                  0.07568348098899957,
+                  -20.057089740196925
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 20.115752974903252,
+                "pointWorldM": [
+                  206.98538422813488,
+                  0.0008262205240668873,
+                  -20.115752974903252
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 20.050856886628434,
+                "pointWorldM": [
+                  206.42992097430746,
+                  -0.219397934184537,
+                  -20.050856886628434
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 20.0800709749791,
+                "pointWorldM": [
+                  206.41995193348447,
+                  -0.20939790578713696,
+                  -20.0800709749791
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 20.05016985893073,
+                "pointWorldM": [
+                  206.4299758481899,
+                  0.22060152602172234,
+                  -20.05016985893073
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 20.079383947281393,
+                "pointWorldM": [
+                  206.42000680736692,
+                  0.2306015544191224,
+                  -20.079383947281393
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 20.087487647186602,
+                "pointWorldM": [
+                  206.9085222331699,
+                  0.0005998439774924819,
+                  -20.087487647186602
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 20.116701735537266,
+                "pointWorldM": [
+                  206.8985531923469,
+                  0.01059987237489251,
+                  -20.116701735537266
+                ]
+              }
+            ]
+          },
+          "lastSample": {
+            "timeS": 15.000000000002384,
+            "phase": "climb",
+            "airspeedMs": 15.151867859418708
+          },
+          "envelope": {
+            "version": "trainer-clearance-envelope-1",
+            "parts": [
+              {
+                "id": "main-wing",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.04350000000000001,
+                  0,
+                  -0.06974999999999999
+                ],
+                "halfSizeM": [
+                  0.20500000000000002,
+                  1.0988888888888888,
+                  0.105
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.8835,
+                  0,
+                  -0.02725
+                ],
+                "halfSizeM": [
+                  0.12499999999999994,
+                  0.37,
+                  0.057499999999999996
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.9414030516627829,
+                  0,
+                  -0.17734507044924946
+                ],
+                "halfSizeM": [
+                  0.1429030516627829,
+                  0.044692018786466524,
+                  0.18259507044924947
+                ]
+              },
+              {
+                "id": "fuselage",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.2205,
+                  0,
+                  0.02525
+                ],
+                "halfSizeM": [
+                  0.8059999999999999,
+                  0.075,
+                  0.075
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "kind": "disk",
+                "centerBodyM": [
+                  0.4815,
+                  0,
+                  0.00525
+                ],
+                "radiusM": 0.1524,
+                "halfThicknessM": 0.005
+              },
+              {
+                "id": "main-left-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-left-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-right-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "nose-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              }
+            ],
+            "cgBodyM": [
+              -0.13149999999999998,
+              0,
+              -0.00525
+            ],
+            "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+          }
+        },
+        "comparison": {
+          "liftoffTimeS": 2.384759056894836e-13,
+          "relativeLiftoffDistance": 2.1198102114175067e-8,
+          "clearanceTimeS": 9.112710586123285e-13,
+          "clearanceDistanceM": 0.00016435350022447892,
+          "terminalPositionM": 0.00041074686253139703,
+          "terminalRateRadS": 9.62058465265583e-7,
+          "obstacleTimeS": 1.312727704316785e-12,
+          "energyTo15mWh": 0.000004783550167308803,
+          "obstacleMarginM": 0.00038854218285067077,
+          "classificationAgrees": true,
+          "passed": true
+        }
+      },
+      {
+        "wind": 0.1,
+        "finer": {
+          "wind": 0.1,
+          "accepted": true,
+          "filters": {
+            "aeroHoldout": true,
+            "battery": true,
+            "provisionalSpar": true,
+            "model": true,
+            "groundGeometry": true,
+            "site": true,
+            "controls": true,
+            "path": true
+          },
+          "liftoffDistanceM": 10.70842066324028,
+          "liftoffS": 2.2000000000001405,
+          "distanceTo15mM": 158.02125906541,
+          "clearanceS": 11.800000000000926,
+          "energyTo15mWh": 0.54359088442426,
+          "energyAtEndWh": 0.6406110339859644,
+          "obstacleMarginM": 0.6783930920063526,
+          "minimumGroundGeometryM": 0.017953622768825117,
+          "obstaclePassedS": 12.470000000001232,
+          "siteStatus": "passed",
+          "reason": null,
+          "pathReasons": [],
+          "end": {
+            "timeS": 15.000000000002348,
+            "positionWorldM": [
+              206.4978368069417,
+              -0.0007339179508557417,
+              -20.23738560718285
+            ],
+            "velocityWorldMs": [
+              15.070197362387313,
+              -0.0012945515859937003,
+              -1.5680664391545065
+            ],
+            "orientationBodyToWorld": [
+              0.9992563474853464,
+              -0.0010117451561873821,
+              0.03854512350906895,
+              0.00004284453528868737
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000025858299385503803,
+              0.00031635685322751637,
+              -0.00000222949829940834
+            ]
+          },
+          "integration": {
+            "controllerPeriodS": 0.01,
+            "maxSubstepS": 0.00025,
+            "rigidBodyVersion": "aerolab-rigid-body-1",
+            "contactVersion": "trainer-wheel-contact-1",
+            "airStepS": 0.00125
+          },
+          "rotation": {
+            "timeS": 2.0700000000002126,
+            "positionWorldM": [
+              9.223821883380042,
+              -0.03381432458902008,
+              -0.17935985116594597
+            ],
+            "airspeedMs": 11.012005800457679
+          },
+          "rotationEstablished": {
+            "timeS": 2.170000000000157,
+            "positionWorldM": [
+              10.356645498647179,
+              -0.03895908120008633,
+              -0.18014570607277225
+            ],
+            "pitchDeg": 0.27243217271257314
+          },
+          "liftoffAirspeedMs": 11.81508053466483,
+          "clearance": {
+            "timeBracketS": [
+              11.790000000000921,
+              11.800000000000926
+            ],
+            "positionWorldM": [
+              158.02125906541,
+              0.011912082173273646,
+              -15.200227292209751
+            ],
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 15.200227292209751,
+            "minimumHeightM": 15.014151924394975,
+            "marginM": 0.014151924394974813,
+            "cleared": true,
+            "limitingPart": "main-left-wheel",
+            "lowestPointWorldM": [
+              157.95290414328298,
+              -0.20778790458706467,
+              -15.014151924394975
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 15.144034514214882,
+                "pointWorldM": [
+                  157.77632654933979,
+                  -1.0869063909587502,
+                  -15.144034514214882
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 15.092820784552224,
+                "pointWorldM": [
+                  157.0180196040301,
+                  -0.3580362084606615,
+                  -15.092820784552224
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 15.112647234747195,
+                "pointWorldM": [
+                  156.94048293374388,
+                  -0.03277965652630485,
+                  -15.112647234747195
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 15.022245885859874,
+                "pointWorldM": [
+                  157.00533408769704,
+                  -0.06289681537676879,
+                  -15.022245885859874
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 15.079179108622066,
+                "pointWorldM": [
+                  158.50834540920866,
+                  0.011927239877632648,
+                  -15.079179108622066
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 15.014151924394975,
+                "pointWorldM": [
+                  157.95290414328298,
+                  -0.20778790458706467,
+                  -15.014151924394975
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 15.043373362064901,
+                "pointWorldM": [
+                  157.94293457268773,
+                  -0.21778797972901975,
+                  -15.043373362064901
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 15.0150300470678,
+                "pointWorldM": [
+                  157.95283313562797,
+                  0.23221121343305637,
+                  -15.0150300470678
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 15.044251484737726,
+                "pointWorldM": [
+                  157.94286356503272,
+                  0.22221113829110128,
+                  -15.044251484737726
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 15.051004025568163,
+                "pointWorldM": [
+                  158.4314854909233,
+                  0.012216223396708345,
+                  -15.051004025568163
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 15.08022546323809,
+                "pointWorldM": [
+                  158.42151592032806,
+                  0.002216148254753251,
+                  -15.08022546323809
+                ]
+              }
+            ]
+          },
+          "finalClearance": {
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 20.23738560718285,
+            "minimumHeightM": 20.05122488162518,
+            "marginM": 5.051224881625181,
+            "cleared": true,
+            "limitingPart": "main-left-wheel",
+            "lowestPointWorldM": [
+              206.42966544490477,
+              -0.22043028385464833,
+              -20.05122488162518
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 20.180879413312315,
+                "pointWorldM": [
+                  206.2529704226081,
+                  -1.0995510576520457,
+                  -20.180879413312315
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 20.12879085708741,
+                "pointWorldM": [
+                  205.49472430403688,
+                  -0.37067958864823,
+                  -20.12879085708741
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 20.148533641190337,
+                "pointWorldM": [
+                  205.41716440724312,
+                  -0.04542348520382465,
+                  -20.148533641190337
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 20.058207919395073,
+                "pointWorldM": [
+                  205.48212182029195,
+                  -0.07553856081546943,
+                  -20.058207919395073
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 20.116910295118956,
+                "pointWorldM": [
+                  206.98506516017764,
+                  -0.0007195598139294389,
+                  -20.116910295118956
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 20.05122488162518,
+                "pointWorldM": [
+                  206.42966544490477,
+                  -0.22043028385464833,
+                  -20.05122488162518
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 20.080434364745177,
+                "pointWorldM": [
+                  206.41969679568274,
+                  -0.23043033964200677,
+                  -20.080434364745177
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 20.05211310198806,
+                "pointWorldM": [
+                  206.42959345165085,
+                  0.21956881373710624,
+                  -20.05211310198806
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 20.081322585108055,
+                "pointWorldM": [
+                  206.41962480242879,
+                  0.20956875794974777,
+                  -20.081322585108055
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 20.088644834378265,
+                "pointWorldM": [
+                  206.9082031490311,
+                  -0.00042707282020721727,
+                  -20.088644834378265
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 20.11785431749826,
+                "pointWorldM": [
+                  206.89823449980906,
+                  -0.010427128607565658,
+                  -20.11785431749826
+                ]
+              }
+            ]
+          },
+          "lastSample": {
+            "timeS": 15.000000000002348,
+            "phase": "climb",
+            "airspeedMs": 15.151895639988059
+          },
+          "envelope": {
+            "version": "trainer-clearance-envelope-1",
+            "parts": [
+              {
+                "id": "main-wing",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.04350000000000001,
+                  0,
+                  -0.06974999999999999
+                ],
+                "halfSizeM": [
+                  0.20500000000000002,
+                  1.0988888888888888,
+                  0.105
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.8835,
+                  0,
+                  -0.02725
+                ],
+                "halfSizeM": [
+                  0.12499999999999994,
+                  0.37,
+                  0.057499999999999996
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.9414030516627829,
+                  0,
+                  -0.17734507044924946
+                ],
+                "halfSizeM": [
+                  0.1429030516627829,
+                  0.044692018786466524,
+                  0.18259507044924947
+                ]
+              },
+              {
+                "id": "fuselage",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.2205,
+                  0,
+                  0.02525
+                ],
+                "halfSizeM": [
+                  0.8059999999999999,
+                  0.075,
+                  0.075
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "kind": "disk",
+                "centerBodyM": [
+                  0.4815,
+                  0,
+                  0.00525
+                ],
+                "radiusM": 0.1524,
+                "halfThicknessM": 0.005
+              },
+              {
+                "id": "main-left-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-left-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-right-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "nose-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              }
+            ],
+            "cgBodyM": [
+              -0.13149999999999998,
+              0,
+              -0.00525
+            ],
+            "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+          }
+        },
+        "comparison": {
+          "liftoffTimeS": 2.384759056894836e-13,
+          "relativeLiftoffDistance": 2.1005683490660406e-8,
+          "clearanceTimeS": 8.810729923425242e-13,
+          "clearanceDistanceM": 0.0000015099589063538588,
+          "terminalPositionM": 0.000010782537813724957,
+          "terminalRateRadS": 8.824079134010375e-9,
+          "obstacleTimeS": 1.2736478538499796e-12,
+          "energyTo15mWh": 7.496597287381945e-8,
+          "obstacleMarginM": 0.000008658654081727946,
+          "classificationAgrees": true,
+          "passed": true
+        }
+      }
+    ],
+    "coefficientsSha256": [
+      "f6d98e9548ef95a67e90c6ee2125618f742d13478a5a89e0e68bf2647d54ed28",
+      "8e9a7ddbabb52b06fa7dfbea758be4c2bc55b22201d10506cfb4c4136f9104a5"
+    ],
+    "provenance": {
+      "aerosandboxVersion": "4.2.10",
+      "neuralfoilVersion": "0.3.3",
+      "sourceSha256": {
+        "simulation/generate_trainer_span_search.py": "2f3cbb1db042d9e90aa3a03b2777c536d43f3a9b248a0fb76f8713ea2e04fcc6",
+        "simulation/generate_designs.py": "04a1c797c51c3b7e1051bc93b910968d616032ca515de9ba2a3a2ab0e7a86edf",
+        "simulation/trainer_3d_model.py": "f554ffeb151bdf1c43d3c538dc99eac7647790e49978de8407278871f74dcdf4",
+        "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4",
+        "simulation/generate_trainer_3d.py": "2efcb9b1a6e4d661da7b09b1e1a83dcf8fadf26b982e19e32c26189d7a56ec1d",
+        "simulation/generate_low_re.py": "4c1b069296d68b85fad701e18f33265288e97e4c4b3a0b385ef661e6c27aed5f"
+      }
+    }
+  },
+  "trial": {
+    "id": "s215-c875",
+    "model": {
+      "id": "trainer-span-search-v1",
+      "massProperties": {
+        "massKg": 2.281337111469594,
+        "cgBodyM": [
+          -0.13149999999999998,
+          0,
+          -0.00525
+        ],
+        "inertiaBodyKgM2": [
+          [
+            0.2412043452483885,
+            0,
+            -0.008202416179294661
+          ],
+          [
+            0,
+            0.2514414378503437,
+            0
+          ],
+          [
+            -0.008202416179294661,
+            0,
+            0.4787538363000332
+          ]
+        ],
+        "components": [
+          {
+            "name": "Wing",
+            "massKg": 0.591078722141731,
+            "cgBodyM": [
+              -0.12,
+              0,
+              -0.05
+            ],
+            "dimensionsM": [
+              0.2625,
+              2.15,
+              0.035
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.22774878871123122,
+                0,
+                0
+              ],
+              [
+                0,
+                0.003454424136016856,
+                0
+              ],
+              [
+                0,
+                0,
+                0.23108253427481082
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Fuselage",
+            "massKg": 0.52,
+            "cgBodyM": [
+              -0.28,
+              0,
+              0
+            ],
+            "dimensionsM": [
+              1.3,
+              0.12,
+              0.12
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.001248,
+                0,
+                0
+              ],
+              [
+                0,
+                0.07385733333333334,
+                0
+              ],
+              [
+                0,
+                0,
+                0.07385733333333334
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Tail and boom",
+            "massKg": 0.11882981789929195,
+            "cgBodyM": [
+              -1,
+              0,
+              -0.08
+            ],
+            "dimensionsM": [
+              0.6145152583139147,
+              0.6694051826891625,
+              0.30167112680864905
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.005338516387786047,
+                0,
+                0
+              ],
+              [
+                0,
+                0.004640645741983982,
+                0
+              ],
+              [
+                0,
+                0,
+                0.008176801583202995
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Battery",
+            "massKg": 0.55,
+            "cgBodyM": [
+              -0.013521028367185287,
+              0,
+              0.01633327582511733
+            ],
+            "dimensionsM": [
+              0.15,
+              0.045,
+              0.045
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.000185625,
+                0,
+                0
+              ],
+              [
+                0,
+                0.0011240625,
+                0
+              ],
+              [
+                0,
+                0,
+                0.0011240625
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Motor and propeller",
+            "massKg": 0.23142857142857143,
+            "cgBodyM": [
+              0.35,
+              0,
+              0
+            ],
+            "dimensionsM": [
+              0.09,
+              0.1,
+              0.1
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.0003857142857142858,
+                0,
+                0
+              ],
+              [
+                0,
+                0.00034907142857142857,
+                0
+              ],
+              [
+                0,
+                0,
+                0.00034907142857142857
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Landing gear",
+            "massKg": 0.16,
+            "cgBodyM": [
+              -0.17,
+              0,
+              0.12
+            ],
+            "dimensionsM": [
+              0.06,
+              0.3,
+              0.18
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.001632,
+                0,
+                0
+              ],
+              [
+                0,
+                0.00048,
+                0
+              ],
+              [
+                0,
+                0,
+                0.0012480000000000002
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          },
+          {
+            "name": "Avionics",
+            "massKg": 0.11,
+            "cgBodyM": [
+              -0.1,
+              0,
+              -0.01
+            ],
+            "dimensionsM": [
+              0.08,
+              0.05,
+              0.025
+            ],
+            "inertiaBodyKgM2": [
+              [
+                0.00002864583333333334,
+                0,
+                0
+              ],
+              [
+                0,
+                0.00006439583333333334,
+                0
+              ],
+              [
+                0,
+                0,
+                0.00008158333333333334
+              ]
+            ],
+            "distribution": "uniform equivalent cuboid",
+            "evidence": "assumed"
+          }
+        ],
+        "evidence": "Rebuilt component masses, battery placement and assumed uniform-cuboid inertia."
+      },
+      "momentReferenceBodyM": [
+        -0.13149999999999998,
+        0,
+        -0.00525
+      ],
+      "wingAreaM2": 0.5649852262975104,
+      "spanM": 2.1525658666782705,
+      "chordM": 0.26405555555555554,
+      "controls": {
+        "elevator": "degrees; positive trailing edge down, nominal nose-down moment",
+        "aileron": "degrees; positive right trailing edge up / left down, nominal right-roll moment",
+        "rudder": "degrees; positive AeroSandbox vertical-tail deflection gives nominal nose-right yaw",
+        "hingeFractions": {
+          "elevator": 0.7,
+          "aileron": 0.75,
+          "rudder": 0.7
+        },
+        "aileronSemispanM": [
+          0.5375,
+          1.075
+        ],
+        "actuatorDynamics": "Not implemented; inputs are achieved surface positions."
+      },
+      "geometry": {
+        "wing": [
+          [
+            0,
+            0,
+            0.05,
+            0.29750000000000004,
+            2
+          ],
+          [
+            0.02,
+            0.5375,
+            0.075,
+            0.2625,
+            2
+          ],
+          [
+            0.04,
+            1.075,
+            0.1,
+            0.2275,
+            2
+          ]
+        ],
+        "horizontalTail": [
+          [
+            0.92,
+            0,
+            0.03,
+            0.1721327612629275,
+            0
+          ],
+          [
+            0.97,
+            0.33470259134458125,
+            0.045,
+            0.1338810365378325,
+            0
+          ]
+        ],
+        "verticalTail": [
+          [
+            0.96,
+            0,
+            0.03,
+            0.24580610332556588,
+            0
+          ],
+          [
+            1.04,
+            0,
+            0.3316711268086491,
+            0.13407605635939956,
+            0
+          ]
+        ]
+      },
+      "limitations": [
+        "New trainer revision: extra wing segmentation and explicit lateral control surfaces can change neutral coefficients.",
+        "Mass/inertia assumptions are not measurements; control servo mass is included in existing component budgets, not separately measured.",
+        "Rigid incompressible AeroBuildup; no landing-gear aerodynamic increment, propwash, propeller torque or thrust model in stage 1C.",
+        "Small-disturbance bounded aero surrogate; no stall, reverse flow, ground contact or actuator/controller model."
+      ],
+      "search": {
+        "candidateId": "s215-c875",
+        "nominalSpanM": 2.15,
+        "spanScale": 1.1944444444444444,
+        "chordScale": 0.875,
+        "horizontalScale": 0.956293118127375,
+        "verticalScale": 1.117300469661663,
+        "ratedElectricalPowerW": 450,
+        "batteryPlacementOK": true,
+        "assumedSparStressPa": 184504125.15455016,
+        "assumedSparStressLimitPa": 200000000
+      }
+    },
+    "checks": [
+      {
+        "regime": "high",
+        "points": 160,
+        "failed": 0,
+        "worst": {
+          "CX_body": 0.0003173099521942384,
+          "CY_body": 0.0008679087701003105,
+          "CZ_body": 0.0020397777974805464,
+          "Cl_body": 0.0008388654019966246,
+          "Cm_body": 0.0027984165142386497,
+          "Cn_body": 0.0003952650358852363
+        },
+        "sha256": "7111764be3c8a8747d5c48f8b69741c2273b1858d0f1859ea7a714036991c6e0"
+      },
+      {
+        "regime": "low",
+        "points": 160,
+        "failed": 0,
+        "worst": {
+          "CX_body": 0.0006144880867675097,
+          "CY_body": 0.0020759924825943105,
+          "CZ_body": 0.0037307632875880348,
+          "Cl_body": 0.0011082372958099163,
+          "Cm_body": 0.004791582367829117,
+          "Cn_body": 0.0009607907877624156
+        },
+        "sha256": "a5b6b0dc80a0964a36e607b43e773b503357645ed2be9fadf455c677a0674232"
+      }
+    ],
+    "cases": [
+      {
+        "wind": 0,
+        "accepted": false,
+        "filters": {
+          "aeroHoldout": true,
+          "battery": true,
+          "provisionalSpar": true,
+          "model": false,
+          "groundGeometry": true,
+          "site": false,
+          "controls": true,
+          "path": true
+        },
+        "liftoffDistanceM": null,
+        "liftoffS": null,
+        "distanceTo15mM": null,
+        "clearanceS": null,
+        "energyTo15mWh": null,
+        "energyAtEndWh": 0.15745833333333356,
+        "obstacleMarginM": null,
+        "minimumGroundGeometryM": 0.017953577996340758,
+        "obstaclePassedS": null,
+        "siteStatus": "incomplete",
+        "reason": "Uncommanded liftoff before rotation.",
+        "pathReasons": [],
+        "end": {
+          "timeS": 2.0699999999998586,
+          "positionWorldM": [
+            9.228731848545424,
+            -0.011037294221999661,
+            -0.1804703521388154
+          ],
+          "velocityWorldMs": [
+            11.015474456830871,
+            -0.014580986612857933,
+            -0.01829450395594866
+          ],
+          "orientationBodyToWorld": [
+            0.9999964220007893,
+            0.0000017240364877593335,
+            0.0025897428895261133,
+            -0.0006702345955834796
+          ],
+          "angularVelocityBodyRadS": [
+            -0.00002757733762752026,
+            0.05800905537676556,
+            0.0009831594630138453
+          ]
+        },
+        "integration": {
+          "controllerPeriodS": 0.01,
+          "maxSubstepS": 0.0005,
+          "rigidBodyVersion": "aerolab-rigid-body-1",
+          "contactVersion": "trainer-wheel-contact-1",
+          "airStepS": 0.0025
+        },
+        "rotation": null,
+        "rotationEstablished": null,
+        "liftoffAirspeedMs": null,
+        "clearance": null,
+        "finalClearance": {
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 0.1804703521388154,
+          "minimumHeightM": 0.0000580014553653585,
+          "marginM": -14.999941998544635,
+          "cleared": false,
+          "limitingPart": "main-left-wheel",
+          "lowestPointWorldM": [
+            9.149215009111613,
+            -0.23093089805880157,
+            -0.000058001455365330745
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 0.14393370105615483,
+              "pointWorldM": [
+                8.978944949965541,
+                -1.1095923365612372,
+                -0.14393370105615483
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 0.14499725418768775,
+              "pointWorldM": [
+                8.219906985846633,
+                -0.37968532178015085,
+                -0.14499725418768775
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 0.16960429106008482,
+              "pointWorldM": [
+                8.144408547503085,
+                -0.05427584514082967,
+                -0.16960429106008482
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 0.07490496958954071,
+              "pointWorldM": [
+                8.202665245638272,
+                -0.08466194298721565,
+                -0.07490496958954072
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 0.025290484028103632,
+              "pointWorldM": [
+                9.706041571536314,
+                -0.011677115683046432,
+                -0.025290484028103632
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 0.0000580014553653585,
+              "pointWorldM": [
+                9.149215009111613,
+                -0.23093089805880157,
+                -0.000058001455365330745
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 0.030006206525687446,
+              "pointWorldM": [
+                9.13920174749802,
+                -0.24091748451980038,
+                -0.030006206525687418
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 0.00005801175572933692,
+              "pointWorldM": [
+                9.149804817374433,
+                0.20906870662989926,
+                -0.00005801175572930917
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 0.030006216826051424,
+              "pointWorldM": [
+                9.13979155576084,
+                0.19908212016890045,
+                -0.030006216826051396
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 0.0025441519933268597,
+              "pointWorldM": [
+                9.629503043499682,
+                -0.01157451433781759,
+                -0.002544151993326832
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 0.03249235706364895,
+              "pointWorldM": [
+                9.61948978188609,
+                -0.021561100798816412,
+                -0.03249235706364892
+              ]
+            }
+          ]
+        },
+        "lastSample": {
+          "timeS": 2.0599999999998553,
+          "phase": "accelerate",
+          "airspeedMs": 10.950446240449626
+        },
+        "envelope": {
+          "version": "trainer-clearance-envelope-1",
+          "parts": [
+            {
+              "id": "main-wing",
+              "kind": "box",
+              "centerBodyM": [
+                -0.04350000000000001,
+                0,
+                -0.06974999999999999
+              ],
+              "halfSizeM": [
+                0.20500000000000002,
+                1.0988888888888888,
+                0.105
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.8835,
+                0,
+                -0.02725
+              ],
+              "halfSizeM": [
+                0.12499999999999994,
+                0.37,
+                0.057499999999999996
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.9414030516627829,
+                0,
+                -0.17734507044924946
+              ],
+              "halfSizeM": [
+                0.1429030516627829,
+                0.044692018786466524,
+                0.18259507044924947
+              ]
+            },
+            {
+              "id": "fuselage",
+              "kind": "box",
+              "centerBodyM": [
+                -0.2205,
+                0,
+                0.02525
+              ],
+              "halfSizeM": [
+                0.8059999999999999,
+                0.075,
+                0.075
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "kind": "disk",
+              "centerBodyM": [
+                0.4815,
+                0,
+                0.00525
+              ],
+              "radiusM": 0.1524,
+              "halfThicknessM": 0.005
+            },
+            {
+              "id": "main-left-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-left-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-right-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "nose-strut",
+              "kind": "box",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            }
+          ],
+          "cgBodyM": [
+            -0.13149999999999998,
+            0,
+            -0.00525
+          ],
+          "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+        }
+      },
+      {
+        "wind": -0.1,
+        "accepted": false,
+        "filters": {
+          "aeroHoldout": true,
+          "battery": true,
+          "provisionalSpar": true,
+          "model": false,
+          "groundGeometry": true,
+          "site": false,
+          "controls": true,
+          "path": false
+        },
+        "liftoffDistanceM": null,
+        "liftoffS": null,
+        "distanceTo15mM": null,
+        "clearanceS": null,
+        "energyTo15mWh": null,
+        "energyAtEndWh": 0.15745833333333356,
+        "obstacleMarginM": null,
+        "minimumGroundGeometryM": 0.01795364548890102,
+        "obstaclePassedS": null,
+        "siteStatus": "invalid",
+        "reason": "Uncommanded liftoff before rotation.",
+        "pathReasons": [
+          "Uncommanded liftoff before rotation.",
+          "Centreline position/speed did not settle within the existing path gates.",
+          "Site invalid."
+        ],
+        "end": {
+          "timeS": 2.0699999999998586,
+          "positionWorldM": [
+            9.227080873380181,
+            0.012042472033092295,
+            -0.18046939518740096
+          ],
+          "velocityWorldMs": [
+            11.01462299435776,
+            0.02192162005002365,
+            -0.01826973826365231
+          ],
+          "orientationBodyToWorld": [
+            0.9999962124506176,
+            0.000001004568887663209,
+            0.0025883115680064243,
+            0.0009358026700654507
+          ],
+          "angularVelocityBodyRadS": [
+            -0.00009153621957665891,
+            0.05799118824410439,
+            -0.0013831958943342645
+          ]
+        },
+        "integration": {
+          "controllerPeriodS": 0.01,
+          "maxSubstepS": 0.0005,
+          "rigidBodyVersion": "aerolab-rigid-body-1",
+          "contactVersion": "trainer-wheel-contact-1",
+          "airStepS": 0.0025
+        },
+        "rotation": null,
+        "rotationEstablished": null,
+        "liftoffAirspeedMs": null,
+        "clearance": null,
+        "finalClearance": {
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 0.18046939518740096,
+          "minimumHeightM": 0.000055769108662395706,
+          "marginM": -14.999944230891337,
+          "cleared": false,
+          "limitingPart": "main-right-wheel",
+          "lowestPointWorldM": [
+            9.147446825733713,
+            0.23189278371193728,
+            -0.000055769108662395706
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 0.14392595082652304,
+              "pointWorldM": [
+                8.97671044072899,
+                1.1104644427491532,
+                -0.14392595082652304
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 0.14499666196705877,
+              "pointWorldM": [
+                8.218060255208165,
+                0.3801543976775069,
+                -0.14499666196705877
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 0.16960613847448006,
+              "pointWorldM": [
+                8.142734729379567,
+                0.05470503638253227,
+                -0.16960613847448006
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 0.07490644280869961,
+              "pointWorldM": [
+                8.20097501023989,
+                0.08512142395642051,
+                -0.07490644280869961
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 0.025288158177146025,
+              "pointWorldM": [
+                9.704389744213639,
+                0.01293578251653349,
+                -0.025288158177146025
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 0.00005878461694641679,
+              "pointWorldM": [
+                9.148270326676178,
+                -0.20810644564773384,
+                -0.00005878461694641679
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 0.03000695006617582,
+              "pointWorldM": [
+                9.138251762247336,
+                -0.19812517919680284,
+                -0.03000695006617582
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 0.000055769108662395706,
+              "pointWorldM": [
+                9.147446825733713,
+                0.23189278371193728,
+                -0.000055769108662395706
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 0.030003934557891798,
+              "pointWorldM": [
+                9.13742826130487,
+                0.24187405016286828,
+                -0.030003934557891798
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 0.0025420456543918946,
+              "pointWorldM": [
+                9.62785130412487,
+                0.012791538688873462,
+                -0.0025420456543918946
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 0.0324902111036213,
+              "pointWorldM": [
+                9.617832739696029,
+                0.022772805139804453,
+                -0.0324902111036213
+              ]
+            }
+          ]
+        },
+        "lastSample": {
+          "timeS": 2.0599999999998553,
+          "phase": "accelerate",
+          "airspeedMs": 10.95026021280277
+        },
+        "envelope": {
+          "version": "trainer-clearance-envelope-1",
+          "parts": [
+            {
+              "id": "main-wing",
+              "kind": "box",
+              "centerBodyM": [
+                -0.04350000000000001,
+                0,
+                -0.06974999999999999
+              ],
+              "halfSizeM": [
+                0.20500000000000002,
+                1.0988888888888888,
+                0.105
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.8835,
+                0,
+                -0.02725
+              ],
+              "halfSizeM": [
+                0.12499999999999994,
+                0.37,
+                0.057499999999999996
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.9414030516627829,
+                0,
+                -0.17734507044924946
+              ],
+              "halfSizeM": [
+                0.1429030516627829,
+                0.044692018786466524,
+                0.18259507044924947
+              ]
+            },
+            {
+              "id": "fuselage",
+              "kind": "box",
+              "centerBodyM": [
+                -0.2205,
+                0,
+                0.02525
+              ],
+              "halfSizeM": [
+                0.8059999999999999,
+                0.075,
+                0.075
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "kind": "disk",
+              "centerBodyM": [
+                0.4815,
+                0,
+                0.00525
+              ],
+              "radiusM": 0.1524,
+              "halfThicknessM": 0.005
+            },
+            {
+              "id": "main-left-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-left-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-right-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "nose-strut",
+              "kind": "box",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            }
+          ],
+          "cgBodyM": [
+            -0.13149999999999998,
+            0,
+            -0.00525
+          ],
+          "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+        }
+      },
+      {
+        "wind": 0.1,
+        "accepted": false,
+        "filters": {
+          "aeroHoldout": true,
+          "battery": true,
+          "provisionalSpar": true,
+          "model": false,
+          "groundGeometry": true,
+          "site": false,
+          "controls": true,
+          "path": false
+        },
+        "liftoffDistanceM": null,
+        "liftoffS": null,
+        "distanceTo15mM": null,
+        "clearanceS": null,
+        "energyTo15mWh": null,
+        "energyAtEndWh": 0.15745833333333356,
+        "obstacleMarginM": null,
+        "minimumGroundGeometryM": 0.017953622592572438,
+        "obstaclePassedS": null,
+        "siteStatus": "invalid",
+        "reason": "Uncommanded liftoff before rotation.",
+        "pathReasons": [
+          "Uncommanded liftoff before rotation.",
+          "Centreline position/speed did not settle within the existing path gates.",
+          "Site invalid."
+        ],
+        "end": {
+          "timeS": 2.0699999999998586,
+          "positionWorldM": [
+            9.226976889655178,
+            -0.03441243342283207,
+            -0.18047050492186537
+          ],
+          "velocityWorldMs": [
+            11.014549990213935,
+            -0.05227406622998237,
+            -0.01829896931546437
+          ],
+          "orientationBodyToWorld": [
+            0.999993873056285,
+            0.000004358392163845231,
+            0.0025895874836412277,
+            -0.0023553911691826497
+          ],
+          "angularVelocityBodyRadS": [
+            -0.00000428422156255649,
+            0.05800733866757911,
+            0.0028716004382902762
+          ]
+        },
+        "integration": {
+          "controllerPeriodS": 0.01,
+          "maxSubstepS": 0.0005,
+          "rigidBodyVersion": "aerolab-rigid-body-1",
+          "contactVersion": "trainer-wheel-contact-1",
+          "airStepS": 0.0025
+        },
+        "rotation": null,
+        "rotationEstablished": null,
+        "liftoffAirspeedMs": null,
+        "clearance": null,
+        "finalClearance": {
+          "version": "trainer-clearance-envelope-1",
+          "planeHeightM": 15,
+          "cgHeightM": 0.18047050492186537,
+          "minimumHeightM": 0.00005741751981475085,
+          "marginM": -14.999942582480186,
+          "cleared": false,
+          "limitingPart": "main-left-wheel",
+          "lowestPointWorldM": [
+            9.146719347942943,
+            -0.25403627123760963,
+            -0.00005741751981475085
+          ],
+          "parts": [
+            {
+              "id": "main-wing",
+              "heightM": 0.14393012888961926,
+              "pointWorldM": [
+                8.973488924426638,
+                -1.1321192499395072,
+                -0.14393012888961926
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "heightM": 0.14499643554231526,
+              "pointWorldM": [
+                8.21691528695591,
+                -0.39965818857166135,
+                -0.14499643554231526
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "heightM": 0.16960462082398575,
+              "pointWorldM": [
+                8.142514016439403,
+                -0.07399619185527512,
+                -0.16960462082398575
+              ]
+            },
+            {
+              "id": "fuselage",
+              "heightM": 0.07490517669640792,
+              "pointWorldM": [
+                8.200667945617376,
+                -0.10457813276845199,
+                -0.07490517669640792
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "heightM": 0.02529049085176735,
+              "pointWorldM": [
+                9.704281697948492,
+                -0.03666092475675216,
+                -0.02529049085176735
+              ]
+            },
+            {
+              "id": "main-left-wheel",
+              "heightM": 0.00005741751981475085,
+              "pointWorldM": [
+                9.146719347942943,
+                -0.25403627123760963,
+                -0.00005741751981475085
+              ]
+            },
+            {
+              "id": "main-left-strut",
+              "heightM": 0.030005591059632103,
+              "pointWorldM": [
+                9.136672485259075,
+                -0.2639890529708506,
+                -0.030005591059632103
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "heightM": 0.00005894971072165078,
+              "pointWorldM": [
+                9.148792089404301,
+                0.18595884662222156,
+                -0.00005894971072167854
+              ]
+            },
+            {
+              "id": "main-right-strut",
+              "heightM": 0.030007123250539003,
+              "pointWorldM": [
+                9.138745226720433,
+                0.17600606488898057,
+                -0.030007123250539003
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "heightM": 0.0025441822230469757,
+              "pointWorldM": [
+                9.627743954995962,
+                -0.03629986314103396,
+                -0.0025441822230469757
+              ]
+            },
+            {
+              "id": "nose-strut",
+              "heightM": 0.0324923557628643,
+              "pointWorldM": [
+                9.617697092312095,
+                -0.04625264487427493,
+                -0.03249235576286433
+              ]
+            }
+          ]
+        },
+        "lastSample": {
+          "timeS": 2.0599999999998553,
+          "phase": "accelerate",
+          "airspeedMs": 10.950565998929605
+        },
+        "envelope": {
+          "version": "trainer-clearance-envelope-1",
+          "parts": [
+            {
+              "id": "main-wing",
+              "kind": "box",
+              "centerBodyM": [
+                -0.04350000000000001,
+                0,
+                -0.06974999999999999
+              ],
+              "halfSizeM": [
+                0.20500000000000002,
+                1.0988888888888888,
+                0.105
+              ]
+            },
+            {
+              "id": "horizontal-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.8835,
+                0,
+                -0.02725
+              ],
+              "halfSizeM": [
+                0.12499999999999994,
+                0.37,
+                0.057499999999999996
+              ]
+            },
+            {
+              "id": "vertical-tail",
+              "kind": "box",
+              "centerBodyM": [
+                -0.9414030516627829,
+                0,
+                -0.17734507044924946
+              ],
+              "halfSizeM": [
+                0.1429030516627829,
+                0.044692018786466524,
+                0.18259507044924947
+              ]
+            },
+            {
+              "id": "fuselage",
+              "kind": "box",
+              "centerBodyM": [
+                -0.2205,
+                0,
+                0.02525
+              ],
+              "halfSizeM": [
+                0.8059999999999999,
+                0.075,
+                0.075
+              ]
+            },
+            {
+              "id": "propeller-swept-disk",
+              "kind": "disk",
+              "centerBodyM": [
+                0.4815,
+                0,
+                0.00525
+              ],
+              "radiusM": 0.1524,
+              "halfThicknessM": 0.005
+            },
+            {
+              "id": "main-left-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-left-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                -0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "main-right-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "main-right-strut",
+              "kind": "box",
+              "centerBodyM": [
+                -0.08,
+                0.22,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            },
+            {
+              "id": "nose-wheel",
+              "kind": "sphere",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.15
+              ],
+              "radiusM": 0.03
+            },
+            {
+              "id": "nose-strut",
+              "kind": "box",
+              "centerBodyM": [
+                0.4,
+                0,
+                0.075
+              ],
+              "halfSizeM": [
+                0.01,
+                0.01,
+                0.075
+              ]
+            }
+          ],
+          "cgBodyM": [
+            -0.13149999999999998,
+            0,
+            -0.00525
+          ],
+          "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+        }
+      }
+    ],
+    "refinement": [
+      {
+        "wind": 0,
+        "finer": {
+          "wind": 0,
+          "accepted": false,
+          "filters": {
+            "aeroHoldout": true,
+            "battery": true,
+            "provisionalSpar": true,
+            "model": false,
+            "groundGeometry": true,
+            "site": false,
+            "controls": true,
+            "path": true
+          },
+          "liftoffDistanceM": null,
+          "liftoffS": null,
+          "distanceTo15mM": null,
+          "clearanceS": null,
+          "energyTo15mWh": null,
+          "energyAtEndWh": 0.15745833333333356,
+          "obstacleMarginM": null,
+          "minimumGroundGeometryM": 0.01795357817229931,
+          "obstaclePassedS": null,
+          "siteStatus": "incomplete",
+          "reason": "Uncommanded liftoff before rotation.",
+          "pathReasons": [],
+          "end": {
+            "timeS": 2.0700000000002126,
+            "positionWorldM": [
+              9.228732069947485,
+              -0.011037561453217774,
+              -0.18047035131643205
+            ],
+            "velocityWorldMs": [
+              11.015474539510627,
+              -0.014581945919099264,
+              -0.018294477780962787
+            ],
+            "orientationBodyToWorld": [
+              0.9999964219690731,
+              0.0000016834741784614769,
+              0.0025897428289189967,
+              -0.0006702822521257131
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000028366069936481196,
+              0.05800907865441611,
+              0.0009829307065477367
+            ]
+          },
+          "integration": {
+            "controllerPeriodS": 0.01,
+            "maxSubstepS": 0.00025,
+            "rigidBodyVersion": "aerolab-rigid-body-1",
+            "contactVersion": "trainer-wheel-contact-1",
+            "airStepS": 0.00125
+          },
+          "rotation": null,
+          "rotationEstablished": null,
+          "liftoffAirspeedMs": null,
+          "clearance": null,
+          "finalClearance": {
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 0.18047035131643205,
+            "minimumHeightM": 0.00005798274525520286,
+            "marginM": -14.999942017254744,
+            "cleared": false,
+            "limitingPart": "main-left-wheel",
+            "lowestPointWorldM": [
+              9.149215209591196,
+              -0.2309311454885119,
+              -0.000057982745255175105
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 0.1439336108595941,
+                "pointWorldM": [
+                  8.97894506688963,
+                  -1.1095925770640072,
+                  -0.1439336108595941
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 0.14499722343505878,
+                "pointWorldM": [
+                  8.219907172186918,
+                  -0.3796854901829134,
+                  -0.14499722343505878
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 0.16960428679145217,
+                "pointWorldM": [
+                  8.144408764792326,
+                  -0.054276008365795145,
+                  -0.16960428679145217
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 0.07490496284447873,
+                "pointWorldM": [
+                  8.202665460031414,
+                  -0.08466210404674807,
+                  -0.07490496284447873
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 0.02529048312190818,
+                "pointWorldM": [
+                  9.706041792850579,
+                  -0.011677428081634326,
+                  -0.025290483121908153
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 0.00005798274525520286,
+                "pointWorldM": [
+                  9.149215209591196,
+                  -0.2309311454885119,
+                  -0.000057982745255175105
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 0.030006187003622314,
+                "pointWorldM": [
+                  9.13920194702785,
+                  -0.2409177309930079,
+                  -0.030006187003622314
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 0.00005802884889594129,
+                "pointWorldM": [
+                  9.149805059699165,
+                  0.2090684591440923,
+                  -0.00005802884889594129
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 0.03000623310726308,
+                "pointWorldM": [
+                  9.139791797135818,
+                  0.1990818736395963,
+                  -0.03000623310726308
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 0.002544151100571823,
+                "pointWorldM": [
+                  9.629503264840812,
+                  -0.011574807646516916,
+                  -0.0025441511005717954
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 0.03249235535893896,
+                "pointWorldM": [
+                  9.619490002277464,
+                  -0.021561393151012888,
+                  -0.032492355358938935
+                ]
+              }
+            ]
+          },
+          "lastSample": {
+            "timeS": 2.060000000000218,
+            "phase": "accelerate",
+            "airspeedMs": 10.950446324378058
+          },
+          "envelope": {
+            "version": "trainer-clearance-envelope-1",
+            "parts": [
+              {
+                "id": "main-wing",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.04350000000000001,
+                  0,
+                  -0.06974999999999999
+                ],
+                "halfSizeM": [
+                  0.20500000000000002,
+                  1.0988888888888888,
+                  0.105
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.8835,
+                  0,
+                  -0.02725
+                ],
+                "halfSizeM": [
+                  0.12499999999999994,
+                  0.37,
+                  0.057499999999999996
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.9414030516627829,
+                  0,
+                  -0.17734507044924946
+                ],
+                "halfSizeM": [
+                  0.1429030516627829,
+                  0.044692018786466524,
+                  0.18259507044924947
+                ]
+              },
+              {
+                "id": "fuselage",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.2205,
+                  0,
+                  0.02525
+                ],
+                "halfSizeM": [
+                  0.8059999999999999,
+                  0.075,
+                  0.075
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "kind": "disk",
+                "centerBodyM": [
+                  0.4815,
+                  0,
+                  0.00525
+                ],
+                "radiusM": 0.1524,
+                "halfThicknessM": 0.005
+              },
+              {
+                "id": "main-left-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-left-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-right-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "nose-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              }
+            ],
+            "cgBodyM": [
+              -0.13149999999999998,
+              0,
+              -0.00525
+            ],
+            "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+          }
+        },
+        "comparison": {
+          "liftoffTimeS": null,
+          "relativeLiftoffDistance": null,
+          "clearanceTimeS": null,
+          "clearanceDistanceM": null,
+          "terminalPositionM": 2.672312181123404e-7,
+          "terminalRateRadS": 7.887323089609348e-7,
+          "obstacleTimeS": null,
+          "energyTo15mWh": null,
+          "obstacleMarginM": null,
+          "classificationAgrees": true,
+          "passed": false
+        }
+      },
+      {
+        "wind": -0.1,
+        "finer": {
+          "wind": -0.1,
+          "accepted": false,
+          "filters": {
+            "aeroHoldout": true,
+            "battery": true,
+            "provisionalSpar": true,
+            "model": false,
+            "groundGeometry": true,
+            "site": false,
+            "controls": true,
+            "path": false
+          },
+          "liftoffDistanceM": null,
+          "liftoffS": null,
+          "distanceTo15mM": null,
+          "clearanceS": null,
+          "energyTo15mWh": null,
+          "energyAtEndWh": 0.15745833333333356,
+          "obstacleMarginM": null,
+          "minimumGroundGeometryM": 0.01795364566489341,
+          "obstaclePassedS": null,
+          "siteStatus": "invalid",
+          "reason": "Uncommanded liftoff before rotation.",
+          "pathReasons": [
+            "Uncommanded liftoff before rotation.",
+            "Centreline position/speed did not settle within the existing path gates.",
+            "Site invalid."
+          ],
+          "end": {
+            "timeS": 2.0700000000002126,
+            "positionWorldM": [
+              9.22708109500651,
+              0.012042665655785685,
+              -0.18046939686669772
+            ],
+            "velocityWorldMs": [
+              11.014623074855487,
+              0.021922899435534864,
+              -0.018269790583656097
+            ],
+            "orientationBodyToWorld": [
+              0.9999962123485012,
+              9.550460346652534e-7,
+              0.002588311505058329,
+              0.0009359120107905542
+            ],
+            "angularVelocityBodyRadS": [
+              -0.00009235527499371333,
+              0.05799118161728039,
+              -0.0013824148797573186
+            ]
+          },
+          "integration": {
+            "controllerPeriodS": 0.01,
+            "maxSubstepS": 0.00025,
+            "rigidBodyVersion": "aerolab-rigid-body-1",
+            "contactVersion": "trainer-wheel-contact-1",
+            "airStepS": 0.00125
+          },
+          "rotation": null,
+          "rotationEstablished": null,
+          "liftoffAirspeedMs": null,
+          "clearance": null,
+          "finalClearance": {
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 0.18046939686669772,
+            "minimumHeightM": 0.000055792456023190384,
+            "marginM": -14.999944207543976,
+            "cleared": false,
+            "limitingPart": "main-right-wheel",
+            "lowestPointWorldM": [
+              9.147446999193804,
+              0.2318929747123841,
+              -0.00005579245602321814
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 0.14392606073218042,
+                "pointWorldM": [
+                  8.976710421861945,
+                  1.110464585155189,
+                  -0.14392606073218042
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 0.14499670011795468,
+                "pointWorldM": [
+                  8.218060396233389,
+                  0.3801543738813933,
+                  -0.14499670011795468
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 0.16960614459182485,
+                "pointWorldM": [
+                  8.142734941663129,
+                  0.05470499367134872,
+                  -0.16960614459182485
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 0.07490645190871457,
+                "pointWorldM": [
+                  8.200975215843503,
+                  0.0851214033221486,
+                  -0.07490645190871457
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 0.025288159840236357,
+                "pointWorldM": [
+                  9.704389965638596,
+                  0.012936080913565413,
+                  -0.025288159840236357
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 0.000058764633356633844,
+                "pointWorldM": [
+                  9.148270596468457,
+                  -0.20810625446727635,
+                  -0.0000587646333566616
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 0.030006931067719872,
+                "pointWorldM": [
+                  9.138252029854334,
+                  -0.19812499020467716,
+                  -0.030006931067719872
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 0.000055792456023190384,
+                "pointWorldM": [
+                  9.147446999193804,
+                  0.2318929747123841,
+                  -0.00005579245602321814
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 0.03000395889038643,
+                "pointWorldM": [
+                  9.137428432579679,
+                  0.24187423897498325,
+                  -0.03000395889038643
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 0.002542047319983337,
+                "pointWorldM": [
+                  9.6278515255549,
+                  0.012791834622879007,
+                  -0.002542047319983365
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 0.032490213754346575,
+                "pointWorldM": [
+                  9.617832958940777,
+                  0.022773098885478155,
+                  -0.032490213754346575
+                ]
+              }
+            ]
+          },
+          "lastSample": {
+            "timeS": 2.060000000000218,
+            "phase": "accelerate",
+            "airspeedMs": 10.950260307953211
+          },
+          "envelope": {
+            "version": "trainer-clearance-envelope-1",
+            "parts": [
+              {
+                "id": "main-wing",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.04350000000000001,
+                  0,
+                  -0.06974999999999999
+                ],
+                "halfSizeM": [
+                  0.20500000000000002,
+                  1.0988888888888888,
+                  0.105
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.8835,
+                  0,
+                  -0.02725
+                ],
+                "halfSizeM": [
+                  0.12499999999999994,
+                  0.37,
+                  0.057499999999999996
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.9414030516627829,
+                  0,
+                  -0.17734507044924946
+                ],
+                "halfSizeM": [
+                  0.1429030516627829,
+                  0.044692018786466524,
+                  0.18259507044924947
+                ]
+              },
+              {
+                "id": "fuselage",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.2205,
+                  0,
+                  0.02525
+                ],
+                "halfSizeM": [
+                  0.8059999999999999,
+                  0.075,
+                  0.075
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "kind": "disk",
+                "centerBodyM": [
+                  0.4815,
+                  0,
+                  0.00525
+                ],
+                "radiusM": 0.1524,
+                "halfThicknessM": 0.005
+              },
+              {
+                "id": "main-left-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-left-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-right-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "nose-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              }
+            ],
+            "cgBodyM": [
+              -0.13149999999999998,
+              0,
+              -0.00525
+            ],
+            "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+          }
+        },
+        "comparison": {
+          "liftoffTimeS": null,
+          "relativeLiftoffDistance": null,
+          "clearanceTimeS": null,
+          "clearanceDistanceM": null,
+          "terminalPositionM": 2.2162632795641457e-7,
+          "terminalRateRadS": 8.190554170544158e-7,
+          "obstacleTimeS": null,
+          "energyTo15mWh": null,
+          "obstacleMarginM": null,
+          "classificationAgrees": true,
+          "passed": false
+        }
+      },
+      {
+        "wind": 0.1,
+        "finer": {
+          "wind": 0.1,
+          "accepted": false,
+          "filters": {
+            "aeroHoldout": true,
+            "battery": true,
+            "provisionalSpar": true,
+            "model": false,
+            "groundGeometry": true,
+            "site": false,
+            "controls": true,
+            "path": false
+          },
+          "liftoffDistanceM": null,
+          "liftoffS": null,
+          "distanceTo15mM": null,
+          "clearanceS": null,
+          "energyTo15mWh": null,
+          "energyAtEndWh": 0.15745833333333356,
+          "obstacleMarginM": null,
+          "minimumGroundGeometryM": 0.017953622768825117,
+          "obstaclePassedS": null,
+          "siteStatus": "invalid",
+          "reason": "Uncommanded liftoff before rotation.",
+          "pathReasons": [
+            "Uncommanded liftoff before rotation.",
+            "Centreline position/speed did not settle within the existing path gates.",
+            "Site invalid."
+          ],
+          "end": {
+            "timeS": 2.0700000000002126,
+            "positionWorldM": [
+              9.226977109932248,
+              -0.03441289368614191,
+              -0.18047050423857292
+            ],
+            "velocityWorldMs": [
+              11.014550062437026,
+              -0.052276386295961735,
+              -0.018298948219908864
+            ],
+            "orientationBodyToWorld": [
+              0.9999938726726869,
+              0.000004324896863549817,
+              0.002589587447868048,
+              -0.0023555541231499405
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000005121145169701771,
+              0.05800735985781047,
+              0.002870379764949643
+            ]
+          },
+          "integration": {
+            "controllerPeriodS": 0.01,
+            "maxSubstepS": 0.00025,
+            "rigidBodyVersion": "aerolab-rigid-body-1",
+            "contactVersion": "trainer-wheel-contact-1",
+            "airStepS": 0.00125
+          },
+          "rotation": null,
+          "rotationEstablished": null,
+          "liftoffAirspeedMs": null,
+          "clearance": null,
+          "finalClearance": {
+            "version": "trainer-clearance-envelope-1",
+            "planeHeightM": 15,
+            "cgHeightM": 0.18047050423857292,
+            "minimumHeightM": 0.00005740193129422089,
+            "marginM": -14.999942598068706,
+            "cleared": false,
+            "limitingPart": "main-left-wheel",
+            "lowestPointWorldM": [
+              9.146719496694493,
+              -0.25403669515510596,
+              -0.00005740193129422089
+            ],
+            "parts": [
+              {
+                "id": "main-wing",
+                "heightM": 0.14393005372140627,
+                "pointWorldM": [
+                  8.973488787146273,
+                  -1.132119625154348,
+                  -0.14393005372140627
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "heightM": 0.1449964099922834,
+                "pointWorldM": [
+                  8.216915388263155,
+                  -0.39965831741691565,
+                  -0.1449964099922834
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "heightM": 0.16960461735834545,
+                "pointWorldM": [
+                  8.142514223823717,
+                  -0.07399629813478367,
+                  -0.16960461735834545
+                ]
+              },
+              {
+                "id": "fuselage",
+                "heightM": 0.07490517116147546,
+                "pointWorldM": [
+                  8.200668143048592,
+                  -0.10457825156681373,
+                  -0.07490517116147546
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "heightM": 0.025290490058735265,
+                "pointWorldM": [
+                  9.704281917458335,
+                  -0.036661540305987,
+                  -0.025290490058735265
+                ]
+              },
+              {
+                "id": "main-left-wheel",
+                "heightM": 0.00005740193129422089,
+                "pointWorldM": [
+                  9.146719496694493,
+                  -0.25403669515510596,
+                  -0.00005740193129422089
+                ]
+              },
+              {
+                "id": "main-left-strut",
+                "heightM": 0.03000557479507074,
+                "pointWorldM": [
+                  9.136672630768668,
+                  -0.2639894736122233,
+                  -0.03000557479507074
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "heightM": 0.000058963969157610485,
+                "pointWorldM": [
+                  9.148792381477339,
+                  0.18595842202943408,
+                  -0.000058963969157610485
+                ]
+              },
+              {
+                "id": "main-right-strut",
+                "heightM": 0.030007136832934128,
+                "pointWorldM": [
+                  9.138745515551514,
+                  0.17600564357231668,
+                  -0.030007136832934128
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "heightM": 0.002544181447646815,
+                "pointWorldM": [
+                  9.627744174671474,
+                  -0.03630044391342813,
+                  -0.002544181447646815
+                ]
+              },
+              {
+                "id": "nose-strut",
+                "heightM": 0.03249235431142336,
+                "pointWorldM": [
+                  9.61769730874565,
+                  -0.046253222370545494,
+                  -0.03249235431142336
+                ]
+              }
+            ]
+          },
+          "lastSample": {
+            "timeS": 2.060000000000218,
+            "phase": "accelerate",
+            "airspeedMs": 10.950566103244363
+          },
+          "envelope": {
+            "version": "trainer-clearance-envelope-1",
+            "parts": [
+              {
+                "id": "main-wing",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.04350000000000001,
+                  0,
+                  -0.06974999999999999
+                ],
+                "halfSizeM": [
+                  0.20500000000000002,
+                  1.0988888888888888,
+                  0.105
+                ]
+              },
+              {
+                "id": "horizontal-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.8835,
+                  0,
+                  -0.02725
+                ],
+                "halfSizeM": [
+                  0.12499999999999994,
+                  0.37,
+                  0.057499999999999996
+                ]
+              },
+              {
+                "id": "vertical-tail",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.9414030516627829,
+                  0,
+                  -0.17734507044924946
+                ],
+                "halfSizeM": [
+                  0.1429030516627829,
+                  0.044692018786466524,
+                  0.18259507044924947
+                ]
+              },
+              {
+                "id": "fuselage",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.2205,
+                  0,
+                  0.02525
+                ],
+                "halfSizeM": [
+                  0.8059999999999999,
+                  0.075,
+                  0.075
+                ]
+              },
+              {
+                "id": "propeller-swept-disk",
+                "kind": "disk",
+                "centerBodyM": [
+                  0.4815,
+                  0,
+                  0.00525
+                ],
+                "radiusM": 0.1524,
+                "halfThicknessM": 0.005
+              },
+              {
+                "id": "main-left-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-left-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  -0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "main-right-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "main-right-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  -0.08,
+                  0.22,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              },
+              {
+                "id": "nose-wheel",
+                "kind": "sphere",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.15
+                ],
+                "radiusM": 0.03
+              },
+              {
+                "id": "nose-strut",
+                "kind": "box",
+                "centerBodyM": [
+                  0.4,
+                  0,
+                  0.075
+                ],
+                "halfSizeM": [
+                  0.01,
+                  0.01,
+                  0.075
+                ]
+              }
+            ],
+            "cgBodyM": [
+              -0.13149999999999998,
+              0,
+              -0.00525
+            ],
+            "evidence": "Conservative component boxes, full swept propeller disk and assumed spherical wheel bounds. Rigid, fixed empty trainer. Includes bounded control travel; not a measured surface or flexible structure."
+          }
+        },
+        "comparison": {
+          "liftoffTimeS": null,
+          "relativeLiftoffDistance": null,
+          "clearanceTimeS": null,
+          "clearanceDistanceM": null,
+          "terminalPositionM": 4.602633098399478e-7,
+          "terminalRateRadS": 0.0000012206733406333777,
+          "obstacleTimeS": null,
+          "energyTo15mWh": null,
+          "obstacleMarginM": null,
+          "classificationAgrees": true,
+          "passed": false
+        }
+      }
+    ],
+    "coefficientsSha256": [
+      "241e22173bc40ef0ab403b45d222c1a59fb6718c4db2a2a0304db74f1734f9f0",
+      "9661e915d47873aeec1ca34dbb605f2a18052005881c7b16975a0a54ca40fcd2"
+    ],
+    "provenance": {
+      "aerosandboxVersion": "4.2.10",
+      "neuralfoilVersion": "0.3.3",
+      "sourceSha256": {
+        "simulation/generate_trainer_span_search.py": "2f3cbb1db042d9e90aa3a03b2777c536d43f3a9b248a0fb76f8713ea2e04fcc6",
+        "simulation/generate_designs.py": "04a1c797c51c3b7e1051bc93b910968d616032ca515de9ba2a3a2ab0e7a86edf",
+        "simulation/trainer_3d_model.py": "f554ffeb151bdf1c43d3c538dc99eac7647790e49978de8407278871f74dcdf4",
+        "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4",
+        "simulation/generate_trainer_3d.py": "2efcb9b1a6e4d661da7b09b1e1a83dcf8fadf26b982e19e32c26189d7a56ec1d",
+        "simulation/generate_low_re.py": "4c1b069296d68b85fad701e18f33265288e97e4c4b3a0b385ef661e6c27aed5f"
+      }
+    }
+  },
+  "differences": [
+    {
+      "wind": 0,
+      "standardStep": {
+        "liftoffDistanceM": null,
+        "distanceTo15mM": null,
+        "energyTo15mWh": null,
+        "obstacleMarginM": null
+      },
+      "halfStep": {
+        "liftoffDistanceM": null,
+        "distanceTo15mM": null,
+        "energyTo15mWh": null,
+        "obstacleMarginM": null
+      }
+    },
+    {
+      "wind": -0.1,
+      "standardStep": {
+        "liftoffDistanceM": null,
+        "distanceTo15mM": null,
+        "energyTo15mWh": null,
+        "obstacleMarginM": null
+      },
+      "halfStep": {
+        "liftoffDistanceM": null,
+        "distanceTo15mM": null,
+        "energyTo15mWh": null,
+        "obstacleMarginM": null
+      }
+    },
+    {
+      "wind": 0.1,
+      "standardStep": {
+        "liftoffDistanceM": null,
+        "distanceTo15mM": null,
+        "energyTo15mWh": null,
+        "obstacleMarginM": null
+      },
+      "halfStep": {
+        "liftoffDistanceM": null,
+        "distanceTo15mM": null,
+        "energyTo15mWh": null,
+        "obstacleMarginM": null
+      }
+    }
+  ]
+}

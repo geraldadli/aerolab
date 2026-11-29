@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/experiments/{runId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['id', 'title', 'createdAt', 'state'])
+        && request.resource.data.keys().hasAll(['id', 'title', 'createdAt', 'state'])
+        && request.resource.data.id == runId
+        && request.resource.data.title is string && request.resource.data.title.size() <= 80
+        && request.resource.data.createdAt is string
+        && request.resource.data.state is map
+        && request.resource.data.state.keys().hasOnly(['profile', 'speed', 'alpha', 'area', 'aspect', 'altitude', 'airfoilId'])
+        && request.resource.data.state.keys().hasAll(['profile', 'speed', 'alpha', 'area', 'aspect', 'altitude'])
+        && request.resource.data.state.profile in ['symmetric', 'cambered', 'highcamber']
+        && (!('airfoilId' in request.resource.data.state) || request.resource.data.state.airfoilId in ['e387', 'sd7037', 'clarky'])
+        && request.resource.data.state.speed is number && request.resource.data.state.speed >= 10 && request.resource.data.state.speed <= 80
+        && request.resource.data.state.alpha is number && request.resource.data.state.alpha >= -8 && request.resource.data.state.alpha <= 12
+        && request.resource.data.state.area is number && request.resource.data.state.area >= 4 && request.resource.data.state.area <= 30
+        && request.resource.data.state.aspect is number && request.resource.data.state.aspect >= 4 && request.resource.data.state.aspect <= 16
+        && request.resource.data.state.altitude is number && request.resource.data.state.altitude >= 0 && request.resource.data.state.altitude <= 6000;
+    }
+  }
+}

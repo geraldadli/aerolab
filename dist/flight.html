@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0f">
+  <meta name="description" content="Replay AeroLab's true-scale 3D trainer in calm air or a small steady crosswind.">
+  <title>AeroLab — Flight Control</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./console.css">
+  <link rel="stylesheet" href="./trainer-view/flight-view.css">
+  <script type="module" src="./trainer-view/flight-view.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to aircraft flight</a>
+  <header class="topbar">
+    <a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 27C7 15 20 8 35 21L6 27Z" fill="none" stroke="currentColor" stroke-width="2.4"/></svg><span>Aero<span class="brand-light">Lab</span><small>FLIGHT SIMULATION</small></span></a>
+    <a class="button small" id="design-lab" href="./flight-design-lab.html">Design &amp; weather lab ↗</a>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <div><h1>Flight <em>control.</em></h1><p class="intro-copy">Replay a takeoff in calm air or a small steady crosswind.</p></div>
+    </section>
+    <nav class="tabs" aria-label="Workspaces">
+      <a class="tab active" href="./flight.html" aria-current="page">Aircraft flight</a>
+      <a class="tab" href="./airfoils.html">Aerodynamics</a>
+      <a class="tab" href="./#wing-coach">Wing AI coach</a>
+    </nav>
+    <section class="panel trainer-monitor" aria-labelledby="monitor-title">
+      <div class="trainer-toolbar">
+        <h2 id="monitor-title">Takeoff monitor</h2>
+        <label for="trainer-wind">Wind</label>
+        <select id="trainer-wind">
+          <option value="calm">Calm</option>
+          <option value="from-left">From left · 0.10 m/s</option>
+          <option value="from-right">From right · 0.10 m/s</option>
+        </select>
+        <label for="trainer-camera">Camera</label>
+        <select id="trainer-camera">
+          <option value="follow">Follow aircraft</option>
+          <option value="overview">Whole flight</option>
+        </select>
+      </div>
+      <div class="trainer-viewport">
+        <canvas id="trainer-scene" tabindex="0" aria-label="True-scale 3D aircraft and runway. Drag or use arrow keys to orbit."></canvas>
+        <div class="trainer-overlay">
+          <span id="trainer-flight-status" data-tone="pending" role="status">Loading takeoff…</span>
+          <span id="trainer-wind-indicator"></span>
+        </div>
+        <div class="trainer-legend" aria-hidden="true"><span>Aircraft bounds</span><span>Flight path</span><span>15 m obstacle</span></div>
+      </div>
+      <div class="trainer-playback">
+        <button type="button" class="button primary" id="trainer-play" disabled>Play takeoff</button>
+        <input type="range" id="trainer-time" min="0" max="0" step="1" value="0" aria-label="Replay time" disabled>
+        <output id="trainer-clock" for="trainer-time" aria-live="off">0.00 s</output>
+      </div>
+      <ol class="trainer-stages" aria-label="Takeoff stages">
+        <li data-phase="ground">Ground roll</li><li data-phase="rotation">Rotation</li><li data-phase="liftoff">Liftoff</li><li data-phase="climb">Climb</li>
+      </ol>
+      <dl class="trainer-telemetry">
+        <div><dt>Airspeed</dt><dd id="trainer-speed">—</dd></div>
+        <div><dt>Height above runway</dt><dd id="trainer-height">—</dd></div>
+        <div><dt>Centreline offset</dt><dd id="trainer-offset">—</dd></div>
+        <div><dt>Obstacle</dt><dd id="trainer-obstacle">—</dd></div>
+      </dl>
+    </section>
+    <section class="panel trainer-details" aria-labelledby="trainer-details-title">
+      <div class="trainer-toolbar">
+        <h2 id="trainer-details-title">Flight details</h2>
+        <label class="trainer-force-toggle"><input type="checkbox" id="trainer-arrows" checked> Force arrows in Follow view</label>
+        <button type="button" class="button small" id="trainer-download" disabled>Download run ↓</button>
+      </div>
+      <dl class="trainer-detail-grid trainer-attitude">
+        <div><dt>Bank</dt><dd id="trainer-bank">—</dd></div>
+        <div><dt>Pitch</dt><dd id="trainer-pitch">—</dd></div>
+        <div><dt>Heading from runway</dt><dd id="trainer-heading">—</dd></div>
+      </dl>
+      <dl class="trainer-detail-grid trainer-forces" aria-label="Solver forces">
+        <div><dt>Lift</dt><dd id="trainer-lift">—</dd></div>
+        <div><dt>Drag</dt><dd id="trainer-drag">—</dd></div>
+        <div><dt>Side force</dt><dd id="trainer-side">—</dd></div>
+        <div><dt>Thrust</dt><dd id="trainer-thrust">—</dd></div>
+        <div><dt>Weight</dt><dd id="trainer-weight">—</dd></div>
+        <div><dt>Wheel reaction</dt><dd id="trainer-wheels">—</dd></div>
+      </dl>
+      <p class="trainer-force-note">Arrows show direction at the aircraft centre. Each 10 N is 0.5 m long.</p>
+    </section>
+    <details class="panel trainer-model">
+      <summary>Model &amp; source</summary>
+      <p>Replay of solver samples for the fixed 2.2 kg trainer at sea level on a dry runway. The full aircraft envelope is drawn at true scale. The height readout tracks the lowest part.</p>
+      <p>Airflow, wheel contact, propulsion and rate-limited controls drive the 3D motion. The site checks cover the six-metre corridor, runway end and finite obstacle. Results are simulated.</p>
+      <p><a href="https://github.com/peterdsharpe/AeroSandbox" target="_blank" rel="noreferrer">AeroSandbox repository ↗</a></p>
+    </details>
+    <footer><span>AeroLab / Aircraft flight</span><span>Fixed trainer · Recorded simulation</span></footer>
+  </main>
+</body>
+</html>

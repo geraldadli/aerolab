@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-16",
+  "stage": "1B-free-rigid-body",
+  "kernelVersion": "aerolab-rigid-body-1",
+  "scope": "Synthetic numerical verification only; no trainer 6DOF integration, ground contact, measured validation or NASA test-case execution.",
+  "referenceProvenance": {
+    "aerosandbox": "4.2.10",
+    "scipy": "1.18.1",
+    "numpy": "2.5.5",
+    "method": "AeroSandbox Euler/body equations; SciPy DOP853",
+    "rtol": 2e-13,
+    "atol": 2e-14,
+    "maxStepS": 0.01,
+    "generatorSha256": "b306b74ade2a6357d4dd849774ad549c71ca8763228a2e6f7fab935967ef2010",
+    "upstreamDynamicsSha256": "bc9ddeee37595ac19461831b9419e2a10f5e50a8e3ab093565cb0ae3c52b6b2f",
+    "repository": "https://github.com/peterdsharpe/AeroSandbox",
+    "scope": "Synthetic numerical reference, not aircraft validation or NASA check-case execution."
+  },
+  "cases": [
+    {
+      "id": "coupled-free",
+      "samples": 41,
+      "dtS": 0.005,
+      "maxErrors": {
+        "positionM": 7.551041990391164e-13,
+        "velocityMs": 1.531232620020775e-14,
+        "angularVelocityRadS": 6.31248687518413e-16,
+        "orientationVector": 1.9750817682306256e-14
+      },
+      "limits": {
+        "positionM": 0.000001,
+        "velocityMs": 0.000001,
+        "angularVelocityRadS": 1e-7,
+        "orientationVector": 1e-7
+      },
+      "passes": true
+    },
+    {
+      "id": "body-force-world-gravity",
+      "samples": 31,
+      "dtS": 0.005,
+      "maxErrors": {
+        "positionM": 1.1275865795452797e-13,
+        "velocityMs": 4.788807738136976e-14,
+        "angularVelocityRadS": 3.479234334387582e-16,
+        "orientationVector": 9.251604108934705e-15
+      },
+      "limits": {
+        "positionM": 0.000001,
+        "velocityMs": 0.000001,
+        "angularVelocityRadS": 1e-7,
+        "orientationVector": 1e-7
+      },
+      "passes": true
+    },
+    {
+      "id": "smooth-state-dependent",
+      "samples": 31,
+      "dtS": 0.005,
+      "maxErrors": {
+        "positionM": 9.89703792887413e-13,
+        "velocityMs": 3.28184029336644e-13,
+        "angularVelocityRadS": 1.4312433781328566e-14,
+        "orientationVector": 3.593509990913863e-14
+      },
+      "limits": {
+        "positionM": 0.000001,
+        "velocityMs": 0.000001,
+        "angularVelocityRadS": 1e-7,
+        "orientationVector": 1e-7
+      },
+      "passes": true
+    }
+  ],
+  "conservation": [
+    {
+      "dtS": 0.04,
+      "maxRelativeEnergyDrift": 5.036708740729235e-10,
+      "maxRelativeMomentumDrift": 6.325167565098e-8,
+      "maxQuaternionNormError": 2.220446049250313e-16,
+      "passes": true
+    },
+    {
+      "dtS": 0.02,
+      "maxRelativeEnergyDrift": 2.9616837109830864e-11,
+      "maxRelativeMomentumDrift": 3.956217369264972e-9,
+      "maxQuaternionNormError": 2.220446049250313e-16,
+      "passes": true
+    },
+    {
+      "dtS": 0.01,
+      "maxRelativeEnergyDrift": 1.7941387829152163e-12,
+      "maxRelativeMomentumDrift": 2.473451035531752e-10,
+      "maxQuaternionNormError": 2.220446049250313e-16,
+      "passes": true
+    }
+  ],
+  "refinement": {
+    "samples": [
+      {
+        "dtS": 0.04,
+        "error": 5.419780964758291e-9
+      },
+      {
+        "dtS": 0.02,
+        "error": 3.405927340420334e-10
+      },
+      {
+        "dtS": 0.01,
+        "error": 2.1319375654978364e-11
+      }
+    ],
+    "ratios": [
+      15.91279091728781,
+      15.975736792390558
+    ],
+    "passes": true
+  },
+  "sourceSha256": {
+    "simulation/runtime/rigid-body.js": "fa1e272336cbbea11483a5cb757fe5f52d0dac8dc03d9f80d122467a6e0f0716",
+    "simulation/reference_rigid_body.py": "b306b74ade2a6357d4dd849774ad549c71ca8763228a2e6f7fab935967ef2010",
+    "tests/rigid-body.test.mjs": "cf094087c5dc3f0425407136e771b410aefa4ebb6974a123dabda5d07f88df6f",
+    "tests/helpers/rigid-body-cases.mjs": "599778eb05356c440b08ec5688e60de104453a7b416866a811f2abacbcd40fb1",
+    "tests/fixtures/rigid-body-reference-v1.json": "fed3ec88f9c7015cca5ef88d63894afa3f4c0a146dc8b40238bdae99398ad9a9",
+    "tests/fixtures/legacy-trainer-v1.json": "2d596e5f6fa5d60a671bee33d7b3445c8be7aba8bb3f2685f99f100004e53d97",
+    "scripts/verify-rigid-body.mjs": "b279b3c08bfb2a752bf1bf6f0669be28ed9bde28475428d6c84967f8bf8003f2"
+  },
+  "passes": true
+}

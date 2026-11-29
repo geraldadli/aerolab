@@ -1,0 +1,34 @@
+import {readFileSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {calibrated} from '../tests/helpers/calibration-cases.mjs';
+import {environment} from '../tests/helpers/ground-cases.mjs';
+import {createCalmClimb,runCalmClimb} from '../simulation/runtime/calm-climb.js';
+import {calibratedAirLoads} from '../simulation/runtime/calibrated-air.js';
+import {refineClimbLateralCommand} from '../simulation/runtime/lateral-allocation.js';
+import {RECOVERY_GATES} from '../simulation/runtime/disturbance-recovery.js';
+const root=new URL('../',import.meta.url),read=p=>JSON.parse(readFileSync(new URL(p,root)));
+const golden=read('tests/fixtures/climb-before-allocation-hashes.json');
+const project=trace=>trace.map(({state,actuators,energyWh})=>({state,actuators,energyWh}));
+const hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const legacy=runCalmClimb(createCalmClimb(calibrated,{lateralAllocation:'legacy'}));
+const corrected=runCalmClimb(createCalmClimb(calibrated));
+const allocationOnly=runCalmClimb(createCalmClimb(calibrated,{returnToPath:false}));
+assert.ok(allocationOnly.ok);
+assert.equal(hash(project(allocationOnly.trace)),read('docs/flight-before-path-guidance.json').defaultClimbSha256);
+assert.ok(legacy.ok&&corrected.ok);
+assert.equal(hash(project(legacy.trace)),golden.legacyDefaultSha256);
+assert.equal(hash(project(corrected.trace.filter(t=>t.timeS<=golden.prefixEndS+1e-8))),golden.prefixSha256);
+assert.deepEqual(RECOVERY_GATES,read('docs/flight-disturbance-before-fix.json').gates);
+const cases=read('tests/fixtures/lateral-allocation-cases.json').cases.map(f=>{
+  const command=refineClimbLateralCommand(calibrated,f.state,environment,f.actuators,f.command);
+  const evaluate=c=>calibratedAirLoads(calibrated.air,f.state,environment,{...f.actuators,...c.requested}).momentBodyNm.map((v,i)=>v-f.command.targetAeroMomentBodyNm[i]);
+  const beforeResidualNm=evaluate(f.command),afterResidualNm=evaluate(command);
+  assert.ok(Math.hypot(afterResidualNm[0],afterResidualNm[2])<=1e-7);
+  return {id:f.id,beforeResidualNm,afterResidualNm,iterations:command.lateralAllocation.iterations};
+});
+const paths=['scripts/verify-lateral-allocation.mjs','tests/fixtures/climb-before-allocation-hashes.json','tests/fixtures/lateral-allocation-cases.json','docs/flight-before-path-guidance.json','simulation/runtime/lateral-allocation.js','simulation/runtime/path-guidance.js','simulation/runtime/calm-climb.js','simulation/runtime/calm-takeoff.js','simulation/runtime/calibrated-air.js'];
+const report={passes:true,firstLiftoffHistoryUnchanged:true,legacyClimbHistoryUnchanged:true,allocationOnlyHistoryUnchanged:true,recoveryGatesUnchanged:true,golden,cases,
+  sourceSha256:Object.fromEntries(paths.map(p=>[p,createHash('sha256').update(readFileSync(new URL(p,root))).digest('hex')]))};
+writeFileSync(new URL('docs/flight-lateral-allocation-verification.json',root),JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify(report,null,2));

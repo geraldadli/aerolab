@@ -1,0 +1,2322 @@
+{
+  "schemaVersion": 1,
+  "measuredValidation": false,
+  "reference": "docs/trainer-installation-verification.json",
+  "referenceSha256": "77665c1a5c21fed352ef156cadcd76de670fcf835d569a1257e064d1f767173d",
+  "interpretation": "Load differences are evaluated at the same state. They are not independent trajectories.",
+  "cases": [
+    {
+      "id": "propwash",
+      "powerLimitW": 450,
+      "rotationTriggerMs": 11,
+      "runs": [
+        {
+          "maxSubstepS": 0.0005,
+          "reason": "Uncommanded liftoff before rotation.",
+          "release": [
+            {
+              "wheel": "nose",
+              "type": "separation",
+              "timeBracketS": [
+                1.5994999999998794,
+                1.5999999999998793
+              ]
+            },
+            {
+              "wheel": "main-right",
+              "type": "separation",
+              "timeBracketS": [
+                1.829999999999854,
+                1.830499999999854
+              ]
+            },
+            {
+              "wheel": "main-left",
+              "type": "separation",
+              "timeBracketS": [
+                1.8309999999998539,
+                1.8314999999998538
+              ]
+            }
+          ],
+          "loadHistory": [
+            {
+              "timeS": 1.7799999999998595,
+              "airspeedMs": 8.941163727320856,
+              "pitchDeg": 0.5817085535422696,
+              "verticalSpeedUpMs": 0.01412932149665462,
+              "pitchRateRadS": 0.07889802726834261,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6574682691655198,
+                "rudderDeg": 0.10331686727543828,
+                "throttle": 1
+              },
+              "alphaDeg": 0.49116664771302293,
+              "propellerAdvanceRatio": 0.1760088464317727,
+              "balance": {
+                "freeAirN": 14.25345855182085,
+                "wingGroundEffectN": 0.9040082582389708,
+                "tailCorrectionN": 0,
+                "propwashN": 5.931027520059855,
+                "propellerThrustUpN": 0.1774200940077786,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -1.1063601600658401,
+              "netUpWithoutPropwashOrWheelsN": -7.037387680125695,
+              "pitchMomentNm": {
+                "freeAir": -0.16577375708302558,
+                "wingGroundEffect": 0.03777793009449959,
+                "tailCorrection": 0,
+                "propwash": 0.2458304811032165,
+                "propeller": 0.09174591833310163,
+                "wheels": -0.10578026171184593
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004839159808606164,
+                  "normalN": 0.651077325877222
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.000471360903268353,
+                  "normalN": 0.600818726240667
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.004395588018826363,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7899999999998584,
+              "airspeedMs": 9.011310066629589,
+              "pitchDeg": 0.6280837230774812,
+              "verticalSpeedUpMs": 0.014757330247377241,
+              "pitchRateRadS": 0.08295919390346143,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.654244057133327,
+                "rudderDeg": 0.10269769035230332,
+                "throttle": 1
+              },
+              "alphaDeg": 0.5342536231870674,
+              "propellerAdvanceRatio": 0.17738885515559746,
+              "balance": {
+                "freeAirN": 14.602233824017064,
+                "wingGroundEffectN": 0.9260404299458482,
+                "tailCorrectionN": 0,
+                "propwashN": 5.9594335758707295,
+                "propellerThrustUpN": 0.19108605287953953,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.6934807014801123,
+              "netUpWithoutPropwashOrWheelsN": -6.652914277350844,
+              "pitchMomentNm": {
+                "freeAir": -0.19311000083517837,
+                "wingGroundEffect": 0.03861652878976793,
+                "tailCorrection": 0,
+                "propwash": 0.23367035006183381,
+                "propeller": 0.09151706525457896,
+                "wheels": -0.07032713241663824
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004038317154959059,
+                  "normalN": 0.43793888351246535
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00038895533721647335,
+                  "normalN": 0.3957948892841261
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.004865322984295872,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7999999999998573,
+              "airspeedMs": 9.081232852603195,
+              "pitchDeg": 0.6767450168704602,
+              "verticalSpeedUpMs": 0.015361578418856986,
+              "pitchRateRadS": 0.08687496525257146,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6497360858116005,
+                "rudderDeg": 0.1020522062229922,
+                "throttle": 1
+              },
+              "alphaDeg": 0.5798250273342854,
+              "propellerAdvanceRatio": 0.17876425047028202,
+              "balance": {
+                "freeAirN": 14.961923403483548,
+                "wingGroundEffectN": 0.9488342751850709,
+                "tailCorrectionN": 0,
+                "propwashN": 5.989583654399224,
+                "propellerThrustUpN": 0.20537761747488711,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.2665556336505652,
+              "netUpWithoutPropwashOrWheelsN": -6.256139288049791,
+              "pitchMomentNm": {
+                "freeAir": -0.22162272576600942,
+                "wingGroundEffect": 0.03947801672500359,
+                "tailCorrection": 0,
+                "propwash": 0.2211932269952632,
+                "propeller": 0.0912893424228186,
+                "wheels": -0.03385737638420892
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00031959599944386685,
+                  "normalN": 0.21724794993716445
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0003043642539469482,
+                  "normalN": 0.1848548546031339
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.005357373844982999,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8099999999998562,
+              "airspeedMs": 9.15093084051838,
+              "pitchDeg": 0.7276038776491045,
+              "verticalSpeedUpMs": 0.01595968916420311,
+              "pitchRateRadS": 0.09061966605073099,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6444865639622814,
+                "rudderDeg": 0.10133223896578415,
+                "throttle": 1
+              },
+              "alphaDeg": 0.6276771773797353,
+              "propellerAdvanceRatio": 0.18013498956342286,
+              "balance": {
+                "freeAirN": 15.333428417651566,
+                "wingGroundEffectN": 0.9723703959825389,
+                "tailCorrectionN": 0,
+                "propwashN": 6.0213831780092875,
+                "propellerThrustUpN": 0.22026332289470163,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.17517073034479935,
+              "netUpWithoutPropwashOrWheelsN": -5.846212447664488,
+              "pitchMomentNm": {
+                "freeAir": -0.2512382434322219,
+                "wingGroundEffect": 0.04036141474386373,
+                "tailCorrection": 0,
+                "propwash": 0.20845590648894952,
+                "propeller": 0.09106275611192462,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00023152174881829746,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0002174029603253247,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.005870933802913508,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.819999999999855,
+              "airspeedMs": 9.220362306738535,
+              "pitchDeg": 0.7803880137364676,
+              "verticalSpeedUpMs": 0.01767520163765041,
+              "pitchRateRadS": 0.09339164604970941,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6385329251448787,
+                "rudderDeg": 0.10050972871531867,
+                "throttle": 1
+              },
+              "alphaDeg": 0.6705534765205585,
+              "propellerAdvanceRatio": 0.18150041642413278,
+              "balance": {
+                "freeAirN": 15.6936943539137,
+                "wingGroundEffectN": 0.9952022998030987,
+                "tailCorrectionN": 0,
+                "propwashN": 6.048974512484371,
+                "propellerThrustUpN": 0.2356568057220983,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.6012533877299724,
+              "netUpWithoutPropwashOrWheelsN": -5.447721124754398,
+              "pitchMomentNm": {
+                "freeAir": -0.27721246568637237,
+                "wingGroundEffect": 0.04122087735215102,
+                "tailCorrection": 0,
+                "propwash": 0.19755835748986644,
+                "propeller": 0.0908374136067109,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00013557486193083168,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00012313626791110588,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.006408205631953684,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.829999999999854,
+              "airspeedMs": 9.289491533343725,
+              "pitchDeg": 0.8343836926355037,
+              "verticalSpeedUpMs": 0.021178925275641993,
+              "pitchRateRadS": 0.09490963301587389,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6307639505167254,
+                "rudderDeg": 0.09961530213958512,
+                "throttle": 1
+              },
+              "alphaDeg": 0.7037561567831252,
+              "propellerAdvanceRatio": 0.18286002081073333,
+              "balance": {
+                "freeAirN": 16.027143718275262,
+                "wingGroundEffectN": 1.0162831130908252,
+                "tailCorrectionN": 0,
+                "propwashN": 6.068709980453601,
+                "propellerThrustUpN": 0.2513396090685228,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.9912018366949162,
+              "netUpWithoutPropwashOrWheelsN": -5.077508143758685,
+              "pitchMomentNm": {
+                "freeAir": -0.29690802407705347,
+                "wingGroundEffect": 0.04202371802412391,
+                "tailCorrection": 0,
+                "propwash": 0.189623992788207,
+                "propeller": 0.09061339742780535,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.000014781658821239052,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0000042238586144272006,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.006980366651678227,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8399999999998529,
+              "airspeedMs": 9.358310686385652,
+              "pitchDeg": 0.8889719940309624,
+              "verticalSpeedUpMs": 0.02631506389004364,
+              "pitchRateRadS": 0.0955124255794804,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6226046869828077,
+                "rudderDeg": 0.09887361114285736,
+                "throttle": 1
+              },
+              "alphaDeg": 0.7278592019475651,
+              "propellerAdvanceRatio": 0.1842137205323023,
+              "balance": {
+                "freeAirN": 16.334669041593298,
+                "wingGroundEffectN": 1.03559106281973,
+                "tailCorrectionN": 0,
+                "propwashN": 6.081223901374951,
+                "propellerThrustUpN": 0.26712378525380026,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.3463332068484846,
+              "netUpWithoutPropwashOrWheelsN": -4.734890694526467,
+              "pitchMomentNm": {
+                "freeAir": -0.31120338034953127,
+                "wingGroundEffect": 0.042769518804190665,
+                "tailCorrection": 0,
+                "propwash": 0.18421194350861758,
+                "propeller": 0.09039071912686496,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": 0.00014881290293417004,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": 0.00015726507816515856,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.007600174552053446,
+                  "normalN": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "maxSubstepS": 0.00025,
+          "reason": "Uncommanded liftoff before rotation.",
+          "release": [
+            {
+              "wheel": "nose",
+              "type": "separation",
+              "timeBracketS": [
+                1.5995000000001178,
+                1.599750000000118
+              ]
+            },
+            {
+              "wheel": "main-right",
+              "type": "separation",
+              "timeBracketS": [
+                1.8302500000001949,
+                1.830500000000195
+              ]
+            },
+            {
+              "wheel": "main-left",
+              "type": "separation",
+              "timeBracketS": [
+                1.8310000000001951,
+                1.8312500000001952
+              ]
+            }
+          ],
+          "loadHistory": [
+            {
+              "timeS": 1.780000000000178,
+              "airspeedMs": 8.941163810156626,
+              "pitchDeg": 0.5817087623911377,
+              "verticalSpeedUpMs": 0.014129322218766631,
+              "pitchRateRadS": 0.07889803448516958,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6574628096937037,
+                "rudderDeg": 0.10331637464311746,
+                "throttle": 1
+              },
+              "alphaDeg": 0.49116685284586536,
+              "propellerAdvanceRatio": 0.17600884805771513,
+              "balance": {
+                "freeAirN": 14.253459425099221,
+                "wingGroundEffectN": 0.9040083117445938,
+                "tailCorrectionN": 0,
+                "propwashN": 5.931027662857977,
+                "propellerThrustUpN": 0.1774201571822859,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -1.1063590273092174,
+              "netUpWithoutPropwashOrWheelsN": -7.037386690167194,
+              "pitchMomentNm": {
+                "freeAir": -0.16577385106796538,
+                "wingGroundEffect": 0.037777931949352,
+                "tailCorrection": 0,
+                "propwash": 0.24583043788137499,
+                "propeller": 0.0917459180632501,
+                "wheels": -0.10578013152431227
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004839209619382223,
+                  "normalN": 0.651096429392449
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00047135527720104653,
+                  "normalN": 0.6007980931887216
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.004395590090879226,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7900000000001814,
+              "airspeedMs": 9.01131014899495,
+              "pitchDeg": 0.6280839360480666,
+              "verticalSpeedUpMs": 0.01475733109764559,
+              "pitchRateRadS": 0.08295920125188948,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6542398791602952,
+                "rudderDeg": 0.10269727757714663,
+                "throttle": 1
+              },
+              "alphaDeg": 0.5342538317034831,
+              "propellerAdvanceRatio": 0.17738885677165897,
+              "balance": {
+                "freeAirN": 14.602234690396873,
+                "wingGroundEffectN": 0.9260404847584152,
+                "tailCorrectionN": 0,
+                "propwashN": 5.959433721816984,
+                "propellerThrustUpN": 0.1910861171112606,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.693479570109762,
+              "netUpWithoutPropwashOrWheelsN": -6.652913291926746,
+              "pitchMomentNm": {
+                "freeAir": -0.19311009686802022,
+                "wingGroundEffect": 0.03861653067838641,
+                "tailCorrection": 0,
+                "propwash": 0.23367030591471333,
+                "propeller": 0.09151706498679468,
+                "wheels": -0.07032699537072283
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004038380577733869,
+                  "normalN": 0.4379592125749091
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.000388948318505028,
+                  "normalN": 0.3957729427186547
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.0048653251065838565,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8000000000001848,
+              "airspeedMs": 9.08123293480231,
+              "pitchDeg": 0.676745234137457,
+              "verticalSpeedUpMs": 0.015361578909015983,
+              "pitchRateRadS": 0.08687497287483402,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6497331194236314,
+                "rudderDeg": 0.1020518464543498,
+                "throttle": 1
+              },
+              "alphaDeg": 0.5798252425025544,
+              "propellerAdvanceRatio": 0.1787642520823027,
+              "balance": {
+                "freeAirN": 14.961924281842078,
+                "wingGroundEffectN": 0.9488343320259123,
+                "tailCorrectionN": 0,
+                "propwashN": 5.989583806060384,
+                "propellerThrustUpN": 0.20537768280776825,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.26655448145715255,
+              "netUpWithoutPropwashOrWheelsN": -6.256138287517537,
+              "pitchMomentNm": {
+                "freeAir": -0.2216228262649068,
+                "wingGroundEffect": 0.039478018669932696,
+                "tailCorrection": 0,
+                "propwash": 0.22119318120328607,
+                "propeller": 0.09128934215615163,
+                "wheels": -0.03385723814802246
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0003196035996839708,
+                  "normalN": 0.21727023503432985
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0003043559484189884,
+                  "normalN": 0.1848309312346046
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.0053573760176716945,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8100000000001881,
+              "airspeedMs": 9.150930922683699,
+              "pitchDeg": 0.7276040993011841,
+              "verticalSpeedUpMs": 0.0159596850992688,
+              "pitchRateRadS": 0.09061967725375596,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6444842654474001,
+                "rudderDeg": 0.10133186823976895,
+                "throttle": 1
+              },
+              "alphaDeg": 0.627677425518932,
+              "propellerAdvanceRatio": 0.18013499117336612,
+              "balance": {
+                "freeAirN": 15.333429382558887,
+                "wingGroundEffectN": 0.9723704600870207,
+                "tailCorrectionN": 0,
+                "propwashN": 6.021383357120456,
+                "propellerThrustUpN": 0.22026338934735754,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.17517200492042662,
+              "netUpWithoutPropwashOrWheelsN": -5.846211352200029,
+              "pitchMomentNm": {
+                "freeAir": -0.2512383669823126,
+                "wingGroundEffect": 0.04036141690905515,
+                "tailCorrection": 0,
+                "propwash": 0.20845585098902786,
+                "propeller": 0.09106275584601191,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0002315305608341922,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00021739341351301178,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.005870936027070117,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8200000000001915,
+              "airspeedMs": 9.220362388517064,
+              "pitchDeg": 0.7803882398518962,
+              "verticalSpeedUpMs": 0.01767520565901612,
+              "pitchRateRadS": 0.09339165097014746,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.638530560628376,
+                "rudderDeg": 0.10050925565497429,
+                "throttle": 1
+              },
+              "alphaDeg": 0.6705536787897929,
+              "propellerAdvanceRatio": 0.1815004180268264,
+              "balance": {
+                "freeAirN": 15.693695041355456,
+                "wingGroundEffectN": 0.9952023555710436,
+                "tailCorrectionN": 0,
+                "propwashN": 6.048974654414327,
+                "propellerThrustUpN": 0.23565687331325808,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.6012543404607875,
+              "netUpWithoutPropwashOrWheelsN": -5.447720313953539,
+              "pitchMomentNm": {
+                "freeAir": -0.27721255844307324,
+                "wingGroundEffect": 0.041220879246479936,
+                "tailCorrection": 0,
+                "propwash": 0.19755831633496607,
+                "propeller": 0.09083741334244637,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00013558561030160843,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0001231247575164407,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.006408207907090124,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8300000000001948,
+              "airspeedMs": 9.2894916148065,
+              "pitchDeg": 0.8343839200847939,
+              "verticalSpeedUpMs": 0.021178936760959652,
+              "pitchRateRadS": 0.09490963324581024,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6307581278006081,
+                "rudderDeg": 0.09961436631070224,
+                "throttle": 1
+              },
+              "alphaDeg": 0.7037563147476811,
+              "propellerAdvanceRatio": 0.1828600224079993,
+              "balance": {
+                "freeAirN": 16.027144236775843,
+                "wingGroundEffectN": 1.0162831603332556,
+                "tailCorrectionN": 0,
+                "propwashN": 6.068710087570942,
+                "propellerThrustUpN": 0.25133967684837666,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.9912025773351232,
+              "netUpWithoutPropwashOrWheelsN": -5.077507510235819,
+              "pitchMomentNm": {
+                "freeAir": -0.2969080914362374,
+                "wingGroundEffect": 0.042023719644154744,
+                "tailCorrection": 0,
+                "propwash": 0.18962396409816534,
+                "propeller": 0.09061339716485375,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.000014795431570152617,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0000042091290087808986,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.006980369035379269,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8400000000001981,
+              "airspeedMs": 9.35831076761038,
+              "pitchDeg": 0.8889722205650358,
+              "verticalSpeedUpMs": 0.026315081406224194,
+              "pitchRateRadS": 0.0955124224709162,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6225950759666988,
+                "rudderDeg": 0.0988721518397611,
+                "throttle": 1
+              },
+              "alphaDeg": 0.7278593228876916,
+              "propellerAdvanceRatio": 0.18421372212576104,
+              "balance": {
+                "freeAirN": 16.334669456218137,
+                "wingGroundEffectN": 1.0355911025652347,
+                "tailCorrectionN": 0,
+                "propwashN": 6.081223979913197,
+                "propellerThrustUpN": 0.2671238525446693,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.3463338070479445,
+              "netUpWithoutPropwashOrWheelsN": -4.734890172865253,
+              "pitchMomentNm": {
+                "freeAir": -0.31120342789428607,
+                "wingGroundEffect": 0.042769520183581766,
+                "tailCorrection": 0,
+                "propwash": 0.18421192465578848,
+                "propeller": 0.09039071886494694,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": 0.00014879526463554282,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": 0.00015728400130271547,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.007600177092051907,
+                  "normalN": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combined",
+      "powerLimitW": 450,
+      "rotationTriggerMs": 11,
+      "runs": [
+        {
+          "maxSubstepS": 0.0005,
+          "reason": "Uncommanded liftoff before rotation.",
+          "release": [
+            {
+              "wheel": "nose",
+              "type": "separation",
+              "timeBracketS": [
+                1.492999999999891,
+                1.493499999999891
+              ]
+            },
+            {
+              "wheel": "main-right",
+              "type": "separation",
+              "timeBracketS": [
+                1.7704999999998605,
+                1.7709999999998605
+              ]
+            },
+            {
+              "wheel": "main-left",
+              "type": "separation",
+              "timeBracketS": [
+                1.7714999999998604,
+                1.7719999999998604
+              ]
+            }
+          ],
+          "loadHistory": [
+            {
+              "timeS": 1.719999999999866,
+              "airspeedMs": 8.50906154176956,
+              "pitchDeg": 1.001493409554138,
+              "verticalSpeedUpMs": 0.019041382497262963,
+              "pitchRateRadS": 0.12142243155977964,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7395954975768916,
+                "rudderDeg": 0.09327468670203494,
+                "throttle": 1
+              },
+              "alphaDeg": 0.8732761790492137,
+              "propellerAdvanceRatio": 0.16749429962151316,
+              "balance": {
+                "freeAirN": 13.96319396009369,
+                "wingGroundEffectN": 0.8821011844034388,
+                "tailCorrectionN": -0.2522236019149169,
+                "propwashN": 6.09814910028383,
+                "propellerThrustUpN": 0.3101707673459268,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -1.3708831739813263,
+              "netUpWithoutPropwashOrWheelsN": -7.469032274265157,
+              "pitchMomentNm": {
+                "freeAir": -0.37200075657355525,
+                "wingGroundEffect": 0.03616569978747464,
+                "tailCorrection": 0.21477256116152227,
+                "propwash": 0.2720828602569024,
+                "propeller": 0.09316586480938184,
+                "wheels": -0.12609436386774772
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0005499870076026425,
+                  "normalN": 0.7575624913023395
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0006104510810100439,
+                  "normalN": 0.7584298999104806
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.007809445295856837,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.729999999999865,
+              "airspeedMs": 8.580202653518748,
+              "pitchDeg": 1.0723823748297638,
+              "verticalSpeedUpMs": 0.019676426084045573,
+              "pitchRateRadS": 0.1259796358468374,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7345263824162075,
+                "rudderDeg": 0.09253873010699856,
+                "throttle": 1
+              },
+              "alphaDeg": 0.9409882460191512,
+              "propellerAdvanceRatio": 0.1688918630186486,
+              "balance": {
+                "freeAirN": 14.372073336705169,
+                "wingGroundEffectN": 0.9080223837074364,
+                "tailCorrectionN": -0.25643332288012033,
+                "propwashN": 6.143941473696833,
+                "propellerThrustUpN": 0.3312890468969704,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.873381666067008,
+              "netUpWithoutPropwashOrWheelsN": -7.017323139763841,
+              "pitchMomentNm": {
+                "freeAir": -0.4086729581342889,
+                "wingGroundEffect": 0.03710118993616268,
+                "tailCorrection": 0.21836335461667822,
+                "propwash": 0.2557787394888572,
+                "propeller": 0.09293187560396345,
+                "wheels": -0.08443481618509247
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004620873076426335,
+                  "normalN": 0.5247384520084256
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0005010351445083883,
+                  "normalN": 0.4930930261626484
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.008501883827138929,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7399999999998639,
+              "airspeedMs": 8.65109054783078,
+              "pitchDeg": 1.1458021472465247,
+              "verticalSpeedUpMs": 0.02030677856743361,
+              "pitchRateRadS": 0.13025692688332974,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7312450430348967,
+                "rudderDeg": 0.0916721826418974,
+                "throttle": 1
+              },
+              "alphaDeg": 1.0113104304958516,
+              "propellerAdvanceRatio": 0.17028398638159836,
+              "balance": {
+                "freeAirN": 14.793329392906818,
+                "wingGroundEffectN": 0.93480364377454,
+                "tailCorrectionN": -0.2606673351597095,
+                "propwashN": 6.191504638170487,
+                "propellerThrustUpN": 0.35308113461371116,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.36022310988744977,
+              "netUpWithoutPropwashOrWheelsN": -6.551727748057935,
+              "pitchMomentNm": {
+                "freeAir": -0.4463192564916941,
+                "wingGroundEffect": 0.038059251866418065,
+                "tailCorrection": 0.22197420818845864,
+                "propwash": 0.23923453296580122,
+                "propeller": 0.09269915282437671,
+                "wheels": -0.04154292240204888
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00036941133647552804,
+                  "normalN": 0.27857099604961055
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00038992497144516025,
+                  "normalN": 0.22360008211197802
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009218741670908887,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7499999999998628,
+              "airspeedMs": 8.721728947838214,
+              "pitchDeg": 1.2215945752302606,
+              "verticalSpeedUpMs": 0.020931211631402366,
+              "pitchRateRadS": 0.13425187599964403,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7287408984446542,
+                "rudderDeg": 0.09064423281193755,
+                "throttle": 1
+              },
+              "alphaDeg": 1.0840905264739813,
+              "propellerAdvanceRatio": 0.17167071361966077,
+              "balance": {
+                "freeAirN": 15.221400221457753,
+                "wingGroundEffectN": 0.9624393774051256,
+                "tailCorrectionN": -0.2649186109885644,
+                "propwashN": 6.2407821232654985,
+                "propellerThrustUpN": 0.3754933541407205,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.16292188108723593,
+              "netUpWithoutPropwashOrWheelsN": -6.077860242178261,
+              "pitchMomentNm": {
+                "freeAir": -0.48438547191875186,
+                "wingGroundEffect": 0.03903912623404726,
+                "tailCorrection": 0.22559904262676728,
+                "propwash": 0.22246597401078566,
+                "propeller": 0.09246768804410242,
+                "wheels": -0.0016436518176540591
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00027175096118325914,
+                  "normalN": 0.0199255732403949
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0002770899593631526,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009958810979268207,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7599999999998617,
+              "airspeedMs": 8.79207547840273,
+              "pitchDeg": 1.2994179294962562,
+              "verticalSpeedUpMs": 0.022777816710625846,
+              "pitchRateRadS": 0.13710848534487285,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.724892696531074,
+                "rudderDeg": 0.0894704956437395,
+                "throttle": 1
+              },
+              "alphaDeg": 1.1509806904987567,
+              "propellerAdvanceRatio": 0.1730515932246912,
+              "balance": {
+                "freeAirN": 15.639591302325092,
+                "wingGroundEffectN": 0.9894218018611678,
+                "tailCorrectionN": -0.26906832459252783,
+                "propwashN": 6.285358522252142,
+                "propellerThrustUpN": 0.39841664396213344,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.6714453616147118,
+              "netUpWithoutPropwashOrWheelsN": -5.613913160637431,
+              "pitchMomentNm": {
+                "freeAir": -0.5187085408385501,
+                "wingGroundEffect": 0.039995870880519924,
+                "tailCorrection": 0.22913549654214083,
+                "propwash": 0.207765214950133,
+                "propeller": 0.0922375553146204,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0001650034088878094,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00015694679933558886,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.010724069922937424,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7699999999998606,
+              "airspeedMs": 8.862083877368551,
+              "pitchDeg": 1.3784100450603238,
+              "verticalSpeedUpMs": 0.026763180355782616,
+              "pitchRateRadS": 0.13839852403112227,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7165078613550209,
+                "rudderDeg": 0.08784271490005213,
+                "throttle": 1
+              },
+              "alphaDeg": 1.2053794418067814,
+              "propellerAdvanceRatio": 0.1744261597779995,
+              "balance": {
+                "freeAirN": 16.02921061585528,
+                "wingGroundEffectN": 1.0144287484510883,
+                "tailCorrectionN": -0.27303357106244874,
+                "propwashN": 6.320206257761647,
+                "propellerThrustUpN": 0.4215839899538352,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.1401214567661064,
+              "netUpWithoutPropwashOrWheelsN": -5.180084800995541,
+              "pitchMomentNm": {
+                "freeAir": -0.5460490106422492,
+                "wingGroundEffect": 0.0408911624659728,
+                "tailCorrection": 0.2325124798589897,
+                "propwash": 0.196703165497846,
+                "propeller": 0.09200883046513415,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00002985168117480841,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00000904054931658016,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.011527180978185836,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7799999999998595,
+              "airspeedMs": 8.93174357201066,
+              "pitchDeg": 1.4577853889364543,
+              "verticalSpeedUpMs": 0.03271699226399583,
+              "pitchRateRadS": 0.13850612380876304,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7076354036572167,
+                "rudderDeg": 0.08643340150883808,
+                "throttle": 1
+              },
+              "alphaDeg": 1.2479118647363143,
+              "propellerAdvanceRatio": 0.17579432614210522,
+              "balance": {
+                "freeAirN": 16.390773796650944,
+                "wingGroundEffectN": 1.0374055000788793,
+                "tailCorrectionN": -0.2768399142486011,
+                "propwashN": 6.345975241269738,
+                "propellerThrustUpN": 0.44475421562947753,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.5697942551871407,
+              "netUpWithoutPropwashOrWheelsN": -4.776180986082597,
+              "pitchMomentNm": {
+                "freeAir": -0.5673150985791535,
+                "wingGroundEffect": 0.04172419020585738,
+                "tailCorrection": 0.23575238242466212,
+                "propwash": 0.18879935364993872,
+                "propeller": 0.09178152597393084,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": 0.0001553100999753254,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": 0.0001882155065951463,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.012383159503146446,
+                  "normalN": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "maxSubstepS": 0.00025,
+          "reason": "Uncommanded liftoff before rotation.",
+          "release": [
+            {
+              "wheel": "nose",
+              "type": "separation",
+              "timeBracketS": [
+                1.4930000000000823,
+                1.4932500000000823
+              ]
+            },
+            {
+              "wheel": "main-right",
+              "type": "separation",
+              "timeBracketS": [
+                1.770500000000175,
+                1.770750000000175
+              ]
+            },
+            {
+              "wheel": "main-left",
+              "type": "separation",
+              "timeBracketS": [
+                1.7717500000001754,
+                1.7720000000001754
+              ]
+            }
+          ],
+          "loadHistory": [
+            {
+              "timeS": 1.720000000000158,
+              "airspeedMs": 8.509061637411655,
+              "pitchDeg": 1.0014935756888805,
+              "verticalSpeedUpMs": 0.01904138482397686,
+              "pitchRateRadS": 0.1214224319334727,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7395959882681057,
+                "rudderDeg": 0.0932736790832225,
+                "throttle": 1
+              },
+              "alphaDeg": 0.873276330546547,
+              "propellerAdvanceRatio": 0.16749430149644629,
+              "balance": {
+                "freeAirN": 13.963194411849,
+                "wingGroundEffectN": 0.8821012289241086,
+                "tailCorrectionN": -0.25222360855159387,
+                "propwashN": 6.098149196143874,
+                "propellerThrustUpN": 0.3101708177480867,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -1.3708825380798189,
+              "netUpWithoutPropwashOrWheelsN": -7.469031734223693,
+              "pitchMomentNm": {
+                "freeAir": -0.37200081120268164,
+                "wingGroundEffect": 0.03616570133604108,
+                "tailCorrection": 0.21477256682188095,
+                "propwash": 0.2720828351735345,
+                "propeller": 0.09316586449522546,
+                "wheels": -0.12609429132846278
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.000549983004861504,
+                  "normalN": 0.7575601798328108
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0006104548551616462,
+                  "normalN": 0.7584313941746635
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.007809446801746167,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7300000000001614,
+              "airspeedMs": 8.580202749017845,
+              "pitchDeg": 1.0723825414089474,
+              "verticalSpeedUpMs": 0.019676429258875958,
+              "pitchRateRadS": 0.12597963706633633,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7345230112802413,
+                "rudderDeg": 0.09253730971607985,
+                "throttle": 1
+              },
+              "alphaDeg": 0.9409883926136847,
+              "propellerAdvanceRatio": 0.16889186489037744,
+              "balance": {
+                "freeAirN": 14.372073852945345,
+                "wingGroundEffectN": 0.9080224280428055,
+                "tailCorrectionN": -0.2564333292078089,
+                "propwashN": 6.143941567915995,
+                "propellerThrustUpN": 0.33128909723561295,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.8733809672613475,
+              "netUpWithoutPropwashOrWheelsN": -7.017322535177341,
+              "pitchMomentNm": {
+                "freeAir": -0.4086730165634709,
+                "wingGroundEffect": 0.03710119147149349,
+                "tailCorrection": 0.21836336001247136,
+                "propwash": 0.2557787138526971,
+                "propeller": 0.09293187529081273,
+                "wheels": -0.08443472051677825
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004620851231252332,
+                  "normalN": 0.5247432564913188
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0005010370159928279,
+                  "normalN": 0.49308710985802606
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.008501885378941504,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7400000000001647,
+              "airspeedMs": 8.651090642811193,
+              "pitchDeg": 1.145802314741857,
+              "verticalSpeedUpMs": 0.02030678222632459,
+              "pitchRateRadS": 0.1302569282946211,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7312400034534745,
+                "rudderDeg": 0.09167052221516858,
+                "throttle": 1
+              },
+              "alphaDeg": 1.0113105751628744,
+              "propellerAdvanceRatio": 0.17028398824242005,
+              "balance": {
+                "freeAirN": 14.793329949644008,
+                "wingGroundEffectN": 0.9348036883494721,
+                "tailCorrectionN": -0.260667341316303,
+                "propwashN": 6.1915047320741365,
+                "propellerThrustUpN": 0.3530811850369129,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.36022237040506866,
+              "netUpWithoutPropwashOrWheelsN": -6.551727102479205,
+              "pitchMomentNm": {
+                "freeAir": -0.446319315733594,
+                "wingGroundEffect": 0.03805925340023203,
+                "tailCorrection": 0.22197421343703588,
+                "propwash": 0.23923450709144217,
+                "propeller": 0.09269915251354462,
+                "wheels": -0.04154280881816917
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0003694110711502385,
+                  "normalN": 0.2785805316319937
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.000389924846624895,
+                  "normalN": 0.22358919530270716
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009218743268906704,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.750000000000168,
+              "airspeedMs": 8.721729040965494,
+              "pitchDeg": 1.2215947406812284,
+              "verticalSpeedUpMs": 0.020931265514737,
+              "pitchRateRadS": 0.1342518409572796,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7287358108775386,
+                "rudderDeg": 0.09064244182562575,
+                "throttle": 1
+              },
+              "alphaDeg": 1.0840903395290207,
+              "propellerAdvanceRatio": 0.171670715458087,
+              "balance": {
+                "freeAirN": 15.221399876155978,
+                "wingGroundEffectN": 0.9624393631646129,
+                "tailCorrectionN": -0.2649186124652907,
+                "propwashN": 6.24078195712266,
+                "propellerThrustUpN": 0.37549340374406703,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.1629214035287312,
+              "netUpWithoutPropwashOrWheelsN": -6.077860553593929,
+              "pitchMomentNm": {
+                "freeAir": -0.48438534296005215,
+                "wingGroundEffect": 0.03903912601551135,
+                "tailCorrection": 0.22559904384083046,
+                "propwash": 0.22246604144469212,
+                "propeller": 0.09246768773746057,
+                "wheels": -0.0016445412083929737
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0002717524399123705,
+                  "normalN": 0.019936356058937954
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00027708786181526723,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009958812674441347,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7600000000001714,
+              "airspeedMs": 8.792075567344751,
+              "pitchDeg": 1.2994180422872308,
+              "verticalSpeedUpMs": 0.022777961200354184,
+              "pitchRateRadS": 0.13710840159423734,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7248874913274185,
+                "rudderDeg": 0.08946851914126216,
+                "throttle": 1
+              },
+              "alphaDeg": 1.150979863524783,
+              "propellerAdvanceRatio": 0.1730515950148715,
+              "balance": {
+                "freeAirN": 15.639589196767274,
+                "wingGroundEffectN": 0.9894216672053187,
+                "tailCorrectionN": -0.269068317357565,
+                "propwashN": 6.285357870051804,
+                "propellerThrustUpN": 0.39841667725150254,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.6714425097250398,
+              "netUpWithoutPropwashOrWheelsN": -5.613915360326764,
+              "pitchMomentNm": {
+                "freeAir": -0.5187080945530719,
+                "wingGroundEffect": 0.03999586709904551,
+                "tailCorrection": 0.2291354902659889,
+                "propwash": 0.20776544030613617,
+                "propeller": 0.0922375550164987,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00016500536749597394,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00015694121621223633,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.010724072679867469,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.7700000000001748,
+              "airspeedMs": 8.862083965564654,
+              "pitchDeg": 1.3784101168937894,
+              "verticalSpeedUpMs": 0.02676331459640627,
+              "pitchRateRadS": 0.1383984645243181,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7165022847076193,
+                "rudderDeg": 0.08784049765451529,
+                "throttle": 1
+              },
+              "alphaDeg": 1.2053786481227513,
+              "propellerAdvanceRatio": 0.17442616155615023,
+              "balance": {
+                "freeAirN": 16.029208530801977,
+                "wingGroundEffectN": 1.0144286137253822,
+                "tailCorrectionN": -0.27303356477107243,
+                "propwashN": 6.320205648718726,
+                "propellerThrustUpN": 0.4215840105651197,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.1401186548468374,
+              "netUpWithoutPropwashOrWheelsN": -5.180086993871889,
+              "pitchMomentNm": {
+                "freeAir": -0.5460486302029542,
+                "wingGroundEffect": 0.04089115867584647,
+                "tailCorrection": 0.23251247441022793,
+                "propwash": 0.19670335996942204,
+                "propeller": 0.09200883016949866,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00002985488780099521,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.000009030797324532935,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.011527184852485245,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.780000000000178,
+              "airspeedMs": 8.931743659632916,
+              "pitchDeg": 1.4577854326501412,
+              "verticalSpeedUpMs": 0.03271711617043524,
+              "pitchRateRadS": 0.13850608489467023,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.7076275755927165,
+                "rudderDeg": 0.08643066009446482,
+                "throttle": 1
+              },
+              "alphaDeg": 1.247911116734796,
+              "propellerAdvanceRatio": 0.1757943279097017,
+              "balance": {
+                "freeAirN": 16.39077184662117,
+                "wingGroundEffectN": 1.0374053678819557,
+                "tailCorrectionN": -0.2768399093580882,
+                "propwashN": 6.345974680656234,
+                "propellerThrustUpN": 0.44475422754113286,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.5697916291491083,
+              "netUpWithoutPropwashOrWheelsN": -4.776183051507125,
+              "pitchMomentNm": {
+                "freeAir": -0.5673147799765691,
+                "wingGroundEffect": 0.04172418647501097,
+                "tailCorrection": 0.2357523781899124,
+                "propwash": 0.1887995192664373,
+                "propeller": 0.09178152568047428,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": 0.0001553050762956032,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": 0.00018822974833590522,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.01238316447827334,
+                  "normalN": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combined-350w",
+      "powerLimitW": 350,
+      "rotationTriggerMs": 11,
+      "runs": [
+        {
+          "maxSubstepS": 0.0005,
+          "reason": "Uncommanded liftoff before rotation.",
+          "release": [
+            {
+              "wheel": "nose",
+              "type": "separation",
+              "timeBracketS": [
+                1.547999999999885,
+                1.548499999999885
+              ]
+            },
+            {
+              "wheel": "main-right",
+              "type": "separation",
+              "timeBracketS": [
+                1.875499999999849,
+                1.875999999999849
+              ]
+            },
+            {
+              "wheel": "main-left",
+              "type": "separation",
+              "timeBracketS": [
+                1.875999999999849,
+                1.8764999999998488
+              ]
+            }
+          ],
+          "loadHistory": [
+            {
+              "timeS": 1.819999999999855,
+              "airspeedMs": 8.772241780925278,
+              "pitchDeg": 1.0312882632571416,
+              "verticalSpeedUpMs": 0.016391363201495344,
+              "pitchRateRadS": 0.10550652459305777,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6415494244202825,
+                "rudderDeg": 0.09853847831556366,
+                "throttle": 1
+              },
+              "alphaDeg": 0.9242282984897845,
+              "propellerAdvanceRatio": 0.1957897879445777,
+              "balance": {
+                "freeAirN": 14.931477923280582,
+                "wingGroundEffectN": 0.9464459357897006,
+                "tailCorrectionN": -0.2719513954689603,
+                "propwashN": 5.121435675077283,
+                "propellerThrustUpN": 0.2603954720434258,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -1.384470973471263,
+              "netUpWithoutPropwashOrWheelsN": -6.505906648548548,
+              "pitchMomentNm": {
+                "freeAir": -0.36783941620819927,
+                "wingGroundEffect": 0.038704906586635446,
+                "tailCorrection": 0.2315628710129357,
+                "propwash": 0.22950465726140942,
+                "propeller": 0.07595541470133188,
+                "wheels": -0.12460839020964382
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0005472783861378838,
+                  "normalN": 0.7663116474516455
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0005317064752066725,
+                  "normalN": 0.7332483281507586
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.008099741416311479,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.829999999999854,
+              "airspeedMs": 8.829229043037273,
+              "pitchDeg": 1.092672722318443,
+              "verticalSpeedUpMs": 0.016890096195592095,
+              "pitchRateRadS": 0.10873887875350711,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6388838217130696,
+                "rudderDeg": 0.0978277501618901,
+                "throttle": 1
+              },
+              "alphaDeg": 0.9830673141138272,
+              "propellerAdvanceRatio": 0.19705863052967135,
+              "balance": {
+                "freeAirN": 15.286678065524633,
+                "wingGroundEffectN": 0.9690020544264684,
+                "tailCorrectionN": -0.2755571050555865,
+                "propwashN": 5.155788060328707,
+                "propellerThrustUpN": 0.275281702079319,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.9610818068897551,
+              "netUpWithoutPropwashOrWheelsN": -6.116869867218462,
+              "pitchMomentNm": {
+                "freeAir": -0.3992521641186644,
+                "wingGroundEffect": 0.03950925559277013,
+                "tailCorrection": 0.23463874811679603,
+                "propwash": 0.21755046174654763,
+                "propeller": 0.0757871376099898,
+                "wheels": -0.08899016152255217
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0004624078391526065,
+                  "normalN": 0.5482169537790392
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00044798159857320496,
+                  "normalN": 0.5251804881622758
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.008698204012328153,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8399999999998529,
+              "airspeedMs": 8.886032319074358,
+              "pitchDeg": 1.15586329275352,
+              "verticalSpeedUpMs": 0.017369112398323453,
+              "pitchRateRadS": 0.11181244799124784,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6355959066613373,
+                "rudderDeg": 0.09702983379129061,
+                "throttle": 1
+              },
+              "alphaDeg": 1.0438698919090237,
+              "propellerAdvanceRatio": 0.19832297214490677,
+              "balance": {
+                "freeAirN": 15.647217719262928,
+                "wingGroundEffectN": 0.9921957936433916,
+                "tailCorrectionN": -0.27917331765002373,
+                "propwashN": 5.19141612302678,
+                "propellerThrustUpN": 0.290556170974485,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.5300620949357331,
+              "netUpWithoutPropwashOrWheelsN": -5.721478217962513,
+              "pitchMomentNm": {
+                "freeAir": -0.43115731055113765,
+                "wingGroundEffect": 0.040329891355823266,
+                "tailCorrection": 0.23772315503757946,
+                "propwash": 0.2053943046392143,
+                "propeller": 0.07561971318309967,
+                "wheels": -0.05254495313574392
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00037433922959420607,
+                  "normalN": 0.3242838273176769
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0003620382588660209,
+                  "normalN": 0.3110237799985903
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009314492134006064,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8499999999998518,
+              "airspeedMs": 8.942656781387882,
+              "pitchDeg": 1.2207704558228765,
+              "verticalSpeedUpMs": 0.017816012334172498,
+              "pitchRateRadS": 0.11472893039925984,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.630865971618155,
+                "rudderDeg": 0.09623786398776796,
+                "throttle": 1
+              },
+              "alphaDeg": 1.1066228774168108,
+              "propellerAdvanceRatio": 0.19958290138245216,
+              "balance": {
+                "freeAirN": 16.015936163055102,
+                "wingGroundEffectN": 1.0160387925542267,
+                "tailCorrectionN": -0.28279703094445097,
+                "propwashN": 5.2283251227084016,
+                "propellerThrustUpN": 0.306193852353363,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.08857768446665304,
+              "netUpWithoutPropwashOrWheelsN": -5.316902807175055,
+              "pitchMomentNm": {
+                "freeAir": -0.4637502693240788,
+                "wingGroundEffect": 0.04116677462680357,
+                "tailCorrection": 0.24081347940290682,
+                "propwash": 0.19303070037058734,
+                "propeller": 0.07545312857675932,
+                "wheels": -0.015470179829092974
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0002834100086651914,
+                  "normalN": 0.09593388046390705
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00027382775248160907,
+                  "normalN": 0.09157168047058528
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009947710000481669,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8599999999998507,
+              "airspeedMs": 8.999088887305023,
+              "pitchDeg": 1.2872725847789261,
+              "verticalSpeedUpMs": 0.01858000803899035,
+              "pitchRateRadS": 0.11723028342847891,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6253509826895655,
+                "rudderDeg": 0.09542389395156901,
+                "throttle": 1
+              },
+              "alphaDeg": 1.168976547211032,
+              "propellerAdvanceRatio": 0.2008382250383384,
+              "balance": {
+                "freeAirN": 16.388018583822912,
+                "wingGroundEffectN": 1.0400949835276379,
+                "tailCorrectionN": -0.286391216329573,
+                "propwashN": 5.26487389959512,
+                "propellerThrustUpN": 0.32216205985857466,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.35648372628137537,
+              "netUpWithoutPropwashOrWheelsN": -4.9083901733137445,
+              "pitchMomentNm": {
+                "freeAir": -0.4957788547509134,
+                "wingGroundEffect": 0.042006710995060426,
+                "tailCorrection": 0.24387779630928358,
+                "propwash": 0.18104204602511928,
+                "propeller": 0.07528740815866328,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.000189224068071564,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00018260439327677513,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.01059740811630705,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8699999999998496,
+              "airspeedMs": 9.055272098277387,
+              "pitchDeg": 1.354840222147204,
+              "verticalSpeedUpMs": 0.021060644714225835,
+              "pitchRateRadS": 0.11841399576333188,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6194130184984258,
+                "rudderDeg": 0.09459732262850937,
+                "throttle": 1
+              },
+              "alphaDeg": 1.2215822687896294,
+              "propellerAdvanceRatio": 0.20208828231515416,
+              "balance": {
+                "freeAirN": 16.735892909110532,
+                "wingGroundEffectN": 1.062528892504698,
+                "tailCorrectionN": -0.28982499744324386,
+                "propwashN": 5.29455948769753,
+                "propellerThrustUpN": 0.33832687733622524,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.7692085850124464,
+              "netUpWithoutPropwashOrWheelsN": -4.5253509026850836,
+              "pitchMomentNm": {
+                "freeAir": -0.5218346256955989,
+                "wingGroundEffect": 0.042796029367607735,
+                "tailCorrection": 0.24680348563038174,
+                "propwash": 0.17165626647183663,
+                "propeller": 0.07512263769232033,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00008043146074154794,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00007685124520245834,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.011270583821724522,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8799999999998485,
+              "airspeedMs": 9.111191119610133,
+              "pitchDeg": 1.4227546374913094,
+              "verticalSpeedUpMs": 0.025272229334091355,
+              "pitchRateRadS": 0.11849452159861314,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6131024710794153,
+                "rudderDeg": 0.0939079846260554,
+                "throttle": 1
+              },
+              "alphaDeg": 1.263829870601127,
+              "propellerAdvanceRatio": 0.2033329096651584,
+              "balance": {
+                "freeAirN": 17.057127714313673,
+                "wingGroundEffectN": 1.0830966035924057,
+                "tailCorrectionN": -0.2931033318946348,
+                "propwashN": 5.317106739617582,
+                "propellerThrustUpN": 0.3545081963233912,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.1464613377591206,
+              "netUpWithoutPropwashOrWheelsN": -4.1706454018584616,
+              "pitchMomentNm": {
+                "freeAir": -0.5421020688147394,
+                "wingGroundEffect": 0.04352824846428921,
+                "tailCorrection": 0.2495951138758813,
+                "propwash": 0.16478141210682246,
+                "propeller": 0.07495883697850533,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": 0.00006179398073447029,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": 0.00006224230171741896,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.011980034625274638,
+                  "normalN": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "maxSubstepS": 0.00025,
+          "reason": "Uncommanded liftoff before rotation.",
+          "release": [
+            {
+              "wheel": "nose",
+              "type": "separation",
+              "timeBracketS": [
+                1.5482500000001007,
+                1.5485000000001008
+              ]
+            },
+            {
+              "wheel": "main-right",
+              "type": "separation",
+              "timeBracketS": [
+                1.87575000000021,
+                1.8760000000002102
+              ]
+            },
+            {
+              "wheel": "main-left",
+              "type": "separation",
+              "timeBracketS": [
+                1.8760000000002102,
+                1.8762500000002102
+              ]
+            }
+          ],
+          "loadHistory": [
+            {
+              "timeS": 1.8200000000001915,
+              "airspeedMs": 8.772241861699507,
+              "pitchDeg": 1.0312882949330497,
+              "verticalSpeedUpMs": 0.01639136377670546,
+              "pitchRateRadS": 0.10550653189645554,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6415495463880878,
+                "rudderDeg": 0.09853829041677911,
+                "throttle": 1
+              },
+              "alphaDeg": 0.924228327433662,
+              "propellerAdvanceRatio": 0.19578978974652644,
+              "balance": {
+                "freeAirN": 14.931478265174245,
+                "wingGroundEffectN": 0.9464459580106706,
+                "tailCorrectionN": -0.2719513998118792,
+                "propwashN": 5.121435693607587,
+                "propellerThrustUpN": 0.2603954792206662,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -1.3844705879920056,
+              "netUpWithoutPropwashOrWheelsN": -6.505906281599593,
+              "pitchMomentNm": {
+                "freeAir": -0.3678394502856449,
+                "wingGroundEffect": 0.03870490743869737,
+                "tailCorrection": 0.23156287471705117,
+                "propwash": 0.22950464556539485,
+                "propeller": 0.07595541446216886,
+                "wheels": -0.124608349164024
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0005472821854602961,
+                  "normalN": 0.7663205579945356
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.000531702466162215,
+                  "normalN": 0.7332389258052708
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.008099741786496972,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8300000000001948,
+              "airspeedMs": 8.829229123603232,
+              "pitchDeg": 1.0926727582150932,
+              "verticalSpeedUpMs": 0.016890096984322346,
+              "pitchRateRadS": 0.10873888623988331,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6388842809827788,
+                "rudderDeg": 0.09782753083640201,
+                "throttle": 1
+              },
+              "alphaDeg": 0.9830673459376862,
+              "propellerAdvanceRatio": 0.19705863232666793,
+              "balance": {
+                "freeAirN": 15.286678410761313,
+                "wingGroundEffectN": 0.9690020774425196,
+                "tailCorrectionN": -0.27555710935811284,
+                "propwashN": 5.155788080944271,
+                "propellerThrustUpN": 0.27528171025688275,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.9610814141464203,
+              "netUpWithoutPropwashOrWheelsN": -6.116869495090693,
+              "pitchMomentNm": {
+                "freeAir": -0.3992522002976027,
+                "wingGroundEffect": 0.03950925646731174,
+                "tailCorrection": 0.23463875178646681,
+                "propwash": 0.21755044939362622,
+                "propeller": 0.0757871373718663,
+                "wheels": -0.08899011577820805
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00046241187543294426,
+                  "normalN": 0.5482264096933617
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0004479773381705632,
+                  "normalN": 0.5251704822335456
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.008698204425061723,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8400000000001981,
+              "airspeedMs": 8.886032399636957,
+              "pitchDeg": 1.155863333133342,
+              "verticalSpeedUpMs": 0.017369113024256713,
+              "pitchRateRadS": 0.11181245594887443,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6355964261423688,
+                "rudderDeg": 0.09702953958674645,
+                "throttle": 1
+              },
+              "alphaDeg": 1.0438699293189606,
+              "propellerAdvanceRatio": 0.1983229739413546,
+              "balance": {
+                "freeAirN": 15.647218073193669,
+                "wingGroundEffectN": 0.9921958180175512,
+                "tailCorrectionN": -0.2791733219524737,
+                "propwashN": 5.191416147625937,
+                "propellerThrustUpN": 0.2905561802103059,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.530061687098307,
+              "netUpWithoutPropwashOrWheelsN": -5.721477834724244,
+              "pitchMomentNm": {
+                "freeAir": -0.4311573502140886,
+                "wingGroundEffect": 0.040329892269638845,
+                "tailCorrection": 0.23772315870744443,
+                "propwash": 0.20539429095429135,
+                "propeller": 0.07561971294540144,
+                "wheels": -0.05254490702135527
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0003743435929378369,
+                  "normalN": 0.32429441531620784
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.0003620336583560202,
+                  "normalN": 0.31101263561614645
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.009314492590805606,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8500000000002015,
+              "airspeedMs": 8.942656861780346,
+              "pitchDeg": 1.2207705008056806,
+              "verticalSpeedUpMs": 0.01781601338382418,
+              "pitchRateRadS": 0.11472893860969793,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6308663555595841,
+                "rudderDeg": 0.09623745723192073,
+                "throttle": 1
+              },
+              "alphaDeg": 1.1066229167561688,
+              "propellerAdvanceRatio": 0.19958290317479382,
+              "balance": {
+                "freeAirN": 16.015936508265547,
+                "wingGroundEffectN": 1.0160388175799362,
+                "tailCorrectionN": -0.28279703514689913,
+                "propwashN": 5.228325148961609,
+                "propellerThrustUpN": 0.30619386267339394,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": -0.0885772818597097,
+              "netUpWithoutPropwashOrWheelsN": -5.316902430821319,
+              "pitchMomentNm": {
+                "freeAir": -0.46375031114473514,
+                "wingGroundEffect": 0.04116677555775056,
+                "tailCorrection": 0.2408134829872663,
+                "propwash": 0.1930306860678964,
+                "propeller": 0.07545312833998248,
+                "wheels": -0.01547012507091812
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.0002834149634462213,
+                  "normalN": 0.0959470400148551
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00027382253603849827,
+                  "normalN": 0.09155785761373192
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.00994771050807422,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8600000000002048,
+              "airspeedMs": 8.999088969340713,
+              "pitchDeg": 1.287272646732779,
+              "verticalSpeedUpMs": 0.018579962750065654,
+              "pitchRateRadS": 0.11723032281925379,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6253507414666208,
+                "rudderDeg": 0.09542330427286999,
+                "throttle": 1
+              },
+              "alphaDeg": 1.1689768986509492,
+              "propellerAdvanceRatio": 0.2008382268484624,
+              "balance": {
+                "freeAirN": 16.388019800841118,
+                "wingGroundEffectN": 1.0400950690790403,
+                "tailCorrectionN": -0.2863912248603384,
+                "propwashN": 5.264874143176954,
+                "propellerThrustUpN": 0.3221620743391968,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.3564852783826744,
+              "netUpWithoutPropwashOrWheelsN": -4.908388864794279,
+              "pitchMomentNm": {
+                "freeAir": -0.4957790789849036,
+                "wingGroundEffect": 0.04200671370381892,
+                "tailCorrection": 0.24387780362123396,
+                "propwash": 0.18104195643693863,
+                "propeller": 0.07528740791987827,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00018923028487469185,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00018259851652963066,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.010597408465171432,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8700000000002082,
+              "airspeedMs": 9.055272180300586,
+              "pitchDeg": 1.3548403032902419,
+              "verticalSpeedUpMs": 0.021060608051473147,
+              "pitchRateRadS": 0.11841402392227897,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6194110233464194,
+                "rudderDeg": 0.09459638538832721,
+                "throttle": 1
+              },
+              "alphaDeg": 1.221582583182209,
+              "propellerAdvanceRatio": 0.20208828412512977,
+              "balance": {
+                "freeAirN": 16.73589396125099,
+                "wingGroundEffectN": 1.062528973203058,
+                "tailCorrectionN": -0.2898250051842943,
+                "propwashN": 5.294559700436256,
+                "propellerThrustUpN": 0.33832689652166087,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 0.7692099420343759,
+              "netUpWithoutPropwashOrWheelsN": -4.52534975840188,
+              "pitchMomentNm": {
+                "freeAir": -0.5218348123624613,
+                "wingGroundEffect": 0.04279603193334475,
+                "tailCorrection": 0.24680349225737186,
+                "propwash": 0.17165619258509282,
+                "propeller": 0.07512263745393696,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": -0.00008043995189757625,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": -0.00007684393791726474,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.011270583909381376,
+                  "normalN": 0
+                }
+              ]
+            },
+            {
+              "timeS": 1.8800000000002115,
+              "airspeedMs": 9.111191201655467,
+              "pitchDeg": 1.4227547319629372,
+              "verticalSpeedUpMs": 0.025272200635062775,
+              "pitchRateRadS": 0.11849454045923485,
+              "controls": {
+                "elevatorDeg": 0,
+                "aileronDeg": 0.6130972666297416,
+                "rudderDeg": 0.093906509974813,
+                "throttle": 1
+              },
+              "alphaDeg": 1.2638301470432642,
+              "propellerAdvanceRatio": 0.2033329114765114,
+              "balance": {
+                "freeAirN": 17.05712863146611,
+                "wingGroundEffectN": 1.083096678869051,
+                "tailCorrectionN": -0.2931033388295141,
+                "propwashN": 5.317106922445543,
+                "propellerThrustUpN": 0.3545082187314548,
+                "weightN": 22.372274584193296
+              },
+              "netUpWithoutWheelsN": 1.146462528489348,
+              "netUpWithoutPropwashOrWheelsN": -4.170644393956195,
+              "pitchMomentNm": {
+                "freeAir": -0.5421022225403231,
+                "wingGroundEffect": 0.043528250873736296,
+                "tailCorrection": 0.24959511980599708,
+                "propwash": 0.16478135225753238,
+                "propeller": 0.07495883674028733,
+                "wheels": 0
+              },
+              "wheels": [
+                {
+                  "id": "main-left",
+                  "gapM": 0.00006178229425576887,
+                  "normalN": 0
+                },
+                {
+                  "id": "main-right",
+                  "gapM": 0.00006225214282062908,
+                  "normalN": 0
+                },
+                {
+                  "id": "nose",
+                  "gapM": 0.011980034493786568,
+                  "normalN": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

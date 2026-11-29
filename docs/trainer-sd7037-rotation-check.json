@@ -1,0 +1,5459 @@
+{
+  "schemaVersion": 1,
+  "scope": "450 W offline trainer wheel unloading, controlled rotation and attempted 15 m clearance",
+  "sourceSha256": {
+    "scripts/verify-trainer-sd7037-takeoff.mjs": "933fb6074fc5131d443da728f09d868e8aee5e59e981d64598573f1532899e09",
+    "scripts/run-trainer-span-search.mjs": "40368ce67b2c1a5af178c010346c0adcd6545fd8cd9d38e88416f38ab72a86a9",
+    "docs/trainer-sd7037-airfoil-trial.json": "cc0fdde212bf8859c137cefb5c0e9cf7514229717699c392b043847b45d06f6d",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889"
+  },
+  "rotationTriggerMs": 11,
+  "positionSamplePeriodS": 0.01,
+  "minimumSupportedRotationPitchDeg": 0.25,
+  "clearanceToleranceM": 0.05,
+  "audit": [
+    {
+      "profile": "NACA 2412",
+      "wind": 0,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "lastGround": {
+        "timeS": 2.0699999999998586,
+        "distanceM": 9.225067713284345,
+        "airspeedMs": 11.011619550807007,
+        "pitchDeg": 0.11058873046337146,
+        "bankDeg": 0.00042966645824155824,
+        "headingDeg": -0.07702421231013191,
+        "alphaDeg": 0.08465921993616458,
+        "pitchRateDegS": 0.4690062064152349,
+        "verticalSpeedMs": 0.004983366142550767,
+        "airUpN": 19.259835623455547,
+        "thrustUpN": 0.031305952462395384,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -3.0811330082753514,
+        "airPitchNm": 0.25385701054271953,
+        "thrustPitchNm": 0.08515266694584449,
+        "wheelPitchNm": -0.2727704025041596,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.3979510361099995,
+          "rudderDeg": 0.0009071577400778595,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 1.5828662390183337,
+            "gapM": -0.0007929069154376522
+          },
+          {
+            "id": "main-right",
+            "normalN": 1.5904391593739984,
+            "gapM": -0.0007962065108193528
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00013190869347362577
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.8600000000001224,
+        "distanceM": 19.491834233694984,
+        "airspeedMs": 14.416004265956493,
+        "pitchDeg": 3.692049262765053,
+        "bankDeg": 0.054956768792433046,
+        "headingDeg": -0.031169269293008367,
+        "alphaDeg": -0.6867630550804165,
+        "pitchRateDegS": 6.5651364897349564,
+        "verticalSpeedMs": 1.10066774381281,
+        "airUpN": 26.438751713610483,
+        "thrustUpN": 0.5301195627532381,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 4.596596692170426,
+        "airPitchNm": -0.027041937343618615,
+        "thrustPitchNm": 0.04322040931737232,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0.6674785614013672,
+          "aileronDeg": 0.15864987139374764,
+          "rudderDeg": 0.012605750316219657,
+          "throttle": 0.5259999999999996
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.3212986549086244
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.32087749319844494
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.3519971126128062
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.0509999999998523,
+            2.0514999999998524
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.196499999999901,
+            2.196999999999901
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.196999999999901,
+            2.197499999999901
+          ]
+        }
+      ],
+      "reason": null
+    },
+    {
+      "profile": "NACA 2412",
+      "wind": 0,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "lastGround": {
+        "timeS": 2.0700000000002126,
+        "distanceM": 9.225067934096364,
+        "airspeedMs": 11.01161963051472,
+        "pitchDeg": 0.11058879594948132,
+        "bankDeg": 0.00042464209784207773,
+        "headingDeg": -0.07702719962496096,
+        "alphaDeg": 0.08465928018306652,
+        "pitchRateDegS": 0.4690077173134216,
+        "verticalSpeedMs": 0.004983367195345443,
+        "airUpN": 19.25983620796594,
+        "thrustUpN": 0.031305970909592695,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -3.0811324053177636,
+        "airPitchNm": 0.2538568940359936,
+        "thrustPitchNm": 0.08515266669864816,
+        "wheelPitchNm": -0.2727703127914924,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.39795493924569875,
+          "rudderDeg": 0.0009079769390820641,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 1.5829028626860273,
+            "gapM": -0.0007929259575196745
+          },
+          {
+            "id": "main-right",
+            "normalN": 1.5904014989191653,
+            "gapM": -0.0007961869686552436
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00013190949212879555
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.8599999999997747,
+        "distanceM": 19.491829096376673,
+        "airspeedMs": 14.41598380294754,
+        "pitchDeg": 3.6924945899557966,
+        "bankDeg": 0.05459517119457342,
+        "headingDeg": -0.03118605866514433,
+        "alphaDeg": -0.6867155702370038,
+        "pitchRateDegS": 6.565368116188194,
+        "verticalSpeedMs": 1.1007659951496165,
+        "airUpN": 26.43899234465344,
+        "thrustUpN": 0.5301838946085073,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 4.596901655068653,
+        "airPitchNm": -0.027029536400831514,
+        "thrustPitchNm": 0.0432204483241585,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0.6674137115478516,
+          "aileronDeg": 0.15860012745290517,
+          "rudderDeg": 0.012630812164332064,
+          "throttle": 0.5259999999999996
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.32132115890771495
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.3209027685131086
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.3520247252901345
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.051250000000223,
+            2.051500000000223
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.1965000000001424,
+            2.1967500000001423
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.197000000000142,
+            2.197250000000142
+          ]
+        }
+      ],
+      "reason": null
+    },
+    {
+      "profile": "NACA 2412",
+      "wind": -0.1,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "lastGround": {
+        "timeS": 2.0699999999998586,
+        "distanceM": 9.22392000539994,
+        "airspeedMs": 11.011700240250857,
+        "pitchDeg": 0.11057248673232783,
+        "bankDeg": 0.0012069289895976015,
+        "headingDeg": 0.10454452420331263,
+        "alphaDeg": 0.08463974084901864,
+        "pitchRateDegS": 0.4683829230087574,
+        "verticalSpeedMs": 0.00498170380960882,
+        "airUpN": 19.258835771465243,
+        "thrustUpN": 0.03130178307225445,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -3.0821370296557973,
+        "airPitchNm": 0.25388913639786176,
+        "thrustPitchNm": 0.08515383387372726,
+        "wheelPitchNm": -0.27285142184391575,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.4532429864050578,
+          "rudderDeg": -0.31805123180029266,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 1.575871679433658,
+            "gapM": -0.0007901054380074213
+          },
+          {
+            "id": "main-right",
+            "normalN": 1.59838432541159,
+            "gapM": -0.0007993739700178915
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00013158961967993377
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.8600000000001224,
+        "distanceM": 19.490297651501265,
+        "airspeedMs": 14.416100511498788,
+        "pitchDeg": 3.6917533241640434,
+        "bankDeg": 0.05664453019793277,
+        "headingDeg": 0.0230468803209745,
+        "alphaDeg": -0.686734131864445,
+        "pitchRateDegS": 6.564542555365991,
+        "verticalSpeedMs": 1.1004437914537863,
+        "airUpN": 26.437935058398825,
+        "thrustUpN": 0.5300856697160908,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 4.59574614392162,
+        "airPitchNm": -0.026992478884280045,
+        "thrustPitchNm": 0.04322110565318039,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0.6674137115478516,
+          "aileronDeg": 0.208775432399722,
+          "rudderDeg": -0.25839185802600334,
+          "throttle": 0.5259999999999996
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.3212286366731314
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.3207945406471565
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.35191815311510155
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.0509999999998523,
+            2.0514999999998524
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.196499999999901,
+            2.196999999999901
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.196999999999901,
+            2.197499999999901
+          ]
+        }
+      ],
+      "reason": null
+    },
+    {
+      "profile": "NACA 2412",
+      "wind": -0.1,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "lastGround": {
+        "timeS": 2.0700000000002126,
+        "distanceM": 9.223920226472012,
+        "airspeedMs": 11.01170034136217,
+        "pitchDeg": 0.1105726172984714,
+        "bankDeg": 0.0012004988062771884,
+        "headingDeg": 0.10455668779839544,
+        "alphaDeg": 0.08463991373556665,
+        "pitchRateDegS": 0.4683858091280376,
+        "verticalSpeedMs": 0.004981706997932331,
+        "airUpN": 19.258837116023226,
+        "thrustUpN": 0.03130181991415871,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -3.0821356482559104,
+        "airPitchNm": 0.2538888813668066,
+        "thrustPitchNm": 0.08515383354781024,
+        "wheelPitchNm": -0.2728512565588403,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.4532453504636911,
+          "rudderDeg": -0.3180496173603891,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 1.575920239164052,
+            "gapM": -0.0007901296917152689
+          },
+          {
+            "id": "main-right",
+            "normalN": 1.598333830700945,
+            "gapM": -0.0007993488435546758
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00013159114988395282
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.8599999999997747,
+        "distanceM": 19.4902926107072,
+        "airspeedMs": 14.416080223799211,
+        "pitchDeg": 3.6922157274295584,
+        "bankDeg": 0.05628166408098119,
+        "headingDeg": 0.02307717642772022,
+        "alphaDeg": -0.6866742753003091,
+        "pitchRateDegS": 6.565055011794818,
+        "verticalSpeedMs": 1.1005439890587632,
+        "airUpN": 26.438296495694058,
+        "thrustUpN": 0.5301524415080245,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 4.596174353008788,
+        "airPitchNm": -0.027011205131174332,
+        "thrustPitchNm": 0.043221143879393985,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0.6673488616943359,
+          "aileronDeg": 0.2087226445085873,
+          "rudderDeg": -0.25835385247978987,
+          "throttle": 0.5259999999999996
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.32125075825581184
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.3208194432823227
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.35194553100497694
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.051250000000223,
+            2.051500000000223
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.1965000000001424,
+            2.1967500000001423
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.197250000000142,
+            2.197500000000142
+          ]
+        }
+      ],
+      "reason": null
+    },
+    {
+      "profile": "NACA 2412",
+      "wind": 0.1,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "lastGround": {
+        "timeS": 2.0699999999998586,
+        "distanceM": 9.22382166394095,
+        "airspeedMs": 11.01200569110848,
+        "pitchDeg": 0.11059600460558736,
+        "bankDeg": 0.00007397495622469728,
+        "headingDeg": -0.26670807294851356,
+        "alphaDeg": 0.08465779443659145,
+        "pitchRateDegS": 0.4697460529823324,
+        "verticalSpeedMs": 0.0049851373575271465,
+        "airUpN": 19.261483068197048,
+        "thrustUpN": 0.03130808873261646,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -3.0794834272636322,
+        "airPitchNm": 0.2537770015352467,
+        "thrustPitchNm": 0.08515287658012237,
+        "wheelPitchNm": -0.27263338090864153,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.34323177727773857,
+          "rudderDeg": 0.31584490567848555,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 1.5858193786171813,
+            "gapM": -0.0007939505968292127
+          },
+          {
+            "id": "main-right",
+            "normalN": 1.585893996424504,
+            "gapM": -0.000794518682652956
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00013229170645881472
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.8600000000001224,
+        "distanceM": 19.490154646742187,
+        "airspeedMs": 14.416247852406107,
+        "pitchDeg": 3.692536961671418,
+        "bankDeg": 0.055356018010063346,
+        "headingDeg": -0.11790557957376362,
+        "alphaDeg": -0.6867597664683702,
+        "pitchRateDegS": 6.566041592001135,
+        "verticalSpeedMs": 1.1008814542805134,
+        "airUpN": 26.439361449382584,
+        "thrustUpN": 0.5301940700534626,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 4.59728093524275,
+        "airPitchNm": -0.026991013797287484,
+        "thrustPitchNm": 0.04322078254806028,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0.6673488616943359,
+          "aileronDeg": 0.11166443897544069,
+          "rudderDeg": 0.27029500729879713,
+          "throttle": 0.5259999999999996
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.32138042765534125
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.32095620652902945
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.3520814329074539
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.0509999999998523,
+            2.0514999999998524
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.196499999999901,
+            2.196999999999901
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.196499999999901,
+            2.196999999999901
+          ]
+        }
+      ],
+      "reason": null
+    },
+    {
+      "profile": "NACA 2412",
+      "wind": 0.1,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "lastGround": {
+        "timeS": 2.0700000000002126,
+        "distanceM": 9.223821883380042,
+        "airspeedMs": 11.012005800457679,
+        "pitchDeg": 0.1105959888059896,
+        "bankDeg": 0.00007032701890004633,
+        "headingDeg": -0.2667262777356309,
+        "alphaDeg": 0.08465775157505248,
+        "pitchRateDegS": 0.46974596560764836,
+        "verticalSpeedMs": 0.004985136243316938,
+        "airUpN": 19.261483119725042,
+        "thrustUpN": 0.03130808413150229,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -3.0794833803367503,
+        "airPitchNm": 0.2537770388725055,
+        "thrustPitchNm": 0.08515287623065623,
+        "wheelPitchNm": -0.27263335088243723,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.3432369279022303,
+          "rudderDeg": 0.315845015900204,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 1.5858446152524512,
+            "gapM": -0.0007939645010280327
+          },
+          {
+            "id": "main-right",
+            "normalN": 1.5858684033797181,
+            "gapM": -0.0007945045727563993
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00013229167694556176
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.8599999999997747,
+        "distanceM": 19.490151343897686,
+        "airspeedMs": 14.416235045385879,
+        "pitchDeg": 3.6928185576166443,
+        "bankDeg": 0.05500586545384387,
+        "headingDeg": -0.11797129116079796,
+        "alphaDeg": -0.6867292306098862,
+        "pitchRateDegS": 6.566178484126601,
+        "verticalSpeedMs": 1.1009427776981355,
+        "airUpN": 26.439570515297593,
+        "thrustUpN": 0.5302347478861659,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 4.597530678990463,
+        "airPitchNm": -0.02702798206567786,
+        "thrustPitchNm": 0.04322080706634376,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0.6673488616943359,
+          "aileronDeg": 0.11161867706386366,
+          "rudderDeg": 0.27030505157469864,
+          "throttle": 0.5259999999999996
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.3213941675592501
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.3209726299617206
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.3520988687706147
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.051000000000223,
+            2.051250000000223
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.1967500000001423,
+            2.197000000000142
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.1967500000001423,
+            2.197000000000142
+          ]
+        }
+      ],
+      "reason": null
+    },
+    {
+      "profile": "SD7037",
+      "wind": 0,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "lastGround": {
+        "timeS": 2.0599999999998553,
+        "distanceM": 9.118902104343142,
+        "airspeedMs": 10.950446240449626,
+        "pitchDeg": 0.2645660616558286,
+        "bankDeg": 0.000024148390920087875,
+        "headingDeg": -0.07736414188637937,
+        "alphaDeg": 0.19020413887507842,
+        "pitchRateDegS": 3.109067678698305,
+        "verticalSpeedMs": 0.014212146364017603,
+        "airUpN": 23.05808633365514,
+        "thrustUpN": 0.07506054415828171,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.7608722936201282,
+        "airPitchNm": 0.01802695598131044,
+        "thrustPitchNm": 0.08534165392323217,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.4490171275970168,
+          "rudderDeg": -0.0030739794987090026,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.00005834082861458367
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.00005852627296701329
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0021579820280427098
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.0699999999998586,
+        "distanceM": 9.228731848545424,
+        "airspeedMs": 11.015499298857904,
+        "pitchDeg": 0.29676307266521074,
+        "bankDeg": -0.0000013413074996916606,
+        "headingDeg": -0.07680349399721294,
+        "alphaDeg": 0.20160639221998633,
+        "pitchRateDegS": 3.323674046629342,
+        "verticalSpeedMs": 0.01829450395594866,
+        "airUpN": 23.3863156890376,
+        "thrustUpN": 0.0839962158130809,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.098037320657383,
+        "airPitchNm": 0.0006797915371194563,
+        "thrustPitchNm": 0.08514001831486445,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.44434577417466115,
+          "rudderDeg": -0.003245979455405669,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.000058403861637718046
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00005841416200169647
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0025445543995992193
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            1.9454999999998412,
+            1.9459999999998412
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.064999999999857,
+            2.065499999999857
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.064999999999857,
+            2.065499999999857
+          ]
+        }
+      ],
+      "reason": "Uncommanded liftoff before rotation."
+    },
+    {
+      "profile": "SD7037",
+      "wind": 0,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "lastGround": {
+        "timeS": 2.060000000000218,
+        "distanceM": 9.118902324918185,
+        "airspeedMs": 10.950446324378058,
+        "pitchDeg": 0.26456603641230875,
+        "bankDeg": 0.000019980819752635024,
+        "headingDeg": -0.07736947710588907,
+        "alphaDeg": 0.19020428030202685,
+        "pitchRateDegS": 3.109069384678085,
+        "verticalSpeedMs": 0.014212114632337937,
+        "airUpN": 23.058087238327865,
+        "thrustUpN": 0.07506053676730903,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.7608731909018793,
+        "airPitchNm": 0.018026779816530725,
+        "thrustPitchNm": 0.08534165366271093,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.44901910217048957,
+          "rudderDeg": -0.0030736378705669047,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.00005835733848180702
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.000058510778526421614
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0021579813088520305
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.0700000000002126,
+        "distanceM": 9.228732069947485,
+        "airspeedMs": 11.015499382763858,
+        "pitchDeg": 0.2967630626045017,
+        "bankDeg": -0.000006003589700585977,
+        "headingDeg": -0.07680896712836247,
+        "alphaDeg": 0.2016065191086126,
+        "pitchRateDegS": 3.3236753803404757,
+        "verticalSpeedMs": 0.018294477780962787,
+        "airUpN": 23.3863165159469,
+        "thrustUpN": 0.08399621270912244,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.098038144462727,
+        "airPitchNm": 0.0006796413436647666,
+        "thrustPitchNm": 0.08514001805498571,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.44434447958086387,
+          "rudderDeg": -0.0032464964197674736,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.000058385151500417454
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.000058431255141183636
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0025445535068170377
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            1.9455000000002334,
+            1.9457500000002335
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.065250000000215,
+            2.065500000000215
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.065250000000215,
+            2.065500000000215
+          ]
+        }
+      ],
+      "reason": "Uncommanded liftoff before rotation."
+    },
+    {
+      "profile": "SD7037",
+      "wind": -0.1,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "lastGround": {
+        "timeS": 2.0599999999998553,
+        "distanceM": 9.117259655601117,
+        "airspeedMs": 10.95026021280277,
+        "pitchDeg": 0.2644129872278843,
+        "bankDeg": 0.000465660517311768,
+        "headingDeg": 0.10801572301840652,
+        "alphaDeg": 0.19013167236497663,
+        "pitchRateDegS": 3.1078310345649927,
+        "verticalSpeedMs": 0.014195071249609378,
+        "airUpN": 23.05630806497247,
+        "thrustUpN": 0.07501889718097432,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.759052377960149,
+        "airPitchNm": 0.01813240063090372,
+        "thrustPitchNm": 0.08534368089785231,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.5027050997362293,
+          "rudderDeg": -0.3239619928223424,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.000057181354654212146
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.00006075733263327665
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.002156163855524529
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.0699999999998586,
+        "distanceM": 9.227080873380181,
+        "airspeedMs": 11.01531290398083,
+        "pitchDeg": 0.296598751395848,
+        "bankDeg": 0.00039267775628262666,
+        "headingDeg": 0.1072364781351293,
+        "alphaDeg": 0.20156164816595928,
+        "pitchRateDegS": 3.3226503353358567,
+        "verticalSpeedMs": 0.01826973826365231,
+        "airUpN": 23.384664550370832,
+        "thrustUpN": 0.08395169790524915,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.0963416640827859,
+        "airPitchNm": 0.0007585801551876212,
+        "thrustPitchNm": 0.08514203793829292,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.4980185370292716,
+          "rudderDeg": -0.32237264247151803,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.00005918657841333386
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00005617107012931277
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0025424476158588116
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            1.9454999999998412,
+            1.9459999999998412
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.064999999999857,
+            2.065499999999857
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.065499999999857,
+            2.0659999999998573
+          ]
+        }
+      ],
+      "reason": "Uncommanded liftoff before rotation."
+    },
+    {
+      "profile": "SD7037",
+      "wind": -0.1,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "lastGround": {
+        "timeS": 2.060000000000218,
+        "distanceM": 9.117259876419912,
+        "airspeedMs": 10.950260307953211,
+        "pitchDeg": 0.2644129909438671,
+        "bankDeg": 0.00046052947829020865,
+        "headingDeg": 0.1080277900354957,
+        "alphaDeg": 0.19013144752648395,
+        "pitchRateDegS": 3.1078302986845237,
+        "verticalSpeedMs": 0.014195124132526752,
+        "airUpN": 23.056307505099557,
+        "thrustUpN": 0.07501889794965656,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.7590518188559194,
+        "airPitchNm": 0.018132571832528734,
+        "thrustPitchNm": 0.085343680572941,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.5027047430968572,
+          "rudderDeg": -0.3239590402116847,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.000057199918034767094
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.00006073649288243499
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.002156165024840284
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.0700000000002126,
+        "distanceM": 9.22708109500651,
+        "airspeedMs": 11.015312998721084,
+        "pitchDeg": 0.29659874945086245,
+        "bankDeg": 0.00038703522479149654,
+        "headingDeg": 0.10724899310204496,
+        "alphaDeg": 0.20156142691030898,
+        "pitchRateDegS": 3.32264995564681,
+        "verticalSpeedMs": 0.018269790583656097,
+        "airUpN": 23.38466400465,
+        "thrustUpN": 0.08395169703339685,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.0963411174900983,
+        "airPitchNm": 0.0007587282117318997,
+        "thrustPitchNm": 0.08514203761240392,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.4980146625741602,
+          "rudderDeg": -0.3223702592617183,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.000059166594798237826
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.000056194417464794366
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.002542449281424941
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            1.9455000000002334,
+            1.9457500000002335
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.065250000000215,
+            2.065500000000215
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.065500000000215,
+            2.065750000000215
+          ]
+        }
+      ],
+      "reason": "Uncommanded liftoff before rotation."
+    },
+    {
+      "profile": "SD7037",
+      "wind": 0.1,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "lastGround": {
+        "timeS": 2.0599999999998553,
+        "distanceM": 9.11715640846892,
+        "airspeedMs": 10.950565998929605,
+        "pitchDeg": 0.26454933375651657,
+        "bankDeg": -0.0001946167596725865,
+        "headingDeg": -0.2715400759218794,
+        "alphaDeg": 0.19016825010680885,
+        "pitchRateDegS": 3.1090098657128364,
+        "verticalSpeedMs": 0.014215026999684981,
+        "airUpN": 23.058482209933512,
+        "thrustUpN": 0.07505672458268373,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.7612643503229002,
+        "airPitchNm": 0.01800391414353996,
+        "thrustPitchNm": 0.0853427071603161,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.3960799590389381,
+          "rudderDeg": 0.312732529886009,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.000059041825955979954
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.000057547292463377975
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0021579808817961676
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.0699999999998586,
+        "distanceM": 9.226976889655178,
+        "airspeedMs": 11.015617718968192,
+        "pitchDeg": 0.296745551858209,
+        "bankDeg": -0.00019952102227245832,
+        "headingDeg": -0.26990961744815745,
+        "alphaDeg": 0.20156089787368914,
+        "pitchRateDegS": 3.323575686438307,
+        "verticalSpeedMs": 0.01829896931546437,
+        "airUpN": 23.38665764227694,
+        "thrustUpN": 0.08399229205924345,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.098375350142888,
+        "airPitchNm": 0.0006654439467799031,
+        "thrustPitchNm": 0.08514106778941902,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.3915309699911887,
+          "rudderDeg": 0.31071607956301667,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.000057819878754611365
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00005935206966153905
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0025445845819868362
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            1.9454999999998412,
+            1.9459999999998412
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.064999999999857,
+            2.065499999999857
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.064999999999857,
+            2.065499999999857
+          ]
+        }
+      ],
+      "reason": "Uncommanded liftoff before rotation."
+    },
+    {
+      "profile": "SD7037",
+      "wind": 0.1,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "lastGround": {
+        "timeS": 2.060000000000218,
+        "distanceM": 9.11715662802203,
+        "airspeedMs": 10.950566103244363,
+        "pitchDeg": 0.26454930705003676,
+        "bankDeg": -0.000197980949594038,
+        "headingDeg": -0.271558046045176,
+        "alphaDeg": 0.19016832575582787,
+        "pitchRateDegS": 3.1090113542757747,
+        "verticalSpeedMs": 0.014215001701881105,
+        "airUpN": 23.058482828226865,
+        "thrustUpN": 0.0750567166924547,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.7612649607260238,
+        "airPitchNm": 0.018003787453849507,
+        "thrustPitchNm": 0.08534270680414559,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.3960835064862579,
+          "rudderDeg": 0.3127300937523335,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.00005905516692783497
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.00005753479858666699
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.0021579802345153276
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 2.0700000000002126,
+        "distanceM": 9.226977109932248,
+        "airspeedMs": 11.015617823220849,
+        "pitchDeg": 0.296745538685034,
+        "bankDeg": -0.00020340767585118544,
+        "headingDeg": -0.2699283007765199,
+        "alphaDeg": 0.20156096003429994,
+        "pitchRateDegS": 3.323576900549131,
+        "verticalSpeedMs": 0.018298948219908864,
+        "airUpN": 23.386658189717306,
+        "thrustUpN": 0.08399228797669502,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.0983758935007053,
+        "airPitchNm": 0.0006653372302805879,
+        "thrustPitchNm": 0.08514106743059471,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0.39153155941754914,
+          "rudderDeg": 0.3107125148741837,
+          "throttle": 1
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.00005780429020549316
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.000059366328068882757
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.002544583806558115
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            1.9455000000002334,
+            1.9457500000002335
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            2.065250000000215,
+            2.065500000000215
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            2.065250000000215,
+            2.065500000000215
+          ]
+        }
+      ],
+      "reason": "Uncommanded liftoff before rotation."
+    }
+  ],
+  "contactRotation": true,
+  "runs": [
+    {
+      "wind": 0,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "rollPassed": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "atRotation": {
+        "timeS": 2.930000000000146,
+        "distanceM": 17.8604530008962,
+        "airspeedMs": 11.000543762762044,
+        "pitchDeg": -0.4505830062924896,
+        "bankDeg": -0.0004401335443369082,
+        "headingDeg": -0.06706097733244296,
+        "alphaDeg": -0.4544801217148281,
+        "pitchRateDegS": 0.0016172728975575208,
+        "verticalSpeedMs": 0.0007482252689672569,
+        "airUpN": 21.17999246107628,
+        "thrustUpN": -0.029895934729904337,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.222178057846918,
+        "airPitchNm": -0.11586306674536156,
+        "thrustPitchNm": 0.019958308929537212,
+        "wheelPitchNm": 0.09589133488999758,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.17360332795090794,
+          "rudderDeg": 0.007407152653912144,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.4034365832642732,
+            "gapM": -0.00019327990403658624
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.3956408399136862,
+            "gapM": -0.00018990002557478514
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4230373307993013,
+            "gapM": -0.00046645465088199223
+          }
+        ]
+      },
+      "rotationEstablished": null,
+      "peakSupportedRotation": {
+        "timeS": 3.0405000000001827,
+        "distanceM": 19.08151474452015,
+        "airspeedMs": 11.088398336876455,
+        "pitchDeg": 0.12916564961745391,
+        "bankDeg": -0.00045424716143680995,
+        "headingDeg": -0.06251848597843532,
+        "alphaDeg": 0.0064537420092986835,
+        "pitchRateDegS": 9.667290993483084,
+        "verticalSpeedMs": 0.02374829798850903,
+        "airUpN": 22.76712012916648,
+        "thrustUpN": 0.005612449403508837,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.4004579943766906,
+        "airPitchNm": 0.08849664025924928,
+        "thrustPitchNm": 0.013070364827135767,
+        "wheelPitchNm": -0.0018762860507738105,
+        "controls": {
+          "elevatorDeg": -0.5148010995993819,
+          "aileronDeg": 0.1440790857866256,
+          "rudderDeg": 0.004013944341120059,
+          "throttle": 0.11369999999999977
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.013876295261784355,
+            "gapM": -0.0002773643810926041
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.007966407789833041,
+            "gapM": -0.00027387602217951446
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.004306465603728493
+          }
+        ]
+      },
+      "mainWheelsLoaded": true,
+      "allWheelsLoaded": true,
+      "mainWheelsHeld": true,
+      "fullWheelSequence": false,
+      "limitsOk": true,
+      "commandsUnsaturated": true,
+      "calibratedRotation": true,
+      "firstUnloaded": null,
+      "liftoff": {
+        "timeBracketS": [
+          3.0600000000001892,
+          3.0700000000001926
+        ],
+        "positionWorldM": [
+          19.40880210943417,
+          -0.027502692276957293,
+          -0.18075137408891737
+        ],
+        "airspeedMs": 11.099735233924953
+      },
+      "liftoffEnergyWh": 0.15705639797739146,
+      "liftoffForces": {
+        "timeS": 3.0700000000001926,
+        "distanceM": 19.40880210943417,
+        "airspeedMs": 11.099735233924953,
+        "pitchDeg": 0.41907834945235384,
+        "bankDeg": -0.0002581931885572644,
+        "headingDeg": -0.061360100718163474,
+        "alphaDeg": 0.23495328689038378,
+        "pitchRateDegS": 9.928362697172055,
+        "verticalSpeedMs": 0.035669918073873305,
+        "airUpN": 23.728718949819164,
+        "thrustUpN": 0.015556818210179811,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.3720011838360477,
+        "airPitchNm": -0.004035802008747824,
+        "thrustPitchNm": 0.011166353185284656,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -0.5867656548607703,
+          "aileronDeg": 0.13795019875662465,
+          "rudderDeg": 0.0035450037253176563,
+          "throttle": 0.09599999999999986
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.00017005906548009375
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.0001720417937904617
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.007181788072830847
+          }
+        ]
+      },
+      "groundSamples": [
+        {
+          "targetSpeedMs": 8,
+          "timeS": 1.6899999999998694,
+          "distanceM": 5.493852276900088,
+          "airspeedMs": 8.040403448726378,
+          "pitchDeg": -0.34380709824244554,
+          "bankDeg": 0.014108782917477846,
+          "headingDeg": -0.10676779460890246,
+          "alphaDeg": -0.36341760290520203,
+          "pitchRateDegS": 0.12465154294581547,
+          "verticalSpeedMs": 0.002752098841155142,
+          "airUpN": 11.0592268498282,
+          "thrustUpN": -0.07722175414390137,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -11.390269488508997,
+          "airPitchNm": 0.24550468435429407,
+          "thrustPitchNm": 0.06756306853969041,
+          "wheelPitchNm": -0.31331525588860953,
+          "controls": {
+            "elevatorDeg": 0,
+            "aileronDeg": 0.5396429138589879,
+            "rudderDeg": 0.004180411357384702,
+            "throttle": 0.6444889887484293
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 4.92824467644074,
+              "gapM": -0.002159143769235483
+            },
+            {
+              "id": "main-right",
+              "normalN": 5.039907920826209,
+              "gapM": -0.002267489492278396
+            },
+            {
+              "id": "nose",
+              "normalN": 1.4198029943970378,
+              "gapM": -0.0015936340746129374
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 9,
+          "timeS": 1.8999999999998463,
+          "distanceM": 7.2875729123857695,
+          "airspeedMs": 9.003855899568686,
+          "pitchDeg": -0.36009031402520414,
+          "bankDeg": 0.0011780539721431883,
+          "headingDeg": -0.10199603608874613,
+          "alphaDeg": -0.3754526966367576,
+          "pitchRateDegS": -0.14623248201290076,
+          "verticalSpeedMs": 0.0024141476786889277,
+          "airUpN": 14.077430596983268,
+          "thrustUpN": -0.06532171227743457,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -8.360165699487462,
+          "airPitchNm": 0.1704366458242559,
+          "thrustPitchNm": 0.054567105282900756,
+          "wheelPitchNm": -0.22134632963166392,
+          "controls": {
+            "elevatorDeg": 0.38528975837247115,
+            "aileronDeg": 0.43595268960236494,
+            "rudderDeg": 0.009732930922496368,
+            "throttle": 0.5184889887484292
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 3.6310898030070935,
+              "gapM": -0.001634145383907576
+            },
+            {
+              "id": "main-right",
+              "normalN": 3.6618732964234786,
+              "gapM": -0.0016431920102963626
+            },
+            {
+              "id": "nose",
+              "normalN": 1.0599264209406494,
+              "gapM": -0.001155403521051479
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10,
+          "timeS": 2.2099999999999054,
+          "distanceM": 10.247371960658354,
+          "airspeedMs": 10.010457787575575,
+          "pitchDeg": -0.409828301027723,
+          "bankDeg": 0.00013379820316332264,
+          "headingDeg": -0.09279352184490601,
+          "alphaDeg": -0.41941360026311414,
+          "pitchRateDegS": -0.16104543017304906,
+          "verticalSpeedMs": 0.00167469987842122,
+          "airUpN": 17.54810473047174,
+          "thrustUpN": -0.04909425258580601,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -4.873264106307364,
+          "airPitchNm": 0.009154952318654841,
+          "thrustPitchNm": 0.03603415531943061,
+          "wheelPitchNm": -0.04218723956729602,
+          "controls": {
+            "elevatorDeg": 0.794225795037083,
+            "aileronDeg": 0.2871108500189328,
+            "rudderDeg": 0.008128375413222458,
+            "throttle": 0.332488988748429
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 2.0311330184702117,
+              "gapM": -0.0009243742154768642
+            },
+            {
+              "id": "main-right",
+              "normalN": 2.033436674450214,
+              "gapM": -0.0009254016856304337
+            },
+            {
+              "id": "nose",
+              "normalN": 0.7994087879426915,
+              "gapM": -0.0008583177549345011
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.7,
+          "timeS": 2.670000000000059,
+          "distanceM": 15.037789280456346,
+          "airspeedMs": 10.710615616246965,
+          "pitchDeg": -0.45095594623029145,
+          "bankDeg": -0.00043781988285913155,
+          "headingDeg": -0.07735735511807637,
+          "alphaDeg": -0.455029237236757,
+          "pitchRateDegS": 0.006864862784626522,
+          "verticalSpeedMs": 0.0007614407197935826,
+          "airUpN": 20.089313762036976,
+          "thrustUpN": -0.03046848159781601,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -2.313429303754134,
+          "airPitchNm": -0.11079121098555787,
+          "thrustPitchNm": 0.020323715812052254,
+          "wheelPitchNm": 0.08966997713926986,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.18308582207922258,
+            "rudderDeg": 0.007266990445113131,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.8555847134282965,
+              "gapM": -0.00038814358494151935
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.8480994971350608,
+              "gapM": -0.0003847814737471533
+            },
+            {
+              "id": "nose",
+              "normalN": 0.6093870766607086,
+              "gapM": -0.0006644516322751592
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.8,
+          "timeS": 2.7500000000000857,
+          "distanceM": 15.89825497659445,
+          "airspeedMs": 10.800886741245447,
+          "pitchDeg": -0.45079279381886656,
+          "bankDeg": -0.0004193044731774591,
+          "headingDeg": -0.07438019760911822,
+          "alphaDeg": -0.45477811787127137,
+          "pitchRateDegS": -0.00015018499691537922,
+          "verticalSpeedMs": 0.0007512752350033616,
+          "airUpN": 20.425926850466855,
+          "thrustUpN": -0.030285510678893183,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.9766332444053347,
+          "airPitchNm": -0.11209301628363282,
+          "thrustPitchNm": 0.020208978073877212,
+          "wheelPitchNm": 0.09188596297271502,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.180028060272155,
+            "rudderDeg": 0.007209656762814577,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.7157569803851775,
+              "gapM": -0.0003278625318444417
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.7082370671147464,
+              "gapM": -0.0003246426043128081
+            },
+            {
+              "id": "nose",
+              "normalN": 0.5525146960314667,
+              "gapM": -0.0006028748124479455
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.9,
+          "timeS": 2.8400000000001158,
+          "distanceM": 16.874861759629713,
+          "airspeedMs": 10.901305883081886,
+          "pitchDeg": -0.45073394852752713,
+          "bankDeg": -0.0004377463975735435,
+          "headingDeg": -0.07084795527274924,
+          "alphaDeg": -0.4546756910344755,
+          "pitchRateDegS": 0.0015215342709963778,
+          "verticalSpeedMs": 0.0007499673127874817,
+          "airUpN": 20.803336283290946,
+          "thrustUpN": -0.030091843642741464,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.5990301445450896,
+          "airPitchNm": -0.11400240821165654,
+          "thrustPitchNm": 0.020082368979180115,
+          "wheelPitchNm": 0.09397071028918763,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.1767600958995918,
+            "rudderDeg": 0.007245148285723815,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.5594806021828005,
+              "gapM": -0.00026048831944414097
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.551636923089587,
+              "gapM": -0.00025712677245626203
+            },
+            {
+              "id": "nose",
+              "normalN": 0.4878920123932216,
+              "gapM": -0.000534936796144414
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.95,
+          "timeS": 2.8900000000001325,
+          "distanceM": 17.421310044515707,
+          "airspeedMs": 10.956582445508504,
+          "pitchDeg": -0.4506500739937658,
+          "bankDeg": -0.00044115134047436493,
+          "headingDeg": -0.0687807750109608,
+          "alphaDeg": -0.4545679854445149,
+          "pitchRateDegS": 0.0017245383953489715,
+          "verticalSpeedMs": 0.0007492124220819298,
+          "airUpN": 21.012726201564025,
+          "thrustUpN": -0.029982524015750505,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.389530906645021,
+          "airPitchNm": -0.11504517823564335,
+          "thrustPitchNm": 0.02001313648418061,
+          "wheelPitchNm": 0.09502618664450173,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.1750005454368057,
+            "rudderDeg": 0.007316680143388209,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.47275715529266366,
+              "gapM": -0.00022313800100420833
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.4649104868093597,
+              "gapM": -0.00021975030670207119
+            },
+            {
+              "id": "nose",
+              "normalN": 0.4518110466587072,
+              "gapM": -0.0004968707198344524
+            }
+          ]
+        }
+      ],
+      "parked": {
+        "timeS": 0,
+        "distanceM": 0,
+        "airspeedMs": 0,
+        "pitchDeg": -0.4177743215900664,
+        "bankDeg": 0,
+        "headingDeg": 0,
+        "alphaDeg": null,
+        "pitchRateDegS": 0,
+        "verticalSpeedMs": 0,
+        "airUpN": 0,
+        "thrustUpN": 0,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -22.372274584193296,
+        "airPitchNm": 0,
+        "thrustPitchNm": 0,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "main-right",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "nose",
+            "normalN": 3.7896851275097787,
+            "gapM": -0.0040000000000000036
+          }
+        ]
+      },
+      "lastGround": {
+        "timeS": 2.930000000000146,
+        "distanceM": 17.8604530008962,
+        "airspeedMs": 11.000543762762044,
+        "pitchDeg": -0.4505830062924896,
+        "bankDeg": -0.0004401335443369082,
+        "headingDeg": -0.06706097733244296,
+        "alphaDeg": -0.4544801217148281,
+        "pitchRateDegS": 0.0016172728975575208,
+        "verticalSpeedMs": 0.0007482252689672569,
+        "airUpN": 21.17999246107628,
+        "thrustUpN": -0.029895934729904337,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.222178057846918,
+        "airPitchNm": -0.11586306674536156,
+        "thrustPitchNm": 0.019958308929537212,
+        "wheelPitchNm": 0.09589133488999758,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.17360332795090794,
+          "rudderDeg": 0.007407152653912144,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.4034365832642732,
+            "gapM": -0.00019327990403658624
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.3956408399136862,
+            "gapM": -0.00018990002557478514
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4230373307993013,
+            "gapM": -0.00046645465088199223
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 9.179999999999728,
+        "distanceM": 80.71236414795077,
+        "airspeedMs": 6.885716503020244,
+        "pitchDeg": 32.832608932476326,
+        "bankDeg": -0.21697879233876133,
+        "headingDeg": 0.010512565058908208,
+        "alphaDeg": 5.981147732824562,
+        "pitchRateDegS": -3.985201807815741,
+        "verticalSpeedMs": 3.1100990546118803,
+        "airUpN": 14.5930843010563,
+        "thrustUpN": 5.07943866271672,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -2.699751620420276,
+        "airPitchNm": -0.07855737481306767,
+        "thrustPitchNm": 0.04918427911292454,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -3.402498245239258,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0.4
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 21.51194127073547
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 21.51334137066609
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 21.77583173130358
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.975500000000161,
+            2.976000000000161
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            3.0610000000001896,
+            3.0615000000001897
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            3.0610000000001896,
+            3.0615000000001897
+          ]
+        }
+      ],
+      "sustained": null,
+      "clearance": null,
+      "siteStatus": "incomplete",
+      "pathReasons": [],
+      "minimumGroundGeometryM": 0.013823972151901176,
+      "obstacleMarginM": null,
+      "obstaclePassedS": null,
+      "end": {
+        "timeS": 9.179999999999728,
+        "positionWorldM": [
+          80.71236414795077,
+          -0.08910308776899575,
+          -21.70726162689927
+        ],
+        "velocityWorldMs": [
+          6.1433153703396615,
+          -0.007203541912230137,
+          -3.1100990546118803
+        ],
+        "orientationBodyToWorld": [
+          0.9592318180320583,
+          -0.001842231835687897,
+          0.28261375969226943,
+          0.0006231286995430975
+        ],
+        "angularVelocityBodyRadS": [
+          -0.05102520489405032,
+          -0.06955489290281497,
+          0.004289942851930608
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "wind": 0,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "rollPassed": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "atRotation": {
+        "timeS": 2.929999999999736,
+        "distanceM": 17.860453175467832,
+        "airspeedMs": 11.000543727755245,
+        "pitchDeg": -0.45058300183482514,
+        "bankDeg": -0.0004404284225946417,
+        "headingDeg": -0.06706798973652953,
+        "alphaDeg": -0.4544801165940642,
+        "pitchRateDegS": 0.0016171462584484485,
+        "verticalSpeedMs": 0.000748225136307747,
+        "airUpN": 21.179992343988303,
+        "thrustUpN": -0.029895934499418766,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2221781747044105,
+        "airPitchNm": -0.11586306143183717,
+        "thrustPitchNm": 0.019958308973112272,
+        "wheelPitchNm": 0.09589133072941516,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.17360342690916042,
+          "rudderDeg": 0.007407610291936862,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.4034390098332838,
+            "gapM": -0.00019328105625157632
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.39563850052872485,
+            "gapM": -0.00018989891335735587
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4230373395392824,
+            "gapM": -0.00046645463353545136
+          }
+        ]
+      },
+      "rotationEstablished": null,
+      "peakSupportedRotation": {
+        "timeS": 3.0407499999996745,
+        "distanceM": 19.084287021315557,
+        "airspeedMs": 11.088517680400896,
+        "pitchDeg": 0.1315826031482181,
+        "bankDeg": -0.0004556564801063554,
+        "headingDeg": -0.06251601022286216,
+        "alphaDeg": 0.00863248000206231,
+        "pitchRateDegS": 9.672713177057467,
+        "verticalSpeedMs": 0.023794655587582286,
+        "airUpN": 22.785931346615918,
+        "thrustUpN": 0.005710471216289824,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.41936723363891204,
+        "airPitchNm": 0.07932424079461158,
+        "thrustPitchNm": 0.013054366172860701,
+        "wheelPitchNm": -0.00046605736740733673,
+        "controls": {
+          "elevatorDeg": -0.503555722332085,
+          "aileronDeg": 0.14408059685558464,
+          "rudderDeg": 0.004014756550990149,
+          "throttle": 0.11355000000000012
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.005426059530302507,
+            "gapM": -0.0002747834985281916
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.00027128431718803636
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.004329299731678976
+          }
+        ]
+      },
+      "mainWheelsLoaded": true,
+      "allWheelsLoaded": true,
+      "mainWheelsHeld": true,
+      "fullWheelSequence": false,
+      "limitsOk": true,
+      "commandsUnsaturated": true,
+      "calibratedRotation": true,
+      "firstUnloaded": null,
+      "liftoff": {
+        "timeBracketS": [
+          3.059999999999664,
+          3.0699999999996583
+        ],
+        "positionWorldM": [
+          19.408802278855198,
+          -0.027504029666669035,
+          -0.1807513752741282
+        ],
+        "airspeedMs": 11.099735201996479
+      },
+      "liftoffEnergyWh": 0.15705639608380742,
+      "liftoffForces": {
+        "timeS": 3.0699999999996583,
+        "distanceM": 19.408802278855198,
+        "airspeedMs": 11.099735201996479,
+        "pitchDeg": 0.4190766586854648,
+        "bankDeg": -0.00026194939099408453,
+        "headingDeg": -0.06136739518347362,
+        "alphaDeg": 0.2349516111535167,
+        "pitchRateDegS": 9.928318954497895,
+        "verticalSpeedMs": 0.03566991501819716,
+        "airUpN": 23.728707453884212,
+        "thrustUpN": 0.015556755485800298,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.3719896251767167,
+        "airPitchNm": -0.00403040618251871,
+        "thrustPitchNm": 0.011166353212782427,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -0.5867684666613455,
+          "aileronDeg": 0.13794636381403239,
+          "rudderDeg": 0.003544459174537357,
+          "throttle": 0.09599999999999986
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.0001700481501899498
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00017205972329309427
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.007181777416534835
+          }
+        ]
+      },
+      "groundSamples": [
+        {
+          "targetSpeedMs": 8,
+          "timeS": 1.690000000000148,
+          "distanceM": 5.493852459579529,
+          "airspeedMs": 8.040403501194808,
+          "pitchDeg": -0.34380709709531293,
+          "bankDeg": 0.01410859605837943,
+          "headingDeg": -0.10676945407808597,
+          "alphaDeg": -0.36341757259047164,
+          "pitchRateDegS": 0.12465155837624614,
+          "verticalSpeedMs": 0.0027520947457445747,
+          "airUpN": 11.059227194477009,
+          "thrustUpN": -0.07722175238967903,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -11.390269142105966,
+          "airPitchNm": 0.24550468031168948,
+          "thrustPitchNm": 0.06756306723030685,
+          "wheelPitchNm": -0.31331526325692477,
+          "controls": {
+            "elevatorDeg": 0,
+            "aileronDeg": 0.5396425025477902,
+            "rudderDeg": 0.0041804657207232775,
+            "throttle": 0.6444889744888518
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 4.928239858070924,
+              "gapM": -0.002159144447660105
+            },
+            {
+              "id": "main-right",
+              "normalN": 5.039913057636072,
+              "gapM": -0.002267488735754053
+            },
+            {
+              "id": "nose",
+              "normalN": 1.4198030461631022,
+              "gapM": -0.0015936340259498083
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 9,
+          "timeS": 1.9000000000002182,
+          "distanceM": 7.287573102977461,
+          "airspeedMs": 9.003855925572735,
+          "pitchDeg": -0.360092915560798,
+          "bankDeg": 0.0011737324214905,
+          "headingDeg": -0.10199884684453349,
+          "alphaDeg": -0.3754551209822005,
+          "pitchRateDegS": -0.1462276022183407,
+          "verticalSpeedMs": 0.0024141198559349507,
+          "airUpN": 14.077423865204244,
+          "thrustUpN": -0.06532218268641303,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -8.360172901675465,
+          "airPitchNm": 0.17043725591293069,
+          "thrustPitchNm": 0.054567104019037374,
+          "wheelPitchNm": -0.2213385703392077,
+          "controls": {
+            "elevatorDeg": 0.3852897692143415,
+            "aileronDeg": 0.43595098432445983,
+            "rudderDeg": 0.00973320309653326,
+            "throttle": 0.5184889744888517
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 3.631121945910551,
+              "gapM": -0.0016341575655742235
+            },
+            {
+              "id": "main-right",
+              "normalN": 3.6618248937722457,
+              "gapM": -0.0016431710054893023
+            },
+            {
+              "id": "nose",
+              "normalN": 1.0599427367995655,
+              "gapM": -0.0011554209046178154
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10,
+          "timeS": 2.210000000000135,
+          "distanceM": 10.247372154430915,
+          "airspeedMs": 10.010457787436035,
+          "pitchDeg": -0.40982183748520723,
+          "bankDeg": 0.0001310087484841253,
+          "headingDeg": -0.09279845921669394,
+          "alphaDeg": -0.4194075073405974,
+          "pitchRateDegS": -0.16107795574619013,
+          "verticalSpeedMs": 0.001674764630663676,
+          "airUpN": 17.548124893778677,
+          "thrustUpN": -0.04909347652903523,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -4.873243166943652,
+          "airPitchNm": 0.009153949203195212,
+          "thrustPitchNm": 0.0360341540072744,
+          "wheelPitchNm": -0.042204835429543085,
+          "controls": {
+            "elevatorDeg": 0.7942257951675906,
+            "aileronDeg": 0.2871127934539884,
+            "rudderDeg": 0.008128840025393231,
+            "throttle": 0.3324889744888515
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 2.0311695561873546,
+              "gapM": -0.0009243941348287266
+            },
+            {
+              "id": "main-right",
+              "normalN": 2.0334293989706484,
+              "gapM": -0.0009254001840569848
+            },
+            {
+              "id": "nose",
+              "normalN": 0.7993702303025376,
+              "gapM": -0.0008582728135372031
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.7,
+          "timeS": 2.66999999999988,
+          "distanceM": 15.03778946473613,
+          "airspeedMs": 10.710615579749712,
+          "pitchDeg": -0.450955696856492,
+          "bankDeg": -0.00043793615433550297,
+          "headingDeg": -0.07736435545509582,
+          "alphaDeg": -0.45502896183720887,
+          "pitchRateDegS": 0.0068575003946725775,
+          "verticalSpeedMs": 0.0007614358517686058,
+          "airUpN": 20.089314410840082,
+          "thrustUpN": -0.03046846481973967,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -2.3134286381729545,
+          "airPitchNm": -0.11079093317105095,
+          "thrustPitchNm": 0.020323715858958008,
+          "wheelPitchNm": 0.0896698075291371,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.18308536564296815,
+            "rudderDeg": 0.007267126114674243,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.8555865892153203,
+              "gapM": -0.00038814408739337725
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.8480971993085895,
+              "gapM": -0.0003847810833256804
+            },
+            {
+              "id": "nose",
+              "normalN": 0.6093865455027565,
+              "gapM": -0.0006644495990861532
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.8,
+          "timeS": 2.7499999999998357,
+          "distanceM": 15.898255157849338,
+          "airspeedMs": 10.800886705491362,
+          "pitchDeg": -0.45079285811731523,
+          "bankDeg": -0.0004196536161468558,
+          "headingDeg": -0.07438727767060588,
+          "alphaDeg": -0.45477817342312926,
+          "pitchRateDegS": -0.0001504677626594163,
+          "verticalSpeedMs": 0.0007512735818314666,
+          "airUpN": 20.42592647432414,
+          "thrustUpN": -0.030285515066603843,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.9766336249357614,
+          "airPitchNm": -0.11209297038717604,
+          "thrustPitchNm": 0.02020897811928682,
+          "wheelPitchNm": 0.09188618608885296,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.18002821735819666,
+            "rudderDeg": 0.007210009715088839,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.7157597430851105,
+              "gapM": -0.00032786383371791183
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.708234277314758,
+              "gapM": -0.0003246412250437758
+            },
+            {
+              "id": "nose",
+              "normalN": 0.552515259740845,
+              "gapM": -0.0006028753124300013
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.9,
+          "timeS": 2.839999999999786,
+          "distanceM": 16.87486193752435,
+          "airspeedMs": 10.901305847652925,
+          "pitchDeg": -0.45073395068627603,
+          "bankDeg": -0.00043803096030620495,
+          "headingDeg": -0.07085504689169116,
+          "alphaDeg": -0.454675696462217,
+          "pitchRateDegS": 0.0015220592689466409,
+          "verticalSpeedMs": 0.0007499679302744044,
+          "airUpN": 20.803336148902165,
+          "thrustUpN": -0.030091843853435458,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.5990302791445643,
+          "airPitchNm": -0.11400243501263199,
+          "thrustPitchNm": 0.020082369023610113,
+          "wheelPitchNm": 0.09397067286943069,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.17676033984717524,
+            "rudderDeg": 0.007245570742415879,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.5594827927268586,
+              "gapM": -0.0002604894424471371
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.5516348894610179,
+              "gapM": -0.0002571257102419733
+            },
+            {
+              "id": "nose",
+              "normalN": 0.4878919520796852,
+              "gapM": -0.0005349368446244673
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.95,
+          "timeS": 2.889999999999758,
+          "distanceM": 17.421310220558894,
+          "airspeedMs": 10.956582410306487,
+          "pitchDeg": -0.4506500656102778,
+          "bankDeg": -0.00044143341920325455,
+          "headingDeg": -0.06878783401408363,
+          "alphaDeg": -0.45456797750512173,
+          "pitchRateDegS": 0.0017245107527676699,
+          "verticalSpeedMs": 0.0007492125021573977,
+          "airUpN": 21.012726099768518,
+          "thrustUpN": -0.029982523523862825,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.3895310079486407,
+          "airPitchNm": -0.11504518020597734,
+          "thrustPitchNm": 0.020013136528147513,
+          "wheelPitchNm": 0.09502616203985703,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.17500068428398632,
+            "rudderDeg": 0.007317114133026028,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.47275945231588834,
+              "gapM": -0.00022313910971388795
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.46490829437701875,
+              "gapM": -0.00021974924926962403
+            },
+            {
+              "id": "nose",
+              "normalN": 0.4518110071622451,
+              "gapM": -0.0004968706752380148
+            }
+          ]
+        }
+      ],
+      "parked": {
+        "timeS": 0,
+        "distanceM": 0,
+        "airspeedMs": 0,
+        "pitchDeg": -0.4177743215900664,
+        "bankDeg": 0,
+        "headingDeg": 0,
+        "alphaDeg": null,
+        "pitchRateDegS": 0,
+        "verticalSpeedMs": 0,
+        "airUpN": 0,
+        "thrustUpN": 0,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -22.372274584193296,
+        "airPitchNm": 0,
+        "thrustPitchNm": 0,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "main-right",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "nose",
+            "normalN": 3.7896851275097787,
+            "gapM": -0.0040000000000000036
+          }
+        ]
+      },
+      "lastGround": {
+        "timeS": 2.929999999999736,
+        "distanceM": 17.860453175467832,
+        "airspeedMs": 11.000543727755245,
+        "pitchDeg": -0.45058300183482514,
+        "bankDeg": -0.0004404284225946417,
+        "headingDeg": -0.06706798973652953,
+        "alphaDeg": -0.4544801165940642,
+        "pitchRateDegS": 0.0016171462584484485,
+        "verticalSpeedMs": 0.000748225136307747,
+        "airUpN": 21.179992343988303,
+        "thrustUpN": -0.029895934499418766,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2221781747044105,
+        "airPitchNm": -0.11586306143183717,
+        "thrustPitchNm": 0.019958308973112272,
+        "wheelPitchNm": 0.09589133072941516,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.17360342690916042,
+          "rudderDeg": 0.007407610291936862,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.4034390098332838,
+            "gapM": -0.00019328105625157632
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.39563850052872485,
+            "gapM": -0.00018989891335735587
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4230373395392824,
+            "gapM": -0.00046645463353545136
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 9.18000000000128,
+        "distanceM": 80.71245965189308,
+        "airspeedMs": 6.88576621642602,
+        "pitchDeg": 32.83228518668102,
+        "bankDeg": -0.21674092525514344,
+        "headingDeg": 0.010533259135519883,
+        "alphaDeg": 5.981086467531722,
+        "pitchRateDegS": -3.9849479057120116,
+        "verticalSpeedMs": 3.1100936877933565,
+        "airUpN": 14.593269950922654,
+        "thrustUpN": 5.0793817675510855,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -2.699622865719558,
+        "airPitchNm": -0.07855783058398072,
+        "thrustPitchNm": 0.04918415889292818,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -3.402498245239258,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0.4
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 21.511914247822993
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 21.513312817974203
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 21.77580167531229
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.9754999999997107,
+            2.9757499999997106
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            3.0609999999996633,
+            3.061249999999663
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            3.061249999999663,
+            3.061499999999663
+          ]
+        }
+      ],
+      "sustained": null,
+      "clearance": null,
+      "siteStatus": "incomplete",
+      "pathReasons": [],
+      "minimumGroundGeometryM": 0.013823972329762901,
+      "obstacleMarginM": null,
+      "obstaclePassedS": null,
+      "end": {
+        "timeS": 9.18000000000128,
+        "positionWorldM": [
+          80.71245965189308,
+          -0.08897153891927641,
+          -21.707234013086676
+        ],
+        "velocityWorldMs": [
+          6.143373895195642,
+          -0.007129112885987744,
+          -3.1100936877933565
+        ],
+        "orientationBodyToWorld": [
+          0.9592326201833821,
+          -0.0018402929779132906,
+          0.28261105061523717,
+          0.0006227102301454167
+        ],
+        "angularVelocityBodyRadS": [
+          -0.0510283794735703,
+          -0.06955046147512715,
+          0.004299474316175951
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "wind": -0.1,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "rollPassed": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "atRotation": {
+        "timeS": 2.930000000000146,
+        "distanceM": 17.85844943683389,
+        "airspeedMs": 11.000605088219714,
+        "pitchDeg": -0.4505894841578863,
+        "bankDeg": 0.00019264086001168006,
+        "headingDeg": 0.041484018624197844,
+        "alphaDeg": -0.4544885346191986,
+        "pitchRateDegS": 0.0016153376769686338,
+        "verticalSpeedMs": 0.0007482359157905459,
+        "airUpN": 21.179003313676805,
+        "thrustUpN": -0.029897106563787752,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2231683770802775,
+        "airPitchNm": -0.11587783013811546,
+        "thrustPitchNm": 0.01995880430288873,
+        "wheelPitchNm": 0.0959056555551263,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.22603046679649383,
+          "rudderDeg": -0.3075164513552423,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.3981881949381998,
+            "gapM": -0.00019101830715687051
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.40166808029318446,
+            "gapM": -0.00019249763701348344
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4232480072676591,
+            "gapM": -0.0004666769283500072
+          }
+        ]
+      },
+      "rotationEstablished": null,
+      "peakSupportedRotation": {
+        "timeS": 3.041000000000183,
+        "distanceM": 19.085004766075027,
+        "airspeedMs": 11.088697594169272,
+        "pitchDeg": 0.1339837647378175,
+        "bankDeg": 0.0008760095975632054,
+        "headingDeg": 0.03360198470993463,
+        "alphaDeg": 0.01077001540126069,
+        "pitchRateDegS": 9.677711382009793,
+        "verticalSpeedMs": 0.023843551910060733,
+        "airUpN": 22.80418904046863,
+        "thrustUpN": 0.00580770827961603,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.4377221645549483,
+        "airPitchNm": 0.07024659405942886,
+        "thrustPitchNm": 0.013038719685183948,
+        "wheelPitchNm": -0.00006278253725285835,
+        "controls": {
+          "elevatorDeg": -0.49238334239138015,
+          "aileronDeg": 0.19563104637887777,
+          "rudderDeg": -0.306568526869617,
+          "throttle": 0.11339999999999968
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.00026725342089820026
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.000731007211440704,
+            "gapM": -0.00027398067327716324
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.004351832122495347
+          }
+        ]
+      },
+      "mainWheelsLoaded": true,
+      "allWheelsLoaded": true,
+      "mainWheelsHeld": true,
+      "fullWheelSequence": false,
+      "limitsOk": true,
+      "commandsUnsaturated": true,
+      "calibratedRotation": true,
+      "firstUnloaded": null,
+      "liftoff": {
+        "timeBracketS": [
+          3.0600000000001892,
+          3.0700000000001926
+        ],
+        "positionWorldM": [
+          19.40673496658552,
+          0.02102671252646896,
+          -0.18075115317503473
+        ],
+        "airspeedMs": 11.09979750693364
+      },
+      "liftoffEnergyWh": 0.1570591940006639,
+      "liftoffForces": {
+        "timeS": 3.0700000000001926,
+        "distanceM": 19.40673496658552,
+        "airspeedMs": 11.09979750693364,
+        "pitchDeg": 0.4190626583501019,
+        "bankDeg": 0.0007749723066809264,
+        "headingDeg": 0.031543681651457725,
+        "alphaDeg": 0.23493575547827744,
+        "pitchRateDegS": 9.928458923861815,
+        "verticalSpeedMs": 0.035667652697178386,
+        "airUpN": 23.728561365837212,
+        "thrustUpN": 0.015556671202715042,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.3718434528466332,
+        "airPitchNm": -0.004043874284194506,
+        "thrustPitchNm": 0.01116666576051646,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -0.586755093259679,
+          "aileronDeg": 0.1898030924530694,
+          "rudderDeg": -0.30689801020871826,
+          "throttle": 0.09599999999999986
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.00017382667861531864
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.0001678754777187097
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00718145727813399
+          }
+        ]
+      },
+      "groundSamples": [
+        {
+          "targetSpeedMs": 8,
+          "timeS": 1.6899999999998694,
+          "distanceM": 5.492608018921286,
+          "airspeedMs": 8.040386981153421,
+          "pitchDeg": -0.343773534849345,
+          "bankDeg": 0.015047480198538538,
+          "headingDeg": 0.10271511462615043,
+          "alphaDeg": -0.36359076154378256,
+          "pitchRateDegS": 0.12471307486631397,
+          "verticalSpeedMs": 0.0027546680981874916,
+          "airUpN": 11.0570125829321,
+          "thrustUpN": -0.07721821290171922,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -11.392480214162916,
+          "airPitchNm": 0.2455779675850794,
+          "thrustPitchNm": 0.06756656618097315,
+          "wheelPitchNm": -0.31343970463231347,
+          "controls": {
+            "elevatorDeg": 0,
+            "aileronDeg": 0.6049277103130679,
+            "rudderDeg": -0.4388832287486354,
+            "throttle": 0.6445102516960508
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 4.922496309013504,
+              "gapM": -0.0021560489249575765
+            },
+            {
+              "id": "main-right",
+              "normalN": 5.047721909042196,
+              "gapM": -0.002271603196015909
+            },
+            {
+              "id": "nose",
+              "normalN": 1.4199459790658098,
+              "gapM": -0.0015938623316673617
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 9,
+          "timeS": 1.8999999999998463,
+          "distanceM": 7.2861661480630415,
+          "airspeedMs": 9.003849289925798,
+          "pitchDeg": -0.3600935002311781,
+          "bankDeg": 0.0012283902922957007,
+          "headingDeg": 0.10033917176994618,
+          "alphaDeg": -0.3754701399930807,
+          "pitchRateDegS": -0.14613267789650333,
+          "verticalSpeedMs": 0.002414092602619891,
+          "airUpN": 14.07554819206509,
+          "thrustUpN": -0.06532611027172183,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -8.362052502399926,
+          "airPitchNm": 0.17044551853713913,
+          "thrustPitchNm": 0.05457029633784418,
+          "wheelPitchNm": -0.22135616315542375,
+          "controls": {
+            "elevatorDeg": 0.38528710232049124,
+            "aileronDeg": 0.4979278003440025,
+            "rudderDeg": -0.3824418974617961,
+            "throttle": 0.5185102516960507
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 3.629622360277582,
+              "gapM": -0.0016342849752198352
+            },
+            {
+              "id": "main-right",
+              "normalN": 3.6649112212542274,
+              "gapM": -0.0016437181491599506
+            },
+            {
+              "id": "nose",
+              "normalN": 1.0602509188860243,
+              "gapM": -0.0011557630795967777
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10,
+          "timeS": 2.2099999999999054,
+          "distanceM": 10.245752824774787,
+          "airspeedMs": 10.010476059761901,
+          "pitchDeg": -0.409832287611508,
+          "bankDeg": 0.0005447837175598947,
+          "headingDeg": 0.08608240530962587,
+          "alphaDeg": -0.41942485321866924,
+          "pitchRateDegS": -0.16105558112750804,
+          "verticalSpeedMs": 0.001674936758615441,
+          "airUpN": 17.546666389030612,
+          "thrustUpN": -0.04909863140306892,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -4.8747068265657525,
+          "airPitchNm": 0.009147485915591905,
+          "thrustPitchNm": 0.03603701873751002,
+          "wheelPitchNm": -0.0421826686533617,
+          "controls": {
+            "elevatorDeg": 0.7942325839097648,
+            "aileronDeg": 0.34293419537939845,
+            "rudderDeg": -0.3415579555521507,
+            "throttle": 0.33251025169605053
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 2.0279053426459135,
+              "gapM": -0.000923053592669032
+            },
+            {
+              "id": "main-right",
+              "normalN": 2.037829621571545,
+              "gapM": -0.0009272371242593225
+            },
+            {
+              "id": "nose",
+              "normalN": 0.7996800679928731,
+              "gapM": -0.0008586085618074446
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.7,
+          "timeS": 2.670000000000059,
+          "distanceM": 15.035912511305687,
+          "airspeedMs": 10.710673574088352,
+          "pitchDeg": -0.4509619157569474,
+          "bankDeg": 0.00014440554198231313,
+          "headingDeg": 0.059035692306633726,
+          "alphaDeg": -0.45503679653678447,
+          "pitchRateDegS": 0.006857739205427367,
+          "verticalSpeedMs": 0.0007614580106540508,
+          "airUpN": 20.088299161653765,
+          "thrustUpN": -0.030469671466521672,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -2.3144450940060537,
+          "airPitchNm": -0.11080446260945331,
+          "thrustPitchNm": 0.02032424046639209,
+          "wheelPitchNm": 0.08968300538532889,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.23606312010993605,
+            "rudderDeg": -0.3165592450302459,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.8507213453707938,
+              "gapM": -0.00038608144619545204
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.8537649475515598,
+              "gapM": -0.00038719036679918384
+            },
+            {
+              "id": "nose",
+              "normalN": 0.6095995422126098,
+              "gapM": -0.0006646750208477159
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.8,
+          "timeS": 2.7500000000000857,
+          "distanceM": 15.89633795661361,
+          "airspeedMs": 10.800945803708478,
+          "pitchDeg": -0.45079906186406554,
+          "bankDeg": 0.0001835381862904926,
+          "headingDeg": 0.05386545309707649,
+          "alphaDeg": -0.45478633651517375,
+          "pitchRateDegS": -0.00015072425490661006,
+          "verticalSpeedMs": 0.0007512956759189922,
+          "airUpN": 20.424921473503286,
+          "thrustUpN": -0.030286703503864577,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.977639814193875,
+          "airPitchNm": -0.11210675882386696,
+          "thrustPitchNm": 0.020209493027632246,
+          "wheelPitchNm": 0.09189943758813877,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.23276943027232727,
+            "rudderDeg": -0.31362396685705096,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.7107188095348126,
+              "gapM": -0.00032571933708883116
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.7140692901688864,
+              "gapM": -0.000327128765550605
+            },
+            {
+              "id": "nose",
+              "normalN": 0.5527265109063375,
+              "gapM": -0.0006030988080531763
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.9,
+          "timeS": 2.8400000000001158,
+          "distanceM": 16.87290077431685,
+          "airspeedMs": 10.901366096545384,
+          "pitchDeg": -0.450740265101999,
+          "bankDeg": 0.0001858497971087927,
+          "headingDeg": 0.04782460729438065,
+          "alphaDeg": -0.4546839408556355,
+          "pitchRateDegS": 0.0015203910300762946,
+          "verticalSpeedMs": 0.0007499849656773323,
+          "airUpN": 20.80234071034265,
+          "thrustUpN": -0.03009302167137687,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.6000268955220207,
+          "airPitchNm": -0.11401665165256483,
+          "thrustPitchNm": 0.020082873724090445,
+          "wheelPitchNm": 0.09398443751483095,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.2293056212647551,
+            "rudderDeg": -0.3104632548936112,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.5542640470200768,
+              "gapM": -0.00025826350283567057
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.5576387666523716,
+              "gapM": -0.00025969068265618844
+            },
+            {
+              "id": "nose",
+              "normalN": 0.48810255494081417,
+              "gapM": -0.0005351592618649537
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.95,
+          "timeS": 2.8900000000001325,
+          "distanceM": 17.41932523361844,
+          "airspeedMs": 10.956643277035687,
+          "pitchDeg": -0.4506564723572353,
+          "bankDeg": 0.00019007102551799396,
+          "headingDeg": 0.044344289001137085,
+          "alphaDeg": -0.45457632115099605,
+          "pitchRateDegS": 0.0017227655286597516,
+          "verticalSpeedMs": 0.0007492259822870064,
+          "airUpN": 21.011734601408047,
+          "thrustUpN": -0.029983697923942277,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.3905236807091903,
+          "airPitchNm": -0.11505968687099645,
+          "thrustPitchNm": 0.020013635910894306,
+          "wheelPitchNm": 0.09504023792664157,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.22746864458218705,
+            "rudderDeg": -0.3087946809411386,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.46749399018889354,
+              "gapM": -0.0002208829801801926
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.4709550427966114,
+              "gapM": -0.00022234257572148475
+            },
+            {
+              "id": "nose",
+              "normalN": 0.45202157555941563,
+              "gapM": -0.0004970929480682673
+            }
+          ]
+        }
+      ],
+      "parked": {
+        "timeS": 0,
+        "distanceM": 0,
+        "airspeedMs": 0.1,
+        "pitchDeg": -0.4177743215900664,
+        "bankDeg": 0,
+        "headingDeg": 0,
+        "alphaDeg": 0,
+        "pitchRateDegS": 0,
+        "verticalSpeedMs": 0,
+        "airUpN": -4.542737332419794e-22,
+        "thrustUpN": 0,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -22.372274584193296,
+        "airPitchNm": -1.0658597083544445e-20,
+        "thrustPitchNm": 0,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "main-right",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "nose",
+            "normalN": 3.7896851275097787,
+            "gapM": -0.0040000000000000036
+          }
+        ]
+      },
+      "lastGround": {
+        "timeS": 2.930000000000146,
+        "distanceM": 17.85844943683389,
+        "airspeedMs": 11.000605088219714,
+        "pitchDeg": -0.4505894841578863,
+        "bankDeg": 0.00019264086001168006,
+        "headingDeg": 0.041484018624197844,
+        "alphaDeg": -0.4544885346191986,
+        "pitchRateDegS": 0.0016153376769686338,
+        "verticalSpeedMs": 0.0007482359157905459,
+        "airUpN": 21.179003313676805,
+        "thrustUpN": -0.029897106563787752,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2231683770802775,
+        "airPitchNm": -0.11587783013811546,
+        "thrustPitchNm": 0.01995880430288873,
+        "wheelPitchNm": 0.0959056555551263,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.22603046679649383,
+          "rudderDeg": -0.3075164513552423,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.3981881949381998,
+            "gapM": -0.00019101830715687051
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.40166808029318446,
+            "gapM": -0.00019249763701348344
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4232480072676591,
+            "gapM": -0.0004666769283500072
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 9.159999999999703,
+        "distanceM": 80.58659235001413,
+        "airspeedMs": 6.904346685033843,
+        "pitchDeg": 32.911291887413896,
+        "bankDeg": -0.15407732380544042,
+        "headingDeg": -0.009867595474809273,
+        "alphaDeg": 5.917779890862449,
+        "pitchRateDegS": -3.8588428665734718,
+        "verticalSpeedMs": 3.1338408767320707,
+        "airUpN": 14.5836235395758,
+        "thrustUpN": 5.0855162893798065,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -2.703134755237688,
+        "airPitchNm": -0.0785307249205801,
+        "thrustPitchNm": 0.04913859615275508,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -3.372537612915039,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0.4
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 21.44979901008529
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 21.45079234469834
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 21.714037119420105
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.975500000000161,
+            2.976000000000161
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            3.0610000000001896,
+            3.0615000000001897
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            3.0610000000001896,
+            3.0615000000001897
+          ]
+        }
+      ],
+      "sustained": null,
+      "clearance": null,
+      "siteStatus": "invalid",
+      "pathReasons": [
+        "Rotation left fully calibrated aerodynamic conditions.",
+        "Centreline position/speed did not settle within the existing path gates.",
+        "Site invalid."
+      ],
+      "minimumGroundGeometryM": 0.013824039864349658,
+      "obstacleMarginM": null,
+      "obstaclePassedS": null,
+      "end": {
+        "timeS": 9.159999999999703,
+        "positionWorldM": [
+          80.58659235001413,
+          -0.15641135427684333,
+          -21.644874627812545
+        ],
+        "velocityWorldMs": [
+          6.151923630237568,
+          -0.04633293201972051,
+          -3.1338408767320707
+        ],
+        "orientationBodyToWorld": [
+          0.9590384730597755,
+          -0.0012651101494866063,
+          0.28327286792997913,
+          0.000298298858002345
+        ],
+        "angularVelocityBodyRadS": [
+          -0.04894711409713083,
+          -0.06734951333880332,
+          0.009603033072878214
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "wind": -0.1,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "rollPassed": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "atRotation": {
+        "timeS": 2.929999999999736,
+        "distanceM": 17.858449649659956,
+        "airspeedMs": 11.000605117938138,
+        "pitchDeg": -0.45058948012849437,
+        "bankDeg": 0.00019217663924097112,
+        "headingDeg": 0.041498952973038614,
+        "alphaDeg": -0.4544885256226801,
+        "pitchRateDegS": 0.0016152133696362965,
+        "verticalSpeedMs": 0.0007482357795560908,
+        "airUpN": 21.179003474654753,
+        "thrustUpN": -0.02989710623684869,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2231682157753916,
+        "airPitchNm": -0.11587782698503646,
+        "thrustPitchNm": 0.019958804263107456,
+        "wheelPitchNm": 0.0959056540526546,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.22603018330729474,
+          "rudderDeg": -0.30751637111799307,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.3981919101746525,
+            "gapM": -0.00019102005838464442
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.40166421509005945,
+            "gapM": -0.0001924958233918972
+          },
+          {
+            "id": "nose",
+            "normalN": 0.42324797073589143,
+            "gapM": -0.0004666768633955487
+          }
+        ]
+      },
+      "rotationEstablished": null,
+      "peakSupportedRotation": {
+        "timeS": 3.0409999999996744,
+        "distanceM": 19.08500497918486,
+        "airspeedMs": 11.088697628712415,
+        "pitchDeg": 0.133983349835541,
+        "bankDeg": 0.0008731432081888785,
+        "headingDeg": 0.03361766426642301,
+        "alphaDeg": 0.010770110660432404,
+        "pitchRateDegS": 9.67767867139134,
+        "verticalSpeedMs": 0.023843458288321483,
+        "airUpN": 22.80418440039149,
+        "thrustUpN": 0.005807690281672328,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.43771750647986707,
+        "airPitchNm": 0.07025157144882202,
+        "thrustPitchNm": 0.013038719654934377,
+        "wheelPitchNm": -0.00006004270241745741,
+        "controls": {
+          "elevatorDeg": -0.4923879028229684,
+          "aileronDeg": 0.19563147907403622,
+          "rudderDeg": -0.30656848662178104,
+          "throttle": 0.11340000000000021
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": -0.0002672625614839885
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.0006991059869593252,
+            "gapM": -0.0002739678016330793
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.004351830512218741
+          }
+        ]
+      },
+      "mainWheelsLoaded": true,
+      "allWheelsLoaded": true,
+      "mainWheelsHeld": true,
+      "fullWheelSequence": false,
+      "limitsOk": true,
+      "commandsUnsaturated": true,
+      "calibratedRotation": true,
+      "firstUnloaded": null,
+      "liftoff": {
+        "timeBracketS": [
+          3.059999999999664,
+          3.0699999999996583
+        ],
+        "positionWorldM": [
+          19.406735179972305,
+          0.021028823162093698,
+          -0.18075115158202432
+        ],
+        "airspeedMs": 11.09979754436486
+      },
+      "liftoffEnergyWh": 0.15705919206525346,
+      "liftoffForces": {
+        "timeS": 3.0699999999996583,
+        "distanceM": 19.406735179972305,
+        "airspeedMs": 11.09979754436486,
+        "pitchDeg": 0.4190612155466115,
+        "bankDeg": 0.0007710622433503137,
+        "headingDeg": 0.03155933090240482,
+        "alphaDeg": 0.23493479781946258,
+        "pitchRateDegS": 9.92841525495684,
+        "verticalSpeedMs": 0.03566756570959685,
+        "airUpN": 23.72855343591146,
+        "thrustUpN": 0.015556617602911292,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.371835469321077,
+        "airPitchNm": -0.0040390815720768546,
+        "thrustPitchNm": 0.01116666573164233,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -0.5867576028404036,
+          "aileronDeg": 0.1897993605924634,
+          "rudderDeg": -0.306899017405917,
+          "throttle": 0.09599999999999986
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.0001738120536037835
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00016789087903376632
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.007181445580054624
+          }
+        ]
+      },
+      "groundSamples": [
+        {
+          "targetSpeedMs": 8,
+          "timeS": 1.690000000000148,
+          "distanceM": 5.4926082064431325,
+          "airspeedMs": 8.040387046150753,
+          "pitchDeg": -0.34377352908620806,
+          "bankDeg": 0.01504879353827753,
+          "headingDeg": 0.10271497825426608,
+          "alphaDeg": -0.3635907875544651,
+          "pitchRateDegS": 0.12471307475508255,
+          "verticalSpeedMs": 0.0027546703248858663,
+          "airUpN": 11.05701286318177,
+          "thrustUpN": -0.07721821006784943,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -11.392479931079375,
+          "airPitchNm": 0.24557797443798055,
+          "thrustPitchNm": 0.06756656483400933,
+          "wheelPitchNm": -0.3134397191418895,
+          "controls": {
+            "elevatorDeg": 0,
+            "aileronDeg": 0.604920845542154,
+            "rudderDeg": -0.438884442389554,
+            "throttle": 0.644510237441317
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 4.922492945385731,
+              "gapM": -0.002156043853410977
+            },
+            {
+              "id": "main-right",
+              "normalN": 5.047724873499393,
+              "gapM": -0.0022716082100126544
+            },
+            {
+              "id": "nose",
+              "normalN": 1.419945852216686,
+              "gapM": -0.0015938622546311232
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 9,
+          "timeS": 1.9000000000002182,
+          "distanceM": 7.286166346849919,
+          "airspeedMs": 9.003849336275334,
+          "pitchDeg": -0.3600961062777074,
+          "bankDeg": 0.0012236826850330147,
+          "headingDeg": 0.10034267330313683,
+          "alphaDeg": -0.37547251639588414,
+          "pitchRateDegS": -0.14612781826344504,
+          "verticalSpeedMs": 0.002414064764611483,
+          "airUpN": 14.075541716863967,
+          "thrustUpN": -0.06532658146119136,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -8.36205944879052,
+          "airPitchNm": 0.1704461125807955,
+          "thrustPitchNm": 0.05457029501932368,
+          "wheelPitchNm": -0.22134838636826024,
+          "controls": {
+            "elevatorDeg": 0.3852871211065789,
+            "aileronDeg": 0.4979257877581136,
+            "rudderDeg": -0.38244175833724414,
+            "throttle": 0.5185102374413169
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 3.6296569526411693,
+              "gapM": -0.0016342985807842325
+            },
+            {
+              "id": "main-right",
+              "normalN": 3.6648600954329806,
+              "gapM": -0.0016436956036071648
+            },
+            {
+              "id": "nose",
+              "normalN": 1.0602672200609524,
+              "gapM": -0.0011557804425301188
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10,
+          "timeS": 2.210000000000135,
+          "distanceM": 10.245753032064115,
+          "airspeedMs": 10.010476090607456,
+          "pitchDeg": -0.4098258292416067,
+          "bankDeg": 0.0005415096678800293,
+          "headingDeg": 0.08609041399027276,
+          "alphaDeg": -0.41941873208421504,
+          "pitchRateDegS": -0.16108809142412947,
+          "verticalSpeedMs": 0.00167500140312688,
+          "airUpN": 17.546686807576698,
+          "thrustUpN": -0.04909785582131825,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -4.874685632437917,
+          "airPitchNm": 0.009146463856219696,
+          "thrustPitchNm": 0.03603701736434941,
+          "wheelPitchNm": -0.04220024764550586,
+          "controls": {
+            "elevatorDeg": 0.794232596335361,
+            "aileronDeg": 0.34293559254711237,
+            "rudderDeg": -0.34155771506147437,
+            "throttle": 0.3325102374413167
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 2.0279458672807813,
+              "gapM": -0.000923075308922966
+            },
+            {
+              "id": "main-right",
+              "normalN": 2.0378180779067976,
+              "gapM": -0.0009272336982632523
+            },
+            {
+              "id": "nose",
+              "normalN": 0.7996414918419402,
+              "gapM": -0.000858563599983514
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.7,
+          "timeS": 2.66999999999988,
+          "distanceM": 15.035912723028606,
+          "airspeedMs": 10.710673601070388,
+          "pitchDeg": -0.4509616662184428,
+          "bankDeg": 0.0001440419661979595,
+          "headingDeg": 0.059048072827537004,
+          "alphaDeg": -0.4550365177567774,
+          "pitchRateDegS": 0.006850376446989588,
+          "verticalSpeedMs": 0.0007614531830342869,
+          "airUpN": 20.088300078233583,
+          "thrustUpN": -0.03046965455310538,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -2.314444160512817,
+          "airPitchNm": -0.11080418653882958,
+          "thrustPitchNm": 0.020324240430734105,
+          "wheelPitchNm": 0.08968283696399983,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.23606226696751442,
+            "rudderDeg": -0.3165595649416942,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.8507252225424253,
+              "gapM": -0.0003860828504140823
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.8537604212940486,
+              "gapM": -0.00038718897904277405
+            },
+            {
+              "id": "nose",
+              "normalN": 0.6095989636228404,
+              "gapM": -0.0006646729384946481
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.8,
+          "timeS": 2.7499999999998357,
+          "distanceM": 15.896338168693482,
+          "airspeedMs": 10.800945831804968,
+          "pitchDeg": -0.450799126606868,
+          "bankDeg": 0.00018296317511266573,
+          "headingDeg": 0.05387857676277578,
+          "alphaDeg": -0.45478638706244784,
+          "pitchRateDegS": -0.00015101292403984481,
+          "verticalSpeedMs": 0.000751294009178317,
+          "airUpN": 20.42492137074929,
+          "thrustUpN": -0.030286707797525916,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.9776399212415328,
+          "airPitchNm": -0.11210671523435646,
+          "thrustPitchNm": 0.020209492990291105,
+          "wheelPitchNm": 0.09189966422442247,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.23276921807305448,
+            "rudderDeg": -0.3136240685704979,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.7107233465704881,
+              "gapM": -0.00032572145518211526
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.7140644894562429,
+              "gapM": -0.00032712646801169587
+            },
+            {
+              "id": "nose",
+              "normalN": 0.5527270313167936,
+              "gapM": -0.0006030992607326258
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.9,
+          "timeS": 2.839999999999786,
+          "distanceM": 16.87290098678339,
+          "airspeedMs": 10.901366125452531,
+          "pitchDeg": -0.45074026787400845,
+          "bankDeg": 0.0001853685914484512,
+          "headingDeg": 0.047838604994897366,
+          "alphaDeg": -0.4546839423583352,
+          "pitchRateDegS": 0.0015209200401923883,
+          "verticalSpeedMs": 0.0007499855700388078,
+          "airUpN": 20.80234084936508,
+          "thrustUpN": -0.03009302179860713,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.6000267566268214,
+          "airPitchNm": -0.11401668076906457,
+          "thrustPitchNm": 0.02008287368549361,
+          "wheelPitchNm": 0.09398440324192067,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.22930549076148443,
+            "rudderDeg": -0.3104632646608066,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.5542677712626594,
+              "gapM": -0.0002582653299733617
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.5576349650256663,
+              "gapM": -0.00025968881451404746
+            },
+            {
+              "id": "nose",
+              "normalN": 0.4881024510454661,
+              "gapM": -0.0005351592645859715
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.95,
+          "timeS": 2.889999999999758,
+          "distanceM": 17.41932544628752,
+          "airspeedMs": 10.956643306398583,
+          "pitchDeg": -0.45065646445911506,
+          "bankDeg": 0.00018960683693800557,
+          "headingDeg": 0.04435879864442345,
+          "alphaDeg": -0.4545763093751452,
+          "pitchRateDegS": 0.0017227416096834431,
+          "verticalSpeedMs": 0.0007492260574830009,
+          "airUpN": 21.011734775559972,
+          "thrustUpN": -0.029983697339692826,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.3905235059730146,
+          "airPitchNm": -0.11505969107810424,
+          "thrustPitchNm": 0.020013635871665172,
+          "wheelPitchNm": 0.09504021606724358,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.22746840305891552,
+            "rudderDeg": -0.3087946533462855,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.4674976950924904,
+              "gapM": -0.00022088473717260526
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.4709512068940091,
+              "gapM": -0.00022234076811175618
+            },
+            {
+              "id": "nose",
+              "normalN": 0.45202149126478863,
+              "gapM": -0.0004970928565906363
+            }
+          ]
+        }
+      ],
+      "parked": {
+        "timeS": 0,
+        "distanceM": 0,
+        "airspeedMs": 0.1,
+        "pitchDeg": -0.4177743215900664,
+        "bankDeg": 0,
+        "headingDeg": 0,
+        "alphaDeg": 0,
+        "pitchRateDegS": 0,
+        "verticalSpeedMs": 0,
+        "airUpN": -4.542737332419794e-22,
+        "thrustUpN": 0,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -22.372274584193296,
+        "airPitchNm": -1.0658597083544445e-20,
+        "thrustPitchNm": 0,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "main-right",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "nose",
+            "normalN": 3.7896851275097787,
+            "gapM": -0.0040000000000000036
+          }
+        ]
+      },
+      "lastGround": {
+        "timeS": 2.929999999999736,
+        "distanceM": 17.858449649659956,
+        "airspeedMs": 11.000605117938138,
+        "pitchDeg": -0.45058948012849437,
+        "bankDeg": 0.00019217663924097112,
+        "headingDeg": 0.041498952973038614,
+        "alphaDeg": -0.4544885256226801,
+        "pitchRateDegS": 0.0016152133696362965,
+        "verticalSpeedMs": 0.0007482357795560908,
+        "airUpN": 21.179003474654753,
+        "thrustUpN": -0.02989710623684869,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2231682157753916,
+        "airPitchNm": -0.11587782698503646,
+        "thrustPitchNm": 0.019958804263107456,
+        "wheelPitchNm": 0.0959056540526546,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.22603018330729474,
+          "rudderDeg": -0.30751637111799307,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.3981919101746525,
+            "gapM": -0.00019102005838464442
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.40166421509005945,
+            "gapM": -0.0001924958233918972
+          },
+          {
+            "id": "nose",
+            "normalN": 0.42324797073589143,
+            "gapM": -0.0004666768633955487
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 9.160000000001327,
+        "distanceM": 80.58673676769308,
+        "airspeedMs": 6.904396746904605,
+        "pitchDeg": 32.91103664928867,
+        "bankDeg": -0.15383943155997035,
+        "headingDeg": -0.009906777002020181,
+        "alphaDeg": 5.917701431396882,
+        "pitchRateDegS": -3.858596318649112,
+        "verticalSpeedMs": 3.133844332641806,
+        "airUpN": 14.583789427629128,
+        "thrustUpN": 5.085468889817356,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -2.703016266746811,
+        "airPitchNm": -0.07854209032918957,
+        "thrustPitchNm": 0.0491384763776818,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -3.3724727630615234,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0.4
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 21.449777257540763
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 21.450769061328618
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 21.71401281485298
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.9754999999997107,
+            2.9757499999997106
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            3.0609999999996633,
+            3.061249999999663
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            3.061249999999663,
+            3.061499999999663
+          ]
+        }
+      ],
+      "sustained": null,
+      "clearance": null,
+      "siteStatus": "invalid",
+      "pathReasons": [
+        "Rotation left fully calibrated aerodynamic conditions.",
+        "Centreline position/speed did not settle within the existing path gates.",
+        "Site invalid."
+      ],
+      "minimumGroundGeometryM": 0.013824040042249242,
+      "obstacleMarginM": null,
+      "obstaclePassedS": null,
+      "end": {
+        "timeS": 9.160000000001327,
+        "positionWorldM": [
+          80.58673676769308,
+          -0.15627425085921154,
+          -21.644852248031963
+        ],
+        "velocityWorldMs": [
+          6.151977433582578,
+          -0.046261800119268115,
+          -3.133844332641806
+        ],
+        "orientationBodyToWorld": [
+          0.9590391067372349,
+          -0.0012630233583278785,
+          0.28327073284370996,
+          0.0002973799431650591
+        ],
+        "angularVelocityBodyRadS": [
+          -0.048950223003290175,
+          -0.06734521026575928,
+          0.009610342735298275
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "wind": 0.1,
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "rollPassed": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "atRotation": {
+        "timeS": 2.930000000000146,
+        "distanceM": 17.857990132488634,
+        "airspeedMs": 11.000670403235887,
+        "pitchDeg": -0.4505922576786159,
+        "bankDeg": -0.0005286385124391855,
+        "headingDeg": -0.20500262492297447,
+        "alphaDeg": -0.45449424577442354,
+        "pitchRateDegS": 0.0016167748816853765,
+        "verticalSpeedMs": 0.0007482119430625927,
+        "airUpN": 21.180453818222617,
+        "thrustUpN": -0.029897173923532132,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2217179398942122,
+        "airPitchNm": -0.11589626463884008,
+        "thrustPitchNm": 0.019958726421380055,
+        "wheelPitchNm": 0.09592408771919735,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.12265850047499016,
+          "rudderDeg": 0.31755245955869,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.40403444964684276,
+            "gapM": -0.0001935241072502647
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.3946004297039204,
+            "gapM": -0.00018946458044760695
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4230204477967423,
+            "gapM": -0.00046643653624975356
+          }
+        ]
+      },
+      "rotationEstablished": null,
+      "peakSupportedRotation": {
+        "timeS": 3.0405000000001827,
+        "distanceM": 19.07896988954583,
+        "airspeedMs": 11.088521477347058,
+        "pitchDeg": 0.12915840352189537,
+        "bankDeg": -0.0008361471052978309,
+        "headingDeg": -0.19145792836818434,
+        "alphaDeg": 0.006437259511249143,
+        "pitchRateDegS": 9.667276894354856,
+        "verticalSpeedMs": 0.023747902312335117,
+        "airUpN": 22.76741021759776,
+        "thrustUpN": 0.00561226401349009,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.40074789741795414,
+        "airPitchNm": 0.08845669410813047,
+        "thrustPitchNm": 0.013070666341084473,
+        "wheelPitchNm": -0.0018518860190716356,
+        "controls": {
+          "elevatorDeg": -0.514751201939458,
+          "aileronDeg": 0.0929622789329477,
+          "rudderDeg": 0.3102445842310445,
+          "throttle": 0.11369999999999977
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.01646482732615062,
+            "gapM": -0.0002787596279179294
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.005094006285687125,
+            "gapM": -0.00027233849542487865
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.004306476039834334
+          }
+        ]
+      },
+      "mainWheelsLoaded": true,
+      "allWheelsLoaded": true,
+      "mainWheelsHeld": true,
+      "fullWheelSequence": false,
+      "limitsOk": true,
+      "commandsUnsaturated": true,
+      "calibratedRotation": true,
+      "firstUnloaded": null,
+      "liftoff": {
+        "timeBracketS": [
+          3.0600000000001892,
+          3.0700000000001926
+        ],
+        "positionWorldM": [
+          19.406235944447975,
+          -0.0795350230212088,
+          -0.1807514739310014
+        ],
+        "airspeedMs": 11.099859681102608
+      },
+      "liftoffEnergyWh": 0.15705470962187762,
+      "liftoffForces": {
+        "timeS": 3.0700000000001926,
+        "distanceM": 19.406235944447975,
+        "airspeedMs": 11.099859681102608,
+        "pitchDeg": 0.419071314096684,
+        "bankDeg": -0.0005309809285463854,
+        "headingDeg": -0.18775916838447493,
+        "alphaDeg": 0.2349226481295534,
+        "pitchRateDegS": 9.92840888303157,
+        "verticalSpeedMs": 0.03567248033897997,
+        "airUpN": 23.728900499739566,
+        "thrustUpN": 0.015556927981691525,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.3721828435279626,
+        "airPitchNm": -0.0040252084433510206,
+        "thrustPitchNm": 0.011166619435296657,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -0.5867823735392323,
+          "aileronDeg": 0.08668828753602106,
+          "rudderDeg": 0.3093759296133338,
+          "throttle": 0.09599999999999986
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.00016912117304082597
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00017319870477630617
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.007181838647451505
+          }
+        ]
+      },
+      "groundSamples": [
+        {
+          "targetSpeedMs": 8,
+          "timeS": 1.6899999999998694,
+          "distanceM": 5.49252519693329,
+          "airspeedMs": 8.040642868375347,
+          "pitchDeg": -0.34384398802242644,
+          "bankDeg": 0.013483106605169725,
+          "headingDeg": -0.31815426653139994,
+          "alphaDeg": -0.3632697484822885,
+          "pitchRateDegS": 0.12447539632589526,
+          "verticalSpeedMs": 0.0027495319763213293,
+          "airUpN": 11.060897949864113,
+          "thrustUpN": -0.07723016443027798,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -11.38860679875946,
+          "airPitchNm": 0.2454180052821017,
+          "thrustPitchNm": 0.06756317759035602,
+          "wheelPitchNm": -0.3131734533055143,
+          "controls": {
+            "elevatorDeg": 0,
+            "aileronDeg": 0.47495787130708084,
+            "rudderDeg": 0.44002484544782566,
+            "throttle": 0.6444770481862477
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 4.931301387761737,
+              "gapM": -0.0021611355400922294
+            },
+            {
+              "id": "main-right",
+              "normalN": 5.0352256418645025,
+              "gapM": -0.002264676500229046
+            },
+            {
+              "id": "nose",
+              "normalN": 1.4197995659217362,
+              "gapM": -0.001593532509870238
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 9,
+          "timeS": 1.8999999999998463,
+          "distanceM": 7.28602926580416,
+          "airspeedMs": 9.004055483274172,
+          "pitchDeg": -0.3601117501218434,
+          "bankDeg": 0.0014848998205147295,
+          "headingDeg": -0.3092299958692887,
+          "alphaDeg": -0.37545783095016,
+          "pitchRateDegS": -0.14631278454876095,
+          "verticalSpeedMs": 0.002414080530989868,
+          "airUpN": 14.078776499688306,
+          "thrustUpN": -0.06532543904693232,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -8.358823523551921,
+          "airPitchNm": 0.17035312279064238,
+          "thrustPitchNm": 0.054566970157894364,
+          "wheelPitchNm": -0.22126357012082842,
+          "controls": {
+            "elevatorDeg": 0.3853701025637143,
+            "aileronDeg": 0.3746579586876136,
+            "rudderDeg": 0.3960927732127929,
+            "throttle": 0.5184770481862476
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 3.6294309768706126,
+              "gapM": -0.001632694086557862
+            },
+            {
+              "id": "main-right",
+              "normalN": 3.662257415505658,
+              "gapM": -0.0016440970733364868
+            },
+            {
+              "id": "nose",
+              "normalN": 1.059853619184224,
+              "gapM": -0.0011553099916385146
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10,
+          "timeS": 2.2099999999999054,
+          "distanceM": 10.24552609145727,
+          "airspeedMs": 10.010616925241628,
+          "pitchDeg": -0.4098506076926166,
+          "bankDeg": 0.00014203124247216996,
+          "headingDeg": -0.28203009329575207,
+          "alphaDeg": -0.4194335443971814,
+          "pitchRateDegS": -0.16104281623966465,
+          "verticalSpeedMs": 0.0016744780390539232,
+          "airUpN": 17.548995992886162,
+          "thrustUpN": -0.049096322584935057,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -4.872374913892067,
+          "airPitchNm": 0.009079690796823622,
+          "thrustPitchNm": 0.036033713399415926,
+          "wheelPitchNm": -0.0421111814651077,
+          "controls": {
+            "elevatorDeg": 0.7942899079898567,
+            "aileronDeg": 0.23204069382815798,
+            "rudderDeg": 0.35315384474623446,
+            "throttle": 0.33247704818624746
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 2.0307226661116644,
+              "gapM": -0.0009241472649635374
+            },
+            {
+              "id": "main-right",
+              "normalN": 2.032967010150807,
+              "gapM": -0.0009252379586997539
+            },
+            {
+              "id": "nose",
+              "normalN": 0.7994058644389826,
+              "gapM": -0.0008583092970586015
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.7,
+          "timeS": 2.670000000000059,
+          "distanceM": 15.035533361166804,
+          "airspeedMs": 10.710743488468458,
+          "pitchDeg": -0.45096478249731825,
+          "bankDeg": -0.0004900535011340277,
+          "headingDeg": -0.2348446193472094,
+          "alphaDeg": -0.4550426982286983,
+          "pitchRateDegS": 0.006848037541584621,
+          "verticalSpeedMs": 0.0007614244286091275,
+          "airUpN": 20.08979609340673,
+          "thrustUpN": -0.030469733629395392,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -2.312948224415962,
+          "airPitchNm": -0.11082439995873816,
+          "thrustPitchNm": 0.020324152734141444,
+          "wheelPitchNm": 0.08970279420831305,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.13121232918917186,
+            "rudderDeg": 0.32684481637281876,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.855850082345785,
+              "gapM": -0.0003882451864043457
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.8473736016680634,
+              "gapM": -0.0003844819622464135
+            },
+            {
+              "id": "nose",
+              "normalN": 0.6093666654596398,
+              "gapM": -0.000664426705775073
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.8,
+          "timeS": 2.7500000000000857,
+          "distanceM": 15.895933293474105,
+          "airspeedMs": 10.801014369113291,
+          "pitchDeg": -0.4508023637178662,
+          "bankDeg": -0.0004807952642253941,
+          "headingDeg": -0.22604797951551836,
+          "alphaDeg": -0.454792189708152,
+          "pitchRateDegS": -0.0001515060461115454,
+          "verticalSpeedMs": 0.0007512596180612955,
+          "airUpN": 20.426401656297337,
+          "thrustUpN": -0.03028679796187259,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.9761597258578298,
+          "airPitchNm": -0.11212651286657566,
+          "thrustPitchNm": 0.020209408037208408,
+          "wheelPitchNm": 0.09191977201554875,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.12847538860251306,
+            "rudderDeg": 0.3237387115842871,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.7161099726307332,
+              "gapM": -0.0003280001669206667
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.7074284293895147,
+              "gapM": -0.00032430803863356394
+            },
+            {
+              "id": "nose",
+              "normalN": 0.552497870108459,
+              "gapM": -0.0006028565218923199
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.9,
+          "timeS": 2.8400000000001158,
+          "distanceM": 16.87246831167699,
+          "airspeedMs": 10.901433080743836,
+          "pitchDeg": -0.45074330525462253,
+          "bankDeg": -0.0005128415031885287,
+          "headingDeg": -0.21578008088123907,
+          "alphaDeg": -0.45468982379957584,
+          "pitchRateDegS": 0.0015233009495510008,
+          "verticalSpeedMs": 0.0007499554848598383,
+          "airUpN": 20.803804556907785,
+          "thrustUpN": -0.030093102317964523,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.5985631296034732,
+          "airPitchNm": -0.11403582496491053,
+          "thrustPitchNm": 0.020082792092775578,
+          "wheelPitchNm": 0.09400358875815096,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.12552963251681384,
+            "rudderDeg": 0.3204925464692594,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.559966634644199,
+              "gapM": -0.0002606796952177304
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.5507023252054243,
+              "gapM": -0.0002567414770676124
+            },
+            {
+              "id": "nose",
+              "normalN": 0.48787427911988485,
+              "gapM": -0.0005349182251793982
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.95,
+          "timeS": 2.8900000000001325,
+          "distanceM": 17.41887774056066,
+          "airspeedMs": 10.956709341517263,
+          "pitchDeg": -0.4506593477638205,
+          "bankDeg": -0.0005242157587279605,
+          "headingDeg": -0.2098651222579727,
+          "alphaDeg": -0.4545821118942425,
+          "pitchRateDegS": 0.0017247196826413091,
+          "verticalSpeedMs": 0.0007491996420437895,
+          "airUpN": 21.013190690014884,
+          "thrustUpN": -0.029983769970680495,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.389067664149092,
+          "airPitchNm": -0.11507843505221829,
+          "thrustPitchNm": 0.02001355630738263,
+          "wheelPitchNm": 0.09505894328242818,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.12393392102472826,
+            "rudderDeg": 0.3188161853317794,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.47331253009496077,
+              "gapM": -0.00022336073639922516
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.46390992822806254,
+              "gapM": -0.00021933517289360327
+            },
+            {
+              "id": "nose",
+              "normalN": 0.45179366692429085,
+              "gapM": -0.0004968522144773724
+            }
+          ]
+        }
+      ],
+      "parked": {
+        "timeS": 0,
+        "distanceM": 0,
+        "airspeedMs": 0.1,
+        "pitchDeg": -0.4177743215900664,
+        "bankDeg": 0,
+        "headingDeg": 0,
+        "alphaDeg": 0,
+        "pitchRateDegS": 0,
+        "verticalSpeedMs": 0,
+        "airUpN": -4.538877258843489e-22,
+        "thrustUpN": 0,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -22.372274584193296,
+        "airPitchNm": -1.0665214528444869e-20,
+        "thrustPitchNm": 0,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "main-right",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "nose",
+            "normalN": 3.7896851275097787,
+            "gapM": -0.0040000000000000036
+          }
+        ]
+      },
+      "lastGround": {
+        "timeS": 2.930000000000146,
+        "distanceM": 17.857990132488634,
+        "airspeedMs": 11.000670403235887,
+        "pitchDeg": -0.4505922576786159,
+        "bankDeg": -0.0005286385124391855,
+        "headingDeg": -0.20500262492297447,
+        "alphaDeg": -0.45449424577442354,
+        "pitchRateDegS": 0.0016167748816853765,
+        "verticalSpeedMs": 0.0007482119430625927,
+        "airUpN": 21.180453818222617,
+        "thrustUpN": -0.029897173923532132,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.2217179398942122,
+        "airPitchNm": -0.11589626463884008,
+        "thrustPitchNm": 0.019958726421380055,
+        "wheelPitchNm": 0.09592408771919735,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.12265850047499016,
+          "rudderDeg": 0.31755245955869,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.40403444964684276,
+            "gapM": -0.0001935241072502647
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.3946004297039204,
+            "gapM": -0.00018946458044760695
+          },
+          {
+            "id": "nose",
+            "normalN": 0.4230204477967423,
+            "gapM": -0.00046643653624975356
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 9.18999999999974,
+        "distanceM": 80.77035110878599,
+        "airspeedMs": 6.8771116479349566,
+        "pitchDeg": 32.792065915846045,
+        "bankDeg": -0.25187759277765304,
+        "headingDeg": -0.017091613018973054,
+        "alphaDeg": 6.010405872784871,
+        "pitchRateDegS": -4.047353449600367,
+        "verticalSpeedMs": 3.098387213751585,
+        "airUpN": 14.597342785194407,
+        "thrustUpN": 5.076143144617194,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -2.698788654381694,
+        "airPitchNm": -0.07861977694719902,
+        "thrustPitchNm": 0.049206341696325276,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -3.415403366088867,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0.4
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 21.542874951325054
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 21.544500983225642
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 21.806594251778517
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.975500000000161,
+            2.976000000000161
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            3.0610000000001896,
+            3.0615000000001897
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            3.0610000000001896,
+            3.0615000000001897
+          ]
+        }
+      ],
+      "sustained": null,
+      "clearance": null,
+      "siteStatus": "invalid",
+      "pathReasons": [
+        "Rotation left fully calibrated aerodynamic conditions.",
+        "Centreline position/speed did not settle within the existing path gates.",
+        "Site invalid."
+      ],
+      "minimumGroundGeometryM": 0.01382401783008258,
+      "obstacleMarginM": null,
+      "obstaclePassedS": null,
+      "end": {
+        "timeS": 9.18999999999974,
+        "positionWorldM": [
+          80.77035110878599,
+          -0.04229867494974493,
+          -21.73832933930746
+        ],
+        "velocityWorldMs": [
+          6.139254378653385,
+          0.03506182934066651,
+          -3.098387213751585
+        ],
+        "orientationBodyToWorld": [
+          0.9593312853889535,
+          -0.0020665561991968927,
+          0.28227466471612567,
+          0.00047736658068763026
+        ],
+        "angularVelocityBodyRadS": [
+          -0.050553001147549896,
+          -0.07063964368747677,
+          -0.003023254688656118
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "wind": 0.1,
+      "steps": {
+        "maxSubstepS": 0.00025,
+        "airStepS": 0.00125
+      },
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "rollPassed": false,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "atRotation": {
+        "timeS": 2.929999999999736,
+        "distanceM": 17.857990277160788,
+        "airspeedMs": 11.000670400566028,
+        "pitchDeg": -0.4505922531148969,
+        "bankDeg": -0.0005287359315224185,
+        "headingDeg": -0.20503062577097536,
+        "alphaDeg": -0.4544942414840506,
+        "pitchRateDegS": 0.001616648937826434,
+        "verticalSpeedMs": 0.0007482118261072144,
+        "airUpN": 21.180453812627064,
+        "thrustUpN": -0.02989717362195909,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.221717945188189,
+        "airPitchNm": -0.11589625843998615,
+        "thrustPitchNm": 0.01995872642219937,
+        "wheelPitchNm": 0.09592408336832278,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.12265901690173202,
+          "rudderDeg": 0.3175531915530573,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.40403517168709163,
+            "gapM": -0.00019352448274106981
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.39459970681486556,
+            "gapM": -0.0001894642078366926
+          },
+          {
+            "id": "nose",
+            "normalN": 0.42302043761959435,
+            "gapM": -0.00046643649945582455
+          }
+        ]
+      },
+      "rotationEstablished": null,
+      "peakSupportedRotation": {
+        "timeS": 3.0407499999996745,
+        "distanceM": 19.081741951371004,
+        "airspeedMs": 11.088640864599158,
+        "pitchDeg": 0.13157535687468558,
+        "bankDeg": -0.0008365911044710781,
+        "headingDeg": -0.19145623380992888,
+        "alphaDeg": 0.008615709354133208,
+        "pitchRateDegS": 9.67269582541286,
+        "verticalSpeedMs": 0.023794313551465957,
+        "airUpN": 22.786220373065515,
+        "thrustUpN": 0.005710288486609073,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 0.4196560773588267,
+        "airPitchNm": 0.07928459762327186,
+        "thrustPitchNm": 0.013054667366693992,
+        "wheelPitchNm": -0.0006857957612468984,
+        "controls": {
+          "elevatorDeg": -0.5035058409113458,
+          "aileronDeg": 0.09296417291283739,
+          "rudderDeg": 0.3102459321851147,
+          "throttle": 0.11355000000000012
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.007984425397386752,
+            "gapM": -0.00027617512974498215
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": -0.0002697505882083562
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.004329310075235432
+          }
+        ]
+      },
+      "mainWheelsLoaded": true,
+      "allWheelsLoaded": true,
+      "mainWheelsHeld": true,
+      "fullWheelSequence": false,
+      "limitsOk": true,
+      "commandsUnsaturated": true,
+      "calibratedRotation": true,
+      "firstUnloaded": null,
+      "liftoff": {
+        "timeBracketS": [
+          3.059999999999664,
+          3.0699999999996583
+        ],
+        "positionWorldM": [
+          19.406236079575816,
+          -0.07953956803661817,
+          -0.18075147247481615
+        ],
+        "airspeedMs": 11.099859687277426
+      },
+      "liftoffEnergyWh": 0.15705470770618288,
+      "liftoffForces": {
+        "timeS": 3.0699999999996583,
+        "distanceM": 19.406236079575816,
+        "airspeedMs": 11.099859687277426,
+        "pitchDeg": 0.41906967867880435,
+        "bankDeg": -0.0005338888602072459,
+        "headingDeg": -0.18778852000993465,
+        "alphaDeg": 0.23492138787137312,
+        "pitchRateDegS": 9.928365292685106,
+        "verticalSpeedMs": 0.035672402563297845,
+        "airUpN": 23.728891080269747,
+        "thrustUpN": 0.015556867266877652,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": 1.3721733633433288,
+        "airPitchNm": -0.004020172848145631,
+        "thrustPitchNm": 0.011166619431507294,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -0.5867850033610593,
+          "aileronDeg": 0.08668703039797249,
+          "rudderDeg": 0.309376414127124,
+          "throttle": 0.09599999999999986
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 0.0001691107974172712
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 0.00017321065986830586
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 0.00718182573743642
+          }
+        ]
+      },
+      "groundSamples": [
+        {
+          "targetSpeedMs": 8,
+          "timeS": 1.690000000000148,
+          "distanceM": 5.492525376777124,
+          "airspeedMs": 8.040642917685995,
+          "pitchDeg": -0.34384398901441143,
+          "bankDeg": 0.013482166434051824,
+          "headingDeg": -0.31815714442948356,
+          "alphaDeg": -0.36326971324011675,
+          "pitchRateDegS": 0.12447541366248147,
+          "verticalSpeedMs": 0.0027495252234830637,
+          "airUpN": 11.060898256829926,
+          "thrustUpN": -0.07723016316022761,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -11.388606490523596,
+          "airPitchNm": 0.2454180048117024,
+          "thrustPitchNm": 0.06756317628436283,
+          "wheelPitchNm": -0.3131734577254232,
+          "controls": {
+            "elevatorDeg": 0,
+            "aileronDeg": 0.4749623567683601,
+            "rudderDeg": 0.4400259757274979,
+            "throttle": 0.6444770339315736
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 4.93129542993981,
+              "gapM": -0.002161139138858237
+            },
+            {
+              "id": "main-right",
+              "normalN": 5.03523236814365,
+              "gapM": -0.0022646728791293758
+            },
+            {
+              "id": "nose",
+              "normalN": 1.4197997254797023,
+              "gapM": -0.0015935325070005613
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 9,
+          "timeS": 1.9000000000002182,
+          "distanceM": 7.286029451478419,
+          "airspeedMs": 9.004055517670524,
+          "pitchDeg": -0.3601143487924799,
+          "bankDeg": 0.0014811460038523711,
+          "headingDeg": -0.30923831239232175,
+          "alphaDeg": -0.3754602934404004,
+          "pitchRateDegS": -0.14630788895921823,
+          "verticalSpeedMs": 0.0024140526045744255,
+          "airUpN": 14.078769635923006,
+          "thrustUpN": -0.06532590891116373,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -8.358830857181452,
+          "airPitchNm": 0.17035374513651794,
+          "thrustPitchNm": 0.05456696887416619,
+          "wheelPitchNm": -0.22125582283445658,
+          "controls": {
+            "elevatorDeg": 0.3853701166428266,
+            "aileronDeg": 0.3746572022364875,
+            "rudderDeg": 0.39609324773953264,
+            "throttle": 0.5184770339315735
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 3.629457812742832,
+              "gapM": -0.0016327041333434322
+            },
+            {
+              "id": "main-right",
+              "normalN": 3.6622145447147,
+              "gapM": -0.0016440782934456777
+            },
+            {
+              "id": "nose",
+              "normalN": 1.059869954160458,
+              "gapM": -0.0011553273962199295
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10,
+          "timeS": 2.210000000000135,
+          "distanceM": 10.245526275092631,
+          "airspeedMs": 10.01061694422171,
+          "pitchDeg": -0.4098441429511663,
+          "bankDeg": 0.0001397285357395754,
+          "headingDeg": -0.28204691032342044,
+          "alphaDeg": -0.4194274741140453,
+          "pitchRateDegS": -0.16107535714571858,
+          "verticalSpeedMs": 0.00167454293855181,
+          "airUpN": 17.549016127399817,
+          "thrustUpN": -0.04909554634126734,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -4.872354003134745,
+          "airPitchNm": 0.009078695439789399,
+          "thrustPitchNm": 0.036033712048596275,
+          "wheelPitchNm": -0.04212878067759083,
+          "controls": {
+            "elevatorDeg": 0.7942899156495237,
+            "aileronDeg": 0.23204316630224922,
+            "rudderDeg": 0.353154506554308,
+            "throttle": 0.33247703393157335
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 2.0307550956622666,
+              "gapM": -0.0009241653334536026
+            },
+            {
+              "id": "main-right",
+              "normalN": 2.0329639065679674,
+              "gapM": -0.0009252383441248901
+            },
+            {
+              "id": "nose",
+              "normalN": 0.7993673129752703,
+              "gapM": -0.0008582643636853016
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.7,
+          "timeS": 2.66999999999988,
+          "distanceM": 15.035533523558144,
+          "airspeedMs": 10.710743481410123,
+          "pitchDeg": -0.4509645344183403,
+          "bankDeg": -0.0004899126054244967,
+          "headingDeg": -0.2348698810641319,
+          "alphaDeg": -0.4550424225909658,
+          "pitchRateDegS": 0.006840677679913401,
+          "verticalSpeedMs": 0.0007614195251857928,
+          "airUpN": 20.089796840928138,
+          "thrustUpN": -0.03046971687861539,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -2.312947460143775,
+          "airPitchNm": -0.1108241218674366,
+          "thrustPitchNm": 0.020324152741141233,
+          "wheelPitchNm": 0.08970262871146192,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.13121226148294796,
+            "rudderDeg": 0.3268453431318066,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.8558497295307788,
+              "gapM": -0.0003882446823577079
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.8473734484906181,
+              "gapM": -0.0003844825401674856
+            },
+            {
+              "id": "nose",
+              "normalN": 0.6093661270208609,
+              "gapM": -0.0006644246643557339
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.8,
+          "timeS": 2.7499999999998357,
+          "distanceM": 15.895933450430961,
+          "airspeedMs": 10.801014364004605,
+          "pitchDeg": -0.45080242807243315,
+          "bankDeg": -0.00048090586101609485,
+          "headingDeg": -0.2260741705311654,
+          "alphaDeg": -0.45479224649505257,
+          "pitchRateDegS": -0.00015177362703920348,
+          "verticalSpeedMs": 0.0007512579989738517,
+          "airUpN": 20.42640138244751,
+          "thrustUpN": -0.030286802291933448,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.9761600040377196,
+          "airPitchNm": -0.11212646665342281,
+          "thrustPitchNm": 0.02020940804157215,
+          "wheelPitchNm": 0.09191999428608517,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.12847592553873902,
+            "rudderDeg": 0.32373945242864205,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.7161106827485832,
+              "gapM": -0.0003280005364476868
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.707427614330796,
+              "gapM": -0.0003243075588645339
+            },
+            {
+              "id": "nose",
+              "normalN": 0.5524984152454055,
+              "gapM": -0.0006028570059211646
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.9,
+          "timeS": 2.839999999999786,
+          "distanceM": 16.87246846250029,
+          "airspeedMs": 10.901433076922572,
+          "pitchDeg": -0.45074330712872923,
+          "bankDeg": -0.0005129092079275161,
+          "headingDeg": -0.21580721908535005,
+          "alphaDeg": -0.454689829674489,
+          "pitchRateDegS": 0.0015238238828291497,
+          "verticalSpeedMs": 0.0007499561288362278,
+          "airUpN": 20.803804532413565,
+          "thrustUpN": -0.030093102446699844,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.5985631542264294,
+          "airPitchNm": -0.1140358508997301,
+          "thrustPitchNm": 0.02008279209518899,
+          "wheelPitchNm": 0.09400355086888192,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.1255302691138997,
+            "rudderDeg": 0.32049332187584717,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.5599669491726849,
+              "gapM": -0.0002606799677797311
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.5507020813218808,
+              "gapM": -0.0002567412297106164
+            },
+            {
+              "id": "nose",
+              "normalN": 0.4878741994153965,
+              "gapM": -0.0005349182534828412
+            }
+          ]
+        },
+        {
+          "targetSpeedMs": 10.95,
+          "timeS": 2.889999999999758,
+          "distanceM": 17.41887788796743,
+          "airspeedMs": 10.956709338357566,
+          "pitchDeg": -0.450659339235871,
+          "bankDeg": -0.0005242915314120508,
+          "headingDeg": -0.20989274851075587,
+          "alphaDeg": -0.4545821045637284,
+          "pitchRateDegS": 0.0017246908054654685,
+          "verticalSpeedMs": 0.0007491997396763119,
+          "airUpN": 21.013190699196816,
+          "thrustUpN": -0.029983769405569325,
+          "weightN": 22.372274584193296,
+          "upMinusWeightN": -1.389067654402048,
+          "airPitchNm": -0.11507843613610431,
+          "thrustPitchNm": 0.020013556308896587,
+          "wheelPitchNm": 0.09505891855397465,
+          "controls": {
+            "elevatorDeg": 1,
+            "aileronDeg": 0.12393446577673164,
+            "rudderDeg": 0.31881693510616077,
+            "throttle": 0.17999999999999994
+          },
+          "wheels": [
+            {
+              "id": "main-left",
+              "normalN": 0.4733130408807039,
+              "gapM": -0.0002233610345946102
+            },
+            {
+              "id": "main-right",
+              "normalN": 0.46390943426327264,
+              "gapM": -0.0002193348892145508
+            },
+            {
+              "id": "nose",
+              "normalN": 0.45179360866818535,
+              "gapM": -0.0004968521502901058
+            }
+          ]
+        }
+      ],
+      "parked": {
+        "timeS": 0,
+        "distanceM": 0,
+        "airspeedMs": 0.1,
+        "pitchDeg": -0.4177743215900664,
+        "bankDeg": 0,
+        "headingDeg": 0,
+        "alphaDeg": 0,
+        "pitchRateDegS": 0,
+        "verticalSpeedMs": 0,
+        "airUpN": -4.538877258843489e-22,
+        "thrustUpN": 0,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -22.372274584193296,
+        "airPitchNm": -1.0665214528444869e-20,
+        "thrustPitchNm": 0,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": 0,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "main-right",
+            "normalN": 9.291294728341768,
+            "gapM": -0.0040000000000000036
+          },
+          {
+            "id": "nose",
+            "normalN": 3.7896851275097787,
+            "gapM": -0.0040000000000000036
+          }
+        ]
+      },
+      "lastGround": {
+        "timeS": 2.929999999999736,
+        "distanceM": 17.857990277160788,
+        "airspeedMs": 11.000670400566028,
+        "pitchDeg": -0.4505922531148969,
+        "bankDeg": -0.0005287359315224185,
+        "headingDeg": -0.20503062577097536,
+        "alphaDeg": -0.4544942414840506,
+        "pitchRateDegS": 0.001616648937826434,
+        "verticalSpeedMs": 0.0007482118261072144,
+        "airUpN": 21.180453812627064,
+        "thrustUpN": -0.02989717362195909,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -1.221717945188189,
+        "airPitchNm": -0.11589625843998615,
+        "thrustPitchNm": 0.01995872642219937,
+        "wheelPitchNm": 0.09592408336832278,
+        "controls": {
+          "elevatorDeg": 1,
+          "aileronDeg": 0.12265901690173202,
+          "rudderDeg": 0.3175531915530573,
+          "throttle": 0.17999999999999994
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0.40403517168709163,
+            "gapM": -0.00019352448274106981
+          },
+          {
+            "id": "main-right",
+            "normalN": 0.39459970681486556,
+            "gapM": -0.0001894642078366926
+          },
+          {
+            "id": "nose",
+            "normalN": 0.42302043761959435,
+            "gapM": -0.00046643649945582455
+          }
+        ]
+      },
+      "stop": {
+        "timeS": 9.190000000001257,
+        "distanceM": 80.77034224603257,
+        "airspeedMs": 6.877148787010898,
+        "pitchDeg": 32.79170181842416,
+        "bankDeg": -0.2516414241155022,
+        "headingDeg": -0.017036164242484338,
+        "alphaDeg": 6.0103752072416965,
+        "pitchRateDegS": -4.047251881287299,
+        "verticalSpeedMs": 3.098369045267998,
+        "airUpN": 14.597520707960415,
+        "thrustUpN": 5.076083700464972,
+        "weightN": 22.372274584193296,
+        "upMinusWeightN": -2.6986701757679086,
+        "airPitchNm": -0.07862032020762998,
+        "thrustPitchNm": 0.04920625081556189,
+        "wheelPitchNm": 0,
+        "controls": {
+          "elevatorDeg": -3.415403366088867,
+          "aileronDeg": 0,
+          "rudderDeg": 0,
+          "throttle": 0.4
+        },
+        "wheels": [
+          {
+            "id": "main-left",
+            "normalN": 0,
+            "gapM": 21.5428459045321
+          },
+          {
+            "id": "main-right",
+            "normalN": 0,
+            "gapM": 21.544470418472674
+          },
+          {
+            "id": "nose",
+            "normalN": 0,
+            "gapM": 21.806561893927572
+          }
+        ]
+      },
+      "lastWheelEvents": [
+        {
+          "wheel": "nose",
+          "type": "separation",
+          "timeBracketS": [
+            2.9754999999997107,
+            2.9757499999997106
+          ]
+        },
+        {
+          "wheel": "main-right",
+          "type": "separation",
+          "timeBracketS": [
+            3.0609999999996633,
+            3.061249999999663
+          ]
+        },
+        {
+          "wheel": "main-left",
+          "type": "separation",
+          "timeBracketS": [
+            3.061249999999663,
+            3.061499999999663
+          ]
+        }
+      ],
+      "sustained": null,
+      "clearance": null,
+      "siteStatus": "invalid",
+      "pathReasons": [
+        "Rotation left fully calibrated aerodynamic conditions.",
+        "Centreline position/speed did not settle within the existing path gates.",
+        "Site invalid."
+      ],
+      "minimumGroundGeometryM": 0.013824018008228356,
+      "obstacleMarginM": null,
+      "obstaclePassedS": null,
+      "end": {
+        "timeS": 9.190000000001257,
+        "positionWorldM": [
+          80.77034224603257,
+          -0.04216536117652249,
+          -21.738299728400754
+        ],
+        "velocityWorldMs": [
+          6.13930597840748,
+          0.03514013952585732,
+          -3.098369045267998
+        ],
+        "orientationBodyToWorld": [
+          0.959332186293592,
+          -0.0020647180657178115,
+          0.28227161656877364,
+          0.0004772421997928779
+        ],
+        "angularVelocityBodyRadS": [
+          -0.050556203918403396,
+          -0.07063787098599805,
+          -0.0030129246651191197
+        ]
+      },
+      "accepted": false
+    }
+  ],
+  "refinement": [
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "wind": 0,
+      "liftoffTimeS": 5.342393194496253e-13,
+      "relativeLiftoffDistance": 8.729082087780535e-9,
+      "clearanceTimeS": null,
+      "clearanceDistanceM": null,
+      "terminalPositionM": 0.00013154884971934566,
+      "terminalRateRadS": 0.000009531464245342812,
+      "obstacleTimeS": null,
+      "energyTo15mWh": null,
+      "obstacleMarginM": null,
+      "classificationAgrees": true,
+      "passed": false
+    },
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "wind": -0.1,
+      "liftoffTimeS": 5.342393194496253e-13,
+      "relativeLiftoffDistance": 1.0995501397811425e-8,
+      "clearanceTimeS": null,
+      "clearanceDistanceM": null,
+      "terminalPositionM": 0.00014441767895334578,
+      "terminalRateRadS": 0.000007309662420060259,
+      "obstacleTimeS": null,
+      "energyTo15mWh": null,
+      "obstacleMarginM": null,
+      "classificationAgrees": true,
+      "passed": false
+    },
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.18,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.04,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "wind": 0.1,
+      "liftoffTimeS": 5.342393194496253e-13,
+      "relativeLiftoffDistance": 6.963114372448707e-9,
+      "clearanceTimeS": null,
+      "clearanceDistanceM": null,
+      "terminalPositionM": 0.00013331377322244042,
+      "terminalRateRadS": 0.00001033002353699854,
+      "obstacleTimeS": null,
+      "energyTo15mWh": null,
+      "obstacleMarginM": null,
+      "classificationAgrees": true,
+      "passed": false
+    }
+  ],
+  "lowerPowerCalmScreen": [
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.1,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.01,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "atRotation": 11.003193522423672,
+      "mainWheelsAtRotationN": [
+        0.3865082587974732,
+        0.3767951654267263
+      ],
+      "peakSupportedPitchDeg": 0.17965561996869156,
+      "liftoffDistanceM": 28.673300577953363,
+      "reason": "Time limit before requested takeoff checkpoint.",
+      "accepted": false
+    },
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.12,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.01,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "atRotation": 11.005592080457305,
+      "mainWheelsAtRotationN": [
+        0.38636336509050734,
+        0.37644045000672594
+      ],
+      "peakSupportedPitchDeg": 0.16268768055194469,
+      "liftoffDistanceM": 24.301991130980355,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "accepted": false
+    },
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.1,
+        "noseShortenMm": 4,
+        "rotationThrottle": 0.01,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "atRotation": 11.000458154010833,
+      "mainWheelsAtRotationN": [
+        0.50966598289189,
+        0.5012161751837149
+      ],
+      "peakSupportedPitchDeg": 0.16288921246940233,
+      "liftoffDistanceM": 28.673938925759785,
+      "reason": "Time limit before requested takeoff checkpoint.",
+      "accepted": false
+    },
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.12,
+        "noseShortenMm": 4,
+        "rotationThrottle": 0.03,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1
+      },
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "atRotation": 11.00081568023028,
+      "mainWheelsAtRotationN": [
+        0.5131436047868226,
+        0.5039885445415713
+      ],
+      "peakSupportedPitchDeg": 0.1504550605090434,
+      "liftoffDistanceM": 24.30213891979649,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "accepted": false
+    },
+    {
+      "tune": {
+        "groundElevatorDeg": 1,
+        "lateThrottle": 0.14,
+        "noseShortenMm": 3.5,
+        "rotationThrottle": 0.014,
+        "throttleRampStartMs": 5,
+        "rotationElevatorBiasDeg": -1.2
+      },
+      "steps": {
+        "maxSubstepS": 0.0005,
+        "airStepS": 0.0025
+      },
+      "atRotation": 11.004838547461397,
+      "mainWheelsAtRotationN": [
+        0.39069770689744865,
+        0.3814007187864569
+      ],
+      "peakSupportedPitchDeg": 0.1581713830617254,
+      "liftoffDistanceM": 21.857614032383477,
+      "reason": "Rotation left fully calibrated aerodynamic conditions.",
+      "accepted": false
+    }
+  ]
+}

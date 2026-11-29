@@ -1,0 +1,1244 @@
+{
+  "schemaVersion": 1,
+  "version": "trainer-temporal-cosine-gust-1",
+  "trainer": "s215-c875",
+  "observationEndS": 15,
+  "passed": true,
+  "limits": {
+    "liftoffTimeS": 0.02,
+    "clearanceTimeS": 0.02,
+    "clearanceDistanceM": 0.05,
+    "terminalPositionM": 0.02,
+    "terminalRateRadS": 0.002
+  },
+  "cases": [
+    {
+      "id": "ground-from-right",
+      "phase": "accelerate",
+      "gustWind": {
+        "startS": 0.7,
+        "durationS": 1.2,
+        "peakWorldMs": [
+          0,
+          -0.1,
+          0
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.199999999999902,
+          "liftoffDistanceM": 10.709904018502186,
+          "clearanceTimeS": 11.800000000000013,
+          "clearanceDistanceM": 158.0261894194785,
+          "peakCrossTrackM": 0.036666877118741496,
+          "peakBankDeg": 0.2694988256106072,
+          "terminal": {
+            "timeS": 14.999999999999527,
+            "positionWorldM": [
+              206.50378210299596,
+              -0.000339863600133349,
+              -20.23589771117101
+            ],
+            "velocityWorldMs": [
+              15.070488881066074,
+              0.0006937461713381862,
+              -1.5680796277237001
+            ],
+            "orientationBodyToWorld": [
+              0.9992571354953835,
+              -0.00013502663805401393,
+              0.038537759627963734,
+              0.000003496453406778108
+            ],
+            "angularVelocityBodyRadS": [
+              0.000002961794721980874,
+              0.00031531431932113607,
+              6.498754413213857e-7
+            ]
+          },
+          "energyWh": 0.6405989709467734,
+          "settleAfterGustS": 0,
+          "activePhases": [
+            "accelerate"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8642612210630853,
+            "failure": null
+          },
+          "traceSha256": "75468ba159dbacd82181ecb9d06aff6afb23071a0b5b788e7d7bbc6817354f65",
+          "flightStateSha256": "00fe8bdf96effbcdcdfa91a662f3d57ef51947cdd43251263488c39ba4986548"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.2000000000001405,
+          "liftoffDistanceM": 10.70990424610537,
+          "clearanceTimeS": 11.800000000000916,
+          "clearanceDistanceM": 158.0261271443724,
+          "peakCrossTrackM": 0.036627098058056605,
+          "peakBankDeg": 0.26913148851172297,
+          "terminal": {
+            "timeS": 15.000000000002343,
+            "positionWorldM": [
+              206.5037298055147,
+              -0.0003393212192424239,
+              -20.236073634480338
+            ],
+            "velocityWorldMs": [
+              15.070492918639102,
+              0.0006929354716832818,
+              -1.5680779869552544
+            ],
+            "orientationBodyToWorld": [
+              0.9992571396919382,
+              -0.00013501077157609037,
+              0.038537650869542604,
+              0.0000034978965858036685
+            ],
+            "angularVelocityBodyRadS": [
+              0.0000029543089015317684,
+              0.0003155713290621214,
+              6.490144020572002e-7
+            ]
+          },
+          "energyWh": 0.6406012051028556,
+          "settleAfterGustS": 2.1826984664130578e-13,
+          "activePhases": [
+            "accelerate"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8643012786012012,
+            "failure": null
+          },
+          "traceSha256": "3ffd5986cd796ce08583b31257f0c8b16cc0f49454b87b12a8e5e809a1c56034",
+          "flightStateSha256": "a4a464fec1a41ef80211253afd639829d85512b94efb6ba43e44ae55fc40bfeb"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.384759056894836e-13,
+        "clearanceTimeS": 9.023892744153272e-13,
+        "clearanceDistanceM": 0.00006227510610301579,
+        "terminalPositionM": 0.00017592330932814093,
+        "terminalRateRadS": 2.5700974098534285e-7,
+        "passed": true
+      }
+    },
+    {
+      "id": "ground-from-left",
+      "phase": "accelerate",
+      "gustWind": {
+        "startS": 0.7,
+        "durationS": 1.2,
+        "peakWorldMs": [
+          0,
+          0.1,
+          0
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.199999999999902,
+          "liftoffDistanceM": 10.709825093887337,
+          "clearanceTimeS": 11.800000000000011,
+          "clearanceDistanceM": 158.02614334586596,
+          "peakCrossTrackM": 0.0778345230814033,
+          "peakBankDeg": 0.48362807224211846,
+          "terminal": {
+            "timeS": 14.999999999999517,
+            "positionWorldM": [
+              206.5036937254476,
+              0.0003818836661214284,
+              -20.235357917127647
+            ],
+            "velocityWorldMs": [
+              15.070477031866199,
+              -0.0010567561738434837,
+              -1.5680614485584043
+            ],
+            "orientationBodyToWorld": [
+              0.9992571593714081,
+              -0.00009616854566032213,
+              0.03853725662590488,
+              0.0000069530028123586784
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000017432304597956523,
+              0.0003176396848028636,
+              -0.0000017741748051339086
+            ]
+          },
+          "energyWh": 0.640592943455512,
+          "settleAfterGustS": 3.3100000000002354,
+          "activePhases": [
+            "accelerate"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.822957562371302,
+            "failure": null
+          },
+          "traceSha256": "ba60143ca1d5831fbc4eb82beccb545b2e4af49e74a43b63504e6a0a96574a7e",
+          "flightStateSha256": "74c688fe131bcf6e32b2aa30c42e1eeef0992c35db0ed6878f0e7c0d1187ac73"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.2000000000001405,
+          "liftoffDistanceM": 10.70982532260415,
+          "clearanceTimeS": 11.800000000000914,
+          "clearanceDistanceM": 158.02605243848316,
+          "peakCrossTrackM": 0.07786847401691012,
+          "peakBankDeg": 0.48393519128176016,
+          "terminal": {
+            "timeS": 15.000000000002307,
+            "positionWorldM": [
+              206.50364004099814,
+              0.0003824479025362525,
+              -20.235567333038627
+            ],
+            "velocityWorldMs": [
+              15.070486433828647,
+              -0.0010576590071529992,
+              -1.5680630776049505
+            ],
+            "orientationBodyToWorld": [
+              0.9992571590879519,
+              -0.00009615096246983874,
+              0.03853726401941047,
+              0.000006954568400519285
+            ],
+            "angularVelocityBodyRadS": [
+              -0.00001744010091619402,
+              0.0003179752891678073,
+              -0.0000017751580599277545
+            ]
+          },
+          "energyWh": 0.6405956811780279,
+          "settleAfterGustS": 3.3099999999997,
+          "activePhases": [
+            "accelerate"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.822923862390896,
+            "failure": null
+          },
+          "traceSha256": "63d414214988539852bb40cfd3e20afa17654360fa8b068781e590efeafb2429",
+          "flightStateSha256": "09d4270cd31f04c0547f9bdc3e91ae76ceb0d9f2cebd19393217337daa54a769"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.384759056894836e-13,
+        "clearanceTimeS": 9.023892744153272e-13,
+        "clearanceDistanceM": 0.00009090738279837751,
+        "terminalPositionM": 0.00020941591098022627,
+        "terminalRateRadS": 3.3560436494368615e-7,
+        "passed": true
+      }
+    },
+    {
+      "id": "rotation-headwind",
+      "phase": "rotate",
+      "gustWind": {
+        "startS": 1.3,
+        "durationS": 1.4,
+        "peakWorldMs": [
+          -0.2,
+          0,
+          0
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.1799999999998954,
+          "liftoffDistanceM": 10.465617410336439,
+          "clearanceTimeS": 11.790000000000008,
+          "clearanceDistanceM": 157.79088748879104,
+          "peakCrossTrackM": 0.022822912920019884,
+          "peakBankDeg": 0.1264378565724311,
+          "terminal": {
+            "timeS": 14.99999999999956,
+            "positionWorldM": [
+              206.4383329652888,
+              0.000008322603242305207,
+              -20.255236638512976
+            ],
+            "velocityWorldMs": [
+              15.074197793427766,
+              -0.0001667918439161853,
+              -1.5682567724393175
+            ],
+            "orientationBodyToWorld": [
+              0.9992577873792914,
+              -0.00011572414859605601,
+              0.038520915652843456,
+              0.000005199094018501934
+            ],
+            "angularVelocityBodyRadS": [
+              -0.0000072193495916848935,
+              0.0003207975866126493,
+              -5.554838023930863e-7
+            ]
+          },
+          "energyWh": 0.6413402904337602,
+          "settleAfterGustS": 6.88338275267597e-14,
+          "activePhases": [
+            "accelerate",
+            "rotate",
+            "airborne"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8781900269787735,
+            "failure": null
+          },
+          "traceSha256": "f6f44211181a8dfbf46151a24602baedbdba4080979a871ab0f400a65bdfcf1b",
+          "flightStateSha256": "20437f7cfc2b815a02a8eda2c29641dfbd230a9cf78c4fa83d263fbe01c7bea5"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.1800000000001516,
+          "liftoffDistanceM": 10.465617636443723,
+          "clearanceTimeS": 11.790000000000893,
+          "clearanceDistanceM": 157.79088965894678,
+          "peakCrossTrackM": 0.022842236616385906,
+          "peakBankDeg": 0.1265506727700011,
+          "terminal": {
+            "timeS": 15.000000000002283,
+            "positionWorldM": [
+              206.43833017477385,
+              0.00000889794803269293,
+              -20.255273304356948
+            ],
+            "velocityWorldMs": [
+              15.074196374421927,
+              -0.00016765783638490915,
+              -1.5682563712273772
+            ],
+            "orientationBodyToWorld": [
+              0.9992577876193292,
+              -0.00011570744015963265,
+              0.03852090947609683,
+              0.000005200613779486837
+            ],
+            "angularVelocityBodyRadS": [
+              -0.0000072267108263078786,
+              0.00032074606656902255,
+              -5.564223852986986e-7
+            ]
+          },
+          "energyWh": 0.6413408400409337,
+          "settleAfterGustS": 0,
+          "activePhases": [
+            "accelerate",
+            "rotate",
+            "airborne"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8781706718268476,
+            "failure": null
+          },
+          "traceSha256": "03fe95cc754875edf177881e7153bd444b27bfc338dbc66c4782f6f93b72ef4b",
+          "flightStateSha256": "12475d0b2df59ec18abbcd07ce6518276ab08e83fcf652f8d85800f322f5cfcd"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.5623947408348613e-13,
+        "clearanceTimeS": 8.846257060213247e-13,
+        "clearanceDistanceM": 0.000002170155738667745,
+        "terminalPositionM": 0.000036665843971661616,
+        "terminalRateRadS": 5.152004362674956e-8,
+        "passed": true
+      }
+    },
+    {
+      "id": "climb-from-right",
+      "phase": "climb",
+      "gustWind": {
+        "startS": 6.4,
+        "durationS": 1.2,
+        "peakWorldMs": [
+          0,
+          -0.18,
+          0
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.199999999999902,
+          "liftoffDistanceM": 10.70974759387989,
+          "clearanceTimeS": 11.800000000000015,
+          "clearanceDistanceM": 158.02575096390385,
+          "peakCrossTrackM": 0.023176939415730326,
+          "peakBankDeg": 0.12998329267173042,
+          "terminal": {
+            "timeS": 14.999999999999508,
+            "positionWorldM": [
+              206.5033108177515,
+              0.0028513630855065896,
+              -20.235541908918705
+            ],
+            "velocityWorldMs": [
+              15.070477957145982,
+              -0.0012682503906447985,
+              -1.5680720163823774
+            ],
+            "orientationBodyToWorld": [
+              0.999257144482815,
+              -0.0001186072232300464,
+              0.038537580486063205,
+              0.000004759983155297436
+            ],
+            "angularVelocityBodyRadS": [
+              0.000011354351508162262,
+              0.0003149491535614205,
+              0.0000017913984993492178
+            ]
+          },
+          "energyWh": 0.6405937111968372,
+          "settleAfterGustS": 5.337952302397753e-13,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8778338108086032,
+            "failure": null
+          },
+          "traceSha256": "b4c38f3c927bf8887a59b7b2880f80cb4cd47db3387d4e3d625c573a996c96f1",
+          "flightStateSha256": "7a6c4dbe585a7ff2f16b242c9e71458a11a969c1ed965c209e05d80ec8d44ace"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.2000000000001405,
+          "liftoffDistanceM": 10.709747822934546,
+          "clearanceTimeS": 11.800000000000965,
+          "clearanceDistanceM": 158.02569294152093,
+          "peakCrossTrackM": 0.023196424608022473,
+          "peakBankDeg": 0.12995927385583833,
+          "terminal": {
+            "timeS": 15.000000000002409,
+            "positionWorldM": [
+              206.50326322207255,
+              0.0028519301529900797,
+              -20.23570890568846
+            ],
+            "velocityWorldMs": [
+              15.070481200717252,
+              -0.0012691260454320594,
+              -1.568073265285231
+            ],
+            "orientationBodyToWorld": [
+              0.9992571428063493,
+              -0.00011858973216760406,
+              0.038537624009454624,
+              0.000004761573795816414
+            ],
+            "angularVelocityBodyRadS": [
+              0.000011344805475646038,
+              0.0003178640670587823,
+              0.0000017905696473911507
+            ]
+          },
+          "energyWh": 0.6405958348518147,
+          "settleAfterGustS": 0,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8778142938827447,
+            "failure": null
+          },
+          "traceSha256": "0bfdce82afb81d05e2f07c08ceb36fe7a4b9a8c666f6723b12a512e1d3eb3a1c",
+          "flightStateSha256": "b4535cde2afff2a10e9f9134c2dc06e9cdee974c15313c315fac26ee54240855"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.384759056894836e-13,
+        "clearanceTimeS": 9.50350909079134e-13,
+        "clearanceDistanceM": 0.00005802238291607864,
+        "terminalPositionM": 0.00016699676975306943,
+        "terminalRateRadS": 0.0000029149134973618126,
+        "passed": true
+      }
+    },
+    {
+      "id": "climb-from-left",
+      "phase": "climb",
+      "gustWind": {
+        "startS": 6.4,
+        "durationS": 1.2,
+        "peakWorldMs": [
+          0,
+          0.18,
+          0
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.199999999999902,
+          "liftoffDistanceM": 10.70974759387989,
+          "clearanceTimeS": 11.800000000000049,
+          "clearanceDistanceM": 158.0257461383528,
+          "peakCrossTrackM": 0.023390972719637974,
+          "peakBankDeg": 0.16621813914142533,
+          "terminal": {
+            "timeS": 14.999999999999584,
+            "positionWorldM": [
+              206.50328306371765,
+              -0.002810971373033079,
+              -20.235507639221506
+            ],
+            "velocityWorldMs": [
+              15.070478013928389,
+              0.0009107661935029868,
+              -1.568066163655139
+            ],
+            "orientationBodyToWorld": [
+              0.9992571524331196,
+              -0.00011271916929064497,
+              0.038537391886429434,
+              0.000005677490887873281
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000025749252201953468,
+              0.00031765082776729654,
+              -0.000002906660847393334
+            ]
+          },
+          "energyWh": 0.6405938535280402,
+          "settleAfterGustS": 5.266898028821743e-13,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8776035285305115,
+            "failure": null
+          },
+          "traceSha256": "4d9461bfa5241381a2aa28eabbb79ded8edb40ba943b696373bbc1967763c77e",
+          "flightStateSha256": "14015a2e45d23eb9892f3e3f1cf9362e1c5d6a66939695df6a834703781d8eea"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.2000000000001405,
+          "liftoffDistanceM": 10.709747822934546,
+          "clearanceTimeS": 11.800000000000942,
+          "clearanceDistanceM": 158.02569517516315,
+          "peakCrossTrackM": 0.023409129829826323,
+          "peakBankDeg": 0.1662421750153792,
+          "terminal": {
+            "timeS": 15.000000000002354,
+            "positionWorldM": [
+              206.50322472338223,
+              -0.0028104060484542373,
+              -20.235688646603567
+            ],
+            "velocityWorldMs": [
+              15.070475718961381,
+              0.0009098907744277793,
+              -1.5680757452064518
+            ],
+            "orientationBodyToWorld": [
+              0.9992571399505661,
+              -0.00011270217406519399,
+              0.03853771560150528,
+              0.000005679105797393686
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000025757574839547413,
+              0.00031762945074193346,
+              -0.0000029075874015736656
+            ]
+          },
+          "energyWh": 0.6405960625418885,
+          "settleAfterGustS": 0,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8775853717726263,
+            "failure": null
+          },
+          "traceSha256": "c6b0c6b099eff15331e92c065a6c4a2467bb91692dc95e24d95d4d8058b8ab21",
+          "flightStateSha256": "be5d2bca0add4d2d9db8fc641c59e72e56a9cc50ee787efd77f1cb26238c2694"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.384759056894836e-13,
+        "clearanceTimeS": 8.93507490218326e-13,
+        "clearanceDistanceM": 0.00005096318963637714,
+        "terminalPositionM": 0.0001810073820607272,
+        "terminalRateRadS": 2.1377025363083536e-8,
+        "passed": true
+      }
+    },
+    {
+      "id": "climb-updraft",
+      "phase": "climb",
+      "gustWind": {
+        "startS": 6.4,
+        "durationS": 1.2,
+        "peakWorldMs": [
+          0,
+          0,
+          -0.18
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.199999999999902,
+          "liftoffDistanceM": 10.70974759387989,
+          "clearanceTimeS": 11.78000000000003,
+          "clearanceDistanceM": 157.76560959839256,
+          "peakCrossTrackM": 0.023176939415730326,
+          "peakBankDeg": 0.12883101456433202,
+          "terminal": {
+            "timeS": 14.99999999999954,
+            "positionWorldM": [
+              206.54527050926217,
+              0.00002434401815307946,
+              -20.25213755759828
+            ],
+            "velocityWorldMs": [
+              15.067690394563618,
+              -0.00017416498726167945,
+              -1.564636309879514
+            ],
+            "orientationBodyToWorld": [
+              0.9992606974061649,
+              -0.00011566968919576173,
+              0.03844535359413748,
+              0.000005185545456457879
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000007356818137625327,
+              0.00037722293578631067,
+              -5.486521237242917e-7
+            ]
+          },
+          "energyWh": 0.639483470507203,
+          "settleAfterGustS": 5.240252676230739e-13,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8778338108086032,
+            "failure": null
+          },
+          "traceSha256": "38594a4da30ac575cc7fc359c323bb0c559ab1abe4084145ba39651cd3cf5a5a",
+          "flightStateSha256": "42e9b5dcdea43e55e86537c34bf0e91add2ed27483227b9dc5b32c1879c3ad16"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.2000000000001405,
+          "liftoffDistanceM": 10.709747822934546,
+          "clearanceTimeS": 11.780000000000973,
+          "clearanceDistanceM": 157.76554567278905,
+          "peakCrossTrackM": 0.023196424608022473,
+          "peakBankDeg": 0.1289362448896899,
+          "terminal": {
+            "timeS": 15.000000000002398,
+            "positionWorldM": [
+              206.54520891142303,
+              0.0000249307820274673,
+              -20.25232513646458
+            ],
+            "velocityWorldMs": [
+              15.067691850680973,
+              -0.0001750527217289562,
+              -1.5646441975783318
+            ],
+            "orientationBodyToWorld": [
+              0.9992606887859788,
+              -0.00011565273314668127,
+              0.03844557769770569,
+              0.0000051871187955473565
+            ],
+            "angularVelocityBodyRadS": [
+              -0.0000073647168646287654,
+              0.0003750515789580137,
+              -5.496377742218853e-7
+            ]
+          },
+          "energyWh": 0.6394858184111459,
+          "settleAfterGustS": 0,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8778142938827447,
+            "failure": null
+          },
+          "traceSha256": "0abb03467a294394f8303fd65f41af64150bca845ffae4d4f363abf3d535bcd8",
+          "flightStateSha256": "7237b75e2d8aa555eaf3f1b3e9fd62731160fefdb63f324cf8fc7d1f71f027ce"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.384759056894836e-13,
+        "clearanceTimeS": 9.43245481721533e-13,
+        "clearanceDistanceM": 0.00006392560351287102,
+        "terminalPositionM": 0.00018757886629927611,
+        "terminalRateRadS": 0.0000021713568282969754,
+        "passed": true
+      }
+    },
+    {
+      "id": "climb-downdraft",
+      "phase": "climb",
+      "gustWind": {
+        "startS": 6.4,
+        "durationS": 1.2,
+        "peakWorldMs": [
+          0,
+          0,
+          0.18
+        ]
+      },
+      "refine": true,
+      "runs": [
+        {
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.199999999999902,
+          "liftoffDistanceM": 10.70974759387989,
+          "clearanceTimeS": 11.819999999999974,
+          "clearanceDistanceM": 158.28601394312923,
+          "peakCrossTrackM": 0.023176939415730326,
+          "peakBankDeg": 0.12883101456433202,
+          "terminal": {
+            "timeS": 14.999999999999504,
+            "positionWorldM": [
+              206.46173825034805,
+              0.00001591136462221246,
+              -20.2189969095029
+            ],
+            "velocityWorldMs": [
+              15.073324250152076,
+              -0.00018330651151171422,
+              -1.5714846030658711
+            ],
+            "orientationBodyToWorld": [
+              0.9992536263213292,
+              -0.00011565530774752373,
+              0.038628705387814044,
+              0.0000052521347445930475
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000007023686676781759,
+              0.00025884294112084614,
+              -5.672560625401648e-7
+            ]
+          },
+          "energyWh": 0.6417202226943014,
+          "settleAfterGustS": 5.293543381412746e-13,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8778338108086032,
+            "failure": null
+          },
+          "traceSha256": "e25b25d1e9194f96fdf5199c3f5c0141f8262a9ced686889eb7c78f38e2155f7",
+          "flightStateSha256": "19bb238525c3865eb2dbb5785298fd865682da74488a31fe432a2794cc62e855"
+        },
+        {
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "completed": true,
+          "fullyCalibrated": true,
+          "reason": null,
+          "errors": [],
+          "pathRecovered": true,
+          "liftoffTimeS": 2.2000000000001405,
+          "liftoffDistanceM": 10.709747822934546,
+          "clearanceTimeS": 11.820000000001,
+          "clearanceDistanceM": 158.2859343795479,
+          "peakCrossTrackM": 0.023196424608022473,
+          "peakBankDeg": 0.1289362448896899,
+          "terminal": {
+            "timeS": 15.0000000000024,
+            "positionWorldM": [
+              206.46167574098078,
+              0.000016479989423984776,
+              -20.21919509442303
+            ],
+            "velocityWorldMs": [
+              15.07332857938967,
+              -0.0001841952015208787,
+              -1.5714864387539933
+            ],
+            "orientationBodyToWorld": [
+              0.9992536272332709,
+              -0.00011563784323573393,
+              0.03862868184962437,
+              0.0000052536565947873934
+            ],
+            "angularVelocityBodyRadS": [
+              -0.000007030610874882822,
+              0.00025812988881375714,
+              -5.682354096351545e-7
+            ]
+          },
+          "energyWh": 0.6417227322860305,
+          "settleAfterGustS": 0,
+          "activePhases": [
+            "climb"
+          ],
+          "site": {
+            "status": "passed",
+            "minimumLateralMarginM": 1.8778142938827447,
+            "failure": null
+          },
+          "traceSha256": "bc5305653e808b2800470a41415350ab472393e0c6978af51faff91454e33baa",
+          "flightStateSha256": "70f3b1d5d5d4a7059151fe78ccec955c23733b4633677c4856a80c25307baa4a"
+        }
+      ],
+      "refinement": {
+        "liftoffTimeS": 2.384759056894836e-13,
+        "clearanceTimeS": 1.0267342531733448e-12,
+        "clearanceDistanceM": 0.00007956358132332753,
+        "terminalPositionM": 0.00019818492013001787,
+        "terminalRateRadS": 7.130523070890036e-7,
+        "passed": true
+      }
+    }
+  ],
+  "baselines": [
+    {
+      "takeoffCrosswindMs": 0,
+      "matchesPrevious": true,
+      "run": {
+        "integration": {
+          "maxSubstepS": 0.0005,
+          "airStepS": 0.0025
+        },
+        "accepted": true,
+        "completed": true,
+        "fullyCalibrated": true,
+        "reason": null,
+        "errors": [],
+        "pathRecovered": true,
+        "liftoffTimeS": 2.199999999999902,
+        "liftoffDistanceM": 10.70974759387989,
+        "clearanceTimeS": 11.799999999999997,
+        "clearanceDistanceM": 158.02607570402546,
+        "peakCrossTrackM": 0.023176939415730326,
+        "peakBankDeg": 0.12883101456433202,
+        "terminal": {
+          "timeS": 14.999999999999515,
+          "positionWorldM": [
+            206.50367031577605,
+            0.00001999809735410838,
+            -20.235561651261328
+          ],
+          "velocityWorldMs": [
+            15.070487411559567,
+            -0.00017866019285840554,
+            -1.5680673433134331
+          ],
+          "orientationBodyToWorld": [
+            0.9992571520730319,
+            -0.00011566252764093754,
+            0.03853739256665385,
+            0.000005218871312729827
+          ],
+          "angularVelocityBodyRadS": [
+            -0.000007200066920579087,
+            0.00031801196423927815,
+            -5.579060923330033e-7
+          ]
+        },
+        "energyWh": 0.6405973911531342,
+        "settleAfterGustS": null,
+        "activePhases": [],
+        "site": {
+          "status": "passed",
+          "minimumLateralMarginM": 1.8778338108086032,
+          "failure": null
+        },
+        "traceSha256": "3389bf47b5f9b0f692a3c67528fca99a4c0ca7853a9d57b6c4765b1b20e39ef6",
+        "flightStateSha256": "3389bf47b5f9b0f692a3c67528fca99a4c0ca7853a9d57b6c4765b1b20e39ef6"
+      }
+    },
+    {
+      "takeoffCrosswindMs": -0.1,
+      "matchesPrevious": true,
+      "run": {
+        "integration": {
+          "maxSubstepS": 0.0005,
+          "airStepS": 0.0025
+        },
+        "accepted": true,
+        "completed": true,
+        "fullyCalibrated": true,
+        "reason": null,
+        "errors": [],
+        "pathRecovered": true,
+        "liftoffTimeS": 2.199999999999902,
+        "liftoffDistanceM": 10.708527183593034,
+        "clearanceTimeS": 11.800000000000043,
+        "clearanceDistanceM": 158.02178185717102,
+        "peakCrossTrackM": 0.039266369461881015,
+        "peakBankDeg": 0.2272135427344655,
+        "terminal": {
+          "timeS": 14.99999999999956,
+          "positionWorldM": [
+            206.49828247753968,
+            0.0008359654276714706,
+            -20.235819140937505
+          ],
+          "velocityWorldMs": [
+            15.070163528415874,
+            0.0008322026166184024,
+            -1.568041780366582
+          ],
+          "orientationBodyToWorld": [
+            0.9992566290349932,
+            0.0007825235066387108,
+            0.0385431699323613,
+            -0.000032220313486932024
+          ],
+          "angularVelocityBodyRadS": [
+            0.000010578756462072916,
+            0.00031605529941508787,
+            9.988383839744795e-7
+          ]
+        },
+        "energyWh": 0.640597677909239,
+        "settleAfterGustS": null,
+        "activePhases": [],
+        "site": {
+          "status": "passed",
+          "minimumLateralMarginM": 1.8616245297078209,
+          "failure": null
+        },
+        "traceSha256": "4c74ed88bcf30a7fe64de131391fbd17fd26305e415789992e794eca90c9bd42",
+        "flightStateSha256": "4c74ed88bcf30a7fe64de131391fbd17fd26305e415789992e794eca90c9bd42"
+      }
+    },
+    {
+      "takeoffCrosswindMs": 0.1,
+      "matchesPrevious": true,
+      "run": {
+        "integration": {
+          "maxSubstepS": 0.0005,
+          "airStepS": 0.0025
+        },
+        "accepted": true,
+        "completed": true,
+        "fullyCalibrated": true,
+        "reason": null,
+        "errors": [],
+        "pathRecovered": true,
+        "liftoffTimeS": 2.199999999999902,
+        "liftoffDistanceM": 10.708420438302586,
+        "clearanceTimeS": 11.800000000000045,
+        "clearanceDistanceM": 158.0212575554511,
+        "peakCrossTrackM": 0.08819027566756968,
+        "peakBankDeg": 0.4955299431946568,
+        "terminal": {
+          "timeS": 14.999999999999606,
+          "positionWorldM": [
+            206.49783549102258,
+            -0.0007346064492107145,
+            -20.237396389720665
+          ],
+          "velocityWorldMs": [
+            15.070197110913709,
+            -0.001293499677977678,
+            -1.5680671632017271
+          ],
+          "orientationBodyToWorld": [
+            0.9992563465043349,
+            -0.0010117655321287488,
+            0.0385451484082501,
+            0.00004284276325336036
+          ],
+          "angularVelocityBodyRadS": [
+            -0.000025849475306369793,
+            0.0003163527605580512,
+            -0.000002228450497075343
+          ]
+        },
+        "energyWh": 0.6406111199070375,
+        "settleAfterGustS": null,
+        "activePhases": [],
+        "site": {
+          "status": "passed",
+          "minimumLateralMarginM": 1.8126035466304227,
+          "failure": null
+        },
+        "traceSha256": "6c9336935a97acef833bcc94721d16c187aa72cea08e9e3cbaed024877a439ee",
+        "flightStateSha256": "6c9336935a97acef833bcc94721d16c187aa72cea08e9e3cbaed024877a439ee"
+      }
+    }
+  ],
+  "zeroMatches": true,
+  "stageProbe": {
+    "onlyBetweenTicks": true,
+    "differenceMs": 0.000011061002112613613,
+    "passed": true
+  },
+  "unsupported": {
+    "id": "unsupported-updraft",
+    "gustWind": {
+      "startS": 6.4,
+      "durationS": 1.2,
+      "peakWorldMs": [
+        0,
+        0,
+        -12
+      ]
+    },
+    "runs": [
+      {
+        "integration": {
+          "maxSubstepS": 0.0005,
+          "airStepS": 0.0025
+        },
+        "accepted": false,
+        "completed": false,
+        "fullyCalibrated": true,
+        "reason": "alphaDeg -4.022547929918577 outside supported [-4, 8].",
+        "errors": [],
+        "pathRecovered": false,
+        "liftoffTimeS": 2.199999999999902,
+        "liftoffDistanceM": 10.70974759387989,
+        "clearanceTimeS": null,
+        "clearanceDistanceM": null,
+        "peakCrossTrackM": 0.023176939415730326,
+        "peakBankDeg": 0.12883101456433202,
+        "terminal": {
+          "timeS": 7.150000000000433,
+          "positionWorldM": [
+            86.14390772954812,
+            0.009109672516822806,
+            -12.006457079356792
+          ],
+          "velocityWorldMs": [
+            15.941838303031535,
+            -0.004633280067308283,
+            -12.791235234972474
+          ],
+          "orientationBodyToWorld": [
+            0.9989768641035617,
+            -0.00006571319278235425,
+            0.0452241135461143,
+            -0.000014884834550282504
+          ],
+          "angularVelocityBodyRadS": [
+            0.00184025931954868,
+            0.2665509368492507,
+            -0.000119743433634593
+          ]
+        },
+        "energyWh": 0.40291746640249754,
+        "settleAfterGustS": null,
+        "activePhases": [
+          "climb"
+        ],
+        "site": {
+          "status": "incomplete",
+          "minimumLateralMarginM": 1.8778338108086032,
+          "failure": null
+        },
+        "traceSha256": "d0f689757d5b579e786fded2bdbd3807535f786429da059b74562295144042c6",
+        "flightStateSha256": "84044c4d2ca346ad6eca29de0f3a4c8399ba2c3c3ffcf81c8487bcbb7bc01220"
+      }
+    ]
+  },
+  "rejectsUnsupported": true,
+  "measuredValidation": false,
+  "aerodynamicDataSha256": [
+    "f6d98e9548ef95a67e90c6ee2125618f742d13478a5a89e0e68bf2647d54ed28",
+    "8e9a7ddbabb52b06fa7dfbea758be4c2bc55b22201d10506cfb4c4136f9104a5"
+  ],
+  "sourceSha256": {
+    "scripts/run-trainer-span-search.mjs": "b64c7eeba23fc6d46ac42efaa389a19e3187817d2b055efac0411942ba1b655b",
+    "scripts/verify-trim-trace.mjs": "9913fc0a765f3bb906e335dbcbe2cbddf2657d6d5553186429396bd5b1c20397",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/generate_trainer_span_search.py": "2f3cbb1db042d9e90aa3a03b2777c536d43f3a9b248a0fb76f8713ea2e04fcc6",
+    "simulation/generate_designs.py": "04a1c797c51c3b7e1051bc93b910968d616032ca515de9ba2a3a2ab0e7a86edf",
+    "simulation/trainer_3d_model.py": "f554ffeb151bdf1c43d3c538dc99eac7647790e49978de8407278871f74dcdf4",
+    "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4",
+    "simulation/generate_trainer_3d.py": "2efcb9b1a6e4d661da7b09b1e1a83dcf8fadf26b982e19e32c26189d7a56ec1d",
+    "simulation/generate_low_re.py": "4c1b069296d68b85fad701e18f33265288e97e4c4b3a0b385ef661e6c27aed5f",
+    "simulation/data/trainer-3d-v1.json": "bd02218baa1f87b3b44a5daa5240484917f7d5c3fbca8d1a03adcb3d766640ec",
+    "simulation/data/trainer-low-re-v1.json": "889e0d47db228f00137e774a07a3c5c9d861c0a3c93323d779b24ce3be19910c",
+    "docs/flight-climb-verification.json": "25650c37f3f3aeb1f2137fe6df435b2aa57931c929d88bcd18954c4c04bcb057",
+    "docs/flight-crosswind-takeoff-verification.json": "cd6d88c49fcb8791677fdba6ea2af16a4516efce9d9e2103ee3bba911dd67af0",
+    "docs/aircraft-flight-benchmark.json": "c33dc444bf361843e94b7c7fcadfee95500d14772fd748864a8fdf73fabca54a",
+    "dist/aircraft-data/trainer-v1.json": "a00771d3383cdc884f2a652779e5df917df93f4f708b13113506f7f25ce7c397",
+    "simulation/runtime/aircraft-clearance.js": "46ac1ea4fb03c53b85201a6968d71b6f6944f43a876a16dee514437c383e2f3c",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/calibrated-gear.js": "c51937bc8b9a7ae249de8b0796bdee36858cafc78be9035001fc6443f8854d3a",
+    "simulation/runtime/calibrated-ground.js": "dbade0253710ff58a21626818cd749be48f88c57ba94edea61683686e0043937",
+    "simulation/runtime/calm-climb.js": "c932cd1fa2dc9c06025a5b14f736da5cf3f8882bde6c2d569e51adf79172f3f8",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/climb-crosswind.js": "90afe8cd745fb8f1a748dfd0fc0d65bcc02e803eff2c7db0a089017056393d18",
+    "simulation/runtime/climb-disturbance.js": "e5999b659bc159da892735481975d87fe12500e732f67b8d4bd91caba537c778",
+    "simulation/runtime/crosswind-assessment.js": "1ff35aa8e4a8a224375d4feb9252c11b65390cf6d2d9d1bb856db055513a944d",
+    "simulation/runtime/disturbance-recovery.js": "18fbf434a95373d3362bafb167db8a4319d13fe660d4752fcbe6c80f7d7675dd",
+    "simulation/runtime/flight-actuators.js": "caaebc4a2998538bb61a72df2681039f8c5e12915e09abde4ee4b967196c123d",
+    "simulation/runtime/flight-site.js": "1879a64a75d28101e643c46bcbfbab7cc5487745bd81071f8c4a0cdf393d204c",
+    "simulation/runtime/ground-math.js": "d8b45d78a63a954232c6c8077a8fc68909f240a4502403789ad778662513848a",
+    "simulation/runtime/lateral-allocation.js": "7a332abdcc77f77bf37fba0e55d1263a085f2c9959d31ff26f05eefc2a5ddff8",
+    "simulation/runtime/low-speed-air.js": "f8cf97a9b0e644583465a981c195751faded0789a5ae53fb36f64a23a9557a7a",
+    "simulation/runtime/path-guidance.js": "ac5bb6efc910be8a483324bd49f58a8a5da291e64fff036a2bf8828fe764dc75",
+    "simulation/runtime/path-recovery.js": "e79d57c2683461e7736098c24e5c75f6d5aced9a07ef32801b6045831a6c3b50",
+    "simulation/runtime/rigid-body.js": "fa1e272336cbbea11483a5cb757fe5f52d0dac8dc03d9f80d122467a6e0f0716",
+    "simulation/runtime/trainer-3d.js": "5ff2b2adf457b4b9d022e471d7943e0c4d4800b9c448ba150624550c09ff122a",
+    "simulation/runtime/trainer-ground.js": "6d5dbdc42f8d807cc791adc2906be9922ba6136b05686fb153a90636555a200e",
+    "simulation/runtime/trainer-propulsion.js": "18d3aad88f6c89a94cf552b941ad40899f5a2580643cae460a60a2f8a752ffa2",
+    "simulation/runtime/wheel-contact.js": "289c2bb1f356af02a63f9e0e50a761108b3ba6bff2e66b5e2a60cb321876f234",
+    "simulation/runtime/wind-compensation.js": "2927b2855691174f5d99b0184bfea3fb9720fb10217984ecac98ec87b7441563",
+    "docs/trainer-span-search-results.json": "2940041a3d1314fe3b54cc78e6056172168f3200e25852a287d36e638d812bb9",
+    "docs/trainer-span-chord-search-results.json": "a2b39734925019685f3b4d8973c48ceed9cb48e0a4cc78c9fd13f3f305ea82a6",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/climb-limit-integration.mjs": "7e6bdba0d9dbb8eb0b3f7ac4b653bde40e3ac3649a87133c1e8173e72ecab495",
+    "simulation/trainer-gust.runtime.patch": "6918bff06d2377a97d44d0d4d18b879a911487c93b521755443d6f2e39afbc8d",
+    "simulation/runtime/gust-wind.js": "d65f1f63e8a5c831c78088a31ab579bf4b2c4295b2de1922b477f1b99a76a696",
+    "tests/gust-wind.test.mjs": "bdac2f4c96226ec42a9ce512a07768879224ebb1cd1431fec51ae2c9e078d2d2",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "scripts/verify-trainer-gusts.mjs": "e91c1cc11d5f702debf5b5dada41d48d8e974c15ccdaae9751587686e08fdf88",
+    "docs/trainer-climb-limit-ranking.json": "15eef29797567390ce9fc66b02093d2e72029c45396a3a055b78e7014aa10210"
+  }
+}

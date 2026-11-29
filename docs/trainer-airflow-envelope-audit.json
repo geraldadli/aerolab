@@ -1,0 +1,1747 @@
+{
+  "schemaVersion": 1,
+  "measuredValidation": false,
+  "trainer": {
+    "candidateId": "s215-c875",
+    "mainWing": "SD7037",
+    "incidenceDeltaDeg": -1,
+    "coordinateSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+    "generatorSha256": "4b3a9138df469eddee5cbdc8a16407e8acfc2b6a28ff3f08125afc7cde40072c",
+    "tables": {
+      "high": {
+        "tableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+        "holdoutSha256": "a11f8e30d6bab845a78ff19ac77eed65a09ac93ef96ccf6eee85fef4566a68bd"
+      },
+      "low": {
+        "tableSha256": "e9b38027cca78ba0895a6f0f87387a0a4661e7a664506103e3baee8cc7cde7ae",
+        "holdoutSha256": "3a6dc7551918045f8182db178cc6d519426978ff3e4eb3adb274cb809b123b36"
+      }
+    }
+  },
+  "controllers": {
+    "lateThrottle": 0.65,
+    "rotationThrottle": 0.35,
+    "elevatorAssistDeg": -0.75
+  },
+  "packageMassKg": 0.25,
+  "stationFromEmptyCgM": -0.15,
+  "lateralFromCenterlineM": 0,
+  "rotationTriggerMs": 11,
+  "minimumWholeAircraftClearanceM": 15,
+  "clearanceDistanceToleranceM": 0.05,
+  "sourceSha256": {
+    "scripts/audit-trainer-airflow.mjs": "3e0a0b3118267c08c31000e3bfa4ceb6760c0465fe150c0fbb50563cc54f5b19",
+    "scripts/verify-trainer-payload.mjs": "9ff2a01de612168310327dfd6a592c738a316dfe5c7dfadb25896cd92d7a01b7",
+    "scripts/stage-trainer-payload.mjs": "6bcfaec51339049238bc703efee3190b61841dd63cb084f8ada42c48e49489d9",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/trainer-3d.js": "5ff2b2adf457b4b9d022e471d7943e0c4d4800b9c448ba150624550c09ff122a",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/calm-climb.js": "c932cd1fa2dc9c06025a5b14f736da5cf3f8882bde6c2d569e51adf79172f3f8",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "docs/trainer-payload-right-offset-limit.json": "2f34b29d8de92956aa914fc40cfb8a2fe6addca9626a540fc57ea293d00c0b39"
+  },
+  "summary": {
+    "replayRuns": 6,
+    "passedRuns": 6,
+    "totalSamples": 9006,
+    "maxClearanceDistanceStepDifferenceM": 0.000005958215297141578,
+    "maxClearanceDistanceM": 159.76126969097518,
+    "firstUseTimeS": [
+      0.5199999999999705,
+      0.710000000000009
+    ],
+    "firstFullTimeS": [
+      0.5299999999999694,
+      0.8200000000000188
+    ],
+    "firstUseAirspeedMs": [
+      1.132417921181036,
+      1.9140266477122851
+    ],
+    "firstFullAirspeedMs": [
+      1.1696045369325778,
+      2.428465909170913
+    ],
+    "phaseSummary": {
+      "ground-roll": {
+        "samples": 1446,
+        "airspeedMs": [
+          0,
+          10.960610930795525
+        ],
+        "alphaDeg": [
+          0,
+          0.14746559224758035
+        ],
+        "regimes": {
+          "assumed-outside-calibration": 388,
+          "partly-calibrated": 46,
+          "aerosandbox-calibrated": 1012
+        },
+        "reasons": [
+          "zero or very low Reynolds number",
+          "low-Re transition",
+          "reverse or sideways airflow",
+          "betaDeg boundary / outside calibrated envelope"
+        ]
+      },
+      "rotation": {
+        "samples": 102,
+        "airspeedMs": [
+          11.000252218369514,
+          11.579455509859367
+        ],
+        "alphaDeg": [
+          0.12485070752648365,
+          1.0255533342783567
+        ],
+        "regimes": {
+          "assumed-outside-calibration": 0,
+          "partly-calibrated": 0,
+          "aerosandbox-calibrated": 102
+        },
+        "reasons": []
+      },
+      "liftoff": {
+        "samples": 366,
+        "airspeedMs": [
+          11.61147187679913,
+          12.77578516386811
+        ],
+        "alphaDeg": [
+          0.5319886146270923,
+          1.4374452256927477
+        ],
+        "regimes": {
+          "assumed-outside-calibration": 0,
+          "partly-calibrated": 0,
+          "aerosandbox-calibrated": 366
+        },
+        "reasons": []
+      },
+      "climb": {
+        "samples": 7092,
+        "airspeedMs": [
+          12.78864196778263,
+          15.96092516037252
+        ],
+        "alphaDeg": [
+          -1.752092404363628,
+          0.5159640687567916
+        ],
+        "regimes": {
+          "assumed-outside-calibration": 0,
+          "partly-calibrated": 0,
+          "aerosandbox-calibrated": 7092
+        },
+        "reasons": []
+      }
+    }
+  },
+  "boundaryProbes": {
+    "reynolds": [
+      {
+        "target": 19999,
+        "airspeedMs": 1.1060817408553993,
+        "alphaDeg": 0,
+        "betaDeg": 0,
+        "reynolds": 19999.000000000004,
+        "calibrationWeight": 0,
+        "regime": "assumed-outside-calibration",
+        "calibrationReason": "low-Re transition",
+        "measuredValidation": false
+      },
+      {
+        "target": 20000,
+        "airspeedMs": 1.1061370477077845,
+        "alphaDeg": 0,
+        "betaDeg": 0,
+        "reynolds": 19999.999999999996,
+        "calibrationWeight": 0,
+        "regime": "assumed-outside-calibration",
+        "calibrationReason": "low-Re transition",
+        "measuredValidation": false
+      },
+      {
+        "target": 20001,
+        "airspeedMs": 1.10619235456017,
+        "alphaDeg": 0,
+        "betaDeg": 0,
+        "reynolds": 20001,
+        "calibrationWeight": 0.000002998,
+        "regime": "partly-calibrated",
+        "calibrationReason": "low-Re transition",
+        "measuredValidation": false
+      },
+      {
+        "target": 20999,
+        "airspeedMs": 1.1613885932407886,
+        "alphaDeg": 0,
+        "betaDeg": 0,
+        "reynolds": 20998.999999999996,
+        "calibrationWeight": 0.999997002,
+        "regime": "partly-calibrated",
+        "calibrationReason": "low-Re transition",
+        "measuredValidation": false
+      },
+      {
+        "target": 21000,
+        "airspeedMs": 1.1614439000931738,
+        "alphaDeg": 0,
+        "betaDeg": 0,
+        "reynolds": 21000,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": 21001,
+        "airspeedMs": 1.1614992069455592,
+        "alphaDeg": 0,
+        "betaDeg": 0,
+        "reynolds": 21001,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      }
+    ],
+    "sideslip": [
+      {
+        "target": -2.39,
+        "airspeedMs": 2.2019153943207592,
+        "alphaDeg": 0,
+        "betaDeg": -2.39,
+        "reynolds": 39812.70492447069,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": -2.4,
+        "airspeedMs": 2.2019314680081132,
+        "alphaDeg": 0,
+        "betaDeg": -2.4,
+        "reynolds": 39812.99555188231,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": -2.4099999999999997,
+        "airspeedMs": 2.201947609005791,
+        "alphaDeg": 0,
+        "betaDeg": -2.4099999999999997,
+        "reynolds": 39813.28739632801,
+        "calibrationWeight": 0.9991759259259259,
+        "regime": "partly-calibrated",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": -2.99,
+        "airspeedMs": 2.202999044174569,
+        "alphaDeg": 0,
+        "betaDeg": -2.99,
+        "reynolds": 39832.29833481808,
+        "calibrationWeight": 0.0008240740740740388,
+        "regime": "partly-calibrated",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": -3,
+        "airspeedMs": 2.2030191611954266,
+        "alphaDeg": 0,
+        "betaDeg": -3,
+        "reynolds": 39832.66206950899,
+        "calibrationWeight": 0,
+        "regime": "assumed-outside-calibration",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": -3.01,
+        "airspeedMs": 2.203039345692719,
+        "alphaDeg": 0,
+        "betaDeg": -3.0099999999999993,
+        "reynolds": 39833.02702423742,
+        "calibrationWeight": 0,
+        "regime": "assumed-outside-calibration",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": 2.39,
+        "airspeedMs": 2.2019153943207592,
+        "alphaDeg": 0,
+        "betaDeg": 2.39,
+        "reynolds": 39812.70492447069,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": 2.4,
+        "airspeedMs": 2.2019314680081132,
+        "alphaDeg": 0,
+        "betaDeg": 2.4,
+        "reynolds": 39812.99555188231,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": 2.4099999999999997,
+        "airspeedMs": 2.201947609005791,
+        "alphaDeg": 0,
+        "betaDeg": 2.4099999999999997,
+        "reynolds": 39813.28739632801,
+        "calibrationWeight": 0.9991759259259259,
+        "regime": "partly-calibrated",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": 2.99,
+        "airspeedMs": 2.202999044174569,
+        "alphaDeg": 0,
+        "betaDeg": 2.99,
+        "reynolds": 39832.29833481808,
+        "calibrationWeight": 0.0008240740740740388,
+        "regime": "partly-calibrated",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": 3,
+        "airspeedMs": 2.2030191611954266,
+        "alphaDeg": 0,
+        "betaDeg": 3,
+        "reynolds": 39832.66206950899,
+        "calibrationWeight": 0,
+        "regime": "assumed-outside-calibration",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      },
+      {
+        "target": 3.01,
+        "airspeedMs": 2.203039345692719,
+        "alphaDeg": 0,
+        "betaDeg": 3.0099999999999993,
+        "reynolds": 39833.02702423742,
+        "calibrationWeight": 0,
+        "regime": "assumed-outside-calibration",
+        "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+        "measuredValidation": false
+      }
+    ],
+    "angleOfAttack": [
+      {
+        "target": -3.99,
+        "accepted": true,
+        "airspeedMs": 12.02915614997974,
+        "alphaDeg": -3.9899999999999998,
+        "betaDeg": 0,
+        "reynolds": 217498.4767919564,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": -4,
+        "accepted": true,
+        "airspeedMs": 12.029302776974063,
+        "alphaDeg": -4,
+        "betaDeg": 0,
+        "reynolds": 217501.12794616242,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": -4.01,
+        "accepted": false,
+        "reason": "alphaDeg -4.01 outside supported [-4, 8]."
+      },
+      {
+        "target": 7.99,
+        "accepted": true,
+        "airspeedMs": 12.117633821310804,
+        "alphaDeg": 7.990000000000001,
+        "betaDeg": 0,
+        "reynolds": 219098.23645129363,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": 8,
+        "accepted": true,
+        "airspeedMs": 12.117930870223418,
+        "alphaDeg": 8,
+        "betaDeg": 0,
+        "reynolds": 219103.6073755065,
+        "calibrationWeight": 1,
+        "regime": "aerosandbox-calibrated",
+        "calibrationReason": null,
+        "measuredValidation": false
+      },
+      {
+        "target": 8.01,
+        "accepted": false,
+        "reason": "alphaDeg 8.01 outside supported [-4, 8]."
+      }
+    ]
+  },
+  "replays": [
+    {
+      "windFrom": "calm",
+      "crosswindMs": 0,
+      "refinement": {
+        "liftoffTimeS": 2.398081733190338e-14,
+        "relativeLiftoffDistance": 1.696060604810495e-8,
+        "clearanceTimeS": 1.3393730569077889e-12,
+        "clearanceDistanceM": 0.000003321038036574464,
+        "terminalPositionM": 0.000004217167042241954,
+        "terminalRateRadS": 2.4551041020158017e-8,
+        "obstacleTimeS": 1.6697754290362354e-12,
+        "energyTo15mWh": 1.1176284087088817e-7,
+        "obstacleMarginM": 0.000006222687767731827,
+        "classificationAgrees": true,
+        "passed": true
+      },
+      "rows": [
+        {
+          "id": "aft-centerline",
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "gates": {
+            "rotation": true,
+            "calibratedRotation": true,
+            "controls": true,
+            "climb": true,
+            "obstacle": true,
+            "clearance": true,
+            "groundGeometry": true,
+            "trim": true,
+            "calmPath": true
+          },
+          "reason": null,
+          "calmPath": {
+            "settleTimeS": 0.010000000000000231,
+            "holdS": 11.809999999999441,
+            "peakCrossTrackM": 0.029610568510370913,
+            "reasons": []
+          },
+          "peakClimbDriftM": 0.02961396314908761,
+          "peakClimbBankDeg": 0.16551504711319287,
+          "rotationAirspeedMs": 11.000276440598432,
+          "pitchAtEstablishedDeg": 0.2928698705021074,
+          "mainWheelLoadsAtRotationN": [
+            2.7072366557948953,
+            2.7085007529771303
+          ],
+          "liftoffS": 2.579999999999906,
+          "liftoffDistanceM": 13.689833769467588,
+          "clearanceS": 12.209999999999525,
+          "distanceTo15mM": 159.76126636993715,
+          "energyTo15mWh": 0.5894877394640335,
+          "heightAtClearanceM": 15.004373737446569,
+          "obstaclePassedS": 12.75999999999945,
+          "obstacleMarginM": 0.4972909117604676,
+          "phaseSummary": {
+            "ground-roll": {
+              "samples": 241,
+              "timeS": [
+                0,
+                2.3999999999999737
+              ],
+              "airspeedMs": [
+                0,
+                10.960423865280706
+              ],
+              "alphaDeg": [
+                0.020648062682910747,
+                0.12452992966330159
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 52,
+                "partly-calibrated": 1,
+                "aerosandbox-calibrated": 188
+              },
+              "reasons": [
+                "zero or very low Reynolds number",
+                "low-Re transition"
+              ]
+            },
+            "rotation": {
+              "samples": 17,
+              "timeS": [
+                2.40999999999997,
+                2.5699999999999097
+              ],
+              "airspeedMs": [
+                11.000276422867993,
+                11.579288681203609
+              ],
+              "alphaDeg": [
+                0.12486724646465815,
+                1.025543947418878
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 17
+              },
+              "reasons": []
+            },
+            "liftoff": {
+              "samples": 61,
+              "timeS": [
+                2.579999999999906,
+                3.17999999999968
+              ],
+              "airspeedMs": [
+                11.611507169519717,
+                12.775644032964449
+              ],
+              "alphaDeg": [
+                0.5321728073062315,
+                1.437410559054169
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 61
+              },
+              "reasons": []
+            },
+            "climb": {
+              "samples": 1182,
+              "timeS": [
+                3.18999999999968,
+                14.99999999999912
+              ],
+              "airspeedMs": [
+                12.788655823979685,
+                15.9606837394589
+              ],
+              "alphaDeg": [
+                -1.7520540772381221,
+                0.5157811249146629
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 1182
+              },
+              "reasons": []
+            }
+          },
+          "transitions": [
+            {
+              "timeS": 0,
+              "phase": "ground-roll",
+              "airspeedMs": 0,
+              "alphaDeg": null,
+              "betaDeg": null,
+              "reynolds": 0,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "zero or very low Reynolds number",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.01,
+              "phase": "ground-roll",
+              "airspeedMs": 0.0017850785455228236,
+              "alphaDeg": 0.020648062682910747,
+              "betaDeg": -1.3268984757950135,
+              "reynolds": 32.275901963902015,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5199999999999919,
+              "phase": "ground-roll",
+              "airspeedMs": 1.132417921181036,
+              "alphaDeg": 0.08317124292627642,
+              "betaDeg": -0.008061367873031454,
+              "reynolds": 20475.182953644166,
+              "calibrationWeight": 0.46280499939864034,
+              "regime": "partly-calibrated",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5299999999999928,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1696045369325778,
+              "alphaDeg": 0.09133237070820148,
+              "betaDeg": -0.007786228053657123,
+              "reynolds": 21147.552002824876,
+              "calibrationWeight": 1,
+              "regime": "aerosandbox-calibrated",
+              "calibrationReason": null,
+              "measuredValidation": false
+            }
+          ],
+          "firstUse": {
+            "timeS": 0.5199999999999919,
+            "phase": "ground-roll",
+            "airspeedMs": 1.132417921181036,
+            "alphaDeg": 0.08317124292627642,
+            "betaDeg": -0.008061367873031454,
+            "reynolds": 20475.182953644166,
+            "calibrationWeight": 0.46280499939864034,
+            "regime": "partly-calibrated",
+            "calibrationReason": "low-Re transition",
+            "measuredValidation": false
+          },
+          "firstFull": {
+            "timeS": 0.5299999999999928,
+            "phase": "ground-roll",
+            "airspeedMs": 1.1696045369325778,
+            "alphaDeg": 0.09133237070820148,
+            "betaDeg": -0.007786228053657123,
+            "reynolds": 21147.552002824876,
+            "calibrationWeight": 1,
+            "regime": "aerosandbox-calibrated",
+            "calibrationReason": null,
+            "measuredValidation": false
+          }
+        },
+        {
+          "id": "aft-centerline",
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "gates": {
+            "rotation": true,
+            "calibratedRotation": true,
+            "controls": true,
+            "climb": true,
+            "obstacle": true,
+            "clearance": true,
+            "groundGeometry": true,
+            "trim": true,
+            "calmPath": true
+          },
+          "reason": null,
+          "calmPath": {
+            "settleTimeS": 0.010000000000001119,
+            "holdS": 11.81000000000249,
+            "peakCrossTrackM": 0.02962097497070229,
+            "reasons": []
+          },
+          "peakClimbDriftM": 0.029624372594686976,
+          "peakClimbBankDeg": 0.16562993883990734,
+          "rotationAirspeedMs": 11.000276545971955,
+          "pitchAtEstablishedDeg": 0.2928699864739148,
+          "mainWheelLoadsAtRotationN": [
+            2.7072470249713545,
+            2.7084901700193655
+          ],
+          "liftoffS": 2.57999999999993,
+          "liftoffDistanceM": 13.68983400165547,
+          "clearanceS": 12.210000000000864,
+          "distanceTo15mM": 159.76126969097518,
+          "energyTo15mWh": 0.5894876277011927,
+          "heightAtClearanceM": 15.004367260873574,
+          "obstaclePassedS": 12.760000000001119,
+          "obstacleMarginM": 0.49728468907269985,
+          "phaseSummary": {
+            "ground-roll": {
+              "samples": 241,
+              "timeS": [
+                0,
+                2.4000000000000297
+              ],
+              "airspeedMs": [
+                0,
+                10.960423970808739
+              ],
+              "alphaDeg": [
+                0.02065612511092083,
+                0.12452993409901965
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 52,
+                "partly-calibrated": 1,
+                "aerosandbox-calibrated": 188
+              },
+              "reasons": [
+                "zero or very low Reynolds number",
+                "low-Re transition"
+              ]
+            },
+            "rotation": {
+              "samples": 17,
+              "timeS": [
+                2.410000000000024,
+                2.5699999999999354
+              ],
+              "airspeedMs": [
+                11.000276528241866,
+                11.579288770887027
+              ],
+              "alphaDeg": [
+                0.12486726385630267,
+                1.025546642009929
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 17
+              },
+              "reasons": []
+            },
+            "liftoff": {
+              "samples": 61,
+              "timeS": [
+                2.57999999999993,
+                3.1799999999995974
+              ],
+              "airspeedMs": [
+                11.611507255077898,
+                12.775644960590796
+              ],
+              "alphaDeg": [
+                0.5321705774818069,
+                1.4374122949428516
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 61
+              },
+              "reasons": []
+            },
+            "climb": {
+              "samples": 1182,
+              "timeS": [
+                3.1899999999995985,
+                15.000000000002087
+              ],
+              "airspeedMs": [
+                12.788656803648255,
+                15.960683771610519
+              ],
+              "alphaDeg": [
+                -1.7520540835671568,
+                0.5157804467862157
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 1182
+              },
+              "reasons": []
+            }
+          },
+          "transitions": [
+            {
+              "timeS": 0,
+              "phase": "ground-roll",
+              "airspeedMs": 0,
+              "alphaDeg": null,
+              "betaDeg": null,
+              "reynolds": 0,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "zero or very low Reynolds number",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.010000000000000007,
+              "phase": "ground-roll",
+              "airspeedMs": 0.0017852366778313233,
+              "alphaDeg": 0.02065612511092083,
+              "betaDeg": -1.3274171399447168,
+              "reynolds": 32.2787611450284,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5199999999999705,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1324180143469214,
+              "alphaDeg": 0.08317125780633339,
+              "betaDeg": -0.008061376188826838,
+              "reynolds": 20475.18463817116,
+              "calibrationWeight": 0.4628075199646948,
+              "regime": "partly-calibrated",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5299999999999694,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1696046299598162,
+              "alphaDeg": 0.0913323965412287,
+              "betaDeg": -0.007786235115315242,
+              "reynolds": 21147.55368484499,
+              "calibrationWeight": 1,
+              "regime": "aerosandbox-calibrated",
+              "calibrationReason": null,
+              "measuredValidation": false
+            }
+          ],
+          "firstUse": {
+            "timeS": 0.5199999999999705,
+            "phase": "ground-roll",
+            "airspeedMs": 1.1324180143469214,
+            "alphaDeg": 0.08317125780633339,
+            "betaDeg": -0.008061376188826838,
+            "reynolds": 20475.18463817116,
+            "calibrationWeight": 0.4628075199646948,
+            "regime": "partly-calibrated",
+            "calibrationReason": "low-Re transition",
+            "measuredValidation": false
+          },
+          "firstFull": {
+            "timeS": 0.5299999999999694,
+            "phase": "ground-roll",
+            "airspeedMs": 1.1696046299598162,
+            "alphaDeg": 0.0913323965412287,
+            "betaDeg": -0.007786235115315242,
+            "reynolds": 21147.55368484499,
+            "calibrationWeight": 1,
+            "regime": "aerosandbox-calibrated",
+            "calibrationReason": null,
+            "measuredValidation": false
+          }
+        }
+      ]
+    },
+    {
+      "windFrom": "right",
+      "crosswindMs": -0.1,
+      "refinement": {
+        "liftoffTimeS": 2.398081733190338e-14,
+        "relativeLiftoffDistance": 1.6857636610724603e-8,
+        "clearanceTimeS": 1.3500311979441904e-12,
+        "clearanceDistanceM": 0.000005809926079791694,
+        "terminalPositionM": 0.0000046322005502474894,
+        "terminalRateRadS": 3.596241290816562e-8,
+        "obstacleTimeS": 1.6697754290362354e-12,
+        "energyTo15mWh": 1.2964214679556108e-7,
+        "obstacleMarginM": 0.000006856702684743254,
+        "classificationAgrees": true,
+        "passed": true
+      },
+      "rows": [
+        {
+          "id": "aft-centerline",
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "gates": {
+            "rotation": true,
+            "calibratedRotation": true,
+            "controls": true,
+            "climb": true,
+            "obstacle": true,
+            "clearance": true,
+            "groundGeometry": true,
+            "trim": true,
+            "crosswindPath": true
+          },
+          "reason": null,
+          "crosswindPath": {
+            "settleTimeS": 0.009999999999999787,
+            "holdS": 11.809999999999441,
+            "peakCrossTrackM": 0.03600681673494805,
+            "reasons": []
+          },
+          "peakClimbDriftM": 0.036000909059545214,
+          "peakClimbBankDeg": 0.18923018093075053,
+          "rotationAirspeedMs": 11.000252397895133,
+          "pitchAtEstablishedDeg": 0.292824030079298,
+          "mainWheelLoadsAtRotationN": [
+            2.6982529694145017,
+            2.7193356661449712
+          ],
+          "liftoffS": 2.579999999999906,
+          "liftoffDistanceM": 13.688100334539557,
+          "clearanceS": 12.209999999999537,
+          "distanceTo15mM": 159.75683428287007,
+          "energyTo15mWh": 0.5894793496831113,
+          "heightAtClearanceM": 15.003316167016791,
+          "obstaclePassedS": 12.75999999999945,
+          "obstacleMarginM": 0.49621720863292396,
+          "phaseSummary": {
+            "ground-roll": {
+              "samples": 241,
+              "timeS": [
+                0,
+                2.3999999999999737
+              ],
+              "airspeedMs": [
+                0.09997097675863262,
+                10.960400602867088
+              ],
+              "alphaDeg": [
+                0,
+                0.14746532858468614
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 71,
+                "partly-calibrated": 11,
+                "aerosandbox-calibrated": 159
+              },
+              "reasons": [
+                "reverse or sideways airflow",
+                "low-Re transition",
+                "betaDeg boundary / outside calibrated envelope"
+              ]
+            },
+            "rotation": {
+              "samples": 17,
+              "timeS": [
+                2.40999999999997,
+                2.5699999999999097
+              ],
+              "airspeedMs": [
+                11.000252218369514,
+                11.579253416998673
+              ],
+              "alphaDeg": [
+                0.12485070752648365,
+                1.0254812971229135
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 17
+              },
+              "reasons": []
+            },
+            "liftoff": {
+              "samples": 61,
+              "timeS": [
+                2.579999999999906,
+                3.17999999999968
+              ],
+              "airspeedMs": [
+                11.61147187679913,
+                12.775630681045666
+              ],
+              "alphaDeg": [
+                0.5323595497014321,
+                1.4374403951834438
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 61
+              },
+              "reasons": []
+            },
+            "climb": {
+              "samples": 1182,
+              "timeS": [
+                3.1899999999996798,
+                14.99999999999912
+              ],
+              "airspeedMs": [
+                12.78864320239379,
+                15.960831141719193
+              ],
+              "alphaDeg": [
+                -1.7520922819706481,
+                0.5159635580648355
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 1182
+              },
+              "reasons": []
+            }
+          },
+          "transitions": [
+            {
+              "timeS": 0,
+              "phase": "ground-roll",
+              "airspeedMs": 0.1,
+              "alphaDeg": 0,
+              "betaDeg": 90,
+              "reynolds": 1808.094217750451,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "reverse or sideways airflow",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.01,
+              "phase": "ground-roll",
+              "airspeedMs": 0.09997097675863262,
+              "alphaDeg": 0.02932001115376905,
+              "betaDeg": 88.97713761258443,
+              "reynolds": 1807.569450201483,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5199999999999919,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1367596767548205,
+              "alphaDeg": 0.0864248473053607,
+              "betaDeg": 5.035629832374798,
+              "reynolds": 20553.68598512262,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.710000000000009,
+              "phase": "ground-roll",
+              "airspeedMs": 1.9139352526970168,
+              "alphaDeg": 0.09078576731168371,
+              "betaDeg": 2.9877327445185533,
+              "reynolds": 34605.752635502235,
+              "calibrationWeight": 0.0012369533015538065,
+              "regime": "partly-calibrated",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.8200000000000188,
+              "phase": "ground-roll",
+              "airspeedMs": 2.4283721962962046,
+              "alphaDeg": 0.09327532966142169,
+              "betaDeg": 2.356014934185217,
+              "reynolds": 43907.257266691304,
+              "calibrationWeight": 1,
+              "regime": "aerosandbox-calibrated",
+              "calibrationReason": null,
+              "measuredValidation": false
+            }
+          ],
+          "firstUse": {
+            "timeS": 0.710000000000009,
+            "phase": "ground-roll",
+            "airspeedMs": 1.9139352526970168,
+            "alphaDeg": 0.09078576731168371,
+            "betaDeg": 2.9877327445185533,
+            "reynolds": 34605.752635502235,
+            "calibrationWeight": 0.0012369533015538065,
+            "regime": "partly-calibrated",
+            "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+            "measuredValidation": false
+          },
+          "firstFull": {
+            "timeS": 0.8200000000000188,
+            "phase": "ground-roll",
+            "airspeedMs": 2.4283721962962046,
+            "alphaDeg": 0.09327532966142169,
+            "betaDeg": 2.356014934185217,
+            "reynolds": 43907.257266691304,
+            "calibrationWeight": 1,
+            "regime": "aerosandbox-calibrated",
+            "calibrationReason": null,
+            "measuredValidation": false
+          }
+        },
+        {
+          "id": "aft-centerline",
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "gates": {
+            "rotation": true,
+            "calibratedRotation": true,
+            "controls": true,
+            "climb": true,
+            "obstacle": true,
+            "clearance": true,
+            "groundGeometry": true,
+            "trim": true,
+            "crosswindPath": true
+          },
+          "reason": null,
+          "crosswindPath": {
+            "settleTimeS": 0.010000000000000675,
+            "holdS": 11.810000000002526,
+            "peakCrossTrackM": 0.036003370926726674,
+            "reasons": []
+          },
+          "peakClimbDriftM": 0.03599746425567264,
+          "peakClimbBankDeg": 0.1892164385243136,
+          "rotationAirspeedMs": 11.000252524175506,
+          "pitchAtEstablishedDeg": 0.292825179551928,
+          "mainWheelLoadsAtRotationN": [
+            2.6982693559871276,
+            2.719318629774794
+          ],
+          "liftoffS": 2.57999999999993,
+          "liftoffDistanceM": 13.688100565288583,
+          "clearanceS": 12.210000000000887,
+          "distanceTo15mM": 159.75684009279615,
+          "energyTo15mWh": 0.5894792200409645,
+          "heightAtClearanceM": 15.003308791805722,
+          "obstaclePassedS": 12.760000000001119,
+          "obstacleMarginM": 0.4962103519302392,
+          "phaseSummary": {
+            "ground-roll": {
+              "samples": 241,
+              "timeS": [
+                0,
+                2.4000000000000297
+              ],
+              "airspeedMs": [
+                0.099970959761435,
+                10.960400729109802
+              ],
+              "alphaDeg": [
+                0,
+                0.14746559224758035
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 71,
+                "partly-calibrated": 11,
+                "aerosandbox-calibrated": 159
+              },
+              "reasons": [
+                "reverse or sideways airflow",
+                "low-Re transition",
+                "betaDeg boundary / outside calibrated envelope"
+              ]
+            },
+            "rotation": {
+              "samples": 17,
+              "timeS": [
+                2.410000000000024,
+                2.5699999999999354
+              ],
+              "airspeedMs": [
+                11.000252344693962,
+                11.579253506888795
+              ],
+              "alphaDeg": [
+                0.1248507291537425,
+                1.0254852833379688
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 17
+              },
+              "reasons": []
+            },
+            "liftoff": {
+              "samples": 61,
+              "timeS": [
+                2.57999999999993,
+                3.1799999999995974
+              ],
+              "airspeedMs": [
+                11.611471959287094,
+                12.775629445100208
+              ],
+              "alphaDeg": [
+                0.5323580683994432,
+                1.4374452256927477
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 61
+              },
+              "reasons": []
+            },
+            "climb": {
+              "samples": 1182,
+              "timeS": [
+                3.189999999999598,
+                15.000000000002125
+              ],
+              "airspeedMs": [
+                12.78864196778263,
+                15.96083175057348
+              ],
+              "alphaDeg": [
+                -1.752092404363628,
+                0.5159640687567916
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 1182
+              },
+              "reasons": []
+            }
+          },
+          "transitions": [
+            {
+              "timeS": 0,
+              "phase": "ground-roll",
+              "airspeedMs": 0.1,
+              "alphaDeg": 0,
+              "betaDeg": 90,
+              "reynolds": 1808.094217750451,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "reverse or sideways airflow",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.010000000000000007,
+              "phase": "ground-roll",
+              "airspeedMs": 0.099970959761435,
+              "alphaDeg": 0.029332679719924867,
+              "betaDeg": 88.97704703298376,
+              "reynolds": 1807.569142876136,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5199999999999705,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1367597695195337,
+              "alphaDeg": 0.08642484902306119,
+              "betaDeg": 5.035629411236501,
+              "reynolds": 20553.68766239604,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.7099999999999496,
+              "phase": "ground-roll",
+              "airspeedMs": 1.913935342011012,
+              "alphaDeg": 0.09078576822495192,
+              "betaDeg": 2.987732605060744,
+              "reynolds": 34605.75425038341,
+              "calibrationWeight": 0.001236981231497006,
+              "regime": "partly-calibrated",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.8199999999999374,
+              "phase": "ground-roll",
+              "airspeedMs": 2.4283722836473918,
+              "alphaDeg": 0.09327532422297061,
+              "betaDeg": 2.356014849207673,
+              "reynolds": 43907.25884608307,
+              "calibrationWeight": 1,
+              "regime": "aerosandbox-calibrated",
+              "calibrationReason": null,
+              "measuredValidation": false
+            }
+          ],
+          "firstUse": {
+            "timeS": 0.7099999999999496,
+            "phase": "ground-roll",
+            "airspeedMs": 1.913935342011012,
+            "alphaDeg": 0.09078576822495192,
+            "betaDeg": 2.987732605060744,
+            "reynolds": 34605.75425038341,
+            "calibrationWeight": 0.001236981231497006,
+            "regime": "partly-calibrated",
+            "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+            "measuredValidation": false
+          },
+          "firstFull": {
+            "timeS": 0.8199999999999374,
+            "phase": "ground-roll",
+            "airspeedMs": 2.4283722836473918,
+            "alphaDeg": 0.09327532422297061,
+            "betaDeg": 2.356014849207673,
+            "reynolds": 43907.25884608307,
+            "calibrationWeight": 1,
+            "regime": "aerosandbox-calibrated",
+            "calibrationReason": null,
+            "measuredValidation": false
+          }
+        }
+      ]
+    },
+    {
+      "windFrom": "left",
+      "crosswindMs": 0.1,
+      "refinement": {
+        "liftoffTimeS": 2.398081733190338e-14,
+        "relativeLiftoffDistance": 1.6597327495001883e-8,
+        "clearanceTimeS": 1.3606893389805919e-12,
+        "clearanceDistanceM": 0.000005958215297141578,
+        "terminalPositionM": 0.0000047661206110660714,
+        "terminalRateRadS": 1.9468772391754638e-8,
+        "obstacleTimeS": 1.6999734953060397e-12,
+        "energyTo15mWh": 1.8798660728069905e-7,
+        "obstacleMarginM": 0.0000063836089214674985,
+        "classificationAgrees": true,
+        "passed": true
+      },
+      "rows": [
+        {
+          "id": "aft-centerline",
+          "integration": {
+            "maxSubstepS": 0.0005,
+            "airStepS": 0.0025
+          },
+          "accepted": true,
+          "gates": {
+            "rotation": true,
+            "calibratedRotation": true,
+            "controls": true,
+            "climb": true,
+            "obstacle": true,
+            "clearance": true,
+            "groundGeometry": true,
+            "trim": true,
+            "crosswindPath": true
+          },
+          "reason": null,
+          "crosswindPath": {
+            "settleTimeS": 2.840000000000215,
+            "holdS": 8.979999999999224,
+            "peakCrossTrackM": 0.10021461619418781,
+            "reasons": []
+          },
+          "peakClimbDriftM": 0.10022411410489988,
+          "peakClimbBankDeg": 0.546301816243245,
+          "rotationAirspeedMs": 11.000462296850229,
+          "pitchAtEstablishedDeg": 0.29289014981581274,
+          "mainWheelLoadsAtRotationN": [
+            2.7120448429402284,
+            2.702102247061058
+          ],
+          "liftoffS": 2.579999999999906,
+          "liftoffDistanceM": 13.687871515870869,
+          "clearanceS": 12.209999999999507,
+          "distanceTo15mM": 159.7569593979594,
+          "energyTo15mWh": 0.5894682358380053,
+          "heightAtClearanceM": 15.003049796589334,
+          "obstaclePassedS": 12.759999999999422,
+          "obstacleMarginM": 0.49595159265972555,
+          "phaseSummary": {
+            "ground-roll": {
+              "samples": 241,
+              "timeS": [
+                0,
+                2.3999999999999737
+              ],
+              "airspeedMs": [
+                0.1,
+                10.960610799954443
+              ],
+              "alphaDeg": [
+                0,
+                0.12451994530971203
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 71,
+                "partly-calibrated": 11,
+                "aerosandbox-calibrated": 159
+              },
+              "reasons": [
+                "reverse or sideways airflow",
+                "low-Re transition",
+                "betaDeg boundary / outside calibrated envelope"
+              ]
+            },
+            "rotation": {
+              "samples": 17,
+              "timeS": [
+                2.40999999999997,
+                2.5699999999999097
+              ],
+              "airspeedMs": [
+                11.000461960402559,
+                11.579455389703122
+              ],
+              "alphaDeg": [
+                0.12485696066033666,
+                1.0255504634653183
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 17
+              },
+              "reasons": []
+            },
+            "liftoff": {
+              "samples": 61,
+              "timeS": [
+                2.579999999999906,
+                3.17999999999968
+              ],
+              "airspeedMs": [
+                11.611673226457132,
+                12.77578516386811
+              ],
+              "alphaDeg": [
+                0.5319886146270923,
+                1.4372892178191223
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 61
+              },
+              "reasons": []
+            },
+            "climb": {
+              "samples": 1182,
+              "timeS": [
+                3.1899999999996798,
+                14.999999999999119
+              ],
+              "airspeedMs": [
+                12.788796455969718,
+                15.9609198372572
+              ],
+              "alphaDeg": [
+                -1.752037035918641,
+                0.5156032231350108
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 1182
+              },
+              "reasons": []
+            }
+          },
+          "transitions": [
+            {
+              "timeS": 0,
+              "phase": "ground-roll",
+              "airspeedMs": 0.1,
+              "alphaDeg": 0,
+              "betaDeg": -90,
+              "reynolds": 1808.094217750451,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "reverse or sideways airflow",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.01,
+              "phase": "ground-roll",
+              "airspeedMs": 0.10005362938475797,
+              "alphaDeg": 0.012187948563072079,
+              "betaDeg": -88.97797711782643,
+              "reynolds": 1809.063887555275,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5199999999999919,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1368335670885712,
+              "alphaDeg": 0.07737927466049016,
+              "betaDeg": -5.0514225926579845,
+              "reynolds": 20555.02199197465,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.710000000000009,
+              "phase": "ground-roll",
+              "airspeedMs": 1.9140265584030554,
+              "alphaDeg": 0.08450146191827711,
+              "betaDeg": -2.995865924346581,
+              "reynolds": 34607.4035286936,
+              "calibrationWeight": 0.00014176731111535185,
+              "regime": "partly-calibrated",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.8200000000000188,
+              "phase": "ground-roll",
+              "airspeedMs": 2.428465821823591,
+              "alphaDeg": 0.08828442342648257,
+              "betaDeg": -2.3616804023524556,
+              "reynolds": 43908.950104438314,
+              "calibrationWeight": 1,
+              "regime": "aerosandbox-calibrated",
+              "calibrationReason": null,
+              "measuredValidation": false
+            }
+          ],
+          "firstUse": {
+            "timeS": 0.710000000000009,
+            "phase": "ground-roll",
+            "airspeedMs": 1.9140265584030554,
+            "alphaDeg": 0.08450146191827711,
+            "betaDeg": -2.995865924346581,
+            "reynolds": 34607.4035286936,
+            "calibrationWeight": 0.00014176731111535185,
+            "regime": "partly-calibrated",
+            "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+            "measuredValidation": false
+          },
+          "firstFull": {
+            "timeS": 0.8200000000000188,
+            "phase": "ground-roll",
+            "airspeedMs": 2.428465821823591,
+            "alphaDeg": 0.08828442342648257,
+            "betaDeg": -2.3616804023524556,
+            "reynolds": 43908.950104438314,
+            "calibrationWeight": 1,
+            "regime": "aerosandbox-calibrated",
+            "calibrationReason": null,
+            "measuredValidation": false
+          }
+        },
+        {
+          "id": "aft-centerline",
+          "integration": {
+            "maxSubstepS": 0.00025,
+            "airStepS": 0.00125
+          },
+          "accepted": true,
+          "gates": {
+            "rotation": true,
+            "calibratedRotation": true,
+            "controls": true,
+            "climb": true,
+            "obstacle": true,
+            "clearance": true,
+            "groundGeometry": true,
+            "trim": true,
+            "crosswindPath": true
+          },
+          "reason": null,
+          "crosswindPath": {
+            "settleTimeS": 2.839999999999784,
+            "holdS": 8.980000000002757,
+            "peakCrossTrackM": 0.10023213537873114,
+            "reasons": []
+          },
+          "peakClimbDriftM": 0.1002416411874434,
+          "peakClimbBankDeg": 0.5464638645780199,
+          "rotationAirspeedMs": 11.000462427752472,
+          "pitchAtEstablishedDeg": 0.2928903012118133,
+          "mainWheelLoadsAtRotationN": [
+            2.7120490393754086,
+            2.7020975501685016
+          ],
+          "liftoffS": 2.57999999999993,
+          "liftoffDistanceM": 13.687871743052959,
+          "clearanceS": 12.210000000000868,
+          "distanceTo15mM": 159.7569653561747,
+          "energyTo15mWh": 0.5894680478513981,
+          "heightAtClearanceM": 15.00304080668503,
+          "obstaclePassedS": 12.760000000001122,
+          "obstacleMarginM": 0.4959452090508041,
+          "phaseSummary": {
+            "ground-roll": {
+              "samples": 241,
+              "timeS": [
+                0,
+                2.4000000000000297
+              ],
+              "airspeedMs": [
+                0.1,
+                10.960610930795525
+              ],
+              "alphaDeg": [
+                0,
+                0.12451994190675075
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 71,
+                "partly-calibrated": 11,
+                "aerosandbox-calibrated": 159
+              },
+              "reasons": [
+                "reverse or sideways airflow",
+                "low-Re transition",
+                "betaDeg boundary / outside calibrated envelope"
+              ]
+            },
+            "rotation": {
+              "samples": 17,
+              "timeS": [
+                2.410000000000024,
+                2.5699999999999354
+              ],
+              "airspeedMs": [
+                11.000462091369483,
+                11.579455509859367
+              ],
+              "alphaDeg": [
+                0.1248569529161658,
+                1.0255533342783567
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 17
+              },
+              "reasons": []
+            },
+            "liftoff": {
+              "samples": 61,
+              "timeS": [
+                2.57999999999993,
+                3.1799999999995974
+              ],
+              "airspeedMs": [
+                11.611673342410109,
+                12.775784990690132
+              ],
+              "alphaDeg": [
+                0.531997790527433,
+                1.437295986838896
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 61
+              },
+              "reasons": []
+            },
+            "climb": {
+              "samples": 1182,
+              "timeS": [
+                3.189999999999598,
+                15.000000000002139
+              ],
+              "airspeedMs": [
+                12.788796293151329,
+                15.96092516037252
+              ],
+              "alphaDeg": [
+                -1.7520380554471786,
+                0.5156148554167493
+              ],
+              "regimes": {
+                "assumed-outside-calibration": 0,
+                "partly-calibrated": 0,
+                "aerosandbox-calibrated": 1182
+              },
+              "reasons": []
+            }
+          },
+          "transitions": [
+            {
+              "timeS": 0,
+              "phase": "ground-roll",
+              "airspeedMs": 0.1,
+              "alphaDeg": 0,
+              "betaDeg": -90,
+              "reynolds": 1808.094217750451,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "reverse or sideways airflow",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.010000000000000007,
+              "phase": "ground-roll",
+              "airspeedMs": 0.10005365200973494,
+              "alphaDeg": 0.012191383650393742,
+              "betaDeg": -88.97788701485617,
+              "reynolds": 1809.0642966361752,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "low-Re transition",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.5199999999999705,
+              "phase": "ground-roll",
+              "airspeedMs": 1.1368336598836293,
+              "alphaDeg": 0.0773792772057535,
+              "betaDeg": -5.05142218804426,
+              "reynolds": 20555.023669796727,
+              "calibrationWeight": 0,
+              "regime": "assumed-outside-calibration",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.7099999999999496,
+              "phase": "ground-roll",
+              "airspeedMs": 1.9140266477122851,
+              "alphaDeg": 0.08450146238898765,
+              "betaDeg": -2.9958657840602405,
+              "reynolds": 34607.40514348862,
+              "calibrationWeight": 0.0001417769105835186,
+              "regime": "partly-calibrated",
+              "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+              "measuredValidation": false
+            },
+            {
+              "timeS": 0.8199999999999374,
+              "phase": "ground-roll",
+              "airspeedMs": 2.428465909170913,
+              "alphaDeg": 0.08828441785261296,
+              "betaDeg": -2.3616803173980103,
+              "reynolds": 43908.951683760184,
+              "calibrationWeight": 1,
+              "regime": "aerosandbox-calibrated",
+              "calibrationReason": null,
+              "measuredValidation": false
+            }
+          ],
+          "firstUse": {
+            "timeS": 0.7099999999999496,
+            "phase": "ground-roll",
+            "airspeedMs": 1.9140266477122851,
+            "alphaDeg": 0.08450146238898765,
+            "betaDeg": -2.9958657840602405,
+            "reynolds": 34607.40514348862,
+            "calibrationWeight": 0.0001417769105835186,
+            "regime": "partly-calibrated",
+            "calibrationReason": "betaDeg boundary / outside calibrated envelope",
+            "measuredValidation": false
+          },
+          "firstFull": {
+            "timeS": 0.8199999999999374,
+            "phase": "ground-roll",
+            "airspeedMs": 2.428465909170913,
+            "alphaDeg": 0.08828441785261296,
+            "betaDeg": -2.3616803173980103,
+            "reynolds": 43908.951683760184,
+            "calibrationWeight": 1,
+            "regime": "aerosandbox-calibrated",
+            "calibrationReason": null,
+            "measuredValidation": false
+          }
+        }
+      ]
+    }
+  ]
+}

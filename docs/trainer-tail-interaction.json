@@ -1,0 +1,508 @@
+{
+  "airspeedMs": 12.0,
+  "baselineSha256": "f8601088d0b1543bdb5bb4597bf03695e161275e96d9c60d1ed932e62c24d8d2",
+  "methodSha256": "71954c7999cb5260e357c3fc7f1e333f307e5050fd53423f208296a5ea27775c",
+  "flightAngleLimitsDeg": [
+    -4.0,
+    8.0
+  ],
+  "validatedWholeAircraftStall": false,
+  "cases": [
+    {
+      "aircraftAngleDeg": 8,
+      "mesh": 16,
+      "aeroBuildupPitchNm": -2.0514839026358467,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.1938204872800835,
+        "horizontalTail": -4.5277745473469375,
+        "verticalTail": 0.0022678269478533758,
+        "fuselage": 0.27332865531715056,
+        "inducedDragShift": 0.006873675166003399
+      },
+      "liftingLine": {
+        "pitchNm": -0.035204114594967084,
+        "partsPitchNm": {
+          "mainWing": 1.78730992860073,
+          "horizontalTail": -2.1040192630046155,
+          "verticalTail": 0.008163854831124983,
+          "fuselage": 0.27334136497779493
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.88011995983544,
+          6.133416933217705e-17,
+          0.8512273202993667
+        ],
+        "tailPanelAngleRangeDeg": [
+          1.933427682118836,
+          3.058763910969492
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 8.0,
+          "tailPitchNm": -4.5277745473469375,
+          "totalPitchNm": -2.0514839026358467
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 7.030324894955454,
+          "tailPitchNm": -4.15654233744702,
+          "totalPitchNm": -1.6802516927359288
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 6.056458453215368,
+          "tailPitchNm": -3.7846415430339744,
+          "totalPitchNm": -1.3083508983228835
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 5.078939487078592,
+          "tailPitchNm": -3.392817434569369,
+          "totalPitchNm": -0.9165267898582781
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 4.098319353795433,
+          "tailPitchNm": -2.9564829628152007,
+          "totalPitchNm": -0.4801923181041099
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 8,
+      "mesh": 32,
+      "aeroBuildupPitchNm": -2.0514839026358467,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.1938204872800835,
+        "horizontalTail": -4.5277745473469375,
+        "verticalTail": 0.0022678269478533758,
+        "fuselage": 0.27332865531715056,
+        "inducedDragShift": 0.006873675166003399
+      },
+      "liftingLine": {
+        "pitchNm": -0.05924087340338646,
+        "partsPitchNm": {
+          "mainWing": 1.7758696457412066,
+          "horizontalTail": -2.116009470201555,
+          "verticalTail": 0.00755758607916607,
+          "fuselage": 0.27334136497779493
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.880131541819262,
+          -3.362804456488328e-16,
+          0.8591224884387924
+        ],
+        "tailPanelAngleRangeDeg": [
+          1.5892154542130128,
+          3.101423184011014
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 8.0,
+          "tailPitchNm": -4.5277745473469375,
+          "totalPitchNm": -2.0514839026358467
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 7.039697832057499,
+          "tailPitchNm": -4.160092360627089,
+          "totalPitchNm": -1.683801715915998
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 6.075278987181302,
+          "tailPitchNm": -3.7919356710437486,
+          "totalPitchNm": -1.3156450263326578
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 5.107266645490976,
+          "tailPitchNm": -3.40462302924526,
+          "totalPitchNm": -0.9283323845341691
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 4.136196089983556,
+          "tailPitchNm": -2.974563809980669,
+          "totalPitchNm": -0.4982731652695782
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 11.5,
+      "mesh": 16,
+      "aeroBuildupPitchNm": -2.764198125109197,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.6553787856741216,
+        "horizontalTail": -5.816557937847664,
+        "verticalTail": -0.0011512656867358974,
+        "fuselage": 0.3846541420668077,
+        "inducedDragShift": 0.013478150684273679
+      },
+      "liftingLine": {
+        "pitchNm": 0.054043927549919935,
+        "partsPitchNm": {
+          "mainWing": 2.021996079181868,
+          "horizontalTail": -2.357920538626383,
+          "verticalTail": 0.005238972106684872,
+          "fuselage": 0.3847294148877502
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.755818724703628,
+          -8.036891153871476e-17,
+          1.5239401054681052
+        ],
+        "tailPanelAngleRangeDeg": [
+          5.567108914176861,
+          6.30939974434236
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 11.5,
+          "tailPitchNm": -5.816557937847664,
+          "totalPitchNm": -2.764198125109197
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 10.48128969802081,
+          "tailPitchNm": -5.393064298174629,
+          "totalPitchNm": -2.340704485436162
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 9.455690678902537,
+          "tailPitchNm": -4.989303713996099,
+          "totalPitchNm": -1.9369439012576324
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 8.423796352849052,
+          "tailPitchNm": -4.590114817390814,
+          "totalPitchNm": -1.5377550046523476
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 7.3862237532225175,
+          "tailPitchNm": -4.197932651110598,
+          "totalPitchNm": -1.1455728383721313
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 11.5,
+      "mesh": 32,
+      "aeroBuildupPitchNm": -2.764198125109197,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.6553787856741216,
+        "horizontalTail": -5.816557937847664,
+        "verticalTail": -0.0011512656867358974,
+        "fuselage": 0.3846541420668077,
+        "inducedDragShift": 0.013478150684273679
+      },
+      "liftingLine": {
+        "pitchNm": 0.025402594972002257,
+        "partsPitchNm": {
+          "mainWing": 2.0091725596651453,
+          "horizontalTail": -2.373062963222792,
+          "verticalTail": 0.004563583641899864,
+          "fuselage": 0.3847294148877502
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.755830783762265,
+          2.6754387656966887e-16,
+          1.532166170541753
+        ],
+        "tailPanelAngleRangeDeg": [
+          5.2473936090120255,
+          6.317550029837766
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 11.5,
+          "tailPitchNm": -5.816557937847664,
+          "totalPitchNm": -2.764198125109197
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 10.490976141851293,
+          "tailPitchNm": -5.396957669927146,
+          "totalPitchNm": -2.3445978571886794
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 9.475187238567464,
+          "tailPitchNm": -4.996871506476755,
+          "totalPitchNm": -1.9445116937382885
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 8.453209641182205,
+          "tailPitchNm": -4.601408107537521,
+          "totalPitchNm": -1.5490482947990545
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 7.425642478093987,
+          "tailPitchNm": -4.212572353943224,
+          "totalPitchNm": -1.160212541204757
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 12,
+      "mesh": 16,
+      "aeroBuildupPitchNm": -2.89377541342845,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.704722259848081,
+        "horizontalTail": -6.011312088393282,
+        "verticalTail": -0.0016396544090422228,
+        "fuselage": 0.4000115097425788,
+        "inducedDragShift": 0.014442559783214461
+      },
+      "liftingLine": {
+        "pitchNm": 0.6444189231434934,
+        "partsPitchNm": {
+          "mainWing": 2.032800105951359,
+          "horizontalTail": -1.7927153469660986,
+          "verticalTail": 0.004230077910911057,
+          "fuselage": 0.4001040862473226
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.734522492927473,
+          2.263019351221705e-16,
+          1.634425751336214
+        ],
+        "tailPanelAngleRangeDeg": [
+          6.436160190324216,
+          7.238463260463214
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 12.0,
+          "tailPitchNm": -6.011312088393282,
+          "totalPitchNm": -2.89377541342845
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 10.99236971327647,
+          "tailPitchNm": -5.581046900113301,
+          "totalPitchNm": -2.4635102251484686
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 9.977667723679794,
+          "tailPitchNm": -5.173377428699354,
+          "totalPitchNm": -2.0558407537345214
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 8.956462176075506,
+          "tailPitchNm": -4.777381144936257,
+          "totalPitchNm": -1.6598444699714245
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 7.929345030334006,
+          "tailPitchNm": -4.384667588488796,
+          "totalPitchNm": -1.2671309135239635
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 12,
+      "mesh": 32,
+      "aeroBuildupPitchNm": -2.89377541342845,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.704722259848081,
+        "horizontalTail": -6.011312088393282,
+        "verticalTail": -0.0016396544090422228,
+        "fuselage": 0.4000115097425788,
+        "inducedDragShift": 0.014442559783214461
+      },
+      "liftingLine": {
+        "pitchNm": 0.6087815630230751,
+        "partsPitchNm": {
+          "mainWing": 2.020060925128792,
+          "horizontalTail": -1.8149784265315014,
+          "verticalTail": 0.003594978178463995,
+          "fuselage": 0.4001040862473226
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.734534384691106,
+          4.108331859577722e-16,
+          1.642542508050101
+        ],
+        "tailPanelAngleRangeDeg": [
+          6.499525644781613,
+          7.242736406058086
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 12.0,
+          "tailPitchNm": -6.011312088393282,
+          "totalPitchNm": -2.89377541342845
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 11.001912329034209,
+          "tailPitchNm": -5.584998575893877,
+          "totalPitchNm": -2.467461900929045
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 9.996879802870374,
+          "tailPitchNm": -5.180895546721999,
+          "totalPitchNm": -2.0633588717571665
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 8.985454283380667,
+          "tailPitchNm": -4.788555005700455,
+          "totalPitchNm": -1.6710183307356226
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 7.968210594699728,
+          "tailPitchNm": -4.399308989598505,
+          "totalPitchNm": -1.2817723146336726
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 14,
+      "mesh": 16,
+      "aeroBuildupPitchNm": -3.4283399694743038,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.804285474980682,
+        "horizontalTail": -6.706759855821726,
+        "verticalTail": -0.00359158887065686,
+        "fuselage": 0.4600439702969377,
+        "inducedDragShift": 0.017682029940458244
+      },
+      "liftingLine": {
+        "pitchNm": 1.3967585309354988,
+        "partsPitchNm": {
+          "mainWing": 1.9890700613267827,
+          "horizontalTail": -1.0534925382492342,
+          "verticalTail": 0.0009420888976591081,
+          "fuselage": 0.4602389189602904
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.640522231916874,
+          1.9563485045608195e-16,
+          2.090691381713755
+        ],
+        "tailPanelAngleRangeDeg": [
+          8.982657472844569,
+          9.608819607243372
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 14.0,
+          "tailPitchNm": -6.706759855821726,
+          "totalPitchNm": -3.4283399694743038
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 13.056144000818685,
+          "tailPitchNm": -6.363617679623951,
+          "totalPitchNm": -3.085197793276529
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 12.104897648780867,
+          "tailPitchNm": -5.958676681449627,
+          "totalPitchNm": -2.6802567951022045
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 11.146704125826961,
+          "tailPitchNm": -5.5525423858529335,
+          "totalPitchNm": -2.274122499505511
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 10.18202863941449,
+          "tailPitchNm": -5.1663581923015585,
+          "totalPitchNm": -1.887938305954136
+        }
+      ]
+    },
+    {
+      "aircraftAngleDeg": 14,
+      "mesh": 32,
+      "aeroBuildupPitchNm": -3.4283399694743038,
+      "aeroBuildupPartsPitchNm": {
+        "mainWing": 2.804285474980682,
+        "horizontalTail": -6.706759855821726,
+        "verticalTail": -0.00359158887065686,
+        "fuselage": 0.4600439702969377,
+        "inducedDragShift": 0.017682029940458244
+      },
+      "liftingLine": {
+        "pitchNm": 1.3648886298179148,
+        "partsPitchNm": {
+          "mainWing": 1.9788107450096175,
+          "horizontalTail": -1.0745478267308826,
+          "verticalTail": 0.00038679257888898,
+          "fuselage": 0.4602389189602904
+        },
+        "tailFlowFromWingAndFreestreamGeometryMs": [
+          11.640533045280378,
+          2.1995702105332462e-16,
+          2.0982397230066314
+        ],
+        "tailPanelAngleRangeDeg": [
+          8.798330904234287,
+          9.769485563453701
+        ]
+      },
+      "tailInflowSensitivity": [
+        {
+          "wingFlowFraction": 0.0,
+          "tailInflowAngleDeg": 14.0,
+          "tailPitchNm": -6.706759855821726,
+          "totalPitchNm": -3.4283399694743038
+        },
+        {
+          "wingFlowFraction": 0.25,
+          "tailInflowAngleDeg": 13.0649534360108,
+          "tailPitchNm": -6.367222775296338,
+          "totalPitchNm": -3.0888028889489156
+        },
+        {
+          "wingFlowFraction": 0.5,
+          "tailInflowAngleDeg": 12.12264861405322,
+          "tailPitchNm": -5.966323572671874,
+          "totalPitchNm": -2.687903686324452
+        },
+        {
+          "wingFlowFraction": 0.75,
+          "tailInflowAngleDeg": 11.173516152487926,
+          "tailPitchNm": -5.563612304472292,
+          "totalPitchNm": -2.2851924181248693
+        },
+        {
+          "wingFlowFraction": 1.0,
+          "tailInflowAngleDeg": 10.218007906920164,
+          "tailPitchNm": -5.180359309904428,
+          "totalPitchNm": -1.901939423557005
+        }
+      ]
+    }
+  ]
+}

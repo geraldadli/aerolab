@@ -1,0 +1,5203 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "s215-c875",
+  "geometry": {
+    "stubDiameterM": 0.0116,
+    "sparInnerDiameterM": 0.012,
+    "sparOuterDiameterM": 0.014,
+    "bondOverlapM": 0.075,
+    "flangeWidthM": 0.04,
+    "flangeHeightM": 0.036,
+    "flangeThicknessM": 0.007,
+    "backingThicknessM": 0.004,
+    "boltPitchChordM": 0.028,
+    "boltPitchVerticalM": 0.024,
+    "boltDiameterM": 0.003,
+    "holeDiameterM": 0.0034,
+    "flangeStripWidthM": 0.012,
+    "radialBondThicknessM": 0.00020000000000000052,
+    "tubeSetbackM": 0.0032
+  },
+  "materials": {
+    "aluminumFlexuralModulusPa": 69000000000.0,
+    "aluminumShearModulusPa": 25939849624.06015,
+    "carbonFlexuralModulusPa": [
+      64000000000.0,
+      110000000000.0
+    ],
+    "carbonShearModulusPa": [
+      3000000000.0,
+      5330000000.0,
+      8000000000.0
+    ],
+    "assumedAdhesiveModulusPa": [
+      750000000.0,
+      1500000000.0,
+      3000000000.0
+    ],
+    "assumedAdhesivePoisson": 0.35,
+    "referenceCarbonFlexuralModulusPa": 110000000000.0,
+    "referenceCarbonShearModulusPa": 5330000000.0,
+    "referenceAssumedAdhesiveModulusPa": 1500000000.0,
+    "bondStatus": "demand only"
+  },
+  "cases": [
+    {
+      "case": "Calm",
+      "half": "left",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 9.163079226372501,
+        "bendingNm": 4.105806372175775,
+        "twistNm": -0.2640283529794128
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 0.22522627227970846,
+        "torsionShear": 0.016655337888658465
+      },
+      "reference": {
+        "radialPeakMPa": 4.223441979266576,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -4.223441979266576,
+          2.3249425330846725
+        ],
+        "radialOnlyComparisonMPa": 8.134181782538148,
+        "transferredBendingCoupleNm": 1.486634687385245,
+        "torsionShearPeakMPa": 0.7094081447385767,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.14233320509030856,
+          -0.7094081447385767
+        ],
+        "combinedShearPeakMPa": 3.9628217461452695,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          3.4304648011129757e-10,
+          9.406697643044026e-12,
+          -3.902433931557425e-14
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.85871379267807,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.85871379267807,
+            2.7121395010995197
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2647124995857115,
+          "torsionShearPeakMPa": 0.6944744470345317,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07842605597783593,
+            -0.6944744470345317
+          ],
+          "combinedShearPeakMPa": 2.341617904502009,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.027090020983451e-11,
+            -3.460343123151688e-12,
+            -3.552713678800501e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.5503492874198397,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.5503492874198397,
+            3.3545847827536996
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5675796806779747,
+          "torsionShearPeakMPa": 0.9821351817177902,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1109111920072871,
+            -0.9821351817177902
+          ],
+          "combinedShearPeakMPa": 3.5989374591917622,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2168933355715126e-11,
+            -1.0790479620936821e-11,
+            -4.929390229335695e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.2810115884338025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.2810115884338025,
+            4.031711893698069
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.887180426236435,
+          "torsionShearPeakMPa": 1.3889488940690633,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15685211195567186,
+            -1.3889488940690633
+          ],
+          "combinedShearPeakMPa": 5.435229367388268,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3382185077025497e-10,
+            1.7320367362572142e-11,
+            -6.7390537594747e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.85871379267807,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.85871379267807,
+            2.7121395010995197
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2647124995857115,
+          "torsionShearPeakMPa": 0.5016273097736154,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.100644774507373,
+            -0.5016273097736154
+          ],
+          "combinedShearPeakMPa": 2.3426859447491246,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.027090020983451e-11,
+            -3.460343123151688e-12,
+            -2.781108676686017e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.5503492874198397,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.5503492874198397,
+            3.3545847827536996
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5675796806779747,
+          "torsionShearPeakMPa": 0.7094081447385767,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14233320509030856,
+            -0.7094081447385767
+          ],
+          "combinedShearPeakMPa": 3.600213295928297,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2168933355715126e-11,
+            -1.0790479620936821e-11,
+            -3.902433931557425e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.2810115884338025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.2810115884338025,
+            4.031711893698069
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.887180426236435,
+          "torsionShearPeakMPa": 1.0032546195472307,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.2012895490147456,
+            -1.0032546195472307
+          ],
+          "combinedShearPeakMPa": 5.4368294972503275,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3382185077025497e-10,
+            1.7320367362572142e-11,
+            -5.384581669432009e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.85871379267807,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.85871379267807,
+            2.7121395010995197
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2647124995857115,
+          "torsionShearPeakMPa": 0.3933172934122899,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11844476717390413,
+            -0.3933172934122899
+          ],
+          "combinedShearPeakMPa": 2.3437323243016044,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.027090020983451e-11,
+            -3.460343123151688e-12,
+            -2.3592239273284576e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.5503492874198397,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.5503492874198397,
+            3.3545847827536996
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5675796806779747,
+          "torsionShearPeakMPa": 0.5562346506595234,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1675061961294085,
+            -0.5562346506595234
+          ],
+          "combinedShearPeakMPa": 3.60146338329613,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2168933355715126e-11,
+            -1.0790479620936821e-11,
+            -3.3362201889985954e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.2810115884338025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.2810115884338025,
+            4.031711893698069
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.887180426236435,
+          "torsionShearPeakMPa": 0.7866345868245583,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23688953434773713,
+            -0.7866345868245583
+          ],
+          "combinedShearPeakMPa": 5.43839742596155,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3382185077025497e-10,
+            1.7320367362572142e-11,
+            -4.6351811278100286e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.366560972642426,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.366560972642426,
+            1.8614109352130406
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.186870497331704,
+          "torsionShearPeakMPa": 0.6944744470345317,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07842605597783593,
+            -0.6944744470345317
+          ],
+          "combinedShearPeakMPa": 2.561449286208908,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.6916249491223425e-11,
+            1.9610979506978765e-12,
+            -3.552713678800501e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.223441979266576,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.223441979266576,
+            2.3249425330846725
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.486634687385245,
+          "torsionShearPeakMPa": 0.9821351817177902,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1109111920072871,
+            -0.9821351817177902
+          ],
+          "combinedShearPeakMPa": 3.9616319097279282,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.4304648011129757e-10,
+            9.406697643044026e-12,
+            -4.929390229335695e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.147504354124537,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.147504354124537,
+            2.8235776367007057
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.809619908727347,
+          "torsionShearPeakMPa": 1.3889488940690633,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15685211195567186,
+            -1.3889488940690633
+          ],
+          "combinedShearPeakMPa": 6.020490676992182,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3934987325446855e-10,
+            -2.303934820702125e-12,
+            -6.7390537594747e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.366560972642426,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.366560972642426,
+            1.8614109352130406
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.186870497331704,
+          "torsionShearPeakMPa": 0.5016273097736154,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.100644774507373,
+            -0.5016273097736154
+          ],
+          "combinedShearPeakMPa": 2.5624673151946036,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.6916249491223425e-11,
+            1.9610979506978765e-12,
+            -2.781108676686017e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.223441979266576,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.223441979266576,
+            2.3249425330846725
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.486634687385245,
+          "torsionShearPeakMPa": 0.7094081447385767,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14233320509030856,
+            -0.7094081447385767
+          ],
+          "combinedShearPeakMPa": 3.9628217461452695,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.4304648011129757e-10,
+            9.406697643044026e-12,
+            -3.902433931557425e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.147504354124537,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.147504354124537,
+            2.8235776367007057
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.809619908727347,
+          "torsionShearPeakMPa": 1.0032546195472307,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.2012895490147456,
+            -1.0032546195472307
+          ],
+          "combinedShearPeakMPa": 6.0219596600879175,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3934987325446855e-10,
+            -2.303934820702125e-12,
+            -5.384581669432009e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.366560972642426,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.366560972642426,
+            1.8614109352130406
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.186870497331704,
+          "torsionShearPeakMPa": 0.3933172934122899,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11844476717390413,
+            -0.3933172934122899
+          ],
+          "combinedShearPeakMPa": 2.5634647556171544,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.6916249491223425e-11,
+            1.9610979506978765e-12,
+            -2.3592239273284576e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.223441979266576,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.223441979266576,
+            2.3249425330846725
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.486634687385245,
+          "torsionShearPeakMPa": 0.5562346506595234,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1675061961294085,
+            -0.5562346506595234
+          ],
+          "combinedShearPeakMPa": 3.9639876313413565,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.4304648011129757e-10,
+            9.406697643044026e-12,
+            -3.3362201889985954e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.147504354124537,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.147504354124537,
+            2.8235776367007057
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.809619908727347,
+          "torsionShearPeakMPa": 0.7866345868245583,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23688953434773713,
+            -0.7866345868245583
+          ],
+          "combinedShearPeakMPa": 6.023399153016724,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3934987325446855e-10,
+            -2.303934820702125e-12,
+            -4.6351811278100286e-14
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Calm",
+      "half": "right",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 8.904758359984822,
+        "bendingNm": 3.930639079620743,
+        "twistNm": -0.26493811702199754
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 0.21539846440053714,
+        "torsionShear": 0.016712727283991254
+      },
+      "reference": {
+        "radialPeakMPa": 4.041959073186469,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -4.041959073186469,
+          2.219301711524398
+        ],
+        "radialOnlyComparisonMPa": 7.784751485172139,
+        "transferredBendingCoupleNm": 1.4214509627159855,
+        "torsionShearPeakMPa": 0.7118525565387375,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.1428236434489007,
+          -0.7118525565387375
+        ],
+        "combinedShearPeakMPa": 3.7933275298900364,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          3.3051072989565e-10,
+          9.136247314245338e-12,
+          -3.913536161803677e-14
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.7358206134847576,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.7358206134847576,
+            2.5889737137702418
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2088514251352585,
+          "torsionShearPeakMPa": 0.6968674017050294,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07869628909835212,
+            -0.6968674017050294
+          ],
+          "combinedShearPeakMPa": 2.241425076959634,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.359890392104717e-11,
+            -3.093081346605686e-12,
+            -3.569367024169878e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.3978223486730452,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.3978223486730452,
+            3.2021166271412813
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4983387425654482,
+          "torsionShearPeakMPa": 0.9855193306669523,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11129335935132349,
+            -0.9855193306669523
+          ],
+          "combinedShearPeakMPa": 3.4449538340346253,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.0733637029479723e-11,
+            -1.0296208330373702e-11,
+            -4.9404924595819466e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.097190073959906,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.097190073959906,
+            3.8483446511551254
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.803820088741057,
+          "torsionShearPeakMPa": 1.3937348034100587,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15739257819670424,
+            -1.3937348034100587
+          ],
+          "combinedShearPeakMPa": 5.202708133892254,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2863666515604564e-10,
+            1.6935342017632138e-11,
+            -6.766809335090329e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.7358206134847576,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.7358206134847576,
+            2.5889737137702418
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2088514251352585,
+          "torsionShearPeakMPa": 0.5033557699335216,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.10099156679648748,
+            -0.5033557699335216
+          ],
+          "combinedShearPeakMPa": 2.242548455246793,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.359890392104717e-11,
+            -3.093081346605686e-12,
+            -2.7922109069322687e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.3978223486730452,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.3978223486730452,
+            3.2021166271412813
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4983387425654482,
+          "torsionShearPeakMPa": 0.7118525565387375,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1428236434489007,
+            -0.7118525565387375
+          ],
+          "combinedShearPeakMPa": 3.4462958228153253,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.0733637029479723e-11,
+            -1.0296208330373702e-11,
+            -3.913536161803677e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.097190073959906,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.097190073959906,
+            3.8483446511551254
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.803820088741057,
+          "torsionShearPeakMPa": 1.006711539867043,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.2019831335929746,
+            -1.006711539867043
+          ],
+          "combinedShearPeakMPa": 5.204391254900933,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2863666515604564e-10,
+            1.6935342017632138e-11,
+            -5.4067861299245124e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.7358206134847576,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.7358206134847576,
+            2.5889737137702418
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2088514251352585,
+          "torsionShearPeakMPa": 0.39467254911432115,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11885289300202513,
+            -0.39467254911432115
+          ],
+          "combinedShearPeakMPa": 2.2436490014915984,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.359890392104717e-11,
+            -3.093081346605686e-12,
+            -2.3703261575747092e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.3978223486730452,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.3978223486730452,
+            3.2021166271412813
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4983387425654482,
+          "torsionShearPeakMPa": 0.5581512716538193,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16808337321069175,
+            -0.5581512716538193
+          ],
+          "combinedShearPeakMPa": 3.447610681547498,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.0733637029479723e-11,
+            -1.0296208330373702e-11,
+            -3.341771304121721e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.097190073959906,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.097190073959906,
+            3.8483446511551254
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.803820088741057,
+          "torsionShearPeakMPa": 0.7893450982286209,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23770578600397885,
+            -0.7893450982286209
+          ],
+          "combinedShearPeakMPa": 5.206040457150363,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2863666515604564e-10,
+            1.6935342017632138e-11,
+            -4.651834473179406e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2217972287344545,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2217972287344545,
+            1.7769080203294614
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1348216649857155,
+          "torsionShearPeakMPa": 0.6968674017050294,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07869628909835212,
+            -0.6968674017050294
+          ],
+          "combinedShearPeakMPa": 2.451811033894917,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.411493475548923e-11,
+            1.879385536085465e-12,
+            -3.569367024169878e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.041959073186469,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.041959073186469,
+            2.219301711524398
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4214509627159855,
+          "torsionShearPeakMPa": 0.9855193306669523,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11129335935132349,
+            -0.9855193306669523
+          ],
+          "combinedShearPeakMPa": 3.792075990937131,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.3051072989565e-10,
+            9.136247314245338e-12,
+            -4.9404924595819466e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.9264386277479115,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.9264386277479115,
+            2.695186491132187
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.730285119116427,
+          "torsionShearPeakMPa": 1.3937348034100587,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15739257819670424,
+            -1.3937348034100587
+          ],
+          "combinedShearPeakMPa": 5.762858245015397,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0311041737386404e-10,
+            -3.4376945734493347e-12,
+            -6.766809335090329e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2217972287344545,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2217972287344545,
+            1.7769080203294614
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1348216649857155,
+          "torsionShearPeakMPa": 0.5033557699335216,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.10099156679648748,
+            -0.5033557699335216
+          ],
+          "combinedShearPeakMPa": 2.4528818105541537,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.411493475548923e-11,
+            1.879385536085465e-12,
+            -2.7922109069322687e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.041959073186469,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.041959073186469,
+            2.219301711524398
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4214509627159855,
+          "torsionShearPeakMPa": 0.7118525565387375,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1428236434489007,
+            -0.7118525565387375
+          ],
+          "combinedShearPeakMPa": 3.7933275298900364,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.3051072989565e-10,
+            9.136247314245338e-12,
+            -3.913536161803677e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.9264386277479115,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.9264386277479115,
+            2.695186491132187
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.730285119116427,
+          "torsionShearPeakMPa": 1.006711539867043,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.2019831335929746,
+            -1.006711539867043
+          ],
+          "combinedShearPeakMPa": 5.764403433059013,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0311041737386404e-10,
+            -3.4376945734493347e-12,
+            -5.4067861299245124e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2217972287344545,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2217972287344545,
+            1.7769080203294614
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1348216649857155,
+          "torsionShearPeakMPa": 0.39467254911432115,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11885289300202513,
+            -0.39467254911432115
+          ],
+          "combinedShearPeakMPa": 2.4539308911281768,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.411493475548923e-11,
+            1.879385536085465e-12,
+            -2.3703261575747092e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.041959073186469,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.041959073186469,
+            2.219301711524398
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4214509627159855,
+          "torsionShearPeakMPa": 0.5581512716538193,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16808337321069175,
+            -0.5581512716538193
+          ],
+          "combinedShearPeakMPa": 3.7945538395316247,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.3051072989565e-10,
+            9.136247314245338e-12,
+            -3.341771304121721e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.9264386277479115,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.9264386277479115,
+            2.695186491132187
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.730285119116427,
+          "torsionShearPeakMPa": 0.7893450982286209,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23770578600397885,
+            -0.7893450982286209
+          ],
+          "combinedShearPeakMPa": 5.765917564955374,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0311041737386404e-10,
+            -3.4376945734493347e-12,
+            -4.651834473179406e-14
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Wind from right",
+      "half": "left",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 9.123829629355864,
+        "bendingNm": 4.091563024660799,
+        "twistNm": -0.26420791331110616
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 0.22445726434478228,
+        "torsionShear": 0.016666664846396166
+      },
+      "reference": {
+        "radialPeakMPa": 4.208863525242797,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -4.208863525242797,
+          2.317240157596213
+        ],
+        "radialOnlyComparisonMPa": 8.106098710544481,
+        "transferredBendingCoupleNm": 1.4815764239381097,
+        "torsionShearPeakMPa": 0.7098905988399556,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.14243000301836667,
+          -0.7098905988399556
+        ],
+        "combinedShearPeakMPa": 3.9491397412739944,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          3.418829663814904e-10,
+          9.374723219934822e-12,
+          -3.902433931557425e-14
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.8488490915562528,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.8488490915562528,
+            2.703150513622991
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2604322763638476,
+          "torsionShearPeakMPa": 0.6949467450307693,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07847939194901432,
+            -0.6949467450307693
+          ],
+          "combinedShearPeakMPa": 2.333533580113089,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.002931567967607e-11,
+            -3.4487968036955863e-12,
+            -3.558264793923627e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.5380923586422988,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.5380923586422988,
+            3.343473659672532
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5622745926208748,
+          "torsionShearPeakMPa": 0.9828031119495511,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11098662046108991,
+            -0.9828031119495511
+          ],
+          "combinedShearPeakMPa": 3.5865041844078256,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2101431795817916e-11,
+            -1.0754064305729116e-11,
+            -4.923839114212569e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.26622680895305,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.26622680895305,
+            4.018364909470569
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8807938654492466,
+          "torsionShearPeakMPa": 1.3898934900615385,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15695878389802864,
+            -1.3898934900615385
+          ],
+          "combinedShearPeakMPa": 5.416443684081662,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.331770332375527e-10,
+            1.7267964835809835e-11,
+            -6.750155989720952e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.8488490915562528,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.8488490915562528,
+            2.703150513622991
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2604322763638476,
+          "torsionShearPeakMPa": 0.5019684563403117,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1007132209787077,
+            -0.5019684563403117
+          ],
+          "combinedShearPeakMPa": 2.334606780882311,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.002931567967607e-11,
+            -3.4487968036955863e-12,
+            -2.786659791809143e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.5380923586422988,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.5380923586422988,
+            3.343473659672532
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5622745926208748,
+          "torsionShearPeakMPa": 0.7098905988399556,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14243000301836667,
+            -0.7098905988399556
+          ],
+          "combinedShearPeakMPa": 3.5877861868805643,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2101431795817916e-11,
+            -1.0754064305729116e-11,
+            -3.902433931557425e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.26622680895305,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.26622680895305,
+            4.018364909470569
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8807938654492466,
+          "torsionShearPeakMPa": 1.0039369126806235,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.201426441957415,
+            -1.0039369126806235
+          ],
+          "combinedShearPeakMPa": 5.418051548327902,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.331770332375527e-10,
+            1.7267964835809835e-11,
+            -5.390132784555135e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.8488490915562528,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.8488490915562528,
+            2.703150513622991
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2604322763638476,
+          "torsionShearPeakMPa": 0.3935847805320212,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1185253190594918,
+            -0.3935847805320212
+          ],
+          "combinedShearPeakMPa": 2.335658212355726,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.002931567967607e-11,
+            -3.4487968036955863e-12,
+            -2.3592239273284576e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.5380923586422988,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.5380923586422988,
+            3.343473659672532
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5622745926208748,
+          "torsionShearPeakMPa": 0.5566129345720074,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16762011369848123,
+            -0.5566129345720074
+          ],
+          "combinedShearPeakMPa": 3.589042311883043,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2101431795817916e-11,
+            -1.0754064305729116e-11,
+            -3.341771304121721e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.26622680895305,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.26622680895305,
+            4.018364909470569
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8807938654492466,
+          "torsionShearPeakMPa": 0.7871695610640209,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23705063811891236,
+            -0.7871695610640209
+          ],
+          "combinedShearPeakMPa": 5.419627051959099,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.331770332375527e-10,
+            1.7267964835809835e-11,
+            -4.6407322429331543e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.3549459985504924,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.3549459985504924,
+            1.8552399347122897
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1828326698753953,
+          "torsionShearPeakMPa": 0.6949467450307693,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07847939194901432,
+            -0.6949467450307693
+          ],
+          "combinedShearPeakMPa": 2.5526050485942453,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.67172975252106e-11,
+            1.9539925233402755e-12,
+            -3.558264793923627e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.208863525242797,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.208863525242797,
+            2.317240157596213
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4815764239381097,
+          "torsionShearPeakMPa": 0.9828031119495511,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11098662046108991,
+            -0.9828031119495511
+          ],
+          "combinedShearPeakMPa": 3.947944153418625,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.418829663814904e-10,
+            9.374723219934822e-12,
+            -4.923839114212569e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.129729221118008,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.129729221118008,
+            2.814228568909712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8034620880164307,
+          "torsionShearPeakMPa": 1.3898934900615385,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15695878389802864,
+            -1.3898934900615385
+          ],
+          "combinedShearPeakMPa": 5.99967990569699,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3862689602083265e-10,
+            -2.2932766796657233e-12,
+            -6.750155989720952e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.3549459985504924,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.3549459985504924,
+            1.8552399347122897
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1828326698753953,
+          "torsionShearPeakMPa": 0.5019684563403117,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1007132209787077,
+            -0.5019684563403117
+          ],
+          "combinedShearPeakMPa": 2.55362799809387,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.67172975252106e-11,
+            1.9539925233402755e-12,
+            -2.786659791809143e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.208863525242797,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.208863525242797,
+            2.317240157596213
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4815764239381097,
+          "torsionShearPeakMPa": 0.7098905988399556,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14243000301836667,
+            -0.7098905988399556
+          ],
+          "combinedShearPeakMPa": 3.9491397412739944,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.418829663814904e-10,
+            9.374723219934822e-12,
+            -3.902433931557425e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.129729221118008,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.129729221118008,
+            2.814228568909712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8034620880164307,
+          "torsionShearPeakMPa": 1.0039369126806235,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.201426441957415,
+            -1.0039369126806235
+          ],
+          "combinedShearPeakMPa": 6.001155990533477,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3862689602083265e-10,
+            -2.2932766796657233e-12,
+            -5.390132784555135e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.3549459985504924,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.3549459985504924,
+            1.8552399347122897
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1828326698753953,
+          "torsionShearPeakMPa": 0.3935847805320212,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1185253190594918,
+            -0.3935847805320212
+          ],
+          "combinedShearPeakMPa": 2.5546302562427137,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.67172975252106e-11,
+            1.9539925233402755e-12,
+            -2.3592239273284576e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.208863525242797,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.208863525242797,
+            2.317240157596213
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4815764239381097,
+          "torsionShearPeakMPa": 0.5566129345720074,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16762011369848123,
+            -0.5566129345720074
+          ],
+          "combinedShearPeakMPa": 3.9503112592375924,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.418829663814904e-10,
+            9.374723219934822e-12,
+            -3.341771304121721e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.129729221118008,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.129729221118008,
+            2.814228568909712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8034620880164307,
+          "torsionShearPeakMPa": 0.7871695610640209,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23705063811891236,
+            -0.7871695610640209
+          ],
+          "combinedShearPeakMPa": 6.0026024397288955,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3862689602083265e-10,
+            -2.2932766796657233e-12,
+            -4.6407322429331543e-14
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Wind from right",
+      "half": "right",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 8.943981158863178,
+        "bendingNm": 3.944914544330743,
+        "twistNm": -0.2647896194305242
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 0.21616939670693194,
+        "torsionShear": 0.01670335981442319
+      },
+      "reference": {
+        "radialPeakMPa": 4.056571527682946,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -4.056571527682946,
+          2.2270270642599943
+        ],
+        "radialOnlyComparisonMPa": 7.812899967518618,
+        "transferredBendingCoupleNm": 1.4265221614228865,
+        "torsionShearPeakMPa": 0.7114535637802839,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.14274359091702646,
+          -0.7114535637802839
+        ],
+        "combinedShearPeakMPa": 3.807040633495085,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          3.3167601998229657e-10,
+          9.167777648144693e-12,
+          -3.9190872769268026e-14
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.7457083679256677,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.7457083679256677,
+            2.59798945426306
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2131429555468105,
+          "torsionShearPeakMPa": 0.6964768081132403,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07865217989458653,
+            -0.6964768081132403
+          ],
+          "combinedShearPeakMPa": 2.249527816566796,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.38529229490814e-11,
+            -3.105959933691338e-12,
+            -3.5638159090467525e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.41010783480001,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.41010783480001,
+            3.213260934849467
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5036578474787166,
+          "torsionShearPeakMPa": 0.9849669479120681,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11123097951713273,
+            -0.9849669479120681
+          ],
+          "combinedShearPeakMPa": 3.457415446809662,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.077271687994653e-11,
+            -1.0330847288742007e-11,
+            -4.9404924595819466e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.112009216986647,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.112009216986647,
+            3.8617316098578653
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8102235259778092,
+          "torsionShearPeakMPa": 1.3929536162264806,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15730435978917306,
+            -1.3929536162264806
+          ],
+          "combinedShearPeakMPa": 5.221536628173091,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2930812804133893e-10,
+            1.6992629525702796e-11,
+            -6.761258219967203e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.7457083679256677,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.7457083679256677,
+            2.59798945426306
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2131429555468105,
+          "torsionShearPeakMPa": 0.5030736394483746,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.10093496110834806,
+            -0.5030736394483746
+          ],
+          "combinedShearPeakMPa": 2.2506458922075914,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.38529229490814e-11,
+            -3.105959933691338e-12,
+            -2.7922109069322687e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.41010783480001,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.41010783480001,
+            3.213260934849467
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5036578474787166,
+          "torsionShearPeakMPa": 0.7114535637802839,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14274359091702646,
+            -0.7114535637802839
+          ],
+          "combinedShearPeakMPa": 3.4587510995317294,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.077271687994653e-11,
+            -1.0330847288742007e-11,
+            -3.9190872769268026e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.112009216986647,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.112009216986647,
+            3.8617316098578653
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8102235259778092,
+          "torsionShearPeakMPa": 1.0061472788967492,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.2018699222166957,
+            -1.0061472788967492
+          ],
+          "combinedShearPeakMPa": 5.223211800829065,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2930812804133893e-10,
+            1.6992629525702796e-11,
+            -5.4012350148013866e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.7457083679256677,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.7457083679256677,
+            2.59798945426306
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2131429555468105,
+          "torsionShearPeakMPa": 0.3944513354829159,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11878627605558939,
+            -0.3944513354829159
+          ],
+          "combinedShearPeakMPa": 2.251741248086886,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.38529229490814e-11,
+            -3.105959933691338e-12,
+            -2.3647750424515834e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.41010783480001,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.41010783480001,
+            3.213260934849467
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.5036578474787166,
+          "torsionShearPeakMPa": 0.5578384283361042,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1679891626215585,
+            -0.5578384283361042
+          ],
+          "combinedShearPeakMPa": 3.460059754485768,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.077271687994653e-11,
+            -1.0330847288742007e-11,
+            -3.341771304121721e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.112009216986647,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.112009216986647,
+            3.8617316098578653
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8102235259778092,
+          "torsionShearPeakMPa": 0.7889026709658102,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23757255211110742,
+            -0.7889026709658102
+          ],
+          "combinedShearPeakMPa": 5.224853219268821,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2930812804133893e-10,
+            1.6992629525702796e-11,
+            -4.651834473179406e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2334393803054615,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2334393803054615,
+            1.783097360631349
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1388698259170222,
+          "torsionShearPeakMPa": 0.6964768081132403,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07865217989458653,
+            -0.6964768081132403
+          ],
+          "combinedShearPeakMPa": 2.4606754613717894,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.4283688655232254e-11,
+            1.886490963443066e-12,
+            -3.5638159090467525e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.056571527682946,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.056571527682946,
+            2.2270270642599943
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4265221614228865,
+          "torsionShearPeakMPa": 0.9849669479120681,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11123097951713273,
+            -0.9849669479120681
+          ],
+          "combinedShearPeakMPa": 3.8057950050248675,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.3167601998229657e-10,
+            9.167777648144693e-12,
+            -4.9404924595819466e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.944255107866775,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.944255107866775,
+            2.704563533450683
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.7364586774423492,
+          "torsionShearPeakMPa": 1.3929536162264806,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15730435978917306,
+            -1.3929536162264806
+          ],
+          "combinedShearPeakMPa": 5.783716525344329,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0380497289806954e-10,
+            -3.453237695794087e-12,
+            -6.761258219967203e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2334393803054615,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2334393803054615,
+            1.783097360631349
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1388698259170222,
+          "torsionShearPeakMPa": 0.5030736394483746,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.10093496110834806,
+            -0.5030736394483746
+          ],
+          "combinedShearPeakMPa": 2.461741181899121,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.4283688655232254e-11,
+            1.886490963443066e-12,
+            -2.7922109069322687e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.056571527682946,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.056571527682946,
+            2.2270270642599943
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4265221614228865,
+          "torsionShearPeakMPa": 0.7114535637802839,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14274359091702646,
+            -0.7114535637802839
+          ],
+          "combinedShearPeakMPa": 3.807040633495085,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.3167601998229657e-10,
+            9.167777648144693e-12,
+            -3.9190872769268026e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.944255107866775,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.944255107866775,
+            2.704563533450683
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.7364586774423492,
+          "torsionShearPeakMPa": 1.0061472788967492,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.2018699222166957,
+            -1.0061472788967492
+          ],
+          "combinedShearPeakMPa": 5.785254414958904,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0380497289806954e-10,
+            -3.453237695794087e-12,
+            -5.4012350148013866e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2334393803054615,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2334393803054615,
+            1.783097360631349
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1388698259170222,
+          "torsionShearPeakMPa": 0.3944513354829159,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11878627605558939,
+            -0.3944513354829159
+          ],
+          "combinedShearPeakMPa": 2.4627853125343724,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.4283688655232254e-11,
+            1.886490963443066e-12,
+            -2.3647750424515834e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.056571527682946,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.056571527682946,
+            2.2270270642599943
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4265221614228865,
+          "torsionShearPeakMPa": 0.5578384283361042,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1679891626215585,
+            -0.5578384283361042
+          ],
+          "combinedShearPeakMPa": 3.8082611551123566,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.3167601998229657e-10,
+            9.167777648144693e-12,
+            -3.341771304121721e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.944255107866775,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.944255107866775,
+            2.704563533450683
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.7364586774423492,
+          "torsionShearPeakMPa": 0.7889026709658102,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23757255211110742,
+            -0.7889026709658102
+          ],
+          "combinedShearPeakMPa": 5.786761398437482,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0380497289806954e-10,
+            -3.453237695794087e-12,
+            -4.651834473179406e-14
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Wind from left",
+      "half": "left",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 9.202571998660355,
+        "bendingNm": 4.120750859147628,
+        "twistNm": -0.263861262655666
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 0.22603592330375588,
+        "torsionShear": 0.016644797559301695
+      },
+      "reference": {
+        "radialPeakMPa": 4.238754586187638,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -4.238754586187638,
+          2.3331062266349885
+        ],
+        "radialOnlyComparisonMPa": 8.163677821397094,
+        "transferredBendingCoupleNm": 1.491964350380202,
+        "torsionShearPeakMPa": 0.7089591958464014,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.1422431295319449,
+          -0.7089591958464014
+        ],
+        "combinedShearPeakMPa": 3.977186939583179,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          3.4429170625571714e-10,
+          9.440448422992631e-12,
+          -3.8968828164342995e-14
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.869075948408984,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.869075948408984,
+            2.721665952030333
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2692276731359693,
+          "torsionShearPeakMPa": 0.694034948931849,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07837642405408364,
+            -0.694034948931849
+          ],
+          "combinedShearPeakMPa": 2.3501062132505295,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.053380102206575e-11,
+            -3.4727776210274897e-12,
+            -3.558264793923627e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.56322303859587,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.56322303859587,
+            3.366361949520291
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.573176008996855,
+          "torsionShearPeakMPa": 0.9815136375403392,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11084100186758994,
+            -0.9815136375403392
+          ],
+          "combinedShearPeakMPa": 3.61199115115409,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2220447704057733e-11,
+            -1.0827783114564227e-11,
+            -4.923839114212569e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.296539180799627,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.296539180799627,
+            4.045860591195118
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8939176301712122,
+          "torsionShearPeakMPa": 1.388069897863698,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15675284810816728,
+            -1.388069897863698
+          ],
+          "combinedShearPeakMPa": 5.454951359707046,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.346407512732185e-10,
+            1.7387868922469352e-11,
+            -6.7390537594747e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.869075948408984,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.869075948408984,
+            2.721665952030333
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2692276731359693,
+          "torsionShearPeakMPa": 0.5013098549675521,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1005810814692349,
+            -0.5013098549675521
+          ],
+          "combinedShearPeakMPa": 2.351169048013202,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.053380102206575e-11,
+            -3.4727776210274897e-12,
+            -2.781108676686017e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.56322303859587,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.56322303859587,
+            3.366361949520291
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.573176008996855,
+          "torsionShearPeakMPa": 0.7089591958464014,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1422431295319449,
+            -0.7089591958464014
+          ],
+          "combinedShearPeakMPa": 3.613260768228481,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2220447704057733e-11,
+            -1.0827783114564227e-11,
+            -3.8968828164342995e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.296539180799627,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.296539180799627,
+            4.045860591195118
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8939176301712122,
+          "torsionShearPeakMPa": 1.002619709935104,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.20116216293846942,
+            -1.002619709935104
+          ],
+          "combinedShearPeakMPa": 5.456543687497628,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.346407512732185e-10,
+            1.7387868922469352e-11,
+            -5.3790305543088834e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.869075948408984,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.869075948408984,
+            2.721665952030333
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2692276731359693,
+          "torsionShearPeakMPa": 0.3930683825921077,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11836980941171736,
+            -0.3930683825921077
+          ],
+          "combinedShearPeakMPa": 2.352210331629162,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -7.053380102206575e-11,
+            -3.4727776210274897e-12,
+            -2.3592239273284576e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.56322303859587,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.56322303859587,
+            3.366361949520291
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.573176008996855,
+          "torsionShearPeakMPa": 0.5558826376018001,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16740018984551883,
+            -0.5558826376018001
+          ],
+          "combinedShearPeakMPa": 3.614504765156432,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.2220447704057733e-11,
+            -1.0827783114564227e-11,
+            -3.3306690738754696e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.296539180799627,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.296539180799627,
+            4.045860591195118
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8939176301712122,
+          "torsionShearPeakMPa": 0.786136765184194,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23673961882336358,
+            -0.786136765184194
+          ],
+          "combinedShearPeakMPa": 5.458103974997341,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.346407512732185e-10,
+            1.7387868922469352e-11,
+            -4.629630012686903e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.378762159611088,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.378762159611088,
+            1.8679505223966983
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1911250863636615,
+          "torsionShearPeakMPa": 0.694034948931849,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.07837642405408364,
+            -0.694034948931849
+          ],
+          "combinedShearPeakMPa": 2.5707356565181207,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.7124083241433254e-11,
+            1.9673151996357774e-12,
+            -3.558264793923627e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.238754586187638,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.238754586187638,
+            2.3331062266349885
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.491964350380202,
+          "torsionShearPeakMPa": 0.9815136375403392,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11084100186758994,
+            -0.9815136375403392
+          ],
+          "combinedShearPeakMPa": 3.9760029048639303,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.4429170625571714e-10,
+            9.440448422992631e-12,
+            -4.923839114212569e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.16617302733294,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.16617302733294,
+            2.8334878924573794
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8161079863665976,
+          "torsionShearPeakMPa": 1.388069897863698,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.15675284810816728,
+            -1.388069897863698
+          ],
+          "combinedShearPeakMPa": 6.042338968462376,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.355431405476338e-10,
+            -2.546407529280259e-12,
+            -6.7390537594747e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.378762159611088,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.378762159611088,
+            1.8679505223966983
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1911250863636615,
+          "torsionShearPeakMPa": 0.5013098549675521,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1005810814692349,
+            -0.5013098549675521
+          ],
+          "combinedShearPeakMPa": 2.5717487222408275,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.7124083241433254e-11,
+            1.9673151996357774e-12,
+            -2.781108676686017e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.238754586187638,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.238754586187638,
+            2.3331062266349885
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.491964350380202,
+          "torsionShearPeakMPa": 0.7089591958464014,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1422431295319449,
+            -0.7089591958464014
+          ],
+          "combinedShearPeakMPa": 3.977186939583179,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.4429170625571714e-10,
+            9.440448422992631e-12,
+            -3.8968828164342995e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.16617302733294,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.16617302733294,
+            2.8334878924573794
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8161079863665976,
+          "torsionShearPeakMPa": 1.002619709935104,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.20116216293846942,
+            -1.002619709935104
+          ],
+          "combinedShearPeakMPa": 6.043800787666611,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.355431405476338e-10,
+            -2.546407529280259e-12,
+            -5.3790305543088834e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.378762159611088,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.378762159611088,
+            1.8679505223966983
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1911250863636615,
+          "torsionShearPeakMPa": 0.3930683825921077,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11836980941171736,
+            -0.3930683825921077
+          ],
+          "combinedShearPeakMPa": 2.5727413030815174,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.7124083241433254e-11,
+            1.9673151996357774e-12,
+            -2.3592239273284576e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.238754586187638,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.238754586187638,
+            2.3331062266349885
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.491964350380202,
+          "torsionShearPeakMPa": 0.5558826376018001,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16740018984551883,
+            -0.5558826376018001
+          ],
+          "combinedShearPeakMPa": 3.9783471427889787,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.4429170625571714e-10,
+            9.440448422992631e-12,
+            -3.3306690738754696e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 5.16617302733294,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -5.16617302733294,
+            2.8334878924573794
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.8161079863665976,
+          "torsionShearPeakMPa": 0.786136765184194,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23673961882336358,
+            -0.786136765184194
+          ],
+          "combinedShearPeakMPa": 6.045233263451337,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.355431405476338e-10,
+            -2.546407529280259e-12,
+            -4.629630012686903e-14
+          ]
+        }
+      ]
+    },
+    {
+      "case": "Wind from left",
+      "half": "right",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 8.866039856845227,
+        "bendingNm": 3.9160571547245158,
+        "twistNm": -0.26512257309397297
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 0.21460875948974703,
+        "torsionShear": 0.016724363072987768
+      },
+      "reference": {
+        "radialPeakMPa": 4.027019757187273,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -4.027019757187273,
+          2.2113450179294922
+        ],
+        "radialOnlyComparisonMPa": 7.755974363900492,
+        "transferredBendingCoupleNm": 1.4162530391668877,
+        "torsionShearPeakMPa": 0.7123481648259886,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.14292308058747452,
+          -0.7123481648259886
+        ],
+        "combinedShearPeakMPa": 3.7793137049386485,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          3.269366999347767e-10,
+          8.958611630305313e-12,
+          -3.913536161803677e-14
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.725711140508772,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.725711140508772,
+            2.579688718644148
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2044484324628586,
+          "torsionShearPeakMPa": 0.6973525769793582,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.0787510792830537,
+            -0.6973525769793582
+          ],
+          "combinedShearPeakMPa": 2.2331443407455978,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.338751745715854e-11,
+            -3.0833113839889847e-12,
+            -3.574918139293004e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.385262388144926,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.385262388144926,
+            3.190638145104835
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4928814603182317,
+          "torsionShearPeakMPa": 0.9862054721200358,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11137084437361339,
+            -0.9862054721200358
+          ],
+          "combinedShearPeakMPa": 3.432218921591213,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.0667911826421914e-11,
+            -1.0260237104375847e-11,
+            -4.9460435747050724e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.082040825282459,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.082040825282459,
+            3.834554960672735
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.7972502804639163,
+          "torsionShearPeakMPa": 1.3947051539587163,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1575021585661074,
+            -1.3947051539587163
+          ],
+          "combinedShearPeakMPa": 5.183467344606595,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2787105535826413e-10,
+            1.687583406351223e-11,
+            -6.772360450213455e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.725711140508772,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.725711140508772,
+            2.579688718644148
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2044484324628586,
+          "torsionShearPeakMPa": 0.5037062179142491,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.10106187947147484,
+            -0.5037062179142491
+          ],
+          "combinedShearPeakMPa": 2.234273456239471,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.338751745715854e-11,
+            -3.0833113839889847e-12,
+            -2.7977620220553945e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.385262388144926,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.385262388144926,
+            3.190638145104835
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4928814603182317,
+          "torsionShearPeakMPa": 0.7123481648259886,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14292308058747452,
+            -0.7123481648259886
+          ],
+          "combinedShearPeakMPa": 3.4335677659087294,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.0667911826421914e-11,
+            -1.0260237104375847e-11,
+            -3.913536161803677e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.082040825282459,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.082040825282459,
+            3.834554960672735
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.7972502804639163,
+          "torsionShearPeakMPa": 1.0074124358284982,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.20212375894294926,
+            -1.0074124358284982
+          ],
+          "combinedShearPeakMPa": 5.185159065669936,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2787105535826413e-10,
+            1.687583406351223e-11,
+            -5.412337245047638e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 2.725711140508772,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -2.725711140508772,
+            2.579688718644148
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.2044484324628586,
+          "torsionShearPeakMPa": 0.3949473293118421,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1189356411472618,
+            -0.3949473293118421
+          ],
+          "combinedShearPeakMPa": 2.2353796182436296,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -6.338751745715854e-11,
+            -3.0833113839889847e-12,
+            -2.3647750424515834e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 3.385262388144926,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.385262388144926,
+            3.190638145104835
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4928814603182317,
+          "torsionShearPeakMPa": 0.5585398695358251,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16820039675994664,
+            -0.5585398695358251
+          ],
+          "combinedShearPeakMPa": 3.434889337084573,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -2.0667911826421914e-11,
+            -1.0260237104375847e-11,
+            -3.347322419244847e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.082040825282459,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.082040825282459,
+            3.834554960672735
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.7972502804639163,
+          "torsionShearPeakMPa": 0.7898946586236627,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23787128229445212,
+            -0.7898946586236627
+          ],
+          "combinedShearPeakMPa": 5.186816689973917,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.2787105535826413e-10,
+            1.687583406351223e-11,
+            -4.64628335805628e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2098936235049114,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2098936235049114,
+            1.7705341428534527
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1306722538237859,
+          "torsionShearPeakMPa": 0.6973525769793582,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.0787510792830537,
+            -0.6973525769793582
+          ],
+          "combinedShearPeakMPa": 2.4427516321449234,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.38982192210824e-11,
+            1.871836019518014e-12,
+            -3.574918139293004e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.027019757187273,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.027019757187273,
+            2.2113450179294922
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4162530391668877,
+          "torsionShearPeakMPa": 0.9862054721200358,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.11137084437361339,
+            -0.9862054721200358
+          ],
+          "combinedShearPeakMPa": 3.7780557709779408,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.269366999347767e-10,
+            8.958611630305313e-12,
+            -4.9460435747050724e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.908224886412814,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.908224886412814,
+            2.6855276555711733
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.723957399728169,
+          "torsionShearPeakMPa": 1.3947051539587163,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1575021585661074,
+            -1.3947051539587163
+          ],
+          "combinedShearPeakMPa": 5.741542786952496,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0240698006546154e-10,
+            -3.4270364324129332e-12,
+            -6.772360450213455e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2098936235049114,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2098936235049114,
+            1.7705341428534527
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1306722538237859,
+          "torsionShearPeakMPa": 0.5037062179142491,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.10106187947147484,
+            -0.5037062179142491
+          ],
+          "combinedShearPeakMPa": 2.4438278791374315,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.38982192210824e-11,
+            1.871836019518014e-12,
+            -2.7977620220553945e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.027019757187273,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.027019757187273,
+            2.2113450179294922
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4162530391668877,
+          "torsionShearPeakMPa": 0.7123481648259886,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.14292308058747452,
+            -0.7123481648259886
+          ],
+          "combinedShearPeakMPa": 3.7793137049386485,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.269366999347767e-10,
+            8.958611630305313e-12,
+            -3.913536161803677e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.908224886412814,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.908224886412814,
+            2.6855276555711733
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.723957399728169,
+          "torsionShearPeakMPa": 1.0074124358284982,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.20212375894294926,
+            -1.0074124358284982
+          ],
+          "combinedShearPeakMPa": 5.74309587182717,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0240698006546154e-10,
+            -3.4270364324129332e-12,
+            -5.412337245047638e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 3.2098936235049114,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -3.2098936235049114,
+            1.7705341428534527
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.1306722538237859,
+          "torsionShearPeakMPa": 0.3949473293118421,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.1189356411472618,
+            -0.3949473293118421
+          ],
+          "combinedShearPeakMPa": 2.444882315181207,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            5.38982192210824e-11,
+            1.871836019518014e-12,
+            -2.3647750424515834e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 4.027019757187273,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.027019757187273,
+            2.2113450179294922
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.4162530391668877,
+          "torsionShearPeakMPa": 0.5585398695358251,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.16820039675994664,
+            -0.5585398695358251
+          ],
+          "combinedShearPeakMPa": 3.7805462771166507,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.269366999347767e-10,
+            8.958611630305313e-12,
+            -3.347322419244847e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 4.908224886412814,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -4.908224886412814,
+            2.6855276555711733
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 1.723957399728169,
+          "torsionShearPeakMPa": 0.7898946586236627,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.23787128229445212,
+            -0.7898946586236627
+          ],
+          "combinedShearPeakMPa": 5.744617738269763,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.0240698006546154e-10,
+            -3.4270364324129332e-12,
+            -4.64628335805628e-14
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3.8 g static",
+      "half": "left",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 39.89131821885191,
+        "bendingNm": 18.40732938618136,
+        "twistNm": -1.0817275760180702
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 1.0117070224801006,
+        "torsionShear": 0.06823713468176372
+      },
+      "reference": {
+        "radialPeakMPa": 18.94634681584996,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -18.94634681584996,
+          10.481125946962432
+        ],
+        "radialOnlyComparisonMPa": 36.48902876471863,
+        "transferredBendingCoupleNm": 6.680716700243582,
+        "torsionShearPeakMPa": 2.9064543415735837,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.5831409816097577,
+          -2.9064543415735837
+        ],
+        "combinedShearPeakMPa": 17.770450784934734,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          1.5656524965379504e-09,
+          4.4074965899199015e-11,
+          -1.5987211554602254e-13
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 12.824657329787122,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -12.824657329787122,
+            12.226043114281586
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.6870881899507975,
+          "torsionShearPeakMPa": 2.845270788988824,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.3213125653826159,
+            -2.845270788988824
+          ],
+          "combinedShearPeakMPa": 10.500836168447254,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -3.235101075915736e-10,
+            -1.5987211554602254e-11,
+            -1.4566126083082054e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 15.926560055232025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.926560055232025,
+            15.123259718118783
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 7.049026981396601,
+          "torsionShearPeakMPa": 4.023820538411992,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4544045877249872,
+            -4.023820538411992
+          ],
+          "combinedShearPeakMPa": 16.139079928721248,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.0583534049146692e-10,
+            -4.880007509200368e-11,
+            -2.0183854587685346e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 19.203391824883056,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.203391824883056,
+            18.17701315872396
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.486216191539011,
+          "torsionShearPeakMPa": 5.690541577977648,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6426251307652318,
+            -5.690541577977648
+          ],
+          "combinedShearPeakMPa": 24.373428918232104,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.1479457384666603e-09,
+            8.236966664298961e-11,
+            -2.7622348852673895e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 12.824657329787122,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -12.824657329787122,
+            12.226043114281586
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.6870881899507975,
+          "torsionShearPeakMPa": 2.0551735741357633,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.41234294248404024,
+            -2.0551735741357633
+          ],
+          "combinedShearPeakMPa": 10.504834610752656,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -3.235101075915736e-10,
+            -1.5987211554602254e-11,
+            -1.1390888232654106e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 15.926560055232025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.926560055232025,
+            15.123259718118783
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 7.049026981396601,
+          "torsionShearPeakMPa": 2.9064543415735837,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.5831409816097577,
+            -2.9064543415735837
+          ],
+          "combinedShearPeakMPa": 16.14385600278735,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.0583534049146692e-10,
+            -4.880007509200368e-11,
+            -1.5987211554602254e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 19.203391824883056,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.203391824883056,
+            18.17701315872396
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.486216191539011,
+          "torsionShearPeakMPa": 4.110347148271526,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8246858849680788,
+            -4.110347148271526
+          ],
+          "combinedShearPeakMPa": 24.379418828947934,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.1479457384666603e-09,
+            8.236966664298961e-11,
+            -2.2071233729548112e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 12.824657329787122,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -12.824657329787122,
+            12.226043114281586
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.6870881899507975,
+          "torsionShearPeakMPa": 1.6114260366652335,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.48526974259102534,
+            -1.6114260366652335
+          ],
+          "combinedShearPeakMPa": 10.50875225335686,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -3.235101075915736e-10,
+            -1.5987211554602254e-11,
+            -9.658940314238862e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 15.926560055232025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.926560055232025,
+            15.123259718118783
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 7.049026981396601,
+          "torsionShearPeakMPa": 2.2789005558130357,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6862750513813226,
+            -2.2789005558130357
+          ],
+          "combinedShearPeakMPa": 16.14853595563367,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.0583534049146692e-10,
+            -4.880007509200368e-11,
+            -1.3655743202889425e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 19.203391824883056,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.203391824883056,
+            18.17701315872396
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.486216191539011,
+          "torsionShearPeakMPa": 3.222852073330379,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9705394851817591,
+            -3.222852073330379
+          ],
+          "combinedShearPeakMPa": 24.38528848064316,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.1479457384666603e-09,
+            8.236966664298961e-11,
+            -1.8984813721090177e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 15.103290092809049,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.103290092809049,
+            8.390787762871712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.333698872219054,
+          "torsionShearPeakMPa": 2.845270788988824,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.3213125653826159,
+            -2.845270788988824
+          ],
+          "combinedShearPeakMPa": 11.486983365782692,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.509992214072554e-10,
+            8.427036846114788e-12,
+            -1.4566126083082054e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 18.94634681584996,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -18.94634681584996,
+            10.481125946962432
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 6.680716700243582,
+          "torsionShearPeakMPa": 4.023820538411992,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4544045877249872,
+            -4.023820538411992
+          ],
+          "combinedShearPeakMPa": 17.765996705200955,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.5656524965379504e-09,
+            4.4074965899199015e-11,
+            -2.0183854587685346e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 23.09057135744693,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.09057135744693,
+            12.72987090023757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.13206858536068,
+          "torsionShearPeakMPa": 5.690541577977648,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6426251307652318,
+            -5.690541577977648
+          ],
+          "combinedShearPeakMPa": 26.998549314686915,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.0670149208635848e-09,
+            -1.049471620717668e-11,
+            -2.7622348852673895e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 15.103290092809049,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.103290092809049,
+            8.390787762871712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.333698872219054,
+          "torsionShearPeakMPa": 2.0551735741357633,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.41234294248404024,
+            -2.0551735741357633
+          ],
+          "combinedShearPeakMPa": 11.490794585206599,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.509992214072554e-10,
+            8.427036846114788e-12,
+            -1.1390888232654106e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 18.94634681584996,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -18.94634681584996,
+            10.481125946962432
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 6.680716700243582,
+          "torsionShearPeakMPa": 2.9064543415735837,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.5831409816097577,
+            -2.9064543415735837
+          ],
+          "combinedShearPeakMPa": 17.770450784934734,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.5656524965379504e-09,
+            4.4074965899199015e-11,
+            -1.5987211554602254e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 23.09057135744693,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.09057135744693,
+            12.72987090023757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.13206858536068,
+          "torsionShearPeakMPa": 4.110347148271526,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8246858849680788,
+            -4.110347148271526
+          ],
+          "combinedShearPeakMPa": 27.00404819812794,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.0670149208635848e-09,
+            -1.049471620717668e-11,
+            -2.2071233729548112e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 15.103290092809049,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.103290092809049,
+            8.390787762871712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.333698872219054,
+          "torsionShearPeakMPa": 1.6114260366652335,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.48526974259102534,
+            -1.6114260366652335
+          ],
+          "combinedShearPeakMPa": 11.494528969219546,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.509992214072554e-10,
+            8.427036846114788e-12,
+            -9.658940314238862e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 18.94634681584996,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -18.94634681584996,
+            10.481125946962432
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 6.680716700243582,
+          "torsionShearPeakMPa": 2.2789005558130357,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6862750513813226,
+            -2.2789005558130357
+          ],
+          "combinedShearPeakMPa": 17.774815419034546,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.5656524965379504e-09,
+            4.4074965899199015e-11,
+            -1.3655743202889425e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 23.09057135744693,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.09057135744693,
+            12.72987090023757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.13206858536068,
+          "torsionShearPeakMPa": 3.222852073330379,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9705394851817591,
+            -3.222852073330379
+          ],
+          "combinedShearPeakMPa": 27.00943690523508,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.0670149208635848e-09,
+            -1.049471620717668e-11,
+            -1.8984813721090177e-13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3.8 g static",
+      "half": "right",
+      "factor": 1.0,
+      "loads": {
+        "wingNormalForceN": 39.89131821885191,
+        "bendingNm": 18.40732938618136,
+        "twistNm": -1.0817275760180702
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 1.0117070224801006,
+        "torsionShear": 0.06823713468176372
+      },
+      "reference": {
+        "radialPeakMPa": 18.94634681584996,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -18.94634681584996,
+          10.481125946962432
+        ],
+        "radialOnlyComparisonMPa": 36.48902876471863,
+        "transferredBendingCoupleNm": 6.680716700243582,
+        "torsionShearPeakMPa": 2.9064543415735837,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.5831409816097577,
+          -2.9064543415735837
+        ],
+        "combinedShearPeakMPa": 17.770450784934734,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          1.5656524965379504e-09,
+          4.4074965899199015e-11,
+          -1.5987211554602254e-13
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 12.824657329787122,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -12.824657329787122,
+            12.226043114281586
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.6870881899507975,
+          "torsionShearPeakMPa": 2.845270788988824,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.3213125653826159,
+            -2.845270788988824
+          ],
+          "combinedShearPeakMPa": 10.500836168447254,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -3.235101075915736e-10,
+            -1.5987211554602254e-11,
+            -1.4566126083082054e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 15.926560055232025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.926560055232025,
+            15.123259718118783
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 7.049026981396601,
+          "torsionShearPeakMPa": 4.023820538411992,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4544045877249872,
+            -4.023820538411992
+          ],
+          "combinedShearPeakMPa": 16.139079928721248,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.0583534049146692e-10,
+            -4.880007509200368e-11,
+            -2.0183854587685346e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 19.203391824883056,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.203391824883056,
+            18.17701315872396
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.486216191539011,
+          "torsionShearPeakMPa": 5.690541577977648,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6426251307652318,
+            -5.690541577977648
+          ],
+          "combinedShearPeakMPa": 24.373428918232104,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.1479457384666603e-09,
+            8.236966664298961e-11,
+            -2.7622348852673895e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 12.824657329787122,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -12.824657329787122,
+            12.226043114281586
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.6870881899507975,
+          "torsionShearPeakMPa": 2.0551735741357633,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.41234294248404024,
+            -2.0551735741357633
+          ],
+          "combinedShearPeakMPa": 10.504834610752656,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -3.235101075915736e-10,
+            -1.5987211554602254e-11,
+            -1.1390888232654106e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 15.926560055232025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.926560055232025,
+            15.123259718118783
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 7.049026981396601,
+          "torsionShearPeakMPa": 2.9064543415735837,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.5831409816097577,
+            -2.9064543415735837
+          ],
+          "combinedShearPeakMPa": 16.14385600278735,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.0583534049146692e-10,
+            -4.880007509200368e-11,
+            -1.5987211554602254e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 19.203391824883056,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.203391824883056,
+            18.17701315872396
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.486216191539011,
+          "torsionShearPeakMPa": 4.110347148271526,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8246858849680788,
+            -4.110347148271526
+          ],
+          "combinedShearPeakMPa": 24.379418828947934,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.1479457384666603e-09,
+            8.236966664298961e-11,
+            -2.2071233729548112e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 12.824657329787122,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -12.824657329787122,
+            12.226043114281586
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.6870881899507975,
+          "torsionShearPeakMPa": 1.6114260366652335,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.48526974259102534,
+            -1.6114260366652335
+          ],
+          "combinedShearPeakMPa": 10.50875225335686,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -3.235101075915736e-10,
+            -1.5987211554602254e-11,
+            -9.658940314238862e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 15.926560055232025,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.926560055232025,
+            15.123259718118783
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 7.049026981396601,
+          "torsionShearPeakMPa": 2.2789005558130357,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6862750513813226,
+            -2.2789005558130357
+          ],
+          "combinedShearPeakMPa": 16.14853595563367,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.0583534049146692e-10,
+            -4.880007509200368e-11,
+            -1.3655743202889425e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 19.203391824883056,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.203391824883056,
+            18.17701315872396
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.486216191539011,
+          "torsionShearPeakMPa": 3.222852073330379,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9705394851817591,
+            -3.222852073330379
+          ],
+          "combinedShearPeakMPa": 24.38528848064316,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.1479457384666603e-09,
+            8.236966664298961e-11,
+            -1.8984813721090177e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 15.103290092809049,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.103290092809049,
+            8.390787762871712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.333698872219054,
+          "torsionShearPeakMPa": 2.845270788988824,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.3213125653826159,
+            -2.845270788988824
+          ],
+          "combinedShearPeakMPa": 11.486983365782692,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.509992214072554e-10,
+            8.427036846114788e-12,
+            -1.4566126083082054e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 18.94634681584996,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -18.94634681584996,
+            10.481125946962432
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 6.680716700243582,
+          "torsionShearPeakMPa": 4.023820538411992,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4544045877249872,
+            -4.023820538411992
+          ],
+          "combinedShearPeakMPa": 17.765996705200955,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.5656524965379504e-09,
+            4.4074965899199015e-11,
+            -2.0183854587685346e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 23.09057135744693,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.09057135744693,
+            12.72987090023757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.13206858536068,
+          "torsionShearPeakMPa": 5.690541577977648,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6426251307652318,
+            -5.690541577977648
+          ],
+          "combinedShearPeakMPa": 26.998549314686915,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.0670149208635848e-09,
+            -1.049471620717668e-11,
+            -2.7622348852673895e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 15.103290092809049,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.103290092809049,
+            8.390787762871712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.333698872219054,
+          "torsionShearPeakMPa": 2.0551735741357633,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.41234294248404024,
+            -2.0551735741357633
+          ],
+          "combinedShearPeakMPa": 11.490794585206599,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.509992214072554e-10,
+            8.427036846114788e-12,
+            -1.1390888232654106e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 18.94634681584996,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -18.94634681584996,
+            10.481125946962432
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 6.680716700243582,
+          "torsionShearPeakMPa": 2.9064543415735837,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.5831409816097577,
+            -2.9064543415735837
+          ],
+          "combinedShearPeakMPa": 17.770450784934734,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.5656524965379504e-09,
+            4.4074965899199015e-11,
+            -1.5987211554602254e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 23.09057135744693,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.09057135744693,
+            12.72987090023757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.13206858536068,
+          "torsionShearPeakMPa": 4.110347148271526,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8246858849680788,
+            -4.110347148271526
+          ],
+          "combinedShearPeakMPa": 27.00404819812794,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.0670149208635848e-09,
+            -1.049471620717668e-11,
+            -2.2071233729548112e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 15.103290092809049,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -15.103290092809049,
+            8.390787762871712
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 5.333698872219054,
+          "torsionShearPeakMPa": 1.6114260366652335,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.48526974259102534,
+            -1.6114260366652335
+          ],
+          "combinedShearPeakMPa": 11.494528969219546,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.509992214072554e-10,
+            8.427036846114788e-12,
+            -9.658940314238862e-14
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 18.94634681584996,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -18.94634681584996,
+            10.481125946962432
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 6.680716700243582,
+          "torsionShearPeakMPa": 2.2789005558130357,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6862750513813226,
+            -2.2789005558130357
+          ],
+          "combinedShearPeakMPa": 17.774815419034546,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.5656524965379504e-09,
+            4.4074965899199015e-11,
+            -1.3655743202889425e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 23.09057135744693,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.09057135744693,
+            12.72987090023757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.13206858536068,
+          "torsionShearPeakMPa": 3.222852073330379,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9705394851817591,
+            -3.222852073330379
+          ],
+          "combinedShearPeakMPa": 27.00943690523508,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.0670149208635848e-09,
+            -1.049471620717668e-11,
+            -1.8984813721090177e-13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3.8 g static",
+      "half": "left",
+      "factor": 1.5,
+      "loads": {
+        "wingNormalForceN": 59.83697732827786,
+        "bendingNm": 27.61099407927204,
+        "twistNm": -1.6225913640271052
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 1.5175605337201508,
+        "torsionShear": 0.10235570202264557
+      },
+      "reference": {
+        "radialPeakMPa": 28.41952022377494,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -28.41952022377494,
+          15.72168892044365
+        ],
+        "radialOnlyComparisonMPa": 54.73354314707796,
+        "transferredBendingCoupleNm": 10.021075050365372,
+        "torsionShearPeakMPa": 4.359681512360376,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.8747114724146364,
+          -4.359681512360376
+        ],
+        "combinedShearPeakMPa": 26.6556761774021,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          2.3485640099352167e-09,
+          6.611955427615612e-11,
+          -2.4003021792395884e-13
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 19.236985994680683,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.236985994680683,
+            18.33906467142238
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.530632284926197,
+          "torsionShearPeakMPa": 4.267906183483237,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4819688480739238,
+            -4.267906183483237
+          ],
+          "combinedShearPeakMPa": 15.751254252670885,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -4.851727908317116e-10,
+            -2.398081733190338e-11,
+            -2.1871393585115584e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 23.88984008284804,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.88984008284804,
+            22.68488957717818
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.573540472094901,
+          "torsionShearPeakMPa": 6.035730807617988,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6816068815874807,
+            -6.035730807617988
+          ],
+          "combinedShearPeakMPa": 24.208619893081874,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.5859313862165436e-10,
+            -7.317879635593272e-11,
+            -3.028688411177427e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 28.80508773732458,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.80508773732458,
+            27.26551973808593
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.729324287308517,
+          "torsionShearPeakMPa": 8.535812366966473,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9639376961478476,
+            -8.535812366966473
+          ],
+          "combinedShearPeakMPa": 36.56014337734817,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.72180136814859e-09,
+            1.2354917089396622e-10,
+            -4.1455727739503345e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 19.236985994680683,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.236985994680683,
+            18.33906467142238
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.530632284926197,
+          "torsionShearPeakMPa": 3.0827603612036447,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6185144137260603,
+            -3.0827603612036447
+          ],
+          "combinedShearPeakMPa": 15.757251916128988,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -4.851727908317116e-10,
+            -2.398081733190338e-11,
+            -1.7119639039719914e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 23.88984008284804,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.88984008284804,
+            22.68488957717818
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.573540472094901,
+          "torsionShearPeakMPa": 4.359681512360376,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8747114724146364,
+            -4.359681512360376
+          ],
+          "combinedShearPeakMPa": 24.215784004181028,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.5859313862165436e-10,
+            -7.317879635593272e-11,
+            -2.4003021792395884e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 28.80508773732458,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.80508773732458,
+            27.26551973808593
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.729324287308517,
+          "torsionShearPeakMPa": 6.1655207224072885,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.2370288274521182,
+            -6.1655207224072885
+          ],
+          "combinedShearPeakMPa": 36.569128243421915,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.72180136814859e-09,
+            1.2354917089396622e-10,
+            -3.312905505481467e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 19.236985994680683,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.236985994680683,
+            18.33906467142238
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.530632284926197,
+          "torsionShearPeakMPa": 2.4171390549978504,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.7279046138865379,
+            -2.4171390549978504
+          ],
+          "combinedShearPeakMPa": 15.763128380035294,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -4.851727908317116e-10,
+            -2.398081733190338e-11,
+            -1.4499512701604544e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 23.88984008284804,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.88984008284804,
+            22.68488957717818
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.573540472094901,
+          "torsionShearPeakMPa": 3.4183508337195536,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.029412577071984,
+            -3.4183508337195536
+          ],
+          "combinedShearPeakMPa": 24.22280393345051,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.5859313862165436e-10,
+            -7.317879635593272e-11,
+            -2.049471703458039e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 28.80508773732458,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.80508773732458,
+            27.26551973808593
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.729324287308517,
+          "torsionShearPeakMPa": 4.834278109995569,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.4558092277726387,
+            -4.834278109995569
+          ],
+          "combinedShearPeakMPa": 36.57793272096474,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.72180136814859e-09,
+            1.2354917089396622e-10,
+            -2.8466118351389014e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 22.654935139213578,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -22.654935139213578,
+            12.58618164430757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.00054830832858,
+          "torsionShearPeakMPa": 4.267906183483237,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4819688480739238,
+            -4.267906183483237
+          ],
+          "combinedShearPeakMPa": 17.230475048674037,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.764952793972043e-10,
+            1.2640555269172182e-11,
+            -2.1871393585115584e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 28.41952022377494,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.41952022377494,
+            15.72168892044365
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.021075050365372,
+          "torsionShearPeakMPa": 6.035730807617988,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6816068815874807,
+            -6.035730807617988
+          ],
+          "combinedShearPeakMPa": 26.64899505780143,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3485640099352167e-09,
+            6.611955427615612e-11,
+            -3.028688411177427e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 34.6358570361704,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -34.6358570361704,
+            19.09480635035635
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.19810287804102,
+          "torsionShearPeakMPa": 8.535812366966473,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9639376961478476,
+            -8.535812366966473
+          ],
+          "combinedShearPeakMPa": 40.497823972030375,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.6005401448637713e-09,
+            -1.574562702444382e-11,
+            -4.1455727739503345e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 22.654935139213578,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -22.654935139213578,
+            12.58618164430757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.00054830832858,
+          "torsionShearPeakMPa": 3.0827603612036447,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6185144137260603,
+            -3.0827603612036447
+          ],
+          "combinedShearPeakMPa": 17.2361918778099,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.764952793972043e-10,
+            1.2640555269172182e-11,
+            -1.7119639039719914e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 28.41952022377494,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.41952022377494,
+            15.72168892044365
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.021075050365372,
+          "torsionShearPeakMPa": 4.359681512360376,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8747114724146364,
+            -4.359681512360376
+          ],
+          "combinedShearPeakMPa": 26.6556761774021,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3485640099352167e-09,
+            6.611955427615612e-11,
+            -2.4003021792395884e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 34.6358570361704,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -34.6358570361704,
+            19.09480635035635
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.19810287804102,
+          "torsionShearPeakMPa": 6.1655207224072885,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.2370288274521182,
+            -6.1655207224072885
+          ],
+          "combinedShearPeakMPa": 40.50607229719191,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.6005401448637713e-09,
+            -1.574562702444382e-11,
+            -3.312905505481467e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 22.654935139213578,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -22.654935139213578,
+            12.58618164430757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.00054830832858,
+          "torsionShearPeakMPa": 2.4171390549978504,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.7279046138865379,
+            -2.4171390549978504
+          ],
+          "combinedShearPeakMPa": 17.241793453829327,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.764952793972043e-10,
+            1.2640555269172182e-11,
+            -1.4499512701604544e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 28.41952022377494,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.41952022377494,
+            15.72168892044365
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.021075050365372,
+          "torsionShearPeakMPa": 3.4183508337195536,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.029412577071984,
+            -3.4183508337195536
+          ],
+          "combinedShearPeakMPa": 26.662223128551815,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3485640099352167e-09,
+            6.611955427615612e-11,
+            -2.049471703458039e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 34.6358570361704,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -34.6358570361704,
+            19.09480635035635
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.19810287804102,
+          "torsionShearPeakMPa": 4.834278109995569,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.4558092277726387,
+            -4.834278109995569
+          ],
+          "combinedShearPeakMPa": 40.51415535785262,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.6005401448637713e-09,
+            -1.574562702444382e-11,
+            -2.8466118351389014e-13
+          ]
+        }
+      ]
+    },
+    {
+      "case": "3.8 g static",
+      "half": "right",
+      "factor": 1.5,
+      "loads": {
+        "wingNormalForceN": 59.83697732827786,
+        "bendingNm": 27.61099407927204,
+        "twistNm": -1.6225913640271052
+      },
+      "earlierSmoothTransferMPa": {
+        "radial": 1.5175605337201508,
+        "torsionShear": 0.10235570202264557
+      },
+      "reference": {
+        "radialPeakMPa": 28.41952022377494,
+        "radialPeakDistanceFromLipMm": 0.0,
+        "radialEndsSignedMPa": [
+          -28.41952022377494,
+          15.72168892044365
+        ],
+        "radialOnlyComparisonMPa": 54.73354314707796,
+        "transferredBendingCoupleNm": 10.021075050365372,
+        "torsionShearPeakMPa": 4.359681512360376,
+        "torsionShearPeakDistanceFromLipMm": 75.0,
+        "torsionShearEndsSignedMPa": [
+          -0.8747114724146364,
+          -4.359681512360376
+        ],
+        "combinedShearPeakMPa": 26.6556761774021,
+        "combinedShearPeakDistanceFromLipMm": 0.0,
+        "equilibriumResidual": [
+          2.3485640099352167e-09,
+          6.611955427615612e-11,
+          -2.4003021792395884e-13
+        ]
+      },
+      "materialSensitivity": [
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 19.236985994680683,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.236985994680683,
+            18.33906467142238
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.530632284926197,
+          "torsionShearPeakMPa": 4.267906183483237,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4819688480739238,
+            -4.267906183483237
+          ],
+          "combinedShearPeakMPa": 15.751254252670885,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -4.851727908317116e-10,
+            -2.398081733190338e-11,
+            -2.1871393585115584e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 23.88984008284804,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.88984008284804,
+            22.68488957717818
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.573540472094901,
+          "torsionShearPeakMPa": 6.035730807617988,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6816068815874807,
+            -6.035730807617988
+          ],
+          "combinedShearPeakMPa": 24.208619893081874,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.5859313862165436e-10,
+            -7.317879635593272e-11,
+            -3.028688411177427e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 28.80508773732458,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.80508773732458,
+            27.26551973808593
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.729324287308517,
+          "torsionShearPeakMPa": 8.535812366966473,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9639376961478476,
+            -8.535812366966473
+          ],
+          "combinedShearPeakMPa": 36.56014337734817,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.72180136814859e-09,
+            1.2354917089396622e-10,
+            -4.1455727739503345e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 19.236985994680683,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.236985994680683,
+            18.33906467142238
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.530632284926197,
+          "torsionShearPeakMPa": 3.0827603612036447,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6185144137260603,
+            -3.0827603612036447
+          ],
+          "combinedShearPeakMPa": 15.757251916128988,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -4.851727908317116e-10,
+            -2.398081733190338e-11,
+            -1.7119639039719914e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 23.88984008284804,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.88984008284804,
+            22.68488957717818
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.573540472094901,
+          "torsionShearPeakMPa": 4.359681512360376,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8747114724146364,
+            -4.359681512360376
+          ],
+          "combinedShearPeakMPa": 24.215784004181028,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.5859313862165436e-10,
+            -7.317879635593272e-11,
+            -2.4003021792395884e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 28.80508773732458,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.80508773732458,
+            27.26551973808593
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.729324287308517,
+          "torsionShearPeakMPa": 6.1655207224072885,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.2370288274521182,
+            -6.1655207224072885
+          ],
+          "combinedShearPeakMPa": 36.569128243421915,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.72180136814859e-09,
+            1.2354917089396622e-10,
+            -3.312905505481467e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 19.236985994680683,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -19.236985994680683,
+            18.33906467142238
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.530632284926197,
+          "torsionShearPeakMPa": 2.4171390549978504,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.7279046138865379,
+            -2.4171390549978504
+          ],
+          "combinedShearPeakMPa": 15.763128380035294,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -4.851727908317116e-10,
+            -2.398081733190338e-11,
+            -1.4499512701604544e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 23.88984008284804,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -23.88984008284804,
+            22.68488957717818
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.573540472094901,
+          "torsionShearPeakMPa": 3.4183508337195536,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.029412577071984,
+            -3.4183508337195536
+          ],
+          "combinedShearPeakMPa": 24.22280393345051,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            -1.5859313862165436e-10,
+            -7.317879635593272e-11,
+            -2.049471703458039e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 64000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 28.80508773732458,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.80508773732458,
+            27.26551973808593
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.729324287308517,
+          "torsionShearPeakMPa": 4.834278109995569,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.4558092277726387,
+            -4.834278109995569
+          ],
+          "combinedShearPeakMPa": 36.57793272096474,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.72180136814859e-09,
+            1.2354917089396622e-10,
+            -2.8466118351389014e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 22.654935139213578,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -22.654935139213578,
+            12.58618164430757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.00054830832858,
+          "torsionShearPeakMPa": 4.267906183483237,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.4819688480739238,
+            -4.267906183483237
+          ],
+          "combinedShearPeakMPa": 17.230475048674037,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.764952793972043e-10,
+            1.2640555269172182e-11,
+            -2.1871393585115584e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 28.41952022377494,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.41952022377494,
+            15.72168892044365
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.021075050365372,
+          "torsionShearPeakMPa": 6.035730807617988,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6816068815874807,
+            -6.035730807617988
+          ],
+          "combinedShearPeakMPa": 26.64899505780143,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3485640099352167e-09,
+            6.611955427615612e-11,
+            -3.028688411177427e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 3000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 34.6358570361704,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -34.6358570361704,
+            19.09480635035635
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.19810287804102,
+          "torsionShearPeakMPa": 8.535812366966473,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.9639376961478476,
+            -8.535812366966473
+          ],
+          "combinedShearPeakMPa": 40.497823972030375,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.6005401448637713e-09,
+            -1.574562702444382e-11,
+            -4.1455727739503345e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 22.654935139213578,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -22.654935139213578,
+            12.58618164430757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.00054830832858,
+          "torsionShearPeakMPa": 3.0827603612036447,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.6185144137260603,
+            -3.0827603612036447
+          ],
+          "combinedShearPeakMPa": 17.2361918778099,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.764952793972043e-10,
+            1.2640555269172182e-11,
+            -1.7119639039719914e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 28.41952022377494,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.41952022377494,
+            15.72168892044365
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.021075050365372,
+          "torsionShearPeakMPa": 4.359681512360376,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.8747114724146364,
+            -4.359681512360376
+          ],
+          "combinedShearPeakMPa": 26.6556761774021,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3485640099352167e-09,
+            6.611955427615612e-11,
+            -2.4003021792395884e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 5330000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 34.6358570361704,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -34.6358570361704,
+            19.09480635035635
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.19810287804102,
+          "torsionShearPeakMPa": 6.1655207224072885,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.2370288274521182,
+            -6.1655207224072885
+          ],
+          "combinedShearPeakMPa": 40.50607229719191,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.6005401448637713e-09,
+            -1.574562702444382e-11,
+            -3.312905505481467e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 750000000.0,
+          "radialPeakMPa": 22.654935139213578,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -22.654935139213578,
+            12.58618164430757
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 8.00054830832858,
+          "torsionShearPeakMPa": 2.4171390549978504,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -0.7279046138865379,
+            -2.4171390549978504
+          ],
+          "combinedShearPeakMPa": 17.241793453829327,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            3.764952793972043e-10,
+            1.2640555269172182e-11,
+            -1.4499512701604544e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 1500000000.0,
+          "radialPeakMPa": 28.41952022377494,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -28.41952022377494,
+            15.72168892044365
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 10.021075050365372,
+          "torsionShearPeakMPa": 3.4183508337195536,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.029412577071984,
+            -3.4183508337195536
+          ],
+          "combinedShearPeakMPa": 26.662223128551815,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            2.3485640099352167e-09,
+            6.611955427615612e-11,
+            -2.049471703458039e-13
+          ]
+        },
+        {
+          "carbonFlexuralModulusPa": 110000000000.0,
+          "carbonShearModulusPa": 8000000000.0,
+          "assumedAdhesiveModulusPa": 3000000000.0,
+          "radialPeakMPa": 34.6358570361704,
+          "radialPeakDistanceFromLipMm": 0.0,
+          "radialEndsSignedMPa": [
+            -34.6358570361704,
+            19.09480635035635
+          ],
+          "radialOnlyComparisonMPa": null,
+          "transferredBendingCoupleNm": 12.19810287804102,
+          "torsionShearPeakMPa": 4.834278109995569,
+          "torsionShearPeakDistanceFromLipMm": 75.0,
+          "torsionShearEndsSignedMPa": [
+            -1.4558092277726387,
+            -4.834278109995569
+          ],
+          "combinedShearPeakMPa": 40.51415535785262,
+          "combinedShearPeakDistanceFromLipMm": 0.0,
+          "equilibriumResidual": [
+            1.6005401448637713e-09,
+            -1.574562702444382e-11,
+            -2.8466118351389014e-13
+          ]
+        }
+      ]
+    }
+  ],
+  "metalScreen": {
+    "solvedCases": 22,
+    "limitsMPa": {
+      "aluminumMPa": 240,
+      "backingMPa": 240,
+      "boltEquivalentMPa": 450.0
+    },
+    "peaks": {
+      "aluminumMPa": {
+        "runId": "remesh-70-f",
+        "flangeMm": 6.8,
+        "backingMm": 4.0,
+        "supportNPerMm3": null,
+        "preloadSettingN": 0.0,
+        "shoulderMPa": 236.75697609527174,
+        "backingMPa": 52.03178797249348,
+        "aluminumMPa": 236.75697609527174,
+        "boltEquivalentMPa": 112.39992047404924,
+        "jointOpeningMm": 0.0228451572988844,
+        "supportTravelMm": 0.0
+      },
+      "backingMPa": {
+        "runId": "70-l",
+        "flangeMm": 6.8,
+        "backingMm": 3.8,
+        "supportNPerMm3": 100.0,
+        "preloadSettingN": 600.0,
+        "shoulderMPa": 231.14027699706287,
+        "backingMPa": 71.20409501525924,
+        "aluminumMPa": 231.14027699706287,
+        "boltEquivalentMPa": 133.14048320730652,
+        "jointOpeningMm": 0.02309182132944826,
+        "supportTravelMm": 0.09211864637510617
+      },
+      "boltEquivalentMPa": {
+        "runId": "70-l",
+        "flangeMm": 6.8,
+        "backingMm": 3.8,
+        "supportNPerMm3": 100.0,
+        "preloadSettingN": 600.0,
+        "shoulderMPa": 231.14027699706287,
+        "backingMPa": 71.20409501525924,
+        "aluminumMPa": 231.14027699706287,
+        "boltEquivalentMPa": 133.14048320730652,
+        "jointOpeningMm": 0.02309182132944826,
+        "supportTravelMm": 0.09211864637510617
+      },
+      "jointOpeningMm": {
+        "runId": "70-l",
+        "flangeMm": 6.8,
+        "backingMm": 3.8,
+        "supportNPerMm3": 100.0,
+        "preloadSettingN": 0.0,
+        "shoulderMPa": 232.30931317133843,
+        "backingMPa": 64.38654762488012,
+        "aluminumMPa": 232.30931317133843,
+        "boltEquivalentMPa": 112.25421564588692,
+        "jointOpeningMm": 0.03274985210291276,
+        "supportTravelMm": 0.09273647302954326
+      },
+      "supportTravelMm": {
+        "runId": "70-n",
+        "flangeMm": 7.0,
+        "backingMm": 4.0,
+        "supportNPerMm3": 30.0,
+        "preloadSettingN": 0.0,
+        "shoulderMPa": 231.9620717010998,
+        "backingMPa": 58.73221563193032,
+        "aluminumMPa": 231.9620717010998,
+        "boltEquivalentMPa": 111.45067370893452,
+        "jointOpeningMm": 0.031620496577740964,
+        "supportTravelMm": 0.29775364427617657
+      }
+    }
+  },
+  "sources": {
+    "torsion": "https://doi.org/10.1243/0309324011512577",
+    "bondFailureModes": "https://ntrs.nasa.gov/citations/19740012451",
+    "adhesiveExample": "https://multimedia.3m.com/mws/media/2522969O/3m-scotch-weld-epoxy-adhesive-dp420-black.pdf"
+  },
+  "sourceSha256": {
+    "docs/trainer-root-attachment-results.json": "1e3be775748018d22ba68a49cfcb6c3622f5685be1410758ed889d0ada52e819",
+    "docs/trainer-thicker-plate-sensitivity-results.json": "d32b726a8b421007892593e5db86873a519cb9cc8c53bec65e53768f07d06ba4",
+    "docs/trainer-flexible-flange-results.json": "72f4c6d05cd510b4e66441c355c10c97a03473cd9501ae600788db0743738547",
+    "simulation/analyze_trainer_bond_transfer.py": "a7f8d39578a1551387cfe96749a20f33f6fa92264de483acf88be377f88ecbdf",
+    "simulation/analyze_trainer_root_attachment.py": "b17c6eb9f0239d18f233bc4b6d19cbd7dea2edb8334ea4f0eb7ebe1b7a2da82f"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "count": 1012,
+  "worst": [
+    0.0015012977848365278,
+    0.0015602872261321898,
+    0.010108642625716535,
+    0.0011717039396894058,
+    0.008623737948104282,
+    0.0007933987106459369
+  ],
+  "failures": [
+    {
+      "id": "random-20261119-160",
+      "point": {
+        "reynolds": 72190.75090622736,
+        "alphaDeg": 5.649010704769442,
+        "elevatorDeg": 4.287901128834303,
+        "betaDeg": -0.27899985678369,
+        "aileronDeg": 0.9248609305026383,
+        "rudderDeg": -1.6773505108604283,
+        "pHat": 0.003142577029515618,
+        "qHat": 0.0028731664641092926,
+        "rHat": 0.0017645914814723978
+      },
+      "errs": [
+        0.00028425661212231126,
+        1.5278675349356813e-06,
+        0.005414943040481401,
+        3.674218277384834e-05,
+        0.008144178131344493,
+        8.90175751180021e-08
+      ]
+    },
+    {
+      "id": "random-20261119-361",
+      "point": {
+        "reynolds": 69736.4045258567,
+        "alphaDeg": -3.8198255444885922,
+        "elevatorDeg": -7.259290691645484,
+        "betaDeg": 2.4477775448497265,
+        "aileronDeg": -3.156826664485214,
+        "rudderDeg": 0.10087730367964909,
+        "pHat": -0.0075174458478818856,
+        "qHat": -0.00047025911477435733,
+        "rHat": 0.007408007502499746
+      },
+      "errs": [
+        0.00032699570646115006,
+        4.897429534113373e-06,
+        0.003540799540107775,
+        4.715535860660286e-05,
+        0.008623737948104282,
+        4.2719093463015195e-06
+      ]
+    }
+  ],
+  "provenance": {
+    "aerosandboxVersion": "4.2.10",
+    "neuralfoilVersion": "0.3.3",
+    "sourceSha256": {
+      "simulation/generate_low_re.py": "1284484c7a74f598625db00c47c9cdfb9f23161df3bb0a24659fa35c0444aa7c",
+      "simulation/trainer_3d_model.py": "f554ffeb151bdf1c43d3c538dc99eac7647790e49978de8407278871f74dcdf4",
+      "simulation/generate_trainer_3d.py": "2efcb9b1a6e4d661da7b09b1e1a83dcf8fadf26b982e19e32c26189d7a56ec1d",
+      "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4"
+    },
+    "repository": "https://github.com/peterdsharpe/AeroSandbox",
+    "scope": "Direct AeroBuildup low-Re extension; numerical agreement, not measured validation."
+  },
+  "axes": {
+    "reynolds": [
+      20000.0,
+      25000.0,
+      31500.0,
+      40000.0,
+      50000.0,
+      63000.0,
+      80000.0,
+      100000.0
+    ],
+    "alphaDeg": [
+      -4.0,
+      -3.5,
+      -3.0,
+      -2.5,
+      -2.0,
+      -1.5,
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0
+    ],
+    "elevatorDeg": [
+      -12.0,
+      -11.0,
+      -10.0,
+      -9.0,
+      -8.0,
+      -7.0,
+      -6.0,
+      -5.0,
+      -4.0,
+      -3.0,
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ]
+  },
+  "gates": {
+    "CX_body": 0.004,
+    "CY_body": 0.008,
+    "CZ_body": 0.035,
+    "Cl_body": 0.004,
+    "Cm_body": 0.008,
+    "Cn_body": 0.004
+  },
+  "diagnosis": "Exact-base polynomial pitch errors ~5e-6 and -1.07e-4; interpolation dominates both failed cases. Reynolds sampling refined; gates unchanged."
+}

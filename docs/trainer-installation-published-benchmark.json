@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "problem4Closed": false,
+  "trainerValidated": false,
+  "tail": {
+    "source": "https://ntrs.nasa.gov/api/citations/19930087640/downloads/19930087640.pdf",
+    "figure": "5, solid contours",
+    "conditions": {
+      "spanM": 1.524,
+      "chordM": 0.254,
+      "speedMs": 22.352,
+      "wingLiftCoefficient": 1,
+      "wingHeightM": 0.254,
+      "strips": 40,
+      "sectionSlopePerRad": 6.283185307179586
+    },
+    "estimatedPlotHeightReadoutOverSemispan": 0.01,
+    "sourceReportedTypicalAngleAccuracyDeg": 0.25,
+    "metric": "Absolute downwash angle at the probe",
+    "rmseDeg": 0.21035792024463443,
+    "rows": [
+      {
+        "aftOverSemispan": 0.8,
+        "heightOverSemispan": 0.067,
+        "measuredDeg": 0.6,
+        "predictedDeg": 0.6177228161582344,
+        "errorDeg": 0.017722816158234456,
+        "predictedFreeAirDeg": 4.060267883320558
+      },
+      {
+        "aftOverSemispan": 0.8,
+        "heightOverSemispan": 0.14,
+        "measuredDeg": 1.2,
+        "predictedDeg": 1.2688654761241844,
+        "errorDeg": 0.06886547612418448,
+        "predictedFreeAirDeg": 4.328596238489884
+      },
+      {
+        "aftOverSemispan": 1,
+        "heightOverSemispan": 0.078,
+        "measuredDeg": 0.6,
+        "predictedDeg": 0.6282874000183235,
+        "errorDeg": 0.028287400018323527,
+        "predictedFreeAirDeg": 3.9025920889214665
+      },
+      {
+        "aftOverSemispan": 1,
+        "heightOverSemispan": 0.17,
+        "measuredDeg": 1.2,
+        "predictedDeg": 1.3410842741226339,
+        "errorDeg": 0.1410842741226339,
+        "predictedFreeAirDeg": 4.189701348047277
+      },
+      {
+        "aftOverSemispan": 1,
+        "heightOverSemispan": 0.301,
+        "measuredDeg": 1.8,
+        "predictedDeg": 2.242143383563911,
+        "errorDeg": 0.4421433835639108,
+        "predictedFreeAirDeg": 4.51245034028367
+      }
+    ]
+  },
+  "propwash": {
+    "source": "https://m-selig.ae.illinois.edu/pubs/DetersAnandaSelig-2015-AIAA-2015-2265-LRN-PropSlipstream.pdf",
+    "figure": "27(a), 36 ft/s curve; Table 1, load-cell thrust",
+    "conditions": {
+      "propeller": "DA4002 9 x 6.75 in",
+      "radiusM": 0.1143,
+      "speedMs": 10.972800000000001,
+      "rpm": 5000,
+      "assumedDensityKgM3": 1.225,
+      "measuredThrustN": 1.623600889570081,
+      "xOverDiameter": 0.5,
+      "advanceRatio": 0.5760000000000002
+    },
+    "estimatedPlotVelocityRatioReadout": 0.02,
+    "rmseVelocityRatio": 0.2776952074408698,
+    "rows": [
+      {
+        "rOverPropellerRadius": 0,
+        "measuredVelocityRatio": 0.73,
+        "predictedVelocityRatio": 1.2044427674552647,
+        "errorRatio": 0.4744427674552647
+      },
+      {
+        "rOverPropellerRadius": 0.1,
+        "measuredVelocityRatio": 0.73,
+        "predictedVelocityRatio": 1.2044427674552647,
+        "errorRatio": 0.4744427674552647
+      },
+      {
+        "rOverPropellerRadius": 0.25,
+        "measuredVelocityRatio": 0.97,
+        "predictedVelocityRatio": 1.2044427674552647,
+        "errorRatio": 0.2344427674552647
+      },
+      {
+        "rOverPropellerRadius": 0.5,
+        "measuredVelocityRatio": 1.22,
+        "predictedVelocityRatio": 1.2044427674552647,
+        "errorRatio": -0.015557232544735289
+      },
+      {
+        "rOverPropellerRadius": 0.75,
+        "measuredVelocityRatio": 1.28,
+        "predictedVelocityRatio": 1.2026114930785496,
+        "errorRatio": -0.07738850692145038
+      },
+      {
+        "rOverPropellerRadius": 0.9,
+        "measuredVelocityRatio": 1.31,
+        "predictedVelocityRatio": 1.1420961780431145,
+        "errorRatio": -0.16790382195688558
+      },
+      {
+        "rOverPropellerRadius": 1.1,
+        "measuredVelocityRatio": 1.01,
+        "predictedVelocityRatio": 1.024980164898217,
+        "errorRatio": 0.014980164898217074
+      }
+    ]
+  },
+  "staticPropwash": {
+    "source": "https://m-selig.ae.illinois.edu/pubs/DetersAnandaSelig-2015-AIAA-2015-2265-LRN-PropSlipstream.pdf",
+    "figure": "17(a), blue and green curves; static CT from Figure 16 and Section IV-A",
+    "conditions": {
+      "propeller": "APC Sport 4.2 x 2 in",
+      "radiusM": 0.05334,
+      "speedMs": 0,
+      "rpm": 9000,
+      "assumedDensityKgM3": 1.225,
+      "measuredThrustCoefficient": 0.082,
+      "measuredThrustN": 0.29272814945849923
+    },
+    "estimatedPlotFeetPerSReadout": 1,
+    "rmseMs": 1.8086501345251829,
+    "rows": [
+      {
+        "xOverDiameter": 0.5,
+        "rOverPropellerRadius": 0,
+        "measuredFeetPerS": 16,
+        "measuredMs": 4.8768,
+        "predictedMs": 6.241398916947731,
+        "errorMs": 1.364598916947731
+      },
+      {
+        "xOverDiameter": 0.5,
+        "rOverPropellerRadius": 0.4,
+        "measuredFeetPerS": 28,
+        "measuredMs": 8.5344,
+        "predictedMs": 6.241398916947731,
+        "errorMs": -2.2930010830522685
+      },
+      {
+        "xOverDiameter": 3,
+        "rOverPropellerRadius": 0.4,
+        "measuredFeetPerS": 18,
+        "measuredMs": 5.486400000000001,
+        "predictedMs": 7.262508134505907,
+        "errorMs": 1.7761081345059067
+      },
+      {
+        "xOverDiameter": 3,
+        "rOverPropellerRadius": 1.1,
+        "measuredFeetPerS": 5.5,
+        "measuredMs": 1.6764000000000001,
+        "predictedMs": 0,
+        "errorMs": -1.6764000000000001
+      }
+    ]
+  },
+  "sourceSha256": {
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/runtime/trainer-installation.js": "1b7d4169b94283237f5210c2f738bfe8480cc62042043f9602e3a79b9eb0582e",
+    "simulation/generate_trainer_installation.py": "6dd8f66363bdc31ac29fde3a966053b6398a12f295ee45f73a5da6ffbe35b7d2",
+    "scripts/benchmark-trainer-installation.mjs": "f9271513733879caa83401d5ff727a2bd543231c223610be064b9d44100539f5"
+  }
+}

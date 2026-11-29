@@ -1,0 +1,1619 @@
+{
+  "schemaVersion": 1,
+  "problem4Closed": false,
+  "trainerValidated": false,
+  "scope": "Fixed speed and full ground-roll throttle with zero bank, yaw, lateral controls and angular rates. The compression grid starts at all tires geometrically touching and adds up to 6 mm. Rows are force snapshots, not integrated trajectories.",
+  "rotationTriggerMs": 11,
+  "grid": {
+    "pitchDeg": [
+      -0.5,
+      -0.4,
+      -0.3,
+      -0.2,
+      -0.1,
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "elevatorDeg": [
+      -2.5,
+      -2.25,
+      -2,
+      -1.75,
+      -1.5,
+      -1.25,
+      -1,
+      -0.75,
+      -0.5,
+      -0.25,
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1,
+      1.25,
+      1.5,
+      1.75,
+      2,
+      2.25,
+      2.5
+    ],
+    "extraCompressionM": [
+      0,
+      0.001,
+      0.002,
+      0.003,
+      0.004,
+      0.005,
+      0.006
+    ]
+  },
+  "cases": [
+    {
+      "id": "propwash",
+      "powerLimitW": 450,
+      "wakeModels": [
+        {
+          "mode": "advancing",
+          "weightN": 22.372274584193296,
+          "count": 1617,
+          "countsWithDownwardBalance": 3,
+          "minimum": {
+            "pitchDeg": 0,
+            "elevatorDeg": -2.5,
+            "extraCompressionM": 0,
+            "upwardResidualN": -0.3557762457225593,
+            "netPitchMomentNm": 3.4352515643000063,
+            "airUpN": 22.016498338470736,
+            "thrustUpN": 0,
+            "wheelSupportN": 0,
+            "wheelLoadsN": [
+              0,
+              0,
+              0
+            ]
+          },
+          "maximum": {
+            "pitchDeg": 0.5,
+            "elevatorDeg": 2.5,
+            "extraCompressionM": 0.006,
+            "upwardResidualN": 61.33941195070375,
+            "netPitchMomentNm": -3.5366255310456256,
+            "airUpN": 30.488427166555635,
+            "thrustUpN": 0.14160265821826568,
+            "wheelSupportN": 53.08165671012315,
+            "wheelLoadsN": [
+              23.74429403203741,
+              23.74429403203741,
+              5.593068646048328
+            ]
+          },
+          "verticalBalance": [
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.000024730101227760314,
+              "upwardResidualN": 6.667557528317047e-8,
+              "netPitchMomentNm": 3.793098637058238,
+              "airUpN": 21.4813386509206,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 0.9192564626196829,
+              "wheelLoadsN": [
+                0.057632147412718354,
+                0.057632147412718354,
+                0.8039921677942461
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00006357143819332123,
+              "upwardResidualN": -5.950582249170111e-10,
+              "netPitchMomentNm": 3.433020732997548,
+              "airUpN": 22.01671516585494,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.3555594177432974,
+              "wheelLoadsN": [
+                0.1481497573930406,
+                0.1481497573930406,
+                0.059259902957216226
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.000016395553946495057,
+              "upwardResidualN": 4.935124309213279e-8,
+              "netPitchMomentNm": 3.210917902504856,
+              "airUpN": 22.280573174831762,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.0917014587127751,
+              "wheelLoadsN": [
+                0.038208941130322964,
+                0.038208941130322964,
+                0.015283576452129181
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "static",
+          "weightN": 22.372274584193296,
+          "count": 1617,
+          "countsWithDownwardBalance": 3,
+          "minimum": {
+            "pitchDeg": 0,
+            "elevatorDeg": -2.5,
+            "extraCompressionM": 0,
+            "upwardResidualN": -0.3557762457225593,
+            "netPitchMomentNm": 3.4364989538215545,
+            "airUpN": 22.016498338470736,
+            "thrustUpN": 0,
+            "wheelSupportN": 0,
+            "wheelLoadsN": [
+              0,
+              0,
+              0
+            ]
+          },
+          "maximum": {
+            "pitchDeg": 0.5,
+            "elevatorDeg": 2.5,
+            "extraCompressionM": 0.006,
+            "upwardResidualN": 61.339266723460725,
+            "netPitchMomentNm": -3.5352827822186614,
+            "airUpN": 30.488281939312603,
+            "thrustUpN": 0.14160265821826568,
+            "wheelSupportN": 53.08165671012315,
+            "wheelLoadsN": [
+              23.74429403203741,
+              23.74429403203741,
+              5.593068646048328
+            ]
+          },
+          "verticalBalance": [
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.000024724945425987246,
+              "upwardResidualN": 6.168637867176585e-8,
+              "netPitchMomentNm": 3.794327451572947,
+              "airUpN": 21.481367482684558,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 0.9192276258665263,
+              "wheelLoadsN": [
+                0.05762013209890314,
+                0.05762013209890314,
+                0.80398736166872
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00006357143819332123,
+              "upwardResidualN": -5.950582249170111e-10,
+              "netPitchMomentNm": 3.434268122519096,
+              "airUpN": 22.01671516585494,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.3555594177432974,
+              "wheelLoadsN": [
+                0.1481497573930406,
+                0.1481497573930406,
+                0.059259902957216226
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.000016395553946495057,
+              "upwardResidualN": 4.935124309213279e-8,
+              "netPitchMomentNm": 3.212165292026404,
+              "airUpN": 22.280573174831762,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.0917014587127751,
+              "wheelLoadsN": [
+                0.038208941130322964,
+                0.038208941130322964,
+                0.015283576452129181
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combined",
+      "powerLimitW": 450,
+      "wakeModels": [
+        {
+          "mode": "advancing",
+          "weightN": 22.372274584193296,
+          "count": 1617,
+          "countsWithDownwardBalance": 13,
+          "minimum": {
+            "pitchDeg": 0,
+            "elevatorDeg": -2.5,
+            "extraCompressionM": 0,
+            "upwardResidualN": -1.0441160919503751,
+            "netPitchMomentNm": 4.017852947853127,
+            "airUpN": 21.32815849224292,
+            "thrustUpN": 0,
+            "wheelSupportN": 0,
+            "wheelLoadsN": [
+              0,
+              0,
+              0
+            ]
+          },
+          "maximum": {
+            "pitchDeg": 0.5,
+            "elevatorDeg": 2.5,
+            "extraCompressionM": 0.006,
+            "upwardResidualN": 60.923503294259575,
+            "netPitchMomentNm": -3.183659474402928,
+            "airUpN": 30.072518510111454,
+            "thrustUpN": 0.14160265821826568,
+            "wheelSupportN": 53.08165671012315,
+            "wheelLoadsN": [
+              23.74429403203741,
+              23.74429403203741,
+              5.593068646048328
+            ]
+          },
+          "verticalBalance": [
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.000028893753886222837,
+              "upwardResidualN": -5.734173669225129e-8,
+              "netPitchMomentNm": 5.4381993865549205,
+              "airUpN": 19.200218354449298,
+              "thrustUpN": -0.11328202311992155,
+              "wheelSupportN": 3.2853381955221823,
+              "wheelLoadsN": [
+                0.0673353120532201,
+                0.0673353120532201,
+                3.150667571415742
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00006863056123256682,
+              "upwardResidualN": -2.527840337052112e-8,
+              "netPitchMomentNm": 5.083366061609409,
+              "airUpN": 19.730572164724865,
+              "thrustUpN": -0.08496145698907141,
+              "wheelSupportN": 2.7266638511790986,
+              "wheelLoadsN": [
+                0.1599397667460881,
+                0.1599397667460881,
+                2.4067843176869226
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.000019318476319313053,
+              "upwardResidualN": 2.7051775930431177e-8,
+              "netPitchMomentNm": 4.851875344931286,
+              "airUpN": 20.006378093054707,
+              "thrustUpN": -0.08496145698907141,
+              "wheelSupportN": 2.4508579751794346,
+              "wheelLoadsN": [
+                0.045020651746227935,
+                0.045020651746227935,
+                2.3608166716869787
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00010814310610294343,
+              "upwardResidualN": -3.288376504428925e-8,
+              "netPitchMomentNm": 4.727247452692976,
+              "airUpN": 20.262187439083885,
+              "thrustUpN": -0.05664094258674469,
+              "wheelSupportN": 2.166728054812393,
+              "wheelLoadsN": [
+                0.25202159001275587,
+                0.25202159001275587,
+                1.662684874786881
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.000058324649930000314,
+              "upwardResidualN": 6.347722703026193e-8,
+              "netPitchMomentNm": 4.493166962112975,
+              "airUpN": 20.54082558066028,
+              "thrustUpN": -0.05664094258674469,
+              "wheelSupportN": 1.8880900095969906,
+              "wheelLoadsN": [
+                0.1359224045063383,
+                0.1359224045063383,
+                1.616245200584314
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.000009703472256660466,
+              "upwardResidualN": -7.425282788631193e-8,
+              "netPitchMomentNm": 4.26472162921602,
+              "airUpN": 20.812767027308965,
+              "thrustUpN": -0.05664094258674469,
+              "wheelSupportN": 1.616148425218249,
+              "wheelLoadsN": [
+                0.02261341101519595,
+                0.02261341101519595,
+                1.570921603187857
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00014744828641414642,
+              "upwardResidualN": 2.491379547109318e-9,
+              "netPitchMomentNm": 4.369798457414234,
+              "airUpN": 20.794967352870465,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 1.6056276964856209,
+              "wheelLoadsN": [
+                0.34362016152352587,
+                0.34362016152352587,
+                0.918387373438569
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00009733660519123077,
+              "upwardResidualN": -1.7165362464766076e-8,
+              "netPitchMomentNm": 4.134123524579277,
+              "airUpN": 21.075245406262308,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 1.3253496234370334,
+              "wheelLoadsN": [
+                0.2268376310866145,
+                0.2268376310866145,
+                0.8716743612638045
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.00004892091453075409,
+              "upwardResidualN": 2.8738043056364404e-9,
+              "netPitchMomentNm": 3.9064439357678733,
+              "airUpN": 21.34603770771132,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 1.0545573420271876,
+              "wheelLoadsN": [
+                0.11400751383251206,
+                0.11400751383251206,
+                0.8265423143621635
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.0001865251809358597,
+              "upwardResidualN": -4.4506620611173275e-10,
+              "netPitchMomentNm": 4.011110177733575,
+              "airUpN": 21.32902644255732,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.0432481411909071,
+              "wheelLoadsN": [
+                0.4346867254962113,
+                0.4346867254962113,
+                0.17387469019848448
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00013656558096408842,
+              "upwardResidualN": -3.6531830005515076e-8,
+              "netPitchMomentNm": 3.775935242703001,
+              "airUpN": 21.608453878641853,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.763820669019612,
+              "wheelLoadsN": [
+                0.318258612091505,
+                0.318258612091505,
+                0.12730344483660197
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.0000881125181913376,
+              "upwardResidualN": 3.0201128708995384e-8,
+              "netPitchMomentNm": 3.547878110539883,
+              "airUpN": 21.879455251574164,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.49281936282025957,
+              "wheelLoadsN": [
+                0.20534140117510816,
+                0.20534140117510816,
+                0.08213656047004325
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00003600583970546723,
+              "upwardResidualN": -2.8324539158575135e-8,
+              "netPitchMomentNm": 3.301936284183458,
+              "airUpN": 22.17089142273741,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.2013831331313477,
+              "wheelLoadsN": [
+                0.08390963880472821,
+                0.08390963880472821,
+                0.03356385552189128
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "static",
+          "weightN": 22.372274584193296,
+          "count": 1617,
+          "countsWithDownwardBalance": 13,
+          "minimum": {
+            "pitchDeg": 0,
+            "elevatorDeg": -2.5,
+            "extraCompressionM": 0,
+            "upwardResidualN": -1.0441160919503751,
+            "netPitchMomentNm": 4.019100337374675,
+            "airUpN": 21.32815849224292,
+            "thrustUpN": 0,
+            "wheelSupportN": 0,
+            "wheelLoadsN": [
+              0,
+              0,
+              0
+            ]
+          },
+          "maximum": {
+            "pitchDeg": 0.5,
+            "elevatorDeg": 2.5,
+            "extraCompressionM": 0.006,
+            "upwardResidualN": 60.92335806701655,
+            "netPitchMomentNm": -3.1823167255759643,
+            "airUpN": 30.072373282868423,
+            "thrustUpN": 0.14160265821826568,
+            "wheelSupportN": 53.08165671012315,
+            "wheelLoadsN": [
+              23.74429403203741,
+              23.74429403203741,
+              5.593068646048328
+            ]
+          },
+          "verticalBalance": [
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.000028873160481452938,
+              "upwardResidualN": 4.206940218409727e-8,
+              "netPitchMomentNm": 5.439377600922007,
+              "airUpN": 19.200333634187068,
+              "thrustUpN": -0.11328202311992155,
+              "wheelSupportN": 3.285223015195553,
+              "wheelLoadsN": [
+                0.0672873202504578,
+                0.0672873202504578,
+                3.1506483746946374
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00006861509382724763,
+              "upwardResidualN": -8.122702155333172e-8,
+              "netPitchMomentNm": 5.084560541161042,
+              "airUpN": 19.730658619036024,
+              "thrustUpN": -0.08496145698907141,
+              "wheelSupportN": 2.726577340919319,
+              "wheelLoadsN": [
+                0.1599037208045131,
+                0.1599037208045131,
+                2.4067698993102926
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.000019303008913993843,
+              "upwardResidualN": -3.00945082187809e-8,
+              "netPitchMomentNm": 4.853069825494568,
+              "airUpN": 20.006464546168047,
+              "thrustUpN": -0.08496145698907141,
+              "wheelSupportN": 2.45077146491981,
+              "wheelLoadsN": [
+                0.04498460580471761,
+                0.04498460580471761,
+                2.3608022533103745
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.0001081328243017197,
+              "upwardResidualN": 8.121768857449752e-8,
+              "netPitchMomentNm": 4.7284582753067905,
+              "airUpN": 20.262245060005345,
+              "thrustUpN": -0.05664094258674469,
+              "wheelSupportN": 2.1666705479923865,
+              "wheelLoadsN": [
+                0.25199762883775334,
+                0.25199762883775334,
+                1.66267529031688
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00005831433832645416,
+              "upwardResidualN": 1.0212172441015355e-8,
+              "netPitchMomentNm": 4.494377786370497,
+              "airUpN": 20.540883200901693,
+              "thrustUpN": -0.05664094258674469,
+              "wheelSupportN": 1.8880323360905222,
+              "wheelLoadsN": [
+                0.1358983738786432,
+                0.1358983738786432,
+                1.6162355883332358
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.000009693190455436707,
+              "upwardResidualN": 3.9632844561765523e-8,
+              "netPitchMomentNm": 4.265932452009043,
+              "airUpN": 20.812824648014644,
+              "thrustUpN": -0.05664094258674469,
+              "wheelSupportN": 1.6160909183982428,
+              "wheelLoadsN": [
+                0.022589449840193444,
+                0.022589449840193444,
+                1.570912018717856
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00014744313061237343,
+              "upwardResidualN": -8.541686469243359e-9,
+              "netPitchMomentNm": 4.371027277074024,
+              "airUpN": 20.794996178590555,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 1.6055988597324644,
+              "wheelLoadsN": [
+                0.34360814620971064,
+                0.34360814620971064,
+                0.918382567313043
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.0000973314493894577,
+              "upwardResidualN": -2.813825261682723e-8,
+              "netPitchMomentNm": 4.135352344188414,
+              "airUpN": 21.07527423204273,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 1.3253207866837218,
+              "wheelLoadsN": [
+                0.2268256157727346,
+                0.2268256157727346,
+                0.8716695551382526
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.000048915758728981025,
+              "upwardResidualN": -8.060322187475322e-9,
+              "netPitchMomentNm": 3.9076727553416006,
+              "airUpN": 21.346066533530507,
+              "thrustUpN": -0.028320462671410782,
+              "wheelSupportN": 1.054528505273876,
+              "wheelLoadsN": [
+                0.11399549851863217,
+                0.11399549851863217,
+                0.8265375082366117
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.0001865251809358597,
+              "upwardResidualN": -4.4506620611173275e-10,
+              "netPitchMomentNm": 4.0123575672551235,
+              "airUpN": 21.32902644255732,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.0432481411909071,
+              "wheelLoadsN": [
+                0.4346867254962113,
+                0.4346867254962113,
+                0.17387469019848448
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00013656558096408842,
+              "upwardResidualN": -3.6531830005515076e-8,
+              "netPitchMomentNm": 3.777182632224549,
+              "airUpN": 21.608453878641853,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.763820669019612,
+              "wheelLoadsN": [
+                0.318258612091505,
+                0.318258612091505,
+                0.12730344483660197
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.0000881125181913376,
+              "upwardResidualN": 3.0201128708995384e-8,
+              "netPitchMomentNm": 3.549125500061431,
+              "airUpN": 21.879455251574164,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.49281936282025957,
+              "wheelLoadsN": [
+                0.20534140117510816,
+                0.20534140117510816,
+                0.08213656047004325
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00003600583970546723,
+              "upwardResidualN": -2.8324539158575135e-8,
+              "netPitchMomentNm": 3.303183673705006,
+              "airUpN": 22.17089142273741,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.2013831331313477,
+              "wheelLoadsN": [
+                0.08390963880472821,
+                0.08390963880472821,
+                0.03356385552189128
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combined-350w",
+      "powerLimitW": 350,
+      "wakeModels": [
+        {
+          "mode": "advancing",
+          "weightN": 22.372274584193296,
+          "count": 1617,
+          "countsWithDownwardBalance": 27,
+          "minimum": {
+            "pitchDeg": 0,
+            "elevatorDeg": -2.5,
+            "extraCompressionM": 0,
+            "upwardResidualN": -1.6266134532639,
+            "netPitchMomentNm": 3.6868677337185725,
+            "airUpN": 20.745661130929395,
+            "thrustUpN": 0,
+            "wheelSupportN": 0,
+            "wheelLoadsN": [
+              0,
+              0,
+              0
+            ]
+          },
+          "maximum": {
+            "pitchDeg": 0.5,
+            "elevatorDeg": 2.5,
+            "extraCompressionM": 0.006,
+            "upwardResidualN": 59.76395604747408,
+            "netPitchMomentNm": -3.074854696521538,
+            "airUpN": 28.938940243206094,
+            "thrustUpN": 0.11563367833813487,
+            "wheelSupportN": 53.08165671012315,
+            "wheelLoadsN": [
+              23.74429403203741,
+              23.74429403203741,
+              5.593068646048328
+            ]
+          },
+          "verticalBalance": [
+            {
+              "pitchDeg": -0.5,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00008294768631458282,
+              "upwardResidualN": -8.04737325665883e-8,
+              "netPitchMomentNm": 5.4513582639136136,
+              "airUpN": 18.119327111702688,
+              "thrustUpN": -0.11563367833813487,
+              "wheelSupportN": 4.368581070355009,
+              "wheelLoadsN": [
+                0.19330504316182331,
+                0.19330504316182331,
+                3.981970984031362
+              ]
+            },
+            {
+              "pitchDeg": -0.5,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00003797312080860139,
+              "upwardResidualN": 5.626382559853482e-8,
+              "netPitchMomentNm": 5.240500954147599,
+              "airUpN": 18.370873080641385,
+              "thrustUpN": -0.11563367833813487,
+              "wheelSupportN": 4.117035238153873,
+              "wheelLoadsN": [
+                0.08849427974468366,
+                0.08849427974468366,
+                3.940046678664506
+              ]
+            },
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00012483908236026766,
+              "upwardResidualN": -4.7002970404719235e-9,
+              "netPitchMomentNm": 5.098863547107852,
+              "airUpN": 18.642814386268814,
+              "thrustUpN": -0.09250681072095401,
+              "wheelSupportN": 3.8219670039451414,
+              "wheelLoadsN": [
+                0.29093064889611964,
+                0.29093064889611964,
+                3.240105706152902
+              ]
+            },
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.0000791715234518051,
+              "upwardResidualN": -8.52743653467769e-9,
+              "netPitchMomentNm": 4.884559045545071,
+              "airUpN": 18.898236174314224,
+              "thrustUpN": -0.09250681072095401,
+              "wheelSupportN": 3.5665452120725893,
+              "wheelLoadsN": [
+                0.18450490228255617,
+                0.18450490228255617,
+                3.197535407507477
+              ]
+            },
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.000034110143780708324,
+              "upwardResidualN": 5.6353570698775e-9,
+              "netPitchMomentNm": 4.673085374252233,
+              "airUpN": 19.150267578263044,
+              "thrustUpN": -0.09250681072095401,
+              "wheelSupportN": 3.3145138222865627,
+              "wheelLoadsN": [
+                0.0794918232050452,
+                0.0794918232050452,
+                3.155530175876472
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00016657705605030058,
+              "upwardResidualN": 8.65408722461325e-9,
+              "netPitchMomentNm": 4.7450472605522025,
+              "airUpN": 19.167169303581208,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 3.2744853203344793,
+              "wheelLoadsN": [
+                0.3881987122274966,
+                0.3881987122274966,
+                2.498087895879486
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00012036271393299101,
+              "upwardResidualN": 5.7638697370521186e-8,
+              "netPitchMomentNm": 4.527969644362094,
+              "airUpN": 19.42564934045997,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 3.0160053324403275,
+              "wheelLoadsN": [
+                0.28049871727160003,
+                0.28049871727160003,
+                2.4550078978971275
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.0000750604718923569,
+              "upwardResidualN": 7.222604381240672e-8,
+              "netPitchMomentNm": 4.315156598296372,
+              "airUpN": 19.679027904600485,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 2.762626782887162,
+              "wheelLoadsN": [
+                0.17492432162444765,
+                0.17492432162444765,
+                2.4127781396382666
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.000027058795094490058,
+              "upwardResidualN": 7.805084578649257e-9,
+              "netPitchMomentNm": 4.088864696040381,
+              "airUpN": 19.94750451363538,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 2.4941501094313074,
+              "wheelLoadsN": [
+                0.06305904101784161,
+                0.06305904101784161,
+                2.3680320273956244
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00020807696878910066,
+              "upwardResidualN": 5.949761572310308e-9,
+              "netPitchMomentNm": 4.389922686029149,
+              "airUpN": 19.69286289865351,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 2.725665008880903,
+              "wheelLoadsN": [
+                0.4849119875413018,
+                0.4849119875413018,
+                1.7558410337982993
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00016148181259632106,
+              "upwardResidualN": 4.4882185079586634e-8,
+              "netPitchMomentNm": 4.170841925889283,
+              "airUpN": 19.95347284474556,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 2.4650551017212776,
+              "wheelLoadsN": [
+                0.37632452622479123,
+                0.37632452622479123,
+                1.712406049271695
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.00011610902845859527,
+              "upwardResidualN": 2.4264750209113117e-8,
+              "netPitchMomentNm": 3.957493789249493,
+              "airUpN": 20.207245920472694,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 2.211282005376705,
+              "wheelLoadsN": [
+                0.27058573608121944,
+                0.27058573608121944,
+                1.6701105332142663
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00006841282546520233,
+              "upwardResidualN": -6.20162268205604e-8,
+              "netPitchMomentNm": 3.7324808201740045,
+              "airUpN": 20.47401397168958,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 1.9445138678788427,
+              "wheelLoadsN": [
+                0.15943234545711005,
+                0.15943234545711005,
+                1.6256491769646226
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -1.5,
+              "extraCompressionM": 0.000020880892872810362,
+              "upwardResidualN": -8.007153695643865e-8,
+              "netPitchMomentNm": 3.508239966539665,
+              "airUpN": 20.73986331550296,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 1.6786645060101546,
+              "wheelLoadsN": [
+                0.04866177801182335,
+                0.04866177801182335,
+                1.5813409499865079
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.000249431386590004,
+              "upwardResidualN": -1.642610669705391e-8,
+              "netPitchMomentNm": 4.033700994990893,
+              "airUpN": 20.219375038960415,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 2.1760261765060704,
+              "wheelLoadsN": [
+                0.58128619486538,
+                0.58128619486538,
+                1.0134537867753106
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00020261843502521518,
+              "upwardResidualN": -9.030507897023199e-9,
+              "netPitchMomentNm": 3.813377879428863,
+              "airUpN": 20.481203097981954,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.9141981248801287,
+              "wheelLoadsN": [
+                0.4721911733545709,
+                0.4721911733545709,
+                0.9698157781709871
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.0001574885100126266,
+              "upwardResidualN": -2.421015210529731e-8,
+              "netPitchMomentNm": 3.6009765012078008,
+              "airUpN": 20.733617851388793,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.6617833562936484,
+              "wheelLoadsN": [
+                0.36701835311020403,
+                0.36701835311020403,
+                0.9277466500732403
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.0001098022013902664,
+              "upwardResidualN": 1.3635958140412185e-8,
+              "netPitchMomentNm": 3.375843806110097,
+              "airUpN": 21.000330686836456,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.395070558692093,
+              "wheelLoadsN": [
+                0.2558880207762227,
+                0.2558880207762227,
+                0.8832945171396478
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -1.5,
+              "extraCompressionM": 0.0000613645166158676,
+              "upwardResidualN": 5.908951195010559e-8,
+              "netPitchMomentNm": 3.1471608847274455,
+              "airUpN": 21.271246028288815,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.1241552626932894,
+              "wheelLoadsN": [
+                0.14300664744338773,
+                0.14300664744338773,
+                0.8381419678065138
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -1.25,
+              "extraCompressionM": 0.000012884780764579773,
+              "upwardResidualN": 8.294096076610913e-8,
+              "netPitchMomentNm": 2.918275575198443,
+              "airUpN": 21.5423965426988,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 0.8530047721347526,
+              "wheelLoadsN": [
+                0.030027276377330762,
+                0.030027276377330762,
+                0.792950219380091
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00029058389365673067,
+              "upwardResidualN": -8.052238698041947e-8,
+              "netPitchMomentNm": 3.676358682180771,
+              "airUpN": 20.74701883901274,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.625255664658169,
+              "wheelLoadsN": [
+                0.6771898602742371,
+                0.6771898602742371,
+                0.2708759441096948
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00024379728734493254,
+              "upwardResidualN": -5.782051104574748e-8,
+              "netPitchMomentNm": 3.4559393115528576,
+              "airUpN": 21.008699562532147,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.3635749638406371,
+              "wheelLoadsN": [
+                0.5681562349335988,
+                0.5681562349335988,
+                0.22726249397343948
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.0001988765448331833,
+              "upwardResidualN": -2.943559351820113e-8,
+              "netPitchMomentNm": 3.2443289806758786,
+              "airUpN": 21.259944387416745,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.112330167340956,
+              "wheelLoadsN": [
+                0.4634709030587317,
+                0.4634709030587317,
+                0.18538836122349261
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00015058107674121858,
+              "upwardResidualN": 1.2258848158808178e-8,
+              "netPitchMomentNm": 3.0161499547146917,
+              "airUpN": 21.5300642974427,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.842210299009444,
+              "wheelLoadsN": [
+                0.3509209579206017,
+                0.3509209579206017,
+                0.14036838316824066
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.5,
+              "extraCompressionM": 0.0001017042249441147,
+              "upwardResidualN": 2.7925040058107697e-8,
+              "netPitchMomentNm": 2.785223409437404,
+              "airUpN": 21.803435900412694,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.568838711705642,
+              "wheelLoadsN": [
+                0.23701612987735085,
+                0.23701612987735085,
+                0.09480645195094033
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.25,
+              "extraCompressionM": 0.00005292837321758271,
+              "upwardResidualN": 7.044658190125119e-9,
+              "netPitchMomentNm": 2.5547711268777253,
+              "airUpN": 22.076242566508387,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.2960320247295659,
+              "wheelLoadsN": [
+                0.12334667697065248,
+                0.12334667697065248,
+                0.04933867078826098
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1,
+              "extraCompressionM": 0.000003686055541038513,
+              "upwardResidualN": -4.467431224952634e-8,
+              "netPitchMomentNm": 2.322159128886471,
+              "airUpN": 22.35165817784476,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.02061636167422115,
+              "wheelLoadsN": [
+                0.008590150697592147,
+                0.008590150697592147,
+                0.0034360602790368578
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "static",
+          "weightN": 22.372274584193296,
+          "count": 1617,
+          "countsWithDownwardBalance": 27,
+          "minimum": {
+            "pitchDeg": 0,
+            "elevatorDeg": -2.5,
+            "extraCompressionM": 0,
+            "upwardResidualN": -1.6266134532639,
+            "netPitchMomentNm": 3.687953931907768,
+            "airUpN": 20.745661130929395,
+            "thrustUpN": 0,
+            "wheelSupportN": 0,
+            "wheelLoadsN": [
+              0,
+              0,
+              0
+            ]
+          },
+          "maximum": {
+            "pitchDeg": 0.5,
+            "elevatorDeg": 2.5,
+            "extraCompressionM": 0.006,
+            "upwardResidualN": 59.763829688655704,
+            "netPitchMomentNm": -3.0736793517312218,
+            "airUpN": 28.93881388438772,
+            "thrustUpN": 0.11563367833813487,
+            "wheelSupportN": 53.08165671012315,
+            "wheelLoadsN": [
+              23.74429403203741,
+              23.74429403203741,
+              5.593068646048328
+            ]
+          },
+          "verticalBalance": [
+            {
+              "pitchDeg": -0.5,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00008292536437511444,
+              "upwardResidualN": -2.610712002137916e-8,
+              "netPitchMomentNm": 5.4523589860069475,
+              "airUpN": 18.119452014209035,
+              "thrustUpN": -0.11563367833813487,
+              "wheelSupportN": 4.3684562222152765,
+              "wheelLoadsN": [
+                0.1932530231036015,
+                0.1932530231036015,
+                3.9819501760080733
+              ]
+            },
+            {
+              "pitchDeg": -0.5,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.000037950769066810616,
+              "upwardResidualN": -5.770674604832493e-8,
+              "netPitchMomentNm": 5.2415016788682465,
+              "airUpN": 18.370997981497005,
+              "thrustUpN": -0.11563367833813487,
+              "wheelSupportN": 4.116910223327679,
+              "wheelLoadsN": [
+                0.08844219023376926,
+                0.08844219023376926,
+                3.9400258428601407
+              ]
+            },
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00012482117116451263,
+              "upwardResidualN": -6.66375790103757e-8,
+              "netPitchMomentNm": 5.099882259684154,
+              "airUpN": 18.642914502878885,
+              "thrustUpN": -0.09250681072095401,
+              "wheelSupportN": 3.8218668253977857,
+              "wheelLoadsN": [
+                0.29088890783472143,
+                0.29088890783472143,
+                3.240089009728343
+              ]
+            },
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.0000791536122560501,
+              "upwardResidualN": -7.17752435264174e-8,
+              "netPitchMomentNm": 4.8855777592280525,
+              "airUpN": 18.898336289613773,
+              "thrustUpN": -0.09250681072095401,
+              "wheelSupportN": 3.566445033525233,
+              "wheelLoadsN": [
+                0.1844631612211579,
+                0.1844631612211579,
+                3.1975187110829175
+              ]
+            },
+            {
+              "pitchDeg": -0.4,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.000034092232584953316,
+              "upwardResidualN": -5.786079881886508e-8,
+              "netPitchMomentNm": 4.6741040881499405,
+              "airUpN": 19.150367693314244,
+              "thrustUpN": -0.09250681072095401,
+              "wheelSupportN": 3.3144136437392073,
+              "wheelLoadsN": [
+                0.07945008214364696,
+                0.07945008214364696,
+                3.1555134794519133
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00016656361520290375,
+              "upwardResidualN": -1.3540237375764264e-8,
+              "netPitchMomentNm": 4.746082814026342,
+              "airUpN": 19.167244456969094,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 3.2744101447522693,
+              "wheelLoadsN": [
+                0.3881673890682424,
+                0.3881673890682424,
+                2.4980753666157844
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00012034927308559416,
+              "upwardResidualN": 3.4864442000070994e-8,
+              "netPitchMomentNm": 4.529005198329251,
+              "airUpN": 19.425724493267772,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 3.0159301568582726,
+              "wheelLoadsN": [
+                0.2804673941124105,
+                0.2804673941124105,
+                2.4549953686334516
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.00007504703104496002,
+              "upwardResidualN": 4.924284624507891e-8,
+              "netPitchMomentNm": 4.316192152440306,
+              "airUpN": 19.67910305719934,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 2.762551607305107,
+              "wheelLoadsN": [
+                0.1748929984652582,
+                0.1748929984652582,
+                2.4127656103745907
+              ]
+            },
+            {
+              "pitchDeg": -0.3,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.000027045354247093203,
+              "upwardResidualN": -1.457197384979736e-8,
+              "netPitchMomentNm": 4.089900249665847,
+              "airUpN": 19.94757966684053,
+              "thrustUpN": -0.06938003106830631,
+              "wheelSupportN": 2.4940749338490975,
+              "wheelLoadsN": [
+                0.06302771785858745,
+                0.06302771785858745,
+                2.3680194981319227
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00020806799829006198,
+              "upwardResidualN": -6.031501698089414e-8,
+              "netPitchMomentNm": 4.390974220137609,
+              "airUpN": 19.69291300500564,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 2.725614836263994,
+              "wheelLoadsN": [
+                0.4848910822842564,
+                0.4848910822842564,
+                1.755832671695481
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00016147284209728238,
+              "upwardResidualN": -2.148553335246106e-8,
+              "netPitchMomentNm": 4.171893460087327,
+              "airUpN": 19.95352295099475,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 2.4650049291043685,
+              "wheelLoadsN": [
+                0.3763036209677458,
+                0.3763036209677458,
+                1.7123976871688769
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.00011610005795955656,
+              "upwardResidualN": -4.195976188725581e-8,
+              "netPitchMomentNm": 3.9585453233242975,
+              "airUpN": 20.20729602686509,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 2.211231832759796,
+              "wheelLoadsN": [
+                0.27056483082417404,
+                0.27056483082417404,
+                1.670102171111448
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00006840388476848604,
+              "upwardResidualN": 3.8688931169872376e-8,
+              "netPitchMomentNm": 3.73353235297198,
+              "airUpN": 20.47406407832534,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 1.9444638619482408,
+              "wheelLoadsN": [
+                0.15941150965269255,
+                0.15941150965269255,
+                1.6256408426428557
+              ]
+            },
+            {
+              "pitchDeg": -0.2,
+              "elevatorDeg": -1.5,
+              "extraCompressionM": 0.000020871952176094055,
+              "upwardResidualN": 1.947554650882921e-8,
+              "netPitchMomentNm": 3.5092915003207756,
+              "airUpN": 20.73991342098049,
+              "thrustUpN": -0.04625331739135488,
+              "wheelSupportN": 1.678614500079708,
+              "wheelLoadsN": [
+                0.04864094220747053,
+                0.04864094220747053,
+                1.581332615664767
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00024942691624164583,
+              "upwardResidualN": 4.721631796655856e-8,
+              "netPitchMomentNm": 4.0347692691851975,
+              "airUpN": 20.21940010556814,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 2.1760011735407696,
+              "wheelLoadsN": [
+                0.5812757769631713,
+                0.5812757769631713,
+                1.0134496196144271
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00020261396467685698,
+              "upwardResidualN": 5.4569678553662015e-8,
+              "netPitchMomentNm": 3.814446153660188,
+              "airUpN": 20.481228164547442,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.914173121914828,
+              "wheelLoadsN": [
+                0.4721807554523621,
+                0.4721807554523621,
+                0.9698116110101036
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.00015748403966426845,
+              "upwardResidualN": 3.9733038192935055e-8,
+              "netPitchMomentNm": 3.6020447751470144,
+              "airUpN": 20.73364291829728,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.6617583533283473,
+              "wheelLoadsN": [
+                0.3670079352079953,
+                0.3670079352079953,
+                0.9277424829123568
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00010979773104190826,
+              "upwardResidualN": 7.738628937659087e-8,
+              "netPitchMomentNm": 3.3769120802123798,
+              "airUpN": 21.000355753551933,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.3950455557269474,
+              "wheelLoadsN": [
+                0.2558776028740786,
+                0.2558776028740786,
+                0.8832903499787902
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -1.5,
+              "extraCompressionM": 0.00006136001646518709,
+              "upwardResidualN": -4.4560113821034975e-8,
+              "netPitchMomentNm": 3.1482291604496053,
+              "airUpN": 21.271271094290796,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 1.124130093041681,
+              "wheelLoadsN": [
+                0.14299616008855104,
+                0.14299616008855104,
+                0.8381377728645791
+              ]
+            },
+            {
+              "pitchDeg": -0.1,
+              "elevatorDeg": -1.25,
+              "extraCompressionM": 0.000012880280613899232,
+              "upwardResidualN": -2.0934770361691335e-8,
+              "netPitchMomentNm": 2.9193438511120924,
+              "airUpN": 21.542421608474832,
+              "thrustUpN": -0.0231266476992951,
+              "wheelSupportN": 0.8529796024829892,
+              "wheelLoadsN": [
+                0.030016789022429408,
+                0.030016789022429408,
+                0.7929460244381304
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.5,
+              "extraCompressionM": 0.00029058389365673067,
+              "upwardResidualN": -8.052238698041947e-8,
+              "netPitchMomentNm": 3.6774448803699666,
+              "airUpN": 20.74701883901274,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.625255664658169,
+              "wheelLoadsN": [
+                0.6771898602742371,
+                0.6771898602742371,
+                0.2708759441096948
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2.25,
+              "extraCompressionM": 0.00024379728734493254,
+              "upwardResidualN": -5.782051104574748e-8,
+              "netPitchMomentNm": 3.4570255097420532,
+              "airUpN": 21.008699562532147,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.3635749638406371,
+              "wheelLoadsN": [
+                0.5681562349335988,
+                0.5681562349335988,
+                0.22726249397343948
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -2,
+              "extraCompressionM": 0.0001988765448331833,
+              "upwardResidualN": -2.943559351820113e-8,
+              "netPitchMomentNm": 3.2454151788650742,
+              "airUpN": 21.259944387416745,
+              "thrustUpN": 0,
+              "wheelSupportN": 1.112330167340956,
+              "wheelLoadsN": [
+                0.4634709030587317,
+                0.4634709030587317,
+                0.18538836122349261
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.75,
+              "extraCompressionM": 0.00015058107674121858,
+              "upwardResidualN": 1.2258848158808178e-8,
+              "netPitchMomentNm": 3.0172361529038874,
+              "airUpN": 21.5300642974427,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.842210299009444,
+              "wheelLoadsN": [
+                0.3509209579206017,
+                0.3509209579206017,
+                0.14036838316824066
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.5,
+              "extraCompressionM": 0.0001017042249441147,
+              "upwardResidualN": 2.7925040058107697e-8,
+              "netPitchMomentNm": 2.7863096076266,
+              "airUpN": 21.803435900412694,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.568838711705642,
+              "wheelLoadsN": [
+                0.23701612987735085,
+                0.23701612987735085,
+                0.09480645195094033
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1.25,
+              "extraCompressionM": 0.00005292837321758271,
+              "upwardResidualN": 7.044658190125119e-9,
+              "netPitchMomentNm": 2.555857325066921,
+              "airUpN": 22.076242566508387,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.2960320247295659,
+              "wheelLoadsN": [
+                0.12334667697065248,
+                0.12334667697065248,
+                0.04933867078826098
+              ]
+            },
+            {
+              "pitchDeg": 0,
+              "elevatorDeg": -1,
+              "extraCompressionM": 0.000003686055541038513,
+              "upwardResidualN": -4.467431224952634e-8,
+              "netPitchMomentNm": 2.3232453270756666,
+              "airUpN": 22.35165817784476,
+              "thrustUpN": 0,
+              "wheelSupportN": 0.02061636167422115,
+              "wheelLoadsN": [
+                0.008590150697592147,
+                0.008590150697592147,
+                0.0034360602790368578
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceSha256": {
+    "docs/trainer-ground-elevator-verification.json": "587d7f4a6135b42a6a8bf4d90da95c29ef30258d5d2bdef62e4db4dc2c374396",
+    "scripts/check-trainer-ground-support.mjs": "f3aec2fe0cbca7a67c8757d1385d2e0f020b57a78e7dd2547b347d9d931e36f0",
+    "scripts/stage-trainer-research.mjs": "4dba62b3bd72b245d4c8fc00f64fb9587baf4559121db0c7c33c5f3d0245c9fc",
+    "simulation/data/trainer-ground-effect-v1.json": "575f3a44105bcf92f2f7fbb626dc730784964f82a861f61e6c1fcaa45632d2c5",
+    "simulation/data/trainer-installation-v1.json": "6a85114947e430f0b53927ebf1e8df36f185d88c047a323af8a06540dbea86b8",
+    "simulation/data/trainer-swirl-polar-v1.json": "84cc0295d5e162e65a6aa3b679e20ba5d2e3cbd2f3c56116103b74aac4c9be7e",
+    "simulation/data/trainer-tail-swirl-polar-v1.json": "fe47ee6e7d5ff5110b827d15dc893ca4cacd70b2517110c80a9dcaa356a36165",
+    "simulation/trainer-span-search.runtime.patch": "9ff6e7f4d33d79a0772163eab9db876a10817e9d3406986875f2bd06b3d024c5",
+    "simulation/trainer-climb-limit.runtime.patch": "06d79ea9c9beb056941d108f1edaac2bdf50725afa8e93e2c69185e63312e889",
+    "simulation/trainer-ground-effect.runtime.patch": "f02f4d952729b970b52e25fe9badc370376cb74961219033964609b0ca2a7516",
+    "simulation/trainer-installation.runtime.patch": "9fc77696fa84650e44d9733ab6153c31cf28943572568d5720bcc806093573c0",
+    "simulation/trainer-low-advance-wake.runtime.patch": "45e99c93b0f6a20908fb8de9ec6c48c3c18d3f68674890befc34fc99ec09b1de",
+    "simulation/trainer-wake-redirection.runtime.patch": "b2d5a03d2a0eaa5547368a9864e91f4f8a9b3308d6d583d2769987b31755fffd",
+    "simulation/trainer-wing-swirl.runtime.patch": "c0a45c3d3a7b3e1582e4ae943b6298308234f236688944d2dddf7ad3bbb22541",
+    "simulation/trainer-tail-swirl.runtime.patch": "c6cd5bdfd24fa7b9dbc6501895fa2b9ab2ebb87c82a94874f8d13731a52780a6",
+    "simulation/trainer-fin-swirl-transport.runtime.patch": "5eccd9ff45b4e237742acafe2ba592220ebccf6602c10e592a5e6f9801699144",
+    "simulation/runtime/calm-takeoff.js": "2081d7ab997e325e1cf4c18c9e1631ba67c7fee8cf7141b8bcd82068d1ad951a",
+    "simulation/runtime/wheel-contact.js": "289c2bb1f356af02a63f9e0e50a761108b3ba6bff2e66b5e2a60cb321876f234",
+    "simulation/runtime/calibrated-air.js": "1f38ea04c02c48114f79b2fa28011fa4a66253afd53c3777b6c8b3006c2f9b05",
+    "simulation/runtime/calibrated-ground.js": "dbade0253710ff58a21626818cd749be48f88c57ba94edea61683686e0043937",
+    "simulation/runtime/trainer-propulsion.js": "18d3aad88f6c89a94cf552b941ad40899f5a2580643cae460a60a2f8a752ffa2",
+    "simulation/runtime/rigid-body.js": "fa1e272336cbbea11483a5cb757fe5f52d0dac8dc03d9f80d122467a6e0f0716",
+    "simulation/runtime/trainer-ground-effect.js": "1587526efd0f684e438d38d8c37fe7371bd39389d5bb24f848932de2d32db781",
+    "simulation/runtime/trainer-installation.js": "1b7d4169b94283237f5210c2f738bfe8480cc62042043f9602e3a79b9eb0582e",
+    "simulation/runtime/trainer-fin-swirl-transport.js": "c68d87b1a6c5c70d81bdeba5b87e828422460eae2d5ff168b2d5c73101918f8c"
+  }
+}

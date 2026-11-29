@@ -1,0 +1,4891 @@
+{
+  "schemaVersion": 1,
+  "input": {
+    "candidateId": "s215-c875",
+    "mainWing": "SD7037",
+    "incidenceDeltaDeg": -1,
+    "coordinateSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+    "generatorSha256": "4b3a9138df469eddee5cbdc8a16407e8acfc2b6a28ff3f08125afc7cde40072c",
+    "tables": {
+      "high": {
+        "tableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+        "holdoutSha256": "a11f8e30d6bab845a78ff19ac77eed65a09ac93ef96ccf6eee85fef4566a68bd"
+      },
+      "low": {
+        "tableSha256": "e9b38027cca78ba0895a6f0f87387a0a4661e7a664506103e3baee8cc7cde7ae",
+        "holdoutSha256": "3a6dc7551918045f8182db178cc6d519426978ff3e4eb3adb274cb809b123b36"
+      }
+    }
+  },
+  "controllers": {
+    "lateThrottle": 0.65,
+    "rotationThrottle": 0.35,
+    "elevatorAssistDeg": -0.75
+  },
+  "packageMassKg": 0.25,
+  "packageDimensionsM": [
+    0.1,
+    0.06,
+    0.06
+  ],
+  "stationFromEmptyCgM": -0.15,
+  "lateralFitBoundsM": [
+    -0.045,
+    0.045
+  ],
+  "staticFitCheck": {
+    "insideAtMm": 45,
+    "outsideAtMm": 45.1,
+    "axis": "lateral"
+  },
+  "rotationTriggerMs": 11,
+  "integration": [
+    {
+      "maxSubstepS": 0.0005,
+      "airStepS": 0.0025
+    },
+    {
+      "maxSubstepS": 0.00025,
+      "airStepS": 0.00125
+    }
+  ],
+  "minimumWholeAircraftClearanceM": 15,
+  "clearanceDistanceToleranceM": 0.05,
+  "pathLimits": {
+    "crossTrackM": 0.1,
+    "lateralVelocityMs": 0.05,
+    "settleDeadlineS": 6,
+    "minimumHoldS": 2,
+    "observationEndS": 15
+  },
+  "clockRoundoffToleranceS": 1e-8,
+  "sourceSha256": {
+    "scripts/verify-trainer-payload.mjs": "a9cfd03e74d00c72795bc28f21903bb6798f65aa106580cc7572dbcd9f3de0d3",
+    "scripts/stage-trainer-payload.mjs": "1a70c647a1dfec00f33191a77f7aecc5b6b6182abe021be4212f3af674e78be2",
+    "scripts/run-trainer-span-search.mjs": "40368ce67b2c1a5af178c010346c0adcd6545fd8cd9d38e88416f38ab72a86a9",
+    "simulation/runtime/aircraft-clearance.js": "46ac1ea4fb03c53b85201a6968d71b6f6944f43a876a16dee514437c383e2f3c",
+    "simulation/runtime/crosswind-assessment.js": "1ff35aa8e4a8a224375d4feb9252c11b65390cf6d2d9d1bb856db055513a944d",
+    "simulation/runtime/path-recovery.js": "e79d57c2683461e7736098c24e5c75f6d5aced9a07ef32801b6045831a6c3b50",
+    "simulation/trainer-payload.mjs": "1e072501a03fb61e8bd28b79d1701f78d2151a8c10c1d1ca443ecdca4b8a42f4",
+    "docs/trainer-payload-left-offset-limit.json": "5633d63f148c929cb7f5231259a9a9b1258a0685d6f20b140b0876fdf3f3b962",
+    "docs/trainer-payload-lateral-offsets.json": "4cd218d59d114d8304868ce2c656ebe672d756c10c3a439765fad49600715bc9"
+  },
+  "summary": {
+    "largestPassingRightOffsetMm": 36.1,
+    "nextFailingRightOffsetMm": 36.2,
+    "largestPassingLeftOffsetMm": 24.4,
+    "rightFitLimitMm": 45,
+    "rightLimitingRun": {
+      "windFrom": "right",
+      "settleTimeS": 5.990000000000274
+    },
+    "leftLimitingRun": {
+      "windFrom": "left",
+      "settleTimeS": 6.000000000000272
+    },
+    "simulatedRuns": 90,
+    "acceptedRuns": 78,
+    "wholeAircraftClearanceRuns": 90,
+    "maxClearanceDistanceStepDifferenceM": 0.00003158170133588101,
+    "clearanceDistanceRangeM": [
+      159.75434153463377,
+      159.76126969097518
+    ]
+  },
+  "results": [
+    {
+      "rightOffsetMm": 0,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.696060604810495e-8,
+            "clearanceTimeS": 1.3393730569077889e-12,
+            "clearanceDistanceM": 0.000003321038036574464,
+            "terminalPositionM": 0.000004217167042241954,
+            "terminalRateRadS": 2.4551041020158017e-8,
+            "obstacleTimeS": 1.6697754290362354e-12,
+            "energyTo15mWh": 1.1176284087088817e-7,
+            "obstacleMarginM": 0.000006222687767731827,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-centerline",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 0.010000000000000231,
+                "holdS": 11.809999999999441,
+                "peakCrossTrackM": 0.029610568510370913,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.02961396314908761,
+              "peakClimbBankDeg": 0.16551504711319287,
+              "rotationAirspeedMs": 11.000276440598432,
+              "pitchAtEstablishedDeg": 0.2928698705021074,
+              "mainWheelLoadsAtRotationN": [
+                2.7072366557948953,
+                2.7085007529771303
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689833769467588,
+              "clearanceS": 12.209999999999525,
+              "distanceTo15mM": 159.76126636993715,
+              "energyTo15mWh": 0.5894877394640335,
+              "heightAtClearanceM": 15.004373737446569,
+              "obstaclePassedS": 12.75999999999945,
+              "obstacleMarginM": 0.4972909117604676
+            },
+            {
+              "id": "aft-centerline",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 0.010000000000001119,
+                "holdS": 11.81000000000249,
+                "peakCrossTrackM": 0.02962097497070229,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.029624372594686976,
+              "peakClimbBankDeg": 0.16562993883990734,
+              "rotationAirspeedMs": 11.000276545971955,
+              "pitchAtEstablishedDeg": 0.2928699864739148,
+              "mainWheelLoadsAtRotationN": [
+                2.7072470249713545,
+                2.7084901700193655
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68983400165547,
+              "clearanceS": 12.210000000000864,
+              "distanceTo15mM": 159.76126969097518,
+              "energyTo15mWh": 0.5894876277011927,
+              "heightAtClearanceM": 15.004367260873574,
+              "obstaclePassedS": 12.760000000001119,
+              "obstacleMarginM": 0.49728468907269985
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6857636610724603e-8,
+            "clearanceTimeS": 1.3500311979441904e-12,
+            "clearanceDistanceM": 0.000005809926079791694,
+            "terminalPositionM": 0.0000046322005502474894,
+            "terminalRateRadS": 3.596241290816562e-8,
+            "obstacleTimeS": 1.6697754290362354e-12,
+            "energyTo15mWh": 1.2964214679556108e-7,
+            "obstacleMarginM": 0.000006856702684743254,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-centerline",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.009999999999999787,
+                "holdS": 11.809999999999441,
+                "peakCrossTrackM": 0.03600681673494805,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.036000909059545214,
+              "peakClimbBankDeg": 0.18923018093075053,
+              "rotationAirspeedMs": 11.000252397895133,
+              "pitchAtEstablishedDeg": 0.292824030079298,
+              "mainWheelLoadsAtRotationN": [
+                2.6982529694145017,
+                2.7193356661449712
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688100334539557,
+              "clearanceS": 12.209999999999537,
+              "distanceTo15mM": 159.75683428287007,
+              "energyTo15mWh": 0.5894793496831113,
+              "heightAtClearanceM": 15.003316167016791,
+              "obstaclePassedS": 12.75999999999945,
+              "obstacleMarginM": 0.49621720863292396
+            },
+            {
+              "id": "aft-centerline",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.010000000000000675,
+                "holdS": 11.810000000002526,
+                "peakCrossTrackM": 0.036003370926726674,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.03599746425567264,
+              "peakClimbBankDeg": 0.1892164385243136,
+              "rotationAirspeedMs": 11.000252524175506,
+              "pitchAtEstablishedDeg": 0.292825179551928,
+              "mainWheelLoadsAtRotationN": [
+                2.6982693559871276,
+                2.719318629774794
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688100565288583,
+              "clearanceS": 12.210000000000887,
+              "distanceTo15mM": 159.75684009279615,
+              "energyTo15mWh": 0.5894792200409645,
+              "heightAtClearanceM": 15.003308791805722,
+              "obstaclePassedS": 12.760000000001119,
+              "obstacleMarginM": 0.4962103519302392
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6597327495001883e-8,
+            "clearanceTimeS": 1.3606893389805919e-12,
+            "clearanceDistanceM": 0.000005958215297141578,
+            "terminalPositionM": 0.0000047661206110660714,
+            "terminalRateRadS": 1.9468772391754638e-8,
+            "obstacleTimeS": 1.6999734953060397e-12,
+            "energyTo15mWh": 1.8798660728069905e-7,
+            "obstacleMarginM": 0.0000063836089214674985,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-centerline",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.840000000000215,
+                "holdS": 8.979999999999224,
+                "peakCrossTrackM": 0.10021461619418781,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.10022411410489988,
+              "peakClimbBankDeg": 0.546301816243245,
+              "rotationAirspeedMs": 11.000462296850229,
+              "pitchAtEstablishedDeg": 0.29289014981581274,
+              "mainWheelLoadsAtRotationN": [
+                2.7120448429402284,
+                2.702102247061058
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687871515870869,
+              "clearanceS": 12.209999999999507,
+              "distanceTo15mM": 159.7569593979594,
+              "energyTo15mWh": 0.5894682358380053,
+              "heightAtClearanceM": 15.003049796589334,
+              "obstaclePassedS": 12.759999999999422,
+              "obstacleMarginM": 0.49595159265972555
+            },
+            {
+              "id": "aft-centerline",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.839999999999784,
+                "holdS": 8.980000000002757,
+                "peakCrossTrackM": 0.10023213537873114,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.1002416411874434,
+              "peakClimbBankDeg": 0.5464638645780199,
+              "rotationAirspeedMs": 11.000462427752472,
+              "pitchAtEstablishedDeg": 0.2928903012118133,
+              "mainWheelLoadsAtRotationN": [
+                2.7120490393754086,
+                2.7020975501685016
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687871743052959,
+              "clearanceS": 12.210000000000868,
+              "distanceTo15mM": 159.7569653561747,
+              "energyTo15mWh": 0.5894680478513981,
+              "heightAtClearanceM": 15.00304080668503,
+              "obstaclePassedS": 12.760000000001122,
+              "obstacleMarginM": 0.4959452090508041
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 24.4,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6511685759515135e-8,
+            "clearanceTimeS": 1.4210854715202004e-12,
+            "clearanceDistanceM": 0.000005361865987651981,
+            "terminalPositionM": 0.00000796988530638032,
+            "terminalRateRadS": 1.4411503911895482e-9,
+            "obstacleTimeS": 1.7337242752546445e-12,
+            "energyTo15mWh": 8.347227420379966e-8,
+            "obstacleMarginM": 0.000005640045607435695,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-24.4",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.1200000000002355,
+                "holdS": 8.699999999999196,
+                "peakCrossTrackM": 0.121820277636294,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.11942123843924232,
+              "peakClimbBankDeg": 0.7647228674742015,
+              "rotationAirspeedMs": 11.000290940827593,
+              "pitchAtEstablishedDeg": 0.29290515308330706,
+              "mainWheelLoadsAtRotationN": [
+                2.650466014595831,
+                2.763526430998073
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.68977881567286,
+              "clearanceS": 12.209999999999503,
+              "distanceTo15mM": 159.7608829997206,
+              "energyTo15mWh": 0.589484758366596,
+              "heightAtClearanceM": 15.0043383384798,
+              "obstaclePassedS": 12.759999999999424,
+              "obstacleMarginM": 0.49724924759775035
+            },
+            {
+              "id": "aft-right-24.4",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.119999999999763,
+                "holdS": 8.70000000000281,
+                "peakCrossTrackM": 0.12181417568509771,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.11941513379431105,
+              "peakClimbBankDeg": 0.764654561712017,
+              "rotationAirspeedMs": 11.000291044523381,
+              "pitchAtEstablishedDeg": 0.29290643401812627,
+              "mainWheelLoadsAtRotationN": [
+                2.6504799918976993,
+                2.7635114097322697
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68977904171419,
+              "clearanceS": 12.210000000000925,
+              "distanceTo15mM": 159.76088836158658,
+              "energyTo15mWh": 0.5894846748943218,
+              "heightAtClearanceM": 15.004332798465676,
+              "obstaclePassedS": 12.760000000001158,
+              "obstacleMarginM": 0.4972436075521429
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6395919957253123e-8,
+            "clearanceTimeS": 1.3695711231775931e-12,
+            "clearanceDistanceM": 8.195010536837799e-7,
+            "terminalPositionM": 0.000046051067315033833,
+            "terminalRateRadS": 0.000004708239262341571,
+            "obstacleTimeS": 1.6839862837514374e-12,
+            "energyTo15mWh": 6.994985424224609e-8,
+            "obstacleMarginM": 0.000001637674690968538,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-24.4",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.5800000000002976,
+                "holdS": 8.239999999999114,
+                "peakCrossTrackM": 0.19044964813932053,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.18804423802025944,
+              "peakClimbBankDeg": 1.0484001660631872,
+              "rotationAirspeedMs": 11.000464762995323,
+              "pitchAtEstablishedDeg": 0.2929156236885783,
+              "mainWheelLoadsAtRotationN": [
+                2.640034802612622,
+                2.7753036785181115
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687580649752707,
+              "clearanceS": 12.20999999999954,
+              "distanceTo15mM": 159.75619519143856,
+              "energyTo15mWh": 0.5894701844586353,
+              "heightAtClearanceM": 15.003157036276,
+              "obstaclePassedS": 12.759999999999462,
+              "obstacleMarginM": 0.4960608753389444
+            },
+            {
+              "id": "aft-right-24.4",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.5799999999996652,
+                "holdS": 8.240000000002862,
+                "peakCrossTrackM": 0.19044916058264857,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.18804375005565524,
+              "peakClimbBankDeg": 1.0483736879000414,
+              "rotationAirspeedMs": 11.00046491493271,
+              "pitchAtEstablishedDeg": 0.2929157693226748,
+              "mainWheelLoadsAtRotationN": [
+                2.640055373943641,
+                2.7752823334013823
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687580874173188,
+              "clearanceS": 12.21000000000091,
+              "distanceTo15mM": 159.7561943719375,
+              "energyTo15mWh": 0.5894702544084895,
+              "heightAtClearanceM": 15.00315954564151,
+              "obstaclePassedS": 12.760000000001146,
+              "obstacleMarginM": 0.49606251301363535
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6591293921442565e-8,
+            "clearanceTimeS": 1.3180567748349858e-12,
+            "clearanceDistanceM": 0.000011206945117692158,
+            "terminalPositionM": 0.000016080056422396183,
+            "terminalRateRadS": 5.435001334283627e-8,
+            "obstacleTimeS": 1.6484591469634324e-12,
+            "energyTo15mWh": 2.424841742953987e-7,
+            "obstacleMarginM": 0.00001567671731805831,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-24.4",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.010000000000000231,
+                "holdS": 11.809999999999425,
+                "peakCrossTrackM": 0.059300872127721095,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.05689686886801234,
+              "peakClimbBankDeg": 0.42159802136517427,
+              "rotationAirspeedMs": 11.000275961110017,
+              "pitchAtEstablishedDeg": 0.2928754125721718,
+              "mainWheelLoadsAtRotationN": [
+                2.6559862086076076,
+                2.7569457082935216
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688285027334016,
+              "clearanceS": 12.209999999999523,
+              "distanceTo15mM": 159.75692458999035,
+              "energyTo15mWh": 0.5894711676840071,
+              "heightAtClearanceM": 15.003186465724902,
+              "obstaclePassedS": 12.759999999999447,
+              "obstacleMarginM": 0.4960926157997907
+            },
+            {
+              "id": "aft-right-24.4",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.010000000000001119,
+                "holdS": 11.810000000002523,
+                "peakCrossTrackM": 0.059286164930082645,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.05688215744970595,
+              "peakClimbBankDeg": 0.42146570180144616,
+              "rotationAirspeedMs": 11.000276059340798,
+              "pitchAtEstablishedDeg": 0.29287562193526634,
+              "mainWheelLoadsAtRotationN": [
+                2.6559942237211267,
+                2.756936816175322
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68828525444038,
+              "clearanceS": 12.210000000000841,
+              "distanceTo15mM": 159.75693579693547,
+              "energyTo15mWh": 0.5894709251998328,
+              "heightAtClearanceM": 15.003170844581073,
+              "obstaclePassedS": 12.760000000001096,
+              "obstacleMarginM": 0.49607693908247263
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 30,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6330721882819695e-8,
+            "clearanceTimeS": 1.4246381851990009e-12,
+            "clearanceDistanceM": 0.000003280884016021446,
+            "terminalPositionM": 0.0000012004224601014357,
+            "terminalRateRadS": 2.8309106250260126e-8,
+            "obstacleTimeS": 1.7603696278456482e-12,
+            "energyTo15mWh": 2.6396447694310154e-8,
+            "obstacleMarginM": 6.232432276931377e-7,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-30",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.4500000000002773,
+                "holdS": 8.369999999999092,
+                "peakCrossTrackM": 0.1595856191513482,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.1566357247159465,
+              "peakClimbBankDeg": 0.967196129240047,
+              "rotationAirspeedMs": 11.00030145811436,
+              "pitchAtEstablishedDeg": 0.29291646293437573,
+              "mainWheelLoadsAtRotationN": [
+                2.637428045456021,
+                2.7761929110922647
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689731409655687,
+              "clearanceS": 12.209999999999479,
+              "distanceTo15mM": 159.76055169736475,
+              "energyTo15mWh": 0.5894836392740554,
+              "heightAtClearanceM": 15.004305797213181,
+              "obstaclePassedS": 12.759999999999389,
+              "obstacleMarginM": 0.49721928280736627
+            },
+            {
+              "id": "aft-right-30",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.449999999999676,
+                "holdS": 8.370000000002868,
+                "peakCrossTrackM": 0.1595799980050764,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.15663010033672156,
+              "peakClimbBankDeg": 0.9671360162304296,
+              "rotationAirspeedMs": 11.000301560955378,
+              "pitchAtEstablishedDeg": 0.29291670993089414,
+              "mainWheelLoadsAtRotationN": [
+                2.637442854172451,
+                2.77617685687496
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689731633218887,
+              "clearanceS": 12.210000000000903,
+              "distanceTo15mM": 159.76054841648073,
+              "energyTo15mWh": 0.5894836128776078,
+              "heightAtClearanceM": 15.00430698431937,
+              "obstaclePassedS": 12.760000000001149,
+              "obstacleMarginM": 0.49721990605059396
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6462566757149554e-8,
+            "clearanceTimeS": 1.3944401189291966e-12,
+            "clearanceDistanceM": 0.000009789111601321565,
+            "terminalPositionM": 0.0000070939518579393734,
+            "terminalRateRadS": 1.5958447326048977e-7,
+            "obstacleTimeS": 1.751487843648647e-12,
+            "energyTo15mWh": 1.675361931408048e-7,
+            "obstacleMarginM": 0.000013587800674841333,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-30",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.800000000000316,
+                "holdS": 8.019999999999104,
+                "peakCrossTrackM": 0.22970527462719284,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.22674786981955852,
+              "peakClimbBankDeg": 1.2173240550594968,
+              "rotationAirspeedMs": 11.000521538471627,
+              "pitchAtEstablishedDeg": 0.29293544801104865,
+              "mainWheelLoadsAtRotationN": [
+                2.6266549181705594,
+                2.7881937560679932
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.68742572354936,
+              "clearanceS": 12.209999999999539,
+              "distanceTo15mM": 159.7557994607754,
+              "energyTo15mWh": 0.5894684054410178,
+              "heightAtClearanceM": 15.003124740415574,
+              "obstaclePassedS": 12.75999999999945,
+              "obstacleMarginM": 0.49602743797607474
+            },
+            {
+              "id": "aft-right-30",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.799999999999634,
+                "holdS": 8.020000000002982,
+                "peakCrossTrackM": 0.229704853098908,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.22674744731892402,
+              "peakClimbBankDeg": 1.2173008927225026,
+              "rotationAirspeedMs": 11.000521688201287,
+              "pitchAtEstablishedDeg": 0.29293566950385497,
+              "mainWheelLoadsAtRotationN": [
+                2.626676318942424,
+                2.7881708764955944
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687425948879524,
+              "clearanceS": 12.210000000000933,
+              "distanceTo15mM": 159.7557896716638,
+              "energyTo15mWh": 0.5894685729772109,
+              "heightAtClearanceM": 15.003138119142791,
+              "obstaclePassedS": 12.7600000000012,
+              "obstacleMarginM": 0.4960410257767496
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6324523619519526e-8,
+            "clearanceTimeS": 1.4050982599655981e-12,
+            "clearanceDistanceM": 1.3397587395047594e-7,
+            "terminalPositionM": 0.00005094025095786492,
+            "terminalRateRadS": 0.000004296447930466035,
+            "obstacleTimeS": 1.7337242752546445e-12,
+            "energyTo15mWh": 6.833357513169602e-8,
+            "obstacleMarginM": 0.000019115710951922438,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-30",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.009999999999999787,
+                "holdS": 11.809999999999402,
+                "peakCrossTrackM": 0.09092543283879738,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.08797231709414152,
+              "peakClimbBankDeg": 0.628387621157436,
+              "rotationAirspeedMs": 11.00024073439305,
+              "pitchAtEstablishedDeg": 0.2928736997970371,
+              "mainWheelLoadsAtRotationN": [
+                2.6431585613450124,
+                2.7695225953409968
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688345075987403,
+              "clearanceS": 12.209999999999516,
+              "distanceTo15mM": 159.75666989863078,
+              "energyTo15mWh": 0.5894714210145529,
+              "heightAtClearanceM": 15.003191918840772,
+              "obstaclePassedS": 12.75999999999944,
+              "obstacleMarginM": 0.4961019901815238
+            },
+            {
+              "id": "aft-right-30",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 0.010000000000001563,
+                "holdS": 11.810000000002578,
+                "peakCrossTrackM": 0.09091375516727179,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.08796063396248836,
+              "peakClimbBankDeg": 0.6282800113001996,
+              "rotationAirspeedMs": 11.000240821904438,
+              "pitchAtEstablishedDeg": 0.2928739186345003,
+              "mainWheelLoadsAtRotationN": [
+                2.6431675118133917,
+                2.769512692084951
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68834529944312,
+              "clearanceS": 12.210000000000921,
+              "distanceTo15mM": 159.75667003260665,
+              "energyTo15mWh": 0.589471489348128,
+              "heightAtClearanceM": 15.003190779977643,
+              "obstaclePassedS": 12.760000000001174,
+              "obstacleMarginM": 0.49608287447057187
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 32,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6221991633603404e-8,
+            "clearanceTimeS": 1.3908874052503961e-12,
+            "clearanceDistanceM": 0.000011645458812381548,
+            "terminalPositionM": 0.000016801106880848238,
+            "terminalRateRadS": 1.4642319508685175e-7,
+            "obstacleTimeS": 1.7319479184152442e-12,
+            "energyTo15mWh": 4.634090690069925e-7,
+            "obstacleMarginM": 0.000021164105241666675,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-32",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.550000000000284,
+                "holdS": 8.26999999999915,
+                "peakCrossTrackM": 0.17351398098814708,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.17036739176569168,
+              "peakClimbBankDeg": 1.0376510545382378,
+              "rotationAirspeedMs": 11.000305869911227,
+              "pitchAtEstablishedDeg": 0.29291807517752044,
+              "mainWheelLoadsAtRotationN": [
+                2.6327703613630034,
+                2.780720284134704
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689711285816111,
+              "clearanceS": 12.209999999999527,
+              "distanceTo15mM": 159.76039705656572,
+              "energyTo15mWh": 0.5894835208452726,
+              "heightAtClearanceM": 15.004303511881902,
+              "obstaclePassedS": 12.759999999999438,
+              "obstacleMarginM": 0.497215956711921
+            },
+            {
+              "id": "aft-right-32",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.5499999999996694,
+                "holdS": 8.270000000002875,
+                "peakCrossTrackM": 0.17350835922694918,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.17036176659796412,
+              "peakClimbBankDeg": 1.0375889823006799,
+              "rotationAirspeedMs": 11.000305972491189,
+              "pitchAtEstablishedDeg": 0.2929182956138293,
+              "mainWheelLoadsAtRotationN": [
+                2.632785584957127,
+                2.7807039652927896
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689711507890497,
+              "clearanceS": 12.210000000000917,
+              "distanceTo15mM": 159.76040870202453,
+              "energyTo15mWh": 0.5894830574362036,
+              "heightAtClearanceM": 15.004282066896124,
+              "obstaclePassedS": 12.76000000000117,
+              "obstacleMarginM": 0.4971947926066793
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6454057346784478e-8,
+            "clearanceTimeS": 1.3802292642139946e-12,
+            "clearanceDistanceM": 9.277488572934089e-7,
+            "terminalPositionM": 0.000005300316644252234,
+            "terminalRateRadS": 6.063491724093029e-8,
+            "obstacleTimeS": 1.6981971384666394e-12,
+            "energyTo15mWh": 3.095975120714911e-8,
+            "obstacleMarginM": 0.000001669736136022948,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-32",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.8700000000003323,
+                "holdS": 7.949999999999078,
+                "peakCrossTrackM": 0.24402932101008817,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.24087469205417852,
+              "peakClimbBankDeg": 1.2735303975066932,
+              "rotationAirspeedMs": 11.000542557686554,
+              "pitchAtEstablishedDeg": 0.29294407671298844,
+              "mainWheelLoadsAtRotationN": [
+                2.6218742781877693,
+                2.7928017712760798
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687367087504988,
+              "clearanceS": 12.209999999999527,
+              "distanceTo15mM": 159.75562615655062,
+              "energyTo15mWh": 0.5894676782523605,
+              "heightAtClearanceM": 15.003105377216214,
+              "obstaclePassedS": 12.759999999999451,
+              "obstacleMarginM": 0.4960051559241858
+            },
+            {
+              "id": "aft-right-32",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.8699999999996253,
+                "holdS": 7.950000000002921,
+                "peakCrossTrackM": 0.24402841405150238,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.24087378410081758,
+              "peakClimbBankDeg": 1.2735059326286433,
+              "rotationAirspeedMs": 11.000542704088462,
+              "pitchAtEstablishedDeg": 0.2929443292436761,
+              "mainWheelLoadsAtRotationN": [
+                2.621896063785223,
+                2.7927783514974234
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687367312717715,
+              "clearanceS": 12.210000000000907,
+              "distanceTo15mM": 159.75562522880176,
+              "energyTo15mWh": 0.5894676472926093,
+              "heightAtClearanceM": 15.003106597785429,
+              "obstaclePassedS": 12.760000000001149,
+              "obstacleMarginM": 0.49600682566032184
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.623139162967967e-8,
+            "clearanceTimeS": 1.3589129821411916e-12,
+            "clearanceDistanceM": 0.0000019448957573331427,
+            "terminalPositionM": 0.00000580489356138969,
+            "terminalRateRadS": 3.934818408179042e-8,
+            "obstacleTimeS": 1.7141843500212417e-12,
+            "energyTo15mWh": 6.36054336977665e-8,
+            "obstacleMarginM": 2.803618119884277e-7,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-32",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.7400000000002,
+                "holdS": 9.079999999999227,
+                "peakCrossTrackM": 0.10283835372330082,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.09968901702836105,
+              "peakClimbBankDeg": 0.7028192750026364,
+              "rotationAirspeedMs": 11.000228824181269,
+              "pitchAtEstablishedDeg": 0.29287326657804164,
+              "mainWheelLoadsAtRotationN": [
+                2.6385804302125875,
+                2.7740137555651527
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688363403553986,
+              "clearanceS": 12.209999999999543,
+              "distanceTo15mM": 159.75656263589104,
+              "energyTo15mWh": 0.58947145358702,
+              "heightAtClearanceM": 15.00319217519774,
+              "obstaclePassedS": 12.759999999999446,
+              "obstacleMarginM": 0.4961007965779398
+            },
+            {
+              "id": "aft-right-32",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.739999999999804,
+                "holdS": 9.080000000002757,
+                "peakCrossTrackM": 0.10282696172597891,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.09967761947895878,
+              "peakClimbBankDeg": 0.7027136461013965,
+              "rotationAirspeedMs": 11.000228907845875,
+              "pitchAtEstablishedDeg": 0.292873489402274,
+              "mainWheelLoadsAtRotationN": [
+                2.6385896821619106,
+                2.7740035239655514
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688363625735176,
+              "clearanceS": 12.210000000000901,
+              "distanceTo15mM": 159.7565606909953,
+              "energyTo15mWh": 0.5894715171924537,
+              "heightAtClearanceM": 15.003191679595437,
+              "obstaclePassedS": 12.76000000000116,
+              "obstacleMarginM": 0.4961010769397518
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 33,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6187976276483013e-8,
+            "clearanceTimeS": 1.3908874052503961e-12,
+            "clearanceDistanceM": 0.00000641108658783196,
+            "terminalPositionM": 0.00001050294373072802,
+            "terminalRateRadS": 3.955752025149983e-8,
+            "obstacleTimeS": 1.7124079931818414e-12,
+            "energyTo15mWh": 1.986333530989981e-7,
+            "obstacleMarginM": 0.00001290542769361025,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-33",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.5900000000002956,
+                "holdS": 8.229999999999134,
+                "peakCrossTrackM": 0.18056430898817769,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.17731922790780422,
+              "peakClimbBankDeg": 1.0715967749080342,
+              "rotationAirspeedMs": 11.00030820555049,
+              "pitchAtEstablishedDeg": 0.2929202266315915,
+              "mainWheelLoadsAtRotationN": [
+                2.630441248425352,
+                2.7829847623968504
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689700588953123,
+              "clearanceS": 12.209999999999525,
+              "distanceTo15mM": 159.76033988709835,
+              "energyTo15mWh": 0.589482836416503,
+              "heightAtClearanceM": 15.004269824163245,
+              "obstaclePassedS": 12.759999999999442,
+              "obstacleMarginM": 0.4971829642590819
+            },
+            {
+              "id": "aft-right-33",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.589999999999656,
+                "holdS": 8.230000000002931,
+                "peakCrossTrackM": 0.1805585219759243,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.17731343743030806,
+              "peakClimbBankDeg": 1.0715353667561776,
+              "rotationAirspeedMs": 11.000308307921724,
+              "pitchAtEstablishedDeg": 0.292920438015838,
+              "mainWheelLoadsAtRotationN": [
+                2.630456697887268,
+                2.782968273969616
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689700810561675,
+              "clearanceS": 12.210000000000916,
+              "distanceTo15mM": 159.76033347601177,
+              "energyTo15mWh": 0.5894830350498561,
+              "heightAtClearanceM": 15.00428304208779,
+              "obstaclePassedS": 12.760000000001154,
+              "obstacleMarginM": 0.49719586968677554
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6429223694632803e-8,
+            "clearanceTimeS": 1.4370726830748026e-12,
+            "clearanceDistanceM": 0.000003937819656130159,
+            "terminalPositionM": 0.0000040685571320864256,
+            "terminalRateRadS": 2.510611912379912e-7,
+            "obstacleTimeS": 1.758593271006248e-12,
+            "energyTo15mWh": 5.63450630597373e-9,
+            "obstacleMarginM": 1.8313730976160514e-7,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-33",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.310000000000375,
+                "holdS": 6.509999999999025,
+                "peakCrossTrackM": 0.251248900397631,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.24799563503595223,
+              "peakClimbBankDeg": 1.3001518641490573,
+              "rotationAirspeedMs": 11.000553214142304,
+              "pitchAtEstablishedDeg": 0.29294574683289065,
+              "mainWheelLoadsAtRotationN": [
+                2.619483411647501,
+                2.795106537302888
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687337117488083,
+              "clearanceS": 12.209999999999473,
+              "distanceTo15mM": 159.75555405494708,
+              "energyTo15mWh": 0.5894670000703663,
+              "heightAtClearanceM": 15.003083379003288,
+              "obstaclePassedS": 12.759999999999406,
+              "obstacleMarginM": 0.4959853965623715
+            },
+            {
+              "id": "aft-right-33",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.389999999999707,
+                "holdS": 6.430000000002865,
+                "peakCrossTrackM": 0.25124594403048195,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.24799268117977302,
+              "peakClimbBankDeg": 1.3015871290065848,
+              "rotationAirspeedMs": 11.00055335914354,
+              "pitchAtEstablishedDeg": 0.2929459689225465,
+              "mainWheelLoadsAtRotationN": [
+                2.619505501034043,
+                2.795082982031551
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68733734236041,
+              "clearanceS": 12.21000000000091,
+              "distanceTo15mM": 159.75555011712743,
+              "energyTo15mWh": 0.5894670057048726,
+              "heightAtClearanceM": 15.003083594581309,
+              "obstaclePassedS": 12.760000000001165,
+              "obstacleMarginM": 0.49598557969968127
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6167097498993918e-8,
+            "clearanceTimeS": 1.3784529073745944e-12,
+            "clearanceDistanceM": 0.00000290938609737168,
+            "terminalPositionM": 0.00000764684842735619,
+            "terminalRateRadS": 3.955724653967405e-8,
+            "obstacleTimeS": 1.708855279503041e-12,
+            "energyTo15mWh": 5.842328787419859e-8,
+            "obstacleMarginM": 0.000003917718155221905,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-33",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.8900000000002093,
+                "holdS": 8.929999999999211,
+                "peakCrossTrackM": 0.10902029716583185,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.10577279477218024,
+              "peakClimbBankDeg": 0.7400794711594967,
+              "rotationAirspeedMs": 11.000223001363342,
+              "pitchAtEstablishedDeg": 0.2928730641718511,
+              "mainWheelLoadsAtRotationN": [
+                2.6362919973099825,
+                2.776259214104967
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688371953305145,
+              "clearanceS": 12.209999999999528,
+              "distanceTo15mM": 159.75650226983225,
+              "energyTo15mWh": 0.589471563842642,
+              "heightAtClearanceM": 15.00319056955038,
+              "obstaclePassedS": 12.759999999999446,
+              "obstacleMarginM": 0.4960995987072838
+            },
+            {
+              "id": "aft-right-33",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 2.889999999999767,
+                "holdS": 8.930000000002757,
+                "peakCrossTrackM": 0.10900928918136538,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.10576184419057327,
+              "peakClimbBankDeg": 0.739976325875827,
+              "rotationAirspeedMs": 11.000223082436705,
+              "pitchAtEstablishedDeg": 0.29287328889488345,
+              "mainWheelLoadsAtRotationN": [
+                2.636301373496728,
+                2.7762488468607858
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688372174606393,
+              "clearanceS": 12.210000000000907,
+              "distanceTo15mM": 159.75649936044616,
+              "energyTo15mWh": 0.5894715054193541,
+              "heightAtClearanceM": 15.003187709463472,
+              "obstaclePassedS": 12.760000000001154,
+              "obstacleMarginM": 0.4960956809891286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 34,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.614036511745258e-8,
+            "clearanceTimeS": 1.3091749906379846e-12,
+            "clearanceDistanceM": 0.000013409375640094368,
+            "terminalPositionM": 0.000009412505988848352,
+            "terminalRateRadS": 4.104019704230435e-8,
+            "obstacleTimeS": 1.6218137943724287e-12,
+            "energyTo15mWh": 1.000702373188389e-7,
+            "obstacleMarginM": 0.0000031953431243181285,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-34",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.640000000000308,
+                "holdS": 8.179999999999161,
+                "peakCrossTrackM": 0.18766574232953456,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.18432215408232522,
+              "peakClimbBankDeg": 1.104968504584706,
+              "rotationAirspeedMs": 11.00031062759007,
+              "pitchAtEstablishedDeg": 0.2929226857446184,
+              "mainWheelLoadsAtRotationN": [
+                2.628112020272678,
+                2.78524970305232
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.68968946733255,
+              "clearanceS": 12.209999999999553,
+              "distanceTo15mM": 159.76025482372037,
+              "energyTo15mWh": 0.5894824538183648,
+              "heightAtClearanceM": 15.004252031615476,
+              "obstaclePassedS": 12.759999999999478,
+              "obstacleMarginM": 0.4971651933341992
+            },
+            {
+              "id": "aft-right-34",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.6399999999996338,
+                "holdS": 8.180000000002863,
+                "peakCrossTrackM": 0.18766030817285442,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.18431671582391554,
+              "peakClimbBankDeg": 1.1049107989789708,
+              "rotationAirspeedMs": 11.000310729875205,
+              "pitchAtEstablishedDeg": 0.29292288997892163,
+              "mainWheelLoadsAtRotationN": [
+                2.62812764193189,
+                2.7852330987455347
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68968968828914,
+              "clearanceS": 12.210000000000862,
+              "distanceTo15mM": 159.760268233096,
+              "energyTo15mWh": 0.5894825538886022,
+              "heightAtClearanceM": 15.004255141371248,
+              "obstaclePassedS": 12.7600000000011,
+              "obstacleMarginM": 0.4971683886773235
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.644051808270843e-8,
+            "clearanceTimeS": 1.4193091146808001e-12,
+            "clearanceDistanceM": 0.000014824081489450691,
+            "terminalPositionM": 0.00000975110075174257,
+            "terminalRateRadS": 4.435787582244329e-8,
+            "obstacleTimeS": 1.7550405573274475e-12,
+            "energyTo15mWh": 3.34139574120762e-7,
+            "obstacleMarginM": 0.000009047825328067916,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-34",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.620000000000344,
+                "holdS": 6.199999999999063,
+                "peakCrossTrackM": 0.25850453358683123,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.25515262054072974,
+              "peakClimbBankDeg": 1.3275584719765463,
+              "rotationAirspeedMs": 11.000563969850523,
+              "pitchAtEstablishedDeg": 0.2929509832738541,
+              "mainWheelLoadsAtRotationN": [
+                2.6170922227863356,
+                2.7974119374599127
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687306703107973,
+              "clearanceS": 12.209999999999505,
+              "distanceTo15mM": 159.755452187025,
+              "energyTo15mWh": 0.589467173294867,
+              "heightAtClearanceM": 15.003097640812447,
+              "obstaclePassedS": 12.759999999999417,
+              "obstacleMarginM": 0.4959969858522282
+            },
+            {
+              "id": "aft-right-34",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.619999999999812,
+                "holdS": 6.200000000002767,
+                "peakCrossTrackM": 0.25850318543753276,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.25515127118805164,
+              "peakClimbBankDeg": 1.3275344920936087,
+              "rotationAirspeedMs": 11.000564112612148,
+              "pitchAtEstablishedDeg": 0.2929511923785225,
+              "mainWheelLoadsAtRotationN": [
+                2.6171146111429273,
+                2.797388187485621
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68730692813439,
+              "clearanceS": 12.210000000000925,
+              "distanceTo15mM": 159.7554670111065,
+              "energyTo15mWh": 0.5894668391552929,
+              "heightAtClearanceM": 15.003085805565723,
+              "obstaclePassedS": 12.760000000001172,
+              "obstacleMarginM": 0.4959879380269001
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6126511041630014e-8,
+            "clearanceTimeS": 1.3873346915715956e-12,
+            "clearanceDistanceM": 0.00001686258653421646,
+            "terminalPositionM": 0.000022952491804062447,
+            "terminalRateRadS": 9.087048865653348e-9,
+            "obstacleTimeS": 1.7195134205394424e-12,
+            "energyTo15mWh": 2.1066747057929547e-7,
+            "obstacleMarginM": 0.000014910185903715956,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-34",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.0100000000002076,
+                "holdS": 8.809999999999206,
+                "peakCrossTrackM": 0.1153595281947162,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.11201381802372448,
+              "peakClimbBankDeg": 0.7771252846584955,
+              "rotationAirspeedMs": 11.000217264654324,
+              "pitchAtEstablishedDeg": 0.2928728709537891,
+              "mainWheelLoadsAtRotationN": [
+                2.6340039040542766,
+                2.778504680080073
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688380094313395,
+              "clearanceS": 12.209999999999487,
+              "distanceTo15mM": 159.75642500559164,
+              "energyTo15mWh": 0.5894716762241905,
+              "heightAtClearanceM": 15.003201259293899,
+              "obstaclePassedS": 12.759999999999408,
+              "obstacleMarginM": 0.4961112393160487
+            },
+            {
+              "id": "aft-right-34",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.0099999999997618,
+                "holdS": 8.81000000000273,
+                "peakCrossTrackM": 0.11534794751230376,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.11200223132476989,
+              "peakClimbBankDeg": 0.7770193606603248,
+              "rotationAirspeedMs": 11.000217344554015,
+              "pitchAtEstablishedDeg": 0.2928730977513023,
+              "mainWheelLoadsAtRotationN": [
+                2.6340134602033283,
+                2.778494117270123
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688380315059211,
+              "clearanceS": 12.210000000000875,
+              "distanceTo15mM": 159.75644186817817,
+              "energyTo15mWh": 0.5894714655567199,
+              "heightAtClearanceM": 15.003186865295229,
+              "obstaclePassedS": 12.760000000001128,
+              "obstacleMarginM": 0.496096329130145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 35,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6077465155567502e-8,
+            "clearanceTimeS": 1.4281908988778014e-12,
+            "clearanceDistanceM": 0.000018850359595035115,
+            "terminalPositionM": 0.00003135421367161939,
+            "terminalRateRadS": 4.511066787889033e-8,
+            "obstacleTimeS": 1.7781331962396507e-12,
+            "energyTo15mWh": 5.837489881477254e-7,
+            "obstacleMarginM": 0.00002889212106360617,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-35",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.680000000000323,
+                "holdS": 8.139999999999114,
+                "peakCrossTrackM": 0.1948174533795645,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19137534061257547,
+              "peakClimbBankDeg": 1.1377453033166354,
+              "rotationAirspeedMs": 11.000313136367225,
+              "pitchAtEstablishedDeg": 0.29292515505790645,
+              "mainWheelLoadsAtRotationN": [
+                2.6257825651964897,
+                2.787515217776691
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.6896779207285,
+              "clearanceS": 12.209999999999516,
+              "distanceTo15mM": 159.76018509210772,
+              "energyTo15mWh": 0.5894820595977456,
+              "heightAtClearanceM": 15.004233637282322,
+              "obstaclePassedS": 12.759999999999433,
+              "obstacleMarginM": 0.4971461187218065
+            },
+            {
+              "id": "aft-right-35",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.679999999999654,
+                "holdS": 8.140000000003006,
+                "peakCrossTrackM": 0.19481239218850085,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19137027684116265,
+              "peakClimbBankDeg": 1.1376914733422772,
+              "rotationAirspeedMs": 11.000313238416412,
+              "pitchAtEstablishedDeg": 0.29292535211061477,
+              "mainWheelLoadsAtRotationN": [
+                2.625798415448051,
+                2.7874984412008925
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689678140823823,
+              "clearanceS": 12.210000000000944,
+              "distanceTo15mM": 159.76016624174812,
+              "energyTo15mWh": 0.5894826433467337,
+              "heightAtClearanceM": 15.004263159843003,
+              "obstaclePassedS": 12.760000000001211,
+              "obstacleMarginM": 0.4971750108428701
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6431252657080708e-8,
+            "clearanceTimeS": 1.3855583347321954e-12,
+            "clearanceDistanceM": 0.000007943934207332859,
+            "terminalPositionM": 0.000022709345365967692,
+            "terminalRateRadS": 5.8886584743166395e-8,
+            "obstacleTimeS": 1.7053025658242404e-12,
+            "energyTo15mWh": 2.5427377770004256e-7,
+            "obstacleMarginM": 0.000024544176708829468,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-35",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.830000000000302,
+                "holdS": 5.989999999999165,
+                "peakCrossTrackM": 0.2657965611671806,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.262345884899644,
+              "peakClimbBankDeg": 1.3544978642691832,
+              "rotationAirspeedMs": 11.000574823361037,
+              "pitchAtEstablishedDeg": 0.2929562332739261,
+              "mainWheelLoadsAtRotationN": [
+                2.614700764510027,
+                2.7997179225397697
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687275848548886,
+              "clearanceS": 12.20999999999952,
+              "distanceTo15mM": 159.75535754320885,
+              "energyTo15mWh": 0.5894664204930395,
+              "heightAtClearanceM": 15.0030802036642,
+              "obstaclePassedS": 12.759999999999447,
+              "obstacleMarginM": 0.4959852875915409
+            },
+            {
+              "id": "aft-right-35",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.829999999999896,
+                "holdS": 5.990000000002688,
+                "peakCrossTrackM": 0.26579498906114296,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.2623444118573459,
+              "peakClimbBankDeg": 1.3544720631188925,
+              "rotationAirspeedMs": 11.000574964654723,
+              "pitchAtEstablishedDeg": 0.2929564294939949,
+              "mainWheelLoadsAtRotationN": [
+                2.6147234237594734,
+                2.7996940040793588
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687276073447977,
+              "clearanceS": 12.210000000000905,
+              "distanceTo15mM": 159.75534959927464,
+              "energyTo15mWh": 0.5894666747668172,
+              "heightAtClearanceM": 15.003103696047237,
+              "obstaclePassedS": 12.760000000001153,
+              "obstacleMarginM": 0.49600983176824975
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6058884196064574e-8,
+            "clearanceTimeS": 1.4530598946294049e-12,
+            "clearanceDistanceM": 8.032766061205621e-7,
+            "terminalPositionM": 0.0000029083868753332354,
+            "terminalRateRadS": 1.24668874088062e-8,
+            "obstacleTimeS": 1.7621459846850485e-12,
+            "energyTo15mWh": 5.152839543942633e-8,
+            "obstacleMarginM": 0.0000011029589543909424,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-35",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.1000000000002377,
+                "holdS": 8.719999999999194,
+                "peakCrossTrackM": 0.12179828543889386,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.11835443477438494,
+              "peakClimbBankDeg": 0.8149092581616821,
+              "rotationAirspeedMs": 11.000211615980497,
+              "pitchAtEstablishedDeg": 0.2928726871618081,
+              "mainWheelLoadsAtRotationN": [
+                2.631716227652196,
+                2.7807500706452193
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688387825851457,
+              "clearanceS": 12.209999999999503,
+              "distanceTo15mM": 159.75636560311216,
+              "energyTo15mWh": 0.5894716760435138,
+              "heightAtClearanceM": 15.00319340942489,
+              "obstaclePassedS": 12.759999999999438,
+              "obstacleMarginM": 0.4961054418354873
+            },
+            {
+              "id": "aft-right-35",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.0999999999997625,
+                "holdS": 8.720000000002866,
+                "peakCrossTrackM": 0.12178672209366195,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.11834286529860413,
+              "peakClimbBankDeg": 0.8148022180666166,
+              "rotationAirspeedMs": 11.00021169377278,
+              "pitchAtEstablishedDeg": 0.29287291590879466,
+              "mainWheelLoadsAtRotationN": [
+                2.6317259290205723,
+                2.780739349784084
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688388045671696,
+              "clearanceS": 12.210000000000957,
+              "distanceTo15mM": 159.75636640638876,
+              "energyTo15mWh": 0.5894717275719092,
+              "heightAtClearanceM": 15.00319497724375,
+              "obstaclePassedS": 12.7600000000012,
+              "obstacleMarginM": 0.4961065447944417
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 36,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5998392039716575e-8,
+            "clearanceTimeS": 1.3589129821411916e-12,
+            "clearanceDistanceM": 0.00000889538205228746,
+            "terminalPositionM": 0.000009836740588298198,
+            "terminalRateRadS": 1.5398149391947398e-8,
+            "obstacleTimeS": 1.708855279503041e-12,
+            "energyTo15mWh": 7.295806192519905e-8,
+            "obstacleMarginM": 0.000006970569318198727,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.730000000000297,
+                "holdS": 8.089999999999135,
+                "peakCrossTrackM": 0.20201694885822277,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19847629602456063,
+              "peakClimbBankDeg": 1.1699408624005188,
+              "rotationAirspeedMs": 11.00031573163786,
+              "pitchAtEstablishedDeg": 0.29292763458062615,
+              "mainWheelLoadsAtRotationN": [
+                2.623452988558173,
+                2.7897812012730787
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689665948512559,
+              "clearanceS": 12.20999999999951,
+              "distanceTo15mM": 159.76010543015647,
+              "energyTo15mWh": 0.5894817438264708,
+              "heightAtClearanceM": 15.00421826681639,
+              "obstaclePassedS": 12.759999999999415,
+              "obstacleMarginM": 0.4971326713844295
+            },
+            {
+              "id": "aft-right-36",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7299999999996274,
+                "holdS": 8.090000000002902,
+                "peakCrossTrackM": 0.20201280809372776,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19847215296963225,
+              "peakClimbBankDeg": 1.1698925613692472,
+              "rotationAirspeedMs": 11.000315833603342,
+              "pitchAtEstablishedDeg": 0.2929278244809415,
+              "mainWheelLoadsAtRotationN": [
+                2.6234690154736677,
+                2.789764304272141
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689666167525205,
+              "clearanceS": 12.21000000000087,
+              "distanceTo15mM": 159.76009653477442,
+              "energyTo15mWh": 0.5894818167845327,
+              "heightAtClearanceM": 15.004225002930626,
+              "obstaclePassedS": 12.760000000001124,
+              "obstacleMarginM": 0.4971396419537477
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6440145895983375e-8,
+            "clearanceTimeS": 1.4477308241112041e-12,
+            "clearanceDistanceM": 9.334794981441519e-7,
+            "terminalPositionM": 0.00003750604808061553,
+            "terminalRateRadS": 0.000004576613755574201,
+            "obstacleTimeS": 1.7710277688820497e-12,
+            "energyTo15mWh": 3.6093018573879476e-9,
+            "obstacleMarginM": 0.000004515128392057477,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.970000000000253,
+                "holdS": 5.849999999999131,
+                "peakCrossTrackM": 0.27312819418941703,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.2695786501251168,
+              "peakClimbBankDeg": 1.379351787981533,
+              "rotationAirspeedMs": 11.000585776335509,
+              "pitchAtEstablishedDeg": 0.2929597838265643,
+              "mainWheelLoadsAtRotationN": [
+                2.612308979838211,
+                2.8020245455493953
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.6872445526524,
+              "clearanceS": 12.209999999999486,
+              "distanceTo15mM": 159.7552687400633,
+              "energyTo15mWh": 0.5894661941911286,
+              "heightAtClearanceM": 15.003066454744353,
+              "obstaclePassedS": 12.759999999999394,
+              "obstacleMarginM": 0.49596606464936777
+            },
+            {
+              "id": "aft-right-36",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.969999999999973,
+                "holdS": 5.850000000002597,
+                "peakCrossTrackM": 0.2731265027289958,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.26957695703618434,
+              "peakClimbBankDeg": 1.379327411044761,
+              "rotationAirspeedMs": 11.000585915467443,
+              "pitchAtEstablishedDeg": 0.2929599800723583,
+              "mainWheelLoadsAtRotationN": [
+                2.612331934093798,
+                2.8020004362394744
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687244777672701,
+              "clearanceS": 12.210000000000933,
+              "distanceTo15mM": 159.7552678065838,
+              "energyTo15mWh": 0.5894661978004304,
+              "heightAtClearanceM": 15.003070123998844,
+              "obstaclePassedS": 12.760000000001165,
+              "obstacleMarginM": 0.4959705797777598
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5981132394755435e-8,
+            "clearanceTimeS": 1.3287149158713873e-12,
+            "clearanceDistanceM": 0.0000016132006237512542,
+            "terminalPositionM": 0.00001385332707926068,
+            "terminalRateRadS": 2.4931250465574234e-8,
+            "obstacleTimeS": 1.637801005927031e-12,
+            "energyTo15mWh": 3.2852190035015383e-7,
+            "obstacleMarginM": 0.000013466742618817307,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.1900000000002517,
+                "holdS": 8.629999999999212,
+                "peakCrossTrackM": 0.12834677856334684,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12480481686488262,
+              "peakClimbBankDeg": 0.8527901499046793,
+              "rotationAirspeedMs": 11.000206047608042,
+              "pitchAtEstablishedDeg": 0.29287251184836094,
+              "mainWheelLoadsAtRotationN": [
+                2.629428664612987,
+                2.782995712378948
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.6883951463107,
+              "clearanceS": 12.20999999999957,
+              "distanceTo15mM": 159.75629827504287,
+              "energyTo15mWh": 0.5894714760765908,
+              "heightAtClearanceM": 15.00318371621834,
+              "obstaclePassedS": 12.75999999999949,
+              "obstacleMarginM": 0.49609433165038475
+            },
+            {
+              "id": "aft-right-36",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.1899999999997206,
+                "holdS": 8.630000000002788,
+                "peakCrossTrackM": 0.12833530341823401,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12479333548497487,
+              "peakClimbBankDeg": 0.8526840038405301,
+              "rotationAirspeedMs": 11.000206123095902,
+              "pitchAtEstablishedDeg": 0.2928727425113914,
+              "mainWheelLoadsAtRotationN": [
+                2.6294385034305945,
+                2.7829848418704275
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688395365066759,
+              "clearanceS": 12.210000000000898,
+              "distanceTo15mM": 159.7562998882435,
+              "energyTo15mWh": 0.5894718045984911,
+              "heightAtClearanceM": 15.003197431681869,
+              "obstaclePassedS": 12.760000000001128,
+              "obstacleMarginM": 0.49610779839300356
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 36.1,
+      "accepted": true,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5978263827408028e-8,
+            "clearanceTimeS": 1.3926637620897964e-12,
+            "clearanceDistanceM": 0.000007430868407709568,
+            "terminalPositionM": 0.000006329765255941311,
+            "terminalRateRadS": 2.741936199173855e-8,
+            "obstacleTimeS": 1.7195134205394424e-12,
+            "energyTo15mWh": 5.0263091577740227e-8,
+            "obstacleMarginM": 0.000002457883686801665,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.1",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7300000000003104,
+                "holdS": 8.089999999999094,
+                "peakCrossTrackM": 0.20273788284352587,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.1991874045646958,
+              "peakClimbBankDeg": 1.1735173365752924,
+              "rotationAirspeedMs": 11.000315995901442,
+              "pitchAtEstablishedDeg": 0.2929278830904846,
+              "mainWheelLoadsAtRotationN": [
+                2.623220032739779,
+                2.7900078168758036
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.6896647280172,
+              "clearanceS": 12.209999999999496,
+              "distanceTo15mM": 159.76009773093546,
+              "energyTo15mWh": 0.5894816733530203,
+              "heightAtClearanceM": 15.004213161840212,
+              "obstaclePassedS": 12.759999999999415,
+              "obstacleMarginM": 0.497127340963635
+            },
+            {
+              "id": "aft-right-36.1",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7299999999996256,
+                "holdS": 8.090000000002881,
+                "peakCrossTrackM": 0.20273381432235693,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19918333378689643,
+              "peakClimbBankDeg": 1.1734691399811699,
+              "rotationAirspeedMs": 11.00031609788955,
+              "pitchAtEstablishedDeg": 0.2929280722820733,
+              "mainWheelLoadsAtRotationN": [
+                2.623236065646479,
+                2.789990919502576
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689664946754279,
+              "clearanceS": 12.210000000000889,
+              "distanceTo15mM": 159.76009030006705,
+              "energyTo15mWh": 0.5894816230899287,
+              "heightAtClearanceM": 15.004210716656688,
+              "obstaclePassedS": 12.760000000001135,
+              "obstacleMarginM": 0.4971248830799482
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6443648994908272e-8,
+            "clearanceTimeS": 1.4139800441625994e-12,
+            "clearanceDistanceM": 1.5149396404012805e-7,
+            "terminalPositionM": 0.000007472715481071646,
+            "terminalRateRadS": 6.123630782778246e-8,
+            "obstacleTimeS": 1.7408297026122455e-12,
+            "energyTo15mWh": 2.365350126876109e-8,
+            "obstacleMarginM": 0.0000019980336407598998,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.1",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.990000000000274,
+                "holdS": 5.82999999999916,
+                "peakCrossTrackM": 0.27386370556108447,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.27030432192276976,
+              "peakClimbBankDeg": 1.3822339243319484,
+              "rotationAirspeedMs": 11.00058687699494,
+              "pitchAtEstablishedDeg": 0.29296031094158587,
+              "mainWheelLoadsAtRotationN": [
+                2.6120697872586347,
+                2.802255239370367
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687241398620571,
+              "clearanceS": 12.209999999999521,
+              "distanceTo15mM": 159.75525198502478,
+              "energyTo15mWh": 0.5894662966171267,
+              "heightAtClearanceM": 15.003073829710653,
+              "obstaclePassedS": 12.759999999999431,
+              "obstacleMarginM": 0.4959732096260314
+            },
+            {
+              "id": "aft-right-36.1",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 5.98999999999999,
+                "holdS": 5.83000000000259,
+                "peakCrossTrackM": 0.27386199509254977,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.27030260987078136,
+              "peakClimbBankDeg": 1.3822094901684085,
+              "rotationAirspeedMs": 11.000587015882584,
+              "pitchAtEstablishedDeg": 0.292960505883211,
+              "mainWheelLoadsAtRotationN": [
+                2.6120927720306986,
+                2.8022311100298043
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687241623688768,
+              "clearanceS": 12.210000000000935,
+              "distanceTo15mM": 159.75525183353082,
+              "energyTo15mWh": 0.589466320270628,
+              "heightAtClearanceM": 15.003075799099857,
+              "obstaclePassedS": 12.760000000001172,
+              "obstacleMarginM": 0.4959752076596722
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5980847108698898e-8,
+            "clearanceTimeS": 1.3802292642139946e-12,
+            "clearanceDistanceM": 0.000007176512895057385,
+            "terminalPositionM": 0.000008431317183976716,
+            "terminalRateRadS": 4.2280179396512844e-8,
+            "obstacleTimeS": 1.6999734953060397e-12,
+            "energyTo15mWh": 1.74723913892727e-7,
+            "obstacleMarginM": 0.0000027412180489960747,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.1",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.1900000000002455,
+                "holdS": 8.629999999999164,
+                "peakCrossTrackM": 0.12900106836692515,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12544927838801834,
+              "peakClimbBankDeg": 0.8567924872319717,
+              "rotationAirspeedMs": 11.000205494636681,
+              "pitchAtEstablishedDeg": 0.2928724947079709,
+              "mainWheelLoadsAtRotationN": [
+                2.629199892779498,
+                2.7832203137733416
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688395855547464,
+              "clearanceS": 12.209999999999482,
+              "distanceTo15mM": 159.75628979807135,
+              "energyTo15mWh": 0.5894715135878733,
+              "heightAtClearanceM": 15.003185582485125,
+              "obstaclePassedS": 12.759999999999403,
+              "obstacleMarginM": 0.49609621719292285
+            },
+            {
+              "id": "aft-right-36.1",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.189999999999716,
+                "holdS": 8.630000000002804,
+                "peakCrossTrackM": 0.12898955507993934,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12543775886577482,
+              "peakClimbBankDeg": 0.8566861161175533,
+              "rotationAirspeedMs": 11.000205570198291,
+              "pitchAtEstablishedDeg": 0.29287272560046734,
+              "mainWheelLoadsAtRotationN": [
+                2.6292097573308975,
+                2.7832094154086024
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688396074299629,
+              "clearanceS": 12.210000000000862,
+              "distanceTo15mM": 159.75629697458425,
+              "energyTo15mWh": 0.5894716883117872,
+              "heightAtClearanceM": 15.003188434549914,
+              "obstaclePassedS": 12.760000000001103,
+              "obstacleMarginM": 0.49609895841097185
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 36.2,
+      "accepted": false,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5885591261933384e-8,
+            "clearanceTimeS": 1.3891110484109959e-12,
+            "clearanceDistanceM": 0.000025885833650818313,
+            "terminalPositionM": 0.000024683271387715422,
+            "terminalRateRadS": 1.522237224588609e-7,
+            "obstacleTimeS": 1.7141843500212417e-12,
+            "energyTo15mWh": 4.891908832460601e-7,
+            "obstacleMarginM": 0.00003101839374863857,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.2",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7400000000003164,
+                "holdS": 8.079999999999114,
+                "peakCrossTrackM": 0.20345905368904216,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19989875005641533,
+              "peakClimbBankDeg": 1.177094940586826,
+              "rotationAirspeedMs": 11.000316261096664,
+              "pitchAtEstablishedDeg": 0.29292641853522705,
+              "mainWheelLoadsAtRotationN": [
+                2.6229870515770988,
+                2.790234461279308
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689663504279382,
+              "clearanceS": 12.209999999999527,
+              "distanceTo15mM": 159.76005418629336,
+              "energyTo15mWh": 0.5894823289937766,
+              "heightAtClearanceM": 15.004256865007429,
+              "obstaclePassedS": 12.759999999999446,
+              "obstacleMarginM": 0.4971690466584402
+            },
+            {
+              "id": "aft-right-36.2",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.739999999999636,
+                "holdS": 8.080000000002904,
+                "peakCrossTrackM": 0.2034547845099275,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.19989447768928592,
+              "peakClimbBankDeg": 1.177045864553097,
+              "rotationAirspeedMs": 11.000316363035665,
+              "pitchAtEstablishedDeg": 0.29292832018445664,
+              "mainWheelLoadsAtRotationN": [
+                2.6230031163641088,
+                2.7902175376625773
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689663721747785,
+              "clearanceS": 12.210000000000916,
+              "distanceTo15mM": 159.760080072127,
+              "energyTo15mWh": 0.5894818398028934,
+              "heightAtClearanceM": 15.004223581806126,
+              "obstaclePassedS": 12.76000000000116,
+              "obstacleMarginM": 0.49713802826469156
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": false,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.644689967477802e-8,
+            "clearanceTimeS": 1.3891110484109959e-12,
+            "clearanceDistanceM": 0.000009915226797829746,
+            "terminalPositionM": 0.00005049476718355095,
+            "terminalRateRadS": 0.000004539518513149861,
+            "obstacleTimeS": 1.7266188478970435e-12,
+            "energyTo15mWh": 2.6235826888765246e-7,
+            "obstacleMarginM": 0.0000026149460943258873,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.2",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.010000000000266,
+                "holdS": 5.809999999999171,
+                "peakCrossTrackM": 0.2745992273729316,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.27103000419173146,
+              "peakClimbBankDeg": 1.3851159439639236,
+              "rotationAirspeedMs": 11.000587978573726,
+              "pitchAtEstablishedDeg": 0.2929608381837275,
+              "mainWheelLoadsAtRotationN": [
+                2.6118305940798305,
+                2.8024859370925843
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687238240205167,
+              "clearanceS": 12.20999999999951,
+              "distanceTo15mM": 159.75524082647524,
+              "energyTo15mWh": 0.5894662955223224,
+              "heightAtClearanceM": 15.003075555138768,
+              "obstaclePassedS": 12.759999999999438,
+              "obstacleMarginM": 0.49597512166510604
+            },
+            {
+              "id": "aft-right-36.2",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.009999999999969,
+                "holdS": 5.8100000000026135,
+                "peakCrossTrackM": 0.2745975281953298,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.2710283032747278,
+              "peakClimbBankDeg": 1.385092073161665,
+              "rotationAirspeedMs": 11.000588117216536,
+              "pitchAtEstablishedDeg": 0.29296103182098926,
+              "mainWheelLoadsAtRotationN": [
+                2.6118536093684446,
+                2.80246178772419
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687238465317805,
+              "clearanceS": 12.2100000000009,
+              "distanceTo15mM": 159.75525074170204,
+              "energyTo15mWh": 0.5894660331640535,
+              "heightAtClearanceM": 15.003062528006032,
+              "obstaclePassedS": 12.760000000001165,
+              "obstacleMarginM": 0.49597773661120037
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.598049110228135e-8,
+            "clearanceTimeS": 1.3287149158713873e-12,
+            "clearanceDistanceM": 0.000012283449535743785,
+            "terminalPositionM": 0.000019561717778060483,
+            "terminalRateRadS": 2.742867510484477e-8,
+            "obstacleTimeS": 1.6431300764452317e-12,
+            "energyTo15mWh": 8.759685821146945e-8,
+            "obstacleMarginM": 0.0000075043901759386245,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.2",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.2000000000002533,
+                "holdS": 8.619999999999205,
+                "peakCrossTrackM": 0.12967739330487418,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12611577291723972,
+              "peakClimbBankDeg": 0.8600748825227729,
+              "rotationAirspeedMs": 11.00020494248034,
+              "pitchAtEstablishedDeg": 0.29287247765360935,
+              "mainWheelLoadsAtRotationN": [
+                2.628971122525231,
+                2.7834449171983815
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.68839656067327,
+              "clearanceS": 12.209999999999544,
+              "distanceTo15mM": 159.75628137658524,
+              "energyTo15mWh": 0.5894714479627743,
+              "heightAtClearanceM": 15.003185624913723,
+              "obstaclePassedS": 12.75999999999947,
+              "obstacleMarginM": 0.4960988110291886
+            },
+            {
+              "id": "aft-right-36.2",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.1999999999997124,
+                "holdS": 8.620000000002804,
+                "peakCrossTrackM": 0.12966573833343126,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12610411169441527,
+              "peakClimbBankDeg": 0.8599680161368983,
+              "rotationAirspeedMs": 11.000205018115132,
+              "pitchAtEstablishedDeg": 0.29287270877537197,
+              "mainWheelLoadsAtRotationN": [
+                2.6289810128123436,
+                2.783433990979396
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688396779420573,
+              "clearanceS": 12.210000000000873,
+              "distanceTo15mM": 159.75629366003477,
+              "energyTo15mWh": 0.5894715355596325,
+              "heightAtClearanceM": 15.00318032079973,
+              "obstaclePassedS": 12.760000000001114,
+              "obstacleMarginM": 0.4960913066390127
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 36.3,
+      "accepted": false,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5897932119933287e-8,
+            "clearanceTimeS": 1.3429257705865894e-12,
+            "clearanceDistanceM": 0.000007332243683322304,
+            "terminalPositionM": 0.000013957321030488856,
+            "terminalRateRadS": 3.66150713903288e-8,
+            "obstacleTimeS": 1.644906433284632e-12,
+            "energyTo15mWh": 1.01167076160813e-7,
+            "obstacleMarginM": 0.000006671888980847029,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.3",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.740000000000328,
+                "holdS": 8.079999999999103,
+                "peakCrossTrackM": 0.2041803075526911,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.20061017857472824,
+              "peakClimbBankDeg": 1.1806728409729514,
+              "rotationAirspeedMs": 11.000316527166625,
+              "pitchAtEstablishedDeg": 0.29292666726577815,
+              "mainWheelLoadsAtRotationN": [
+                2.622754065615958,
+                2.7904611139528117
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689662274867965,
+              "clearanceS": 12.209999999999502,
+              "distanceTo15mM": 159.76006416007132,
+              "energyTo15mWh": 0.5894818964333778,
+              "heightAtClearanceM": 15.004230480172733,
+              "obstaclePassedS": 12.759999999999433,
+              "obstacleMarginM": 0.49714129190717316
+            },
+            {
+              "id": "aft-right-36.3",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7399999999996387,
+                "holdS": 8.080000000002851,
+                "peakCrossTrackM": 0.204175943131928,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.20060581097202737,
+              "peakClimbBankDeg": 1.1806233027430566,
+              "rotationAirspeedMs": 11.000316629041846,
+              "pitchAtEstablishedDeg": 0.2929285681880923,
+              "mainWheelLoadsAtRotationN": [
+                2.6227701676224595,
+                2.7904441587568587
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68966249250529,
+              "clearanceS": 12.210000000000845,
+              "distanceTo15mM": 159.760071492315,
+              "energyTo15mWh": 0.5894817952663016,
+              "heightAtClearanceM": 15.00422034796218,
+              "obstaclePassedS": 12.760000000001078,
+              "obstacleMarginM": 0.4971346200181923
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": false,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6437475980795652e-8,
+            "clearanceTimeS": 1.4566126083082054e-12,
+            "clearanceDistanceM": 5.975249450784759e-8,
+            "terminalPositionM": 0.000013969679098835286,
+            "terminalRateRadS": 1.2388237979150604e-7,
+            "obstacleTimeS": 1.7781331962396507e-12,
+            "energyTo15mWh": 8.378965221655932e-8,
+            "obstacleMarginM": 0.0000030340118648553016,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.3",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.030000000000248,
+                "holdS": 5.789999999999168,
+                "peakCrossTrackM": 0.27533480486832707,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.27175574204223213,
+              "peakClimbBankDeg": 1.3880480598797575,
+              "rotationAirspeedMs": 11.000589081074573,
+              "pitchAtEstablishedDeg": 0.2929613655533348,
+              "mainWheelLoadsAtRotationN": [
+                2.6115914002932525,
+                2.802716638717772
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687235077414904,
+              "clearanceS": 12.209999999999491,
+              "distanceTo15mM": 159.7552322734525,
+              "energyTo15mWh": 0.5894663084614149,
+              "heightAtClearanceM": 15.003076306438443,
+              "obstaclePassedS": 12.759999999999417,
+              "obstacleMarginM": 0.49597567048451197
+            },
+            {
+              "id": "aft-right-36.3",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.030000000000023,
+                "holdS": 5.790000000002609,
+                "peakCrossTrackM": 0.27533316072279596,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.2717540964074779,
+              "peakClimbBankDeg": 1.3880223752073482,
+              "rotationAirspeedMs": 11.000589219708607,
+              "pitchAtEstablishedDeg": 0.29296155792030626,
+              "mainWheelLoadsAtRotationN": [
+                2.6116144376594317,
+                2.8026924771801087
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687235302398506,
+              "clearanceS": 12.210000000000948,
+              "distanceTo15mM": 159.7552322137,
+              "energyTo15mWh": 0.5894662246717627,
+              "heightAtClearanceM": 15.003073152014327,
+              "obstaclePassedS": 12.760000000001195,
+              "obstacleMarginM": 0.4959726364726471
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5979898268651066e-8,
+            "clearanceTimeS": 1.4050982599655981e-12,
+            "clearanceDistanceM": 0.000006379879778251052,
+            "terminalPositionM": 0.00003893650697861517,
+            "terminalRateRadS": 0.000004261688795610696,
+            "obstacleTimeS": 1.744382416291046e-12,
+            "energyTo15mWh": 9.789699784157335e-8,
+            "obstacleMarginM": 0.00001758865108847374,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.3",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.2100000000002504,
+                "holdS": 8.609999999999115,
+                "peakCrossTrackM": 0.13033468713019544,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12676323864214006,
+              "peakClimbBankDeg": 0.8640796502050359,
+              "rotationAirspeedMs": 11.00020439114496,
+              "pitchAtEstablishedDeg": 0.29287246068608014,
+              "mainWheelLoadsAtRotationN": [
+                2.628742354203184,
+                2.7836695222829806
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688397261690476,
+              "clearanceS": 12.209999999999498,
+              "distanceTo15mM": 159.75627876266412,
+              "energyTo15mWh": 0.5894716085805642,
+              "heightAtClearanceM": 15.003188312562799,
+              "obstaclePassedS": 12.759999999999415,
+              "obstacleMarginM": 0.4960989533097102
+            },
+            {
+              "id": "aft-right-36.3",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.209999999999722,
+                "holdS": 8.61000000000286,
+                "peakCrossTrackM": 0.13032304082032398,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12675158607323378,
+              "peakClimbBankDeg": 0.8639728931514689,
+              "rotationAirspeedMs": 11.000204466846304,
+              "pitchAtEstablishedDeg": 0.2928726920360975,
+              "mainWheelLoadsAtRotationN": [
+                2.6287522698703354,
+                2.7836585685866457
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688397480429675,
+              "clearanceS": 12.210000000000903,
+              "distanceTo15mM": 159.7562851425439,
+              "energyTo15mWh": 0.5894717064775621,
+              "heightAtClearanceM": 15.003186154118865,
+              "obstaclePassedS": 12.76000000000116,
+              "obstacleMarginM": 0.49608136465862174
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 36.4,
+      "accepted": false,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.600609897149154e-8,
+            "clearanceTimeS": 1.3908874052503961e-12,
+            "clearanceDistanceM": 0.00003158170133588101,
+            "terminalPositionM": 0.0000160359393852616,
+            "terminalRateRadS": 2.2518451874020424e-7,
+            "obstacleTimeS": 1.7124079931818414e-12,
+            "energyTo15mWh": 4.665164835548907e-7,
+            "obstacleMarginM": 0.000029859131768006364,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.4",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7400000000003066,
+                "holdS": 8.079999999999032,
+                "peakCrossTrackM": 0.2049089104402449,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.20132895112006893,
+              "peakClimbBankDeg": 1.1829222341843548,
+              "rotationAirspeedMs": 11.000316794099708,
+              "pitchAtEstablishedDeg": 0.292926916098058,
+              "mainWheelLoadsAtRotationN": [
+                2.622521080186079,
+                2.790687769561219
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689661041230378,
+              "clearanceS": 12.209999999999456,
+              "distanceTo15mM": 159.7600357495797,
+              "energyTo15mWh": 0.5894822823274674,
+              "heightAtClearanceM": 15.004254776798252,
+              "obstaclePassedS": 12.759999999999375,
+              "obstacleMarginM": 0.4971651000097488
+            },
+            {
+              "id": "aft-right-36.4",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.739999999999629,
+                "holdS": 8.080000000002865,
+                "peakCrossTrackM": 0.2049044403830978,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.20132447788251503,
+              "peakClimbBankDeg": 1.1828731290269874,
+              "rotationAirspeedMs": 11.000316895914525,
+              "pitchAtEstablishedDeg": 0.29292711613296957,
+              "mainWheelLoadsAtRotationN": [
+                2.622537217489292,
+                2.790670784712709
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689661260348451,
+              "clearanceS": 12.210000000000846,
+              "distanceTo15mM": 159.76006733128105,
+              "energyTo15mWh": 0.5894818158109838,
+              "heightAtClearanceM": 15.004221057188033,
+              "obstaclePassedS": 12.760000000001087,
+              "obstacleMarginM": 0.4971352408779808
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": false,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.643315544732006e-8,
+            "clearanceTimeS": 1.3642420526593924e-12,
+            "clearanceDistanceM": 0.000001916636250598458,
+            "terminalPositionM": 0.000004832659616482715,
+            "terminalRateRadS": 7.895933700711316e-10,
+            "obstacleTimeS": 1.694644424787839e-12,
+            "energyTo15mWh": 6.230136984086698e-8,
+            "obstacleMarginM": 0.000003947691807226761,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.4",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.020000000000255,
+                "holdS": 5.7999999999991605,
+                "peakCrossTrackM": 0.27607214152018894,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.27248323530988755,
+              "peakClimbBankDeg": 1.3894106813767744,
+              "rotationAirspeedMs": 11.000590184840833,
+              "pitchAtEstablishedDeg": 0.29296189310028287,
+              "mainWheelLoadsAtRotationN": [
+                2.611352193671656,
+                2.8029473556272966
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687231910001072,
+              "clearanceS": 12.209999999999527,
+              "distanceTo15mM": 159.75522612149467,
+              "energyTo15mWh": 0.5894662264741747,
+              "heightAtClearanceM": 15.003073660829315,
+              "obstaclePassedS": 12.75999999999944,
+              "obstacleMarginM": 0.49597310305534315
+            },
+            {
+              "id": "aft-right-36.4",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.0199999999999845,
+                "holdS": 5.800000000002557,
+                "peakCrossTrackM": 0.27607050749287687,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.27248159971726926,
+              "peakClimbBankDeg": 1.3893860576463866,
+              "rotationAirspeedMs": 11.000590323377079,
+              "pitchAtEstablishedDeg": 0.2929620841838573,
+              "mainWheelLoadsAtRotationN": [
+                2.6113752563287087,
+                2.8029231789268554
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687232134925486,
+              "clearanceS": 12.21000000000089,
+              "distanceTo15mM": 159.75522803813092,
+              "energyTo15mWh": 0.5894661641728048,
+              "heightAtClearanceM": 15.003069833646917,
+              "obstaclePassedS": 12.760000000001135,
+              "obstacleMarginM": 0.4959691553635359
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5980035401639263e-8,
+            "clearanceTimeS": 1.3500311979441904e-12,
+            "clearanceDistanceM": 0.0000016597360854575527,
+            "terminalPositionM": 0.000003565462264987218,
+            "terminalRateRadS": 6.1963820489549515e-9,
+            "obstacleTimeS": 1.6928680679484387e-12,
+            "energyTo15mWh": 7.003463076138416e-8,
+            "obstacleMarginM": 0.0000018709340281475306,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-36.4",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.220000000000258,
+                "holdS": 8.599999999999167,
+                "peakCrossTrackM": 0.13099205471933542,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.12741077838706374,
+              "peakClimbBankDeg": 0.868084585966957,
+              "rotationAirspeedMs": 11.000203840630256,
+              "pitchAtEstablishedDeg": 0.29287244380538124,
+              "mainWheelLoadsAtRotationN": [
+                2.628513587999501,
+                2.7838941288392283
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688397958587556,
+              "clearanceS": 12.209999999999555,
+              "distanceTo15mM": 159.75627113787843,
+              "energyTo15mWh": 0.5894715440066505,
+              "heightAtClearanceM": 15.003184376072713,
+              "obstaclePassedS": 12.759999999999467,
+              "obstacleMarginM": 0.49609536728400805
+            },
+            {
+              "id": "aft-right-36.4",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.2199999999997315,
+                "holdS": 8.600000000002842,
+                "peakCrossTrackM": 0.13098040655189325,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.127399124018914,
+              "peakClimbBankDeg": 0.8679777781944739,
+              "rotationAirspeedMs": 11.000203916391772,
+              "pitchAtEstablishedDeg": 0.29287267538265693,
+              "mainWheelLoadsAtRotationN": [
+                2.628523528477643,
+                2.7838831482582345
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688398177328644,
+              "clearanceS": 12.210000000000905,
+              "distanceTo15mM": 159.7562727976145,
+              "energyTo15mWh": 0.5894716140412812,
+              "heightAtClearanceM": 15.003186670510996,
+              "obstaclePassedS": 12.76000000000116,
+              "obstacleMarginM": 0.4960972382180362
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 37,
+      "accepted": false,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5970144223641857e-8,
+            "clearanceTimeS": 1.4299672557172016e-12,
+            "clearanceDistanceM": 0.000005440240471443758,
+            "terminalPositionM": 0.0000014337323648305755,
+            "terminalRateRadS": 3.200397548342414e-8,
+            "obstacleTimeS": 1.758593271006248e-12,
+            "energyTo15mWh": 8.626806313749569e-8,
+            "obstacleMarginM": 5.933103857103106e-7,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-37",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7700000000003238,
+                "holdS": 8.049999999999063,
+                "peakCrossTrackM": 0.20925841703913822,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.20561921356302892,
+              "peakClimbBankDeg": 1.2028675846071044,
+              "rotationAirspeedMs": 11.000318413768502,
+              "pitchAtEstablishedDeg": 0.29292841127668623,
+              "mainWheelLoadsAtRotationN": [
+                2.6211231786064597,
+                2.7920477651680766
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689653550405426,
+              "clearanceS": 12.20999999999949,
+              "distanceTo15mM": 159.75998651072788,
+              "energyTo15mWh": 0.5894821422070561,
+              "heightAtClearanceM": 15.004249827871247,
+              "obstaclePassedS": 12.759999999999406,
+              "obstacleMarginM": 0.49716221647680214
+            },
+            {
+              "id": "aft-right-37",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.769999999999631,
+                "holdS": 8.050000000002944,
+                "peakCrossTrackM": 0.20925408418034833,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.2056148774315019,
+              "peakClimbBankDeg": 1.2028189410339485,
+              "rotationAirspeedMs": 11.00031851548547,
+              "pitchAtEstablishedDeg": 0.29292860700966955,
+              "mainWheelLoadsAtRotationN": [
+                2.621139434334297,
+                2.7920306956763468
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689653769031171,
+              "clearanceS": 12.21000000000092,
+              "distanceTo15mM": 159.7599810704874,
+              "energyTo15mWh": 0.5894822284751192,
+              "heightAtClearanceM": 15.004250980442702,
+              "obstaclePassedS": 12.760000000001165,
+              "obstacleMarginM": 0.49716280978718785
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": false,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6423387341504644e-8,
+            "clearanceTimeS": 1.3926637620897964e-12,
+            "clearanceDistanceM": 0.000009415426262648907,
+            "terminalPositionM": 0.000029214179946279728,
+            "terminalRateRadS": 0.0000046968143887957635,
+            "obstacleTimeS": 1.7124079931818414e-12,
+            "energyTo15mWh": 1.6113559930808208e-8,
+            "obstacleMarginM": 0.000007465796299399585,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-37",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.100000000000293,
+                "holdS": 5.7199999999991675,
+                "peakCrossTrackM": 0.2804936234051852,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.2768453835853078,
+              "peakClimbBankDeg": 1.4049228389418569,
+              "rotationAirspeedMs": 11.00059682750304,
+              "pitchAtEstablishedDeg": 0.29296370740405253,
+              "mainWheelLoadsAtRotationN": [
+                2.609916915466316,
+                2.804331763045208
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687212816579207,
+              "clearanceS": 12.20999999999955,
+              "distanceTo15mM": 159.75518320177312,
+              "energyTo15mWh": 0.5894656693516154,
+              "heightAtClearanceM": 15.003051285630912,
+              "obstaclePassedS": 12.759999999999476,
+              "obstacleMarginM": 0.49596676480556035
+            },
+            {
+              "id": "aft-right-37",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.100000000000045,
+                "holdS": 5.720000000002548,
+                "peakCrossTrackM": 0.280492094517114,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.276843853788516,
+              "peakClimbBankDeg": 1.4048995316700175,
+              "rotationAirspeedMs": 11.000596965227265,
+              "pitchAtEstablishedDeg": 0.2929638773172056,
+              "mainWheelLoadsAtRotationN": [
+                2.6099401364262054,
+                2.8043074893845814
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687213041369608,
+              "clearanceS": 12.210000000000942,
+              "distanceTo15mM": 159.75517378634686,
+              "energyTo15mWh": 0.5894656532380554,
+              "heightAtClearanceM": 15.003056040444692,
+              "obstaclePassedS": 12.760000000001188,
+              "obstacleMarginM": 0.49597423060185974
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5933063533920533e-8,
+            "clearanceTimeS": 1.3979928326079971e-12,
+            "clearanceDistanceM": 0.000007085422481623027,
+            "terminalPositionM": 0.000012304661268558448,
+            "terminalRateRadS": 8.299013949794251e-9,
+            "obstacleTimeS": 1.7408297026122455e-12,
+            "energyTo15mWh": 2.5301186923343266e-8,
+            "obstacleMarginM": 0.000004556818122836148,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-37",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.2600000000002716,
+                "holdS": 8.559999999999102,
+                "peakCrossTrackM": 0.1350005143373026,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.13136026756173302,
+              "peakClimbBankDeg": 0.8906253177457587,
+              "rotationAirspeedMs": 11.000200553977853,
+              "pitchAtEstablishedDeg": 0.29287234424260894,
+              "mainWheelLoadsAtRotationN": [
+                2.6271409971967556,
+                2.785241839614138
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688402053363417,
+              "clearanceS": 12.20999999999952,
+              "distanceTo15mM": 159.75621543514333,
+              "energyTo15mWh": 0.5894715661652932,
+              "heightAtClearanceM": 15.003188290416405,
+              "obstaclePassedS": 12.75999999999943,
+              "obstacleMarginM": 0.49610144727419225
+            },
+            {
+              "id": "aft-right-37",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.2599999999997182,
+                "holdS": 8.560000000002852,
+                "peakCrossTrackM": 0.1349889566277707,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.13134870355860795,
+              "peakClimbBankDeg": 0.8905200633841163,
+              "rotationAirspeedMs": 11.000200628299007,
+              "pitchAtEstablishedDeg": 0.2928725769538752,
+              "mainWheelLoadsAtRotationN": [
+                2.6271510158855027,
+                2.7852307737463766
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.6884022714616,
+              "clearanceS": 12.210000000000917,
+              "distanceTo15mM": 159.7562225205658,
+              "energyTo15mWh": 0.5894715408641062,
+              "heightAtClearanceM": 15.003185561126742,
+              "obstaclePassedS": 12.76000000000117,
+              "obstacleMarginM": 0.4960968904560694
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 37.5,
+      "accepted": false,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.59575909586387e-8,
+            "clearanceTimeS": 1.4797052472204086e-12,
+            "clearanceDistanceM": 0.000015822409977772622,
+            "terminalPositionM": 0.000007530703555858054,
+            "terminalRateRadS": 1.2778491337392828e-7,
+            "obstacleTimeS": 1.7887913372760522e-12,
+            "energyTo15mWh": 6.317912548681193e-8,
+            "obstacleMarginM": 0.000011119603239961862,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-37.5",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7900000000002985,
+                "holdS": 8.029999999999138,
+                "peakCrossTrackM": 0.21290240291898146,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.20921405720669278,
+              "peakClimbBankDeg": 1.2177400494092796,
+              "rotationAirspeedMs": 11.000319787344006,
+              "pitchAtEstablishedDeg": 0.2929296600435353,
+              "mainWheelLoadsAtRotationN": [
+                2.6199582125343017,
+                2.793181238394782
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689647190564132,
+              "clearanceS": 12.209999999999486,
+              "distanceTo15mM": 159.75994669018903,
+              "energyTo15mWh": 0.5894819533071971,
+              "heightAtClearanceM": 15.004237632343468,
+              "obstaclePassedS": 12.75999999999941,
+              "obstacleMarginM": 0.49714905206341875
+            },
+            {
+              "id": "aft-right-37.5",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 3.7899999999996306,
+                "holdS": 8.030000000002989,
+                "peakCrossTrackM": 0.21289815565703127,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.2092098066370268,
+              "peakClimbBankDeg": 1.2176920464448313,
+              "rotationAirspeedMs": 11.000319888934005,
+              "pitchAtEstablishedDeg": 0.29292985218152084,
+              "mainWheelLoadsAtRotationN": [
+                2.6199745834650545,
+                2.793164081855223
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689647409017926,
+              "clearanceS": 12.210000000000965,
+              "distanceTo15mM": 159.759962512599,
+              "energyTo15mWh": 0.5894818901280716,
+              "heightAtClearanceM": 15.004224899808646,
+              "obstaclePassedS": 12.760000000001199,
+              "obstacleMarginM": 0.4971379324601788
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": false,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.6398757535848225e-8,
+            "clearanceTimeS": 1.3287149158713873e-12,
+            "clearanceDistanceM": 0.0000051594466015103535,
+            "terminalPositionM": 0.0000219886864840646,
+            "terminalRateRadS": 9.490004833096616e-8,
+            "obstacleTimeS": 1.6395773627664312e-12,
+            "energyTo15mWh": 1.1702302771254836e-7,
+            "obstacleMarginM": 0.000004866030858252657,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-37.5",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.150000000000256,
+                "holdS": 5.669999999999208,
+                "peakCrossTrackM": 0.28419063101406977,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.2804931834041983,
+              "peakClimbBankDeg": 1.4173804039243254,
+              "rotationAirspeedMs": 11.000602390022934,
+              "pitchAtEstablishedDeg": 0.29296415225323896,
+              "mainWheelLoadsAtRotationN": [
+                2.608720776528757,
+                2.8054855963190883
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.687196782049769,
+              "clearanceS": 12.209999999999546,
+              "distanceTo15mM": 159.75512577738388,
+              "energyTo15mWh": 0.5894658835167503,
+              "heightAtClearanceM": 15.003071880455554,
+              "obstaclePassedS": 12.759999999999472,
+              "obstacleMarginM": 0.49597547593023705
+            },
+            {
+              "id": "aft-right-37.5",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.150000000000024,
+                "holdS": 5.670000000002496,
+                "peakCrossTrackM": 0.2841889380663884,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.28049148908547145,
+              "peakClimbBankDeg": 1.4173565831635242,
+              "rotationAirspeedMs": 11.000602527149582,
+              "pitchAtEstablishedDeg": 0.29296431960512875,
+              "mainWheelLoadsAtRotationN": [
+                2.608744125321049,
+                2.805461245779474
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.687197006502794,
+              "clearanceS": 12.210000000000875,
+              "distanceTo15mM": 159.75512061793728,
+              "energyTo15mWh": 0.5894657664937226,
+              "heightAtClearanceM": 15.00306561913579,
+              "obstaclePassedS": 12.760000000001112,
+              "obstacleMarginM": 0.4959803419610953
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.58985616558321e-8,
+            "clearanceTimeS": 1.3731238368563936e-12,
+            "clearanceDistanceM": 0.000002143515644092986,
+            "terminalPositionM": 0.0000033929780158814538,
+            "terminalRateRadS": 3.351332219896086e-8,
+            "obstacleTimeS": 1.6857626405908377e-12,
+            "energyTo15mWh": 8.0937836766104e-8,
+            "obstacleMarginM": 0.000002209524989638112,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-37.5",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.3000000000002663,
+                "holdS": 8.519999999999143,
+                "peakCrossTrackM": 0.13837316803266822,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.13468378010563778,
+              "peakClimbBankDeg": 0.9090853460835747,
+              "rotationAirspeedMs": 11.000197836197747,
+              "pitchAtEstablishedDeg": 0.2928722634754028,
+              "mainWheelLoadsAtRotationN": [
+                2.625997162881914,
+                2.786365043807474
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688405352053683,
+              "clearanceS": 12.209999999999502,
+              "distanceTo15mM": 159.75617831286058,
+              "energyTo15mWh": 0.5894718429368063,
+              "heightAtClearanceM": 15.003195513009114,
+              "obstaclePassedS": 12.759999999999435,
+              "obstacleMarginM": 0.4961059799765497
+            },
+            {
+              "id": "aft-right-37.5",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.2999999999997156,
+                "holdS": 8.520000000002804,
+                "peakCrossTrackM": 0.13836172669708535,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.13467233253032188,
+              "peakClimbBankDeg": 0.9089803825389081,
+              "rotationAirspeedMs": 11.000197909530675,
+              "pitchAtEstablishedDeg": 0.2928724971557761,
+              "mainWheelLoadsAtRotationN": [
+                2.626007255280358,
+                2.7863538977155518
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688405569679643,
+              "clearanceS": 12.210000000000875,
+              "distanceTo15mM": 159.75618045637623,
+              "energyTo15mWh": 0.5894717619989696,
+              "heightAtClearanceM": 15.00319234427382,
+              "obstaclePassedS": 12.76000000000112,
+              "obstacleMarginM": 0.49610377045156007
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rightOffsetMm": 45,
+      "accepted": false,
+      "winds": [
+        {
+          "windFrom": "calm",
+          "crosswindMs": 0,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5811698710192488e-8,
+            "clearanceTimeS": 1.3677947663381929e-12,
+            "clearanceDistanceM": 9.188134413307125e-7,
+            "terminalPositionM": 0.000002948846343997502,
+            "terminalRateRadS": 3.9891225926246693e-7,
+            "obstacleTimeS": 1.6857626405908377e-12,
+            "energyTo15mWh": 7.442327687456896e-8,
+            "obstacleMarginM": 0.000014566940134130846,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-45",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 4.07000000000036,
+                "holdS": 7.74999999999909,
+                "peakCrossTrackM": 0.26878633928621626,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.2643581137164172,
+              "peakClimbBankDeg": 1.4354200353452213,
+              "rotationAirspeedMs": 11.00034299581647,
+              "pitchAtEstablishedDeg": 0.29294343659278566,
+              "mainWheelLoadsAtRotationN": [
+                2.602478758253986,
+                2.8101987140397338
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.689538916489324,
+              "clearanceS": 12.209999999999539,
+              "distanceTo15mM": 159.75914380595958,
+              "energyTo15mWh": 0.5894812030714907,
+              "heightAtClearanceM": 15.004211675320457,
+              "obstaclePassedS": 12.759999999999456,
+              "obstacleMarginM": 0.4971222254459118
+            },
+            {
+              "id": "aft-right-45",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "calmPath": true
+              },
+              "reason": null,
+              "calmPath": {
+                "settleTimeS": 4.069999999999573,
+                "holdS": 7.750000000002954,
+                "peakCrossTrackM": 0.26878315406041453,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.26435492456404763,
+              "peakClimbBankDeg": 1.4353848323787812,
+              "rotationAirspeedMs": 11.000343096065377,
+              "pitchAtEstablishedDeg": 0.29294357823711914,
+              "mainWheelLoadsAtRotationN": [
+                2.602496850566688,
+                2.8101802566493976
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.689539132944192,
+              "clearanceS": 12.210000000000907,
+              "distanceTo15mM": 159.75914472477302,
+              "energyTo15mWh": 0.5894811286482138,
+              "heightAtClearanceM": 15.004197488949954,
+              "obstaclePassedS": 12.760000000001142,
+              "obstacleMarginM": 0.49710765850577765
+            }
+          ]
+        },
+        {
+          "windFrom": "right",
+          "crosswindMs": -0.1,
+          "accepted": false,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.656222711189521e-8,
+            "clearanceTimeS": 1.341149413747189e-12,
+            "clearanceDistanceM": 0.0000065947555185630335,
+            "terminalPositionM": 0.000006902333471003885,
+            "terminalRateRadS": 3.8994651754711927e-7,
+            "obstacleTimeS": 1.6697754290362354e-12,
+            "energyTo15mWh": 2.5737954989502043e-8,
+            "obstacleMarginM": 0.0000015701006059742895,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-45",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.610000000000172,
+                "holdS": 5.20999999999926,
+                "peakCrossTrackM": 0.3406584326248185,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.33622011363016213,
+              "peakClimbBankDeg": 1.5819554251203316,
+              "rotationAirspeedMs": 11.000688824865394,
+              "pitchAtEstablishedDeg": 0.2929958956207146,
+              "mainWheelLoadsAtRotationN": [
+                2.5907686474265166,
+                2.822812472443038
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.686942813380801,
+              "clearanceS": 12.209999999999537,
+              "distanceTo15mM": 159.75434812938929,
+              "energyTo15mWh": 0.5894633856781711,
+              "heightAtClearanceM": 15.003021487666404,
+              "obstaclePassedS": 12.759999999999456,
+              "obstacleMarginM": 0.4959400409812531
+            },
+            {
+              "id": "aft-right-45",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": false,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": false
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 6.610000000000224,
+                "holdS": 5.210000000002335,
+                "peakCrossTrackM": 0.3406541643675197,
+                "reasons": [
+                  "Centreline position/speed did not settle within the existing path gates."
+                ]
+              },
+              "peakClimbDriftM": 0.3362158429496639,
+              "peakClimbBankDeg": 1.5819253977332934,
+              "rotationAirspeedMs": 11.000688946167324,
+              "pitchAtEstablishedDeg": 0.292995976407443,
+              "mainWheelLoadsAtRotationN": [
+                2.5907940999787464,
+                2.8227867325213674
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.68694304006706,
+              "clearanceS": 12.210000000000878,
+              "distanceTo15mM": 159.75434153463377,
+              "energyTo15mWh": 0.5894634114161261,
+              "heightAtClearanceM": 15.003035653784837,
+              "obstaclePassedS": 12.760000000001126,
+              "obstacleMarginM": 0.4959416110818591
+            }
+          ]
+        },
+        {
+          "windFrom": "left",
+          "crosswindMs": 0.1,
+          "accepted": true,
+          "refinement": {
+            "liftoffTimeS": 2.398081733190338e-14,
+            "relativeLiftoffDistance": 1.5400250071459213e-8,
+            "clearanceTimeS": 1.3926637620897964e-12,
+            "clearanceDistanceM": 0.000004123255195054298,
+            "terminalPositionM": 0.000011187408841095703,
+            "terminalRateRadS": 3.964502960120131e-8,
+            "obstacleTimeS": 1.7266188478970435e-12,
+            "energyTo15mWh": 1.8214890029621955e-7,
+            "obstacleMarginM": 0.000012647169485902054,
+            "classificationAgrees": true,
+            "passed": true
+          },
+          "rows": [
+            {
+              "id": "aft-right-45",
+              "integration": {
+                "maxSubstepS": 0.0005,
+                "airStepS": 0.0025
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.7200000000002964,
+                "holdS": 8.099999999999149,
+                "peakCrossTrackM": 0.19123676068718815,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.1868096094438097,
+              "peakClimbBankDeg": 1.1799715194596172,
+              "rotationAirspeedMs": 11.000159335009268,
+              "pitchAtEstablishedDeg": 0.2928695829326086,
+              "mainWheelLoadsAtRotationN": [
+                2.608837076052463,
+                2.803226997736304
+              ],
+              "liftoffS": 2.579999999999906,
+              "liftoffDistanceM": 13.688442373216168,
+              "clearanceS": 12.209999999999518,
+              "distanceTo15mM": 159.7555141249237,
+              "energyTo15mWh": 0.5894719253154962,
+              "heightAtClearanceM": 15.003159321526763,
+              "obstaclePassedS": 12.759999999999437,
+              "obstacleMarginM": 0.49607502616975196
+            },
+            {
+              "id": "aft-right-45",
+              "integration": {
+                "maxSubstepS": 0.00025,
+                "airStepS": 0.00125
+              },
+              "accepted": true,
+              "gates": {
+                "rotation": true,
+                "calibratedRotation": true,
+                "controls": true,
+                "climb": true,
+                "obstacle": true,
+                "clearance": true,
+                "groundGeometry": true,
+                "trim": true,
+                "crosswindPath": true
+              },
+              "reason": null,
+              "crosswindPath": {
+                "settleTimeS": 3.7199999999996463,
+                "holdS": 8.100000000002952,
+                "peakCrossTrackM": 0.1912277374649737,
+                "reasons": []
+              },
+              "peakClimbDriftM": 0.18680057993700575,
+              "peakClimbBankDeg": 1.179892310801344,
+              "rotationAirspeedMs": 11.000159395557226,
+              "pitchAtEstablishedDeg": 0.2928698369587002,
+              "mainWheelLoadsAtRotationN": [
+                2.6088483943728624,
+                2.8032145825079016
+              ],
+              "liftoffS": 2.57999999999993,
+              "liftoffDistanceM": 13.688442584021606,
+              "clearanceS": 12.21000000000091,
+              "distanceTo15mM": 159.7555100016685,
+              "energyTo15mWh": 0.5894721074643965,
+              "heightAtClearanceM": 15.00317162504208,
+              "obstaclePassedS": 12.760000000001163,
+              "obstacleMarginM": 0.49608767333923787
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

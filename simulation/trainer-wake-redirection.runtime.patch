@@ -1,0 +1,90 @@
+--- a/runtime/trainer-installation.js
++++ b/runtime/trainer-installation.js
+@@ -2,6 +2,7 @@ import {airRelativeVelocityBody,bodyToWorld,loadAtPoint} from './rigid-body.js';
+ import {add,cross,dot,freeze,scale} from './ground-math.js';
+ import {propulsionLoads} from './trainer-propulsion.js';
+ import {wakeProfileAt} from './trainer-propwash-profile.js';
++import {createWakeRedirectionSampler} from './trainer-wake-redirection.js';
+ 
+ export const INSTALLATION_VERSION = 'trainer-tail-axial-wake-1';
+ const rad = Math.PI/180;
+@@ -17,9 +18,12 @@ export function createTrainerInstallation(aircraft,table,propulsion,options) {
+     throw new TypeError('Installation table must match the trainer geometry and controls.');
+   }
+   if (typeof options?.tailGroundEffect!=='boolean' || typeof options?.propwash!=='boolean' ||
+-      Object.keys(options).some(key=>!['tailGroundEffect','propwash'].includes(key))) {
++      Object.keys(options).some(key=>!['tailGroundEffect','propwash','wakeRedirection'].includes(key))) {
+     throw new TypeError('Select tailGroundEffect and propwash explicitly.');
+   }
++  if (options.wakeRedirection!==undefined && (!options.propwash || !['wing','runway','both'].includes(options.wakeRedirection))) {
++    throw new TypeError('Select a wake-redirection mode with propwash enabled.');
++  }
+   for (const name of ['wing','horizontalTail','verticalTail']) {
+     const surface = table.surfaces?.[name];
+     if (!surface || ![surface.liftSlopePerRad,surface.inducedDragFactor,surface.profileDrag,surface.spanM,surface.areaM2]
+@@ -131,6 +135,7 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+   const diagnostics = {version:INSTALLATION_VERSION,tailHeightM:downwash.tailHeight,freeDownwashMs:downwash.free,
+     nearDownwashMs:downwash.near,tailInterferencePitchNm:0,tailGroundEffectPitchNm:0,propwashPitchNm:0,propwashMaxAxialIncreaseMs:0,
+     propwashAffectedAreaM2:{wing:0,horizontalTail:0,verticalTail:0}};
++  if (model.wakeRedirection) diagnostics.wakeRedirection = {mode:model.wakeRedirection,maximumWingShiftM:0,maximumReflectedIncreaseMs:0};
+   let force = [...base.forceBodyN], moment = [...base.momentBodyNm];
+ 
+   function applyDifference(before,after,point,weight=1) {
+@@ -154,27 +159,44 @@ export function applyTrainerInstallation(model,state,environment,controls,base)
+ 
+   if (prop && prop.inducedVelocityMs>0) {
+     const atDisk = add(flow,cross(omega,propulsion.offsetBodyM));
++    const sampleAxial = (pointM,wingShiftM=0)=>{
++      const x = propulsion.offsetBodyM[0]-pointM[0];
++      const wake = axialWakeAt(x,propulsion.diameterM/2,prop.axialAirspeedMs,prop.inducedVelocityMs);
++      const nominalIncreaseMs = wake.speedIncreaseMs;
++      if (nominalIncreaseMs===0) return {increaseMs:0,nominalIncreaseMs};
++      const time = x/(prop.axialAirspeedMs+nominalIncreaseMs);
++      const radialDistance = Math.hypot(pointM[1]-propulsion.offsetBodyM[1]+atDisk[1]*time-wingShiftM,
++        pointM[2]-propulsion.offsetBodyM[2]+atDisk[2]*time);
++      const profile = wakeProfileAt({distanceM:x,propellerRadiusM:propulsion.diameterM/2,
++        axialMs:prop.axialAirspeedMs,rpm:prop.rpm,wake});
++      return {increaseMs:profile(radialDistance),nominalIncreaseMs};
++    };
++    const redirect = model.wakeRedirection ? createWakeRedirectionSampler({mode:model.wakeRedirection,
++      state,table:model.table,propulsion,prop,sampleAxial}) : null;
+     for (const [name,surface] of Object.entries(surfaces)) {
+       const vertical = name==='verticalTail', horizontalTail = name==='horizontalTail';
+       const deflection = vertical ? rudder : horizontalTail ? elevator : 0;
+       const factors = horizontalTail ? downwash.tailFactors : [1,1];
+       for (const {pointM,areaM2,incidenceDeg} of surface.stations) {
+-        const x = propulsion.offsetBodyM[0]-pointM[0];
+-        const wake = axialWakeAt(x,propulsion.diameterM/2,prop.axialAirspeedMs,prop.inducedVelocityMs);
+-        if (wake.speedIncreaseMs===0) continue;
+-        const time = x/(prop.axialAirspeedMs+wake.speedIncreaseMs);
+-        const radialDistance = Math.hypot(pointM[1]-propulsion.offsetBodyM[1]+atDisk[1]*time,
+-          pointM[2]-propulsion.offsetBodyM[2]+atDisk[2]*time);
+-        const profile = wakeProfileAt({distanceM:x,propellerRadiusM:propulsion.diameterM/2,
+-          axialMs:prop.axialAirspeedMs,rpm:prop.rpm,wake});
+-        const increase = profile(radialDistance);
+-        if (increase===0) continue;
+-        diagnostics.propwashMaxAxialIncreaseMs = Math.max(diagnostics.propwashMaxAxialIncreaseMs,increase);
+-        diagnostics.propwashAffectedAreaM2[name] += areaM2*Math.min(1,increase/wake.speedIncreaseMs);
++        let velocity, nominalIncreaseMs;
++        if (redirect) {
++          const sample = redirect(pointM);
++          ({velocity,nominalIncreaseMs} = sample);
++          const details = diagnostics.wakeRedirection;
++          details.maximumWingShiftM = Math.max(details.maximumWingShiftM,Math.abs(sample.wingShiftM));
++          details.maximumReflectedIncreaseMs = Math.max(details.maximumReflectedIncreaseMs,sample.reflectedIncreaseMs);
++        } else {
++          const sample = sampleAxial(pointM);
++          velocity = [sample.increaseMs,0,0];
++          nominalIncreaseMs = sample.nominalIncreaseMs;
++        }
++        if (velocity.every(value=>value===0)) continue;
++        diagnostics.propwashMaxAxialIncreaseMs = Math.max(diagnostics.propwashMaxAxialIncreaseMs,velocity[0]);
++        diagnostics.propwashAffectedAreaM2[name] += areaM2*(nominalIncreaseMs>0?Math.min(1,velocity[0]/nominalIncreaseMs):0);
+         const local = add(flow,cross(omega,pointM));
+         if (horizontalTail) local[2] -= downwash.near;
+         const before = surfaceForce(surface,vertical,local,areaM2,incidenceDeg,deflection,rho,factors);
+-        const after = surfaceForce(surface,vertical,[local[0]+increase,local[1],local[2]],areaM2,incidenceDeg,deflection,rho,factors);
++        const after = surfaceForce(surface,vertical,add(local,velocity),areaM2,incidenceDeg,deflection,rho,factors);
+         diagnostics.propwashPitchNm += applyDifference(before,after,pointM);
+       }
+     }

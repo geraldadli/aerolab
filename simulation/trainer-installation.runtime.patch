@@ -1,0 +1,61 @@
+--- a/runtime/calibrated-air.js
++++ b/runtime/calibrated-air.js
+@@ -4,6 +4,7 @@
+ import {createLowSpeedAir,lowSpeedAirLoads} from './low-speed-air.js';
+ import {positive,freeze,add,scale,dot} from './ground-math.js';
+ import {applyTrainerGroundEffect} from './trainer-ground-effect.js';
++import {applyTrainerInstallation} from './trainer-installation.js';
+ export const CALIBRATED_AIR_VERSION='trainer-calibrated-air-1';
+ const known=new WeakSet(),axes=['reynolds','alphaDeg','elevatorDeg'];
+ const parameters=['betaDeg','aileronDeg','rudderDeg','pHat','qHat','rHat'];
+@@ -50,7 +51,8 @@
+ }
+ export function calibratedAirLoads(model,state,environment,controls){
+   const freeAir=freeAirLoads(model,state,environment,controls);
+-  return environment.groundEffect?applyTrainerGroundEffect(environment.groundEffect,state,environment,freeAir):freeAir;
++  const nearGround=environment.groundEffect?applyTrainerGroundEffect(environment.groundEffect,state,environment,freeAir):freeAir;
++  return environment.installation?applyTrainerInstallation(environment.installation,state,environment,controls,nearGround):nearGround;
+ }
+ function freeAirLoads(model,state,environment,controls){
+   requireModel(model);
+--- a/runtime/calm-takeoff.js
++++ b/runtime/calm-takeoff.js
+@@ -1,6 +1,7 @@
+ // Bounded development controller. No change to the public planar simulation.
+ import {initializeCalibratedGround} from './calibrated-ground.js';
+ import {createTrainerGroundEffect} from './trainer-ground-effect.js';
++import {createTrainerInstallation} from './trainer-installation.js';
+ import {calibratedAirLoads} from './calibrated-air.js';
+ import {createTrainerPropulsion,propulsionLoads} from './trainer-propulsion.js';
+ import {createActuatorState,actuatorRamp,ACTUATOR_LIMITS,ACTUATOR_VERSION} from './flight-actuators.js';
+@@ -13,12 +14,16 @@
+ export const CALM_ENVIRONMENT=freeze({densityKgM3:1.225,dynamicViscosityPaS:1.789e-5,windWorldMs:[0,0,0]});
+ const rad=Math.PI/180,known=new WeakSet(),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+ export function createCalmTakeoff(bench,options={}){
+-  for(const key of Object.keys(options))if(!['powerLimitW','groundEffectTable'].includes(key))throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
+-  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350,groundEffectTable=null}=options;
++  for(const key of Object.keys(options))if(!['powerLimitW','groundEffectTable','installationTable','installationOptions'].includes(key))throw new TypeError(`Unsupported calm-takeoff model option: ${key}.`);
++  const {powerLimitW=bench.air.trainer.data.model.search?.ratedElectricalPowerW??350,groundEffectTable=null,installationTable=null,installationOptions=null}=options;
+   initializeCalibratedGround(bench); // Require a validated calibrated bench.
+   const groundEffect=groundEffectTable===null?null:createTrainerGroundEffect(bench.air.trainer.data.model,groundEffectTable);
+-  const environment=groundEffect?freeze({...CALM_ENVIRONMENT,groundEffect}):CALM_ENVIRONMENT;
+-  const model=freeze({version:TAKEOFF_VERSION,bench,propulsion:createTrainerPropulsion(bench.air.trainer,{powerLimitW}),
++  const propulsion=createTrainerPropulsion(bench.air.trainer,{powerLimitW});
++  if(installationOptions?.tailGroundEffect&&!groundEffect)throw new TypeError('Tail ground effect requires the main-wing model.');
++  const installation=installationOptions?createTrainerInstallation(bench.air.trainer.data.model,installationTable,propulsion,installationOptions):null;
++  const environment=groundEffect||installation?freeze({...CALM_ENVIRONMENT,...(groundEffect?{groundEffect}:{}),
++    ...(installation?{installation}:{})}):CALM_ENVIRONMENT;
++  const model=freeze({version:TAKEOFF_VERSION,bench,propulsion,
+     controller:{periodS:.01,rotationSpeedMs:11,rotationPitchDeg:5,climbAlphaDeg:3,maxPitchRateRadS:.15,
+       pitchRateGain:3,pitchAttitudeGain:2,rollAttitudeGain:4,rollRateGain:3,yawAttitudeGain:2,yawRateGain:2,
+       rotationThrottle:.45,airborneThrottle:.40,lateralControlEnableMs:7},
+@@ -96,7 +101,8 @@
+     const v=snapshot(model,s,actuators,environment);
+     trace.push({timeS:s.timeS,phase,state:s,actuators,command,actuatorStatus:ramp?{limited:ramp.limited,saturated:ramp.saturated,rateLimited:ramp.rateLimited}:null,
+       air:{conditions:v.air.conditions,calibrationWeight:v.air.calibrationWeight,regime:v.air.regime,
+-        ...(v.air.groundEffect?{groundEffect:v.air.groundEffect}:{})},propulsion:v.prop,
++        ...(v.air.groundEffect?{groundEffect:v.air.groundEffect}:{}),
++        ...(v.air.installation?{installation:v.air.installation}:{})},propulsion:v.prop,
+       contacts:v.wheel.contacts,pitchDeg:v.euler[1]/rad,bankDeg:v.euler[0]/rad,headingDeg:v.euler[2]/rad,airspeedMs:v.speed,energyWh});
+     return v;
+   }

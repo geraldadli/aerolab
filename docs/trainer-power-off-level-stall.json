@@ -1,0 +1,1362 @@
+{
+  "sectionDataSha256": "6aa017eff3759b1e195ec190411f82a8b97b83e94a6af4c85784a4636b2ca17a",
+  "coordinatesSha256": "58dc2b375e8c96c4b2ad7acd2968de9d69334ec80c656da10a022981e470784f",
+  "trainerTableSha256": "bb3695b12e773fc564cc07fe77e40bc785cbac3ff1f9bddd288793e3b1f84cbf",
+  "payloadReplaySha256": "12b16779c7d97b33ad31d48f838a0e78429cde1a19077f2b26c390d02b00a1a6",
+  "measuredPolarMethodSha256": "0f18f2e4b594252b7a15c9c501055dfd94b6d2060623b081c8c1155618cc4ce4",
+  "methodSha256": "0199d374229e6d807539c662af0f76640702ce23099ce7acb48b9d04e22a7579",
+  "priorResultsSha256": "e3378330daee5d17143f45e60547eb6c89be52be862430affdf929faf74c9e44",
+  "sectionDataSource": "https://m-selig.ae.illinois.edu/pd/pub/lsat/vol3/SD7037D.LFT",
+  "versions": {
+    "aerosandbox": "4.2.10",
+    "neuralfoil": "0.3.3",
+    "casadi": "3.8.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "loadedMassKg": 2.531337111469594,
+  "weightN": 24.823937084193293,
+  "loadedCgBodyM": [
+    -0.1463143049892825,
+    0,
+    -0.005250000000000002
+  ],
+  "densityKgM3": 1.225,
+  "modelScope": "Power-off, symmetric 1 g snapshot, zero flight-path angle and zero body rates, rising section sweep",
+  "elevatorLimitsDeg": [
+    -12.0,
+    5.0
+  ],
+  "sectionReynoldsLimits": [
+    59200.0,
+    296000.0
+  ],
+  "sectionAngleLimitsDeg": [
+    -5.75,
+    18.61
+  ],
+  "physicalStallValidated": false,
+  "dynamicRecoveryValidated": false,
+  "cases": [
+    {
+      "mesh": 4,
+      "rows": [
+        {
+          "alphaDeg": 7.0,
+          "mainWingLocalAlphaDeg": [
+            4.148226650640552,
+            6.5366207384002735
+          ],
+          "mainWingLocalReynolds": [
+            138645.84348014698,
+            176389.55464777944
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.807264921526913,
+          "elevatorDeg": -1.467108955481984,
+          "liftN": 24.823937084193112,
+          "liftMinusWeightN": -1.8118839761882555e-13,
+          "pitchNm": -4.884981308350689e-14,
+          "maxSectionLiftResidual": 5.814793091474257e-13
+        },
+        {
+          "alphaDeg": 7.25,
+          "mainWingLocalAlphaDeg": [
+            4.314204122000021,
+            6.7603713175948315
+          ],
+          "mainWingLocalReynolds": [
+            137227.4500262984,
+            174606.2378675049
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.72233316377871,
+          "elevatorDeg": -1.638513793249407,
+          "liftN": 24.823937084193417,
+          "liftMinusWeightN": 1.2434497875801753e-13,
+          "pitchNm": 5.234701561107613e-14,
+          "maxSectionLiftResidual": 1.3998802117498599e-12
+        },
+        {
+          "alphaDeg": 7.5,
+          "mainWingLocalAlphaDeg": [
+            4.479955656212212,
+            6.983825783106141
+          ],
+          "mainWingLocalReynolds": [
+            135854.43463570878,
+            172880.03208424733
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.640350604364933,
+          "elevatorDeg": -1.811085834524671,
+          "liftN": 24.823937084193435,
+          "liftMinusWeightN": 1.4210854715202004e-13,
+          "pitchNm": 5.206945985491984e-14,
+          "maxSectionLiftResidual": 1.5388801344329295e-12
+        },
+        {
+          "alphaDeg": 7.75,
+          "mainWingLocalAlphaDeg": [
+            4.645602573914871,
+            7.20728912698678
+          ],
+          "mainWingLocalReynolds": [
+            134520.65074897197,
+            171203.2335703445
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.560926835811626,
+          "elevatorDeg": -1.98410175896127,
+          "liftN": 24.823937084193407,
+          "liftMinusWeightN": 1.1368683772161603e-13,
+          "pitchNm": 5.495603971894525e-14,
+          "maxSectionLiftResidual": 1.7410517472171705e-12
+        },
+        {
+          "alphaDeg": 8.0,
+          "mainWingLocalAlphaDeg": [
+            4.811119225541319,
+            7.431689877846495
+          ],
+          "mainWingLocalReynolds": [
+            133227.52129633148,
+            169577.74549305518
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.484152811974473,
+          "elevatorDeg": -2.1565997933117025,
+          "liftN": 24.823937084193425,
+          "liftMinusWeightN": 1.3145040611561853e-13,
+          "pitchNm": 5.639932965095795e-14,
+          "maxSectionLiftResidual": 1.9718116028855093e-12
+        },
+        {
+          "alphaDeg": 8.25,
+          "mainWingLocalAlphaDeg": [
+            4.976404023618798,
+            7.656898413877528
+          ],
+          "mainWingLocalReynolds": [
+            131978.1055807232,
+            168007.3593612786
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.410224228915098,
+          "elevatorDeg": -2.329446838435264,
+          "liftN": 24.823937084193417,
+          "liftMinusWeightN": 1.2434497875801753e-13,
+          "pitchNm": 5.2458037913538647e-14,
+          "maxSectionLiftResidual": 2.227773521212839e-12
+        },
+        {
+          "alphaDeg": 8.5,
+          "mainWingLocalAlphaDeg": [
+            5.1411577663764945,
+            7.882386670551398
+          ],
+          "mainWingLocalReynolds": [
+            130767.70347688648,
+            166485.95939420015
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.338841906882218,
+          "elevatorDeg": -2.5047004017747185,
+          "liftN": 24.82393708419344,
+          "liftMinusWeightN": 1.4566126083082054e-13,
+          "pitchNm": 5.484501741648273e-14,
+          "maxSectionLiftResidual": 2.568778523226456e-12
+        },
+        {
+          "alphaDeg": 8.75,
+          "mainWingLocalAlphaDeg": [
+            5.305359550550591,
+            8.10897217783257
+          ],
+          "mainWingLocalReynolds": [
+            129597.89251635679,
+            165015.5785675932
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.27010781055607,
+          "elevatorDeg": -2.6825316700157673,
+          "liftN": 24.823937084193492,
+          "liftMinusWeightN": 1.9895196601282805e-13,
+          "pitchNm": 4.8128168117500536e-14,
+          "maxSectionLiftResidual": 2.949918087580272e-12
+        },
+        {
+          "alphaDeg": 9.0,
+          "mainWingLocalAlphaDeg": [
+            5.469928290492689,
+            8.33781601450633
+          ],
+          "mainWingLocalReynolds": [
+            128473.91023651496,
+            163602.89782664753
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.204360745798532,
+          "elevatorDeg": -2.8635024024130113,
+          "liftN": 24.823937084193563,
+          "liftMinusWeightN": 2.7000623958883807e-13,
+          "pitchNm": 4.8183679268731794e-14,
+          "maxSectionLiftResidual": 3.5070280013371757e-12
+        },
+        {
+          "alphaDeg": 9.25,
+          "mainWingLocalAlphaDeg": [
+            5.63514144122729,
+            8.571817749867392
+          ],
+          "mainWingLocalReynolds": [
+            127416.49202822846,
+            162274.16103675574
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.142930529232714,
+          "elevatorDeg": -3.0479111419628224,
+          "liftN": 24.823937084193588,
+          "liftMinusWeightN": 2.948752353404416e-13,
+          "pitchNm": 3.524958103184872e-14,
+          "maxSectionLiftResidual": 4.126365915624319e-12
+        },
+        {
+          "alphaDeg": 9.5,
+          "mainWingLocalAlphaDeg": [
+            5.800732988362981,
+            8.808983402766316
+          ],
+          "mainWingLocalReynolds": [
+            126434.9967968794,
+            161040.97170797532
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.086421902961478,
+          "elevatorDeg": -3.2364223762329125,
+          "liftN": 24.823937084193414,
+          "liftMinusWeightN": 1.2079226507921703e-13,
+          "pitchNm": -3.3306690738754696e-16,
+          "maxSectionLiftResidual": 5.233147248873138e-12
+        },
+        {
+          "alphaDeg": 9.75,
+          "mainWingLocalAlphaDeg": [
+            5.9664587102287925,
+            9.046211789344241
+          ],
+          "mainWingLocalReynolds": [
+            125511.34622175294,
+            159879.84967329996
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.033684257799225,
+          "elevatorDeg": -3.4344917293182795,
+          "liftN": 24.823937084193464,
+          "liftMinusWeightN": 1.7053025658242404e-13,
+          "pitchNm": 7.66053886991358e-15,
+          "maxSectionLiftResidual": 5.063005570349333e-12
+        },
+        {
+          "alphaDeg": 10.0,
+          "mainWingLocalAlphaDeg": [
+            6.131589473935051,
+            9.2852322159778
+          ],
+          "mainWingLocalReynolds": [
+            124645.95913993716,
+            158791.37318698876
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.984748541991242,
+          "elevatorDeg": -3.6422104988603423,
+          "liftN": 24.823937084193442,
+          "liftMinusWeightN": 1.4921397450962104e-13,
+          "pitchNm": 4.996003610813204e-16,
+          "maxSectionLiftResidual": 5.241918010767677e-12
+        },
+        {
+          "alphaDeg": 10.25,
+          "mainWingLocalAlphaDeg": [
+            6.295748659082946,
+            9.528167990344087
+          ],
+          "mainWingLocalReynolds": [
+            123836.56589430635,
+            157773.24341548394
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.939474582243858,
+          "elevatorDeg": -3.8536149946508402,
+          "liftN": 24.82393708419354,
+          "liftMinusWeightN": 2.4513724383723456e-13,
+          "pitchNm": -1.4155343563970746e-14,
+          "maxSectionLiftResidual": 5.8522631185553564e-12
+        },
+        {
+          "alphaDeg": 10.5,
+          "mainWingLocalAlphaDeg": [
+            6.457646066234773,
+            9.775714906383058
+          ],
+          "mainWingLocalReynolds": [
+            123093.28571743055,
+            156838.1053057534
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.8985157720537895,
+          "elevatorDeg": -4.071685903280455,
+          "liftN": 24.82393708419347,
+          "liftMinusWeightN": 1.7763568394002505e-13,
+          "pitchNm": -2.55351295663786e-14,
+          "maxSectionLiftResidual": 5.081990384070423e-12
+        },
+        {
+          "alphaDeg": 10.75,
+          "mainWingLocalAlphaDeg": [
+            6.616650871064138,
+            10.019045516412419
+          ],
+          "mainWingLocalReynolds": [
+            122401.21077415108,
+            155966.81102461927
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.860920868270963,
+          "elevatorDeg": -4.297397163359631,
+          "liftN": 24.823937084193354,
+          "liftMinusWeightN": 6.039613253960852e-14,
+          "pitchNm": -2.603472992745992e-14,
+          "maxSectionLiftResidual": 1.6218137943724287e-12
+        },
+        {
+          "alphaDeg": 11.0,
+          "mainWingLocalAlphaDeg": [
+            6.773265935270274,
+            10.26372338218647
+          ],
+          "mainWingLocalReynolds": [
+            121741.93360528925,
+            155135.74803537154
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.825513345085139,
+          "elevatorDeg": -4.536227612001221,
+          "liftN": 24.82393708419342,
+          "liftMinusWeightN": 1.2789769243681803e-13,
+          "pitchNm": -3.064215547965432e-14,
+          "maxSectionLiftResidual": 4.222122651498239e-12
+        },
+        {
+          "alphaDeg": 11.25,
+          "mainWingLocalAlphaDeg": [
+            6.926996360463448,
+            10.51621184775189
+          ],
+          "mainWingLocalReynolds": [
+            121138.62505764527,
+            154374.65888482047
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.793788288617139,
+          "elevatorDeg": -4.78515268214774,
+          "liftN": 24.82393708419347,
+          "liftMinusWeightN": 1.7763568394002505e-13,
+          "pitchNm": 5.306866057708248e-14,
+          "maxSectionLiftResidual": 5.297706717755091e-12
+        },
+        {
+          "alphaDeg": 11.5,
+          "mainWingLocalAlphaDeg": [
+            7.076755492081787,
+            10.78690648805076
+          ],
+          "mainWingLocalReynolds": [
+            120621.27334107591,
+            153722.9418033968
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.767684351179812,
+          "elevatorDeg": -5.02898296920223,
+          "liftN": 24.82393708419328,
+          "liftMinusWeightN": -1.4210854715202004e-14,
+          "pitchNm": 1.7208456881689926e-15,
+          "maxSectionLiftResidual": 3.9312997301976793e-13
+        },
+        {
+          "alphaDeg": 11.75,
+          "mainWingLocalAlphaDeg": [
+            7.221051924476711,
+            11.076767116356535
+          ],
+          "mainWingLocalReynolds": [
+            120232.91222901733,
+            153234.48891550428
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.74998921833026,
+          "elevatorDeg": -5.272661877228098,
+          "liftN": 24.823937084193286,
+          "liftMinusWeightN": -7.105427357601002e-15,
+          "pitchNm": -1.4432899320127035e-15,
+          "maxSectionLiftResidual": 1.103006574965093e-12
+        },
+        {
+          "alphaDeg": 12.0,
+          "mainWingLocalAlphaDeg": [
+            7.3615128385705475,
+            11.349189309075541
+          ],
+          "mainWingLocalReynolds": [
+            119917.16878034038,
+            152836.94514439252
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.737088617181112,
+          "elevatorDeg": -5.517173289524131,
+          "liftN": 24.823937084193307,
+          "liftMinusWeightN": 1.4210854715202004e-14,
+          "pitchNm": -1.8596235662471372e-14,
+          "maxSectionLiftResidual": 1.625755086109848e-12
+        },
+        {
+          "alphaDeg": 12.25,
+          "mainWingLocalAlphaDeg": [
+            7.498973254031469,
+            11.619141444414083
+          ],
+          "mainWingLocalReynolds": [
+            119647.45689901417,
+            152495.55213713093
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.727278569929728,
+          "elevatorDeg": -5.788056480026254,
+          "liftN": 24.823937084193286,
+          "liftMinusWeightN": -7.105427357601002e-15,
+          "pitchNm": -2.0261570199409107e-14,
+          "maxSectionLiftResidual": 1.6383006062881122e-12
+        },
+        {
+          "alphaDeg": 12.5,
+          "mainWingLocalAlphaDeg": [
+            7.633733493112814,
+            11.8861672688343
+          ],
+          "mainWingLocalReynolds": [
+            119432.55807694019,
+            152219.52503898714
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.721137457542074,
+          "elevatorDeg": -6.114396353636552,
+          "liftN": 24.823937084193307,
+          "liftMinusWeightN": 1.4210854715202004e-14,
+          "pitchNm": -3.3861802251067274e-15,
+          "maxSectionLiftResidual": 1.8629542353210127e-13
+        },
+        {
+          "alphaDeg": 12.75,
+          "mainWingLocalAlphaDeg": [
+            7.7661481578541895,
+            12.163244778338552
+          ],
+          "mainWingLocalReynolds": [
+            119268.4471495306,
+            152005.73362269357
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.718415852978326,
+          "elevatorDeg": -6.476432227222203,
+          "liftN": 24.823937084193293,
+          "liftMinusWeightN": 0.0,
+          "pitchNm": -8.654188476953095e-14,
+          "maxSectionLiftResidual": 9.154066393790572e-12
+        },
+        {
+          "alphaDeg": 13.0,
+          "mainWingLocalAlphaDeg": [
+            7.894840189760998,
+            12.461479778365558
+          ],
+          "mainWingLocalReynolds": [
+            119189.66340959935,
+            151901.26217873665
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.721359803870345,
+          "elevatorDeg": -6.8292842706068155,
+          "liftN": 24.82393708419329,
+          "liftMinusWeightN": -3.552713678800501e-15,
+          "pitchNm": 9.270362255620057e-15,
+          "maxSectionLiftResidual": 1.1524670107121437e-11
+        },
+        {
+          "alphaDeg": 13.25,
+          "mainWingLocalAlphaDeg": [
+            7.987169800150269,
+            16.12650209631883
+          ],
+          "mainWingLocalReynolds": [
+            120425.82639102216,
+            153476.9416179249
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.809719665435708,
+          "elevatorDeg": -6.895817039298971,
+          "liftN": 24.82393708419377,
+          "liftMinusWeightN": 4.760636329592671e-13,
+          "pitchNm": 3.909095269705176e-13,
+          "maxSectionLiftResidual": 3.951949878455707e-12
+        },
+        {
+          "alphaDeg": 13.5,
+          "mainWingLocalAlphaDeg": [
+            7.929964067303331,
+            15.306519898432668
+          ],
+          "mainWingLocalReynolds": [
+            123331.21926783376,
+            157204.6597372049
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.006569649930372,
+          "elevatorDeg": -7.7325683342752844,
+          "liftN": 24.82393708419395,
+          "liftMinusWeightN": 6.572520305780927e-13,
+          "pitchNm": 1.284966577586033e-11,
+          "maxSectionLiftResidual": 6.067069069359832e-11
+        },
+        {
+          "alphaDeg": 13.75,
+          "mainWingLocalAlphaDeg": [
+            8.078228842445895,
+            15.79443119247783
+          ],
+          "mainWingLocalReynolds": [
+            122689.7317553593,
+            156391.79180496503
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.9737188633701646,
+          "elevatorDeg": -7.6772025746074615,
+          "liftN": 24.82393708419332,
+          "liftMinusWeightN": 2.842170943040401e-14,
+          "pitchNm": -1.3700152123874432e-13,
+          "maxSectionLiftResidual": 1.4932499681208355e-12
+        },
+        {
+          "alphaDeg": 14.0,
+          "mainWingLocalAlphaDeg": [
+            8.21305920217182,
+            16.29041603411568
+          ],
+          "mainWingLocalReynolds": [
+            122346.1278629475,
+            155954.9961514688
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.960313530230082,
+          "elevatorDeg": -7.655143617520871,
+          "liftN": 24.823937084193307,
+          "liftMinusWeightN": 1.4210854715202004e-14,
+          "pitchNm": -4.490852134608758e-14,
+          "maxSectionLiftResidual": 2.0478063689211012e-13
+        },
+        {
+          "alphaDeg": 14.25,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 14.5,
+          "mainWingLocalAlphaDeg": [
+            8.423200425695,
+            16.932874455065246
+          ],
+          "mainWingLocalReynolds": [
+            123264.55607761302,
+            157118.01369970085
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.038505498735658,
+          "elevatorDeg": -8.283627423108962,
+          "liftN": 24.823937084193346,
+          "liftMinusWeightN": 5.3290705182007514e-14,
+          "pitchNm": 6.7390537594747e-14,
+          "maxSectionLiftResidual": 6.774580896262705e-13
+        },
+        {
+          "alphaDeg": 14.75,
+          "mainWingLocalAlphaDeg": [
+            8.565966339971325,
+            17.335740207381107
+          ],
+          "mainWingLocalReynolds": [
+            122907.76508618475,
+            156656.3687073619
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.02474522737668,
+          "elevatorDeg": -8.403855728698415,
+          "liftN": 24.82393708419326,
+          "liftMinusWeightN": -3.197442310920451e-14,
+          "pitchNm": 1.5409895581797173e-13,
+          "maxSectionLiftResidual": 2.893907335987933e-12
+        },
+        {
+          "alphaDeg": 15.0,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 15.25,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 15.5,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 15.75,
+          "mainWingLocalAlphaDeg": [
+            9.046495319124787,
+            17.020877266041637
+          ],
+          "mainWingLocalReynolds": [
+            125487.06068400393,
+            159934.61928498227
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.233806860586416,
+          "elevatorDeg": -11.131478863126391,
+          "liftN": 24.823937084193297,
+          "liftMinusWeightN": 3.552713678800501e-15,
+          "pitchNm": 2.3425705819590803e-14,
+          "maxSectionLiftResidual": 4.862776847858186e-13
+        },
+        {
+          "alphaDeg": 16.0,
+          "mainWingLocalAlphaDeg": [
+            9.180005373765965,
+            17.217346652835303
+          ],
+          "mainWingLocalReynolds": [
+            125450.1768446914,
+            159873.13101380653
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.24199407096741,
+          "elevatorDeg": -11.60742158147287,
+          "liftN": 24.82393708419329,
+          "liftMinusWeightN": -3.552713678800501e-15,
+          "pitchNm": 1.304512053934559e-14,
+          "maxSectionLiftResidual": 2.26929586233382e-13
+        }
+      ],
+      "continuousSamples": 29,
+      "boundaryStatus": "interior-speed-minimum",
+      "boundary": {
+        "alphaDeg": 12.757656972814932,
+        "mainWingLocalAlphaDeg": [
+          7.770153140596264,
+          12.172283475651568
+        ],
+        "mainWingLocalReynolds": [
+          119264.61695074676,
+          152000.71641277874
+        ],
+        "status": "balanced",
+        "airspeedMs": 7.718412093826614,
+        "elevatorDeg": -6.487523152893108,
+        "liftN": 24.82393708419329,
+        "liftMinusWeightN": -3.552713678800501e-15,
+        "pitchNm": -2.220446049250313e-15,
+        "maxSectionLiftResidual": 2.2670754162845697e-13
+      },
+      "bracket": [
+        {
+          "alphaDeg": 12.5,
+          "mainWingLocalAlphaDeg": [
+            7.633733493112814,
+            11.8861672688343
+          ],
+          "mainWingLocalReynolds": [
+            119432.55807694019,
+            152219.52503898714
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.721137457542074,
+          "elevatorDeg": -6.114396353636552,
+          "liftN": 24.823937084193307,
+          "liftMinusWeightN": 1.4210854715202004e-14,
+          "pitchNm": -3.3861802251067274e-15,
+          "maxSectionLiftResidual": 1.8629542353210127e-13
+        },
+        {
+          "alphaDeg": 13.0,
+          "mainWingLocalAlphaDeg": [
+            7.894840189760998,
+            12.461479778365558
+          ],
+          "mainWingLocalReynolds": [
+            119189.66340959935,
+            151901.26217873665
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.721359803870345,
+          "elevatorDeg": -6.8292842706068155,
+          "liftN": 24.82393708419329,
+          "liftMinusWeightN": -3.552713678800501e-15,
+          "pitchNm": 9.270362255620057e-15,
+          "maxSectionLiftResidual": 1.1524670107121437e-11
+        }
+      ]
+    },
+    {
+      "mesh": 8,
+      "rows": [
+        {
+          "alphaDeg": 7.0,
+          "mainWingLocalAlphaDeg": [
+            2.775891719733764,
+            6.529369747873147
+          ],
+          "mainWingLocalReynolds": [
+            138029.14864913712,
+            179843.43616869557
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.848042084824238,
+          "elevatorDeg": -1.3281967666715238,
+          "liftN": 24.82393708419855,
+          "liftMinusWeightN": 5.258016244624741e-12,
+          "pitchNm": 2.683742117426391e-12,
+          "maxSectionLiftResidual": 2.3651303138194635e-11
+        },
+        {
+          "alphaDeg": 7.25,
+          "mainWingLocalAlphaDeg": [
+            2.9064679186971176,
+            6.753209151486928
+          ],
+          "mainWingLocalReynolds": [
+            136613.50773375927,
+            178044.44369473457
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.762396056128386,
+          "elevatorDeg": -1.4952650763206428,
+          "liftN": 24.823937084193442,
+          "liftMinusWeightN": 1.4921397450962104e-13,
+          "pitchNm": 7.965850201685498e-14,
+          "maxSectionLiftResidual": 2.7859381468431366e-12
+        },
+        {
+          "alphaDeg": 7.5,
+          "mainWingLocalAlphaDeg": [
+            3.037647624696959,
+            6.976701041016227
+          ],
+          "mainWingLocalReynolds": [
+            135244.1516627882,
+            176304.46670230557
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.67978762806776,
+          "elevatorDeg": -1.6634954433733362,
+          "liftN": 24.823937084193435,
+          "liftMinusWeightN": 1.4210854715202004e-13,
+          "pitchNm": 7.116529587847253e-14,
+          "maxSectionLiftResidual": 3.187339281396362e-12
+        },
+        {
+          "alphaDeg": 7.75,
+          "mainWingLocalAlphaDeg": [
+            3.1700071188172387,
+            7.200141902816014
+          ],
+          "mainWingLocalReynolds": [
+            133914.8688546675,
+            174615.649636271
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.599819819543791,
+          "elevatorDeg": -1.8317753729883375,
+          "liftN": 24.823937084193414,
+          "liftMinusWeightN": 1.2079226507921703e-13,
+          "pitchNm": 6.211697822777751e-14,
+          "maxSectionLiftResidual": 4.032885136950881e-12
+        },
+        {
+          "alphaDeg": 8.0,
+          "mainWingLocalAlphaDeg": [
+            3.304413864762182,
+            7.424472937447831
+          ],
+          "mainWingLocalReynolds": [
+            132626.6382060798,
+            172979.39639810298
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.522558128778558,
+          "elevatorDeg": -1.9998373615407314,
+          "liftN": 24.82393708419341,
+          "liftMinusWeightN": 1.1723955140041653e-13,
+          "pitchNm": 6.128431095930864e-14,
+          "maxSectionLiftResidual": 5.66485747199863e-12
+        },
+        {
+          "alphaDeg": 8.25,
+          "mainWingLocalAlphaDeg": [
+            3.440385273065573,
+            7.6496360193384305
+          ],
+          "mainWingLocalReynolds": [
+            131381.96599804622,
+            171399.00312529635
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.4481632724229,
+          "elevatorDeg": -2.1685069695395884,
+          "liftN": 24.823937084193403,
+          "liftMinusWeightN": 1.1013412404281553e-13,
+          "pitchNm": 2.653433028854124e-14,
+          "maxSectionLiftResidual": 7.446765426522006e-12
+        },
+        {
+          "alphaDeg": 8.5,
+          "mainWingLocalAlphaDeg": [
+            3.5771686078369243,
+            7.875043244623669
+          ],
+          "mainWingLocalReynolds": [
+            130176.77566165477,
+            169869.0797921101
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.376372136750474,
+          "elevatorDeg": -2.3388469973279826,
+          "liftN": 24.823937084193435,
+          "liftMinusWeightN": 1.4210854715202004e-13,
+          "pitchNm": -1.0547118733938987e-15,
+          "maxSectionLiftResidual": 1.0192291455268787e-11
+        },
+        {
+          "alphaDeg": 8.75,
+          "mainWingLocalAlphaDeg": [
+            3.713737840054989,
+            8.101558708189899
+          ],
+          "mainWingLocalReynolds": [
+            129013.51210445947,
+            168392.56629333674
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.307340858074696,
+          "elevatorDeg": -2.5119724649436423,
+          "liftN": 24.823937084193393,
+          "liftMinusWeightN": 9.947598300641403e-14,
+          "pitchNm": -4.0245584642661925e-14,
+          "maxSectionLiftResidual": 1.3657186492821438e-11
+        },
+        {
+          "alphaDeg": 9.0,
+          "mainWingLocalAlphaDeg": [
+            3.849263823231425,
+            8.330305769014657
+          ],
+          "mainWingLocalReynolds": [
+            127896.34035986007,
+            166974.73106752697
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.24133785352666,
+          "elevatorDeg": -2.688429873480414,
+          "liftN": 24.823937084193375,
+          "liftMinusWeightN": 8.171241461241152e-14,
+          "pitchNm": -8.79296635503124e-14,
+          "maxSectionLiftResidual": 1.7870871449332526e-11
+        },
+        {
+          "alphaDeg": 9.25,
+          "mainWingLocalAlphaDeg": [
+            3.9837988813066545,
+            8.56448428215279
+          ],
+          "mainWingLocalReynolds": [
+            126841.07366766557,
+            165636.00447587972
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.17938673767098,
+          "elevatorDeg": -2.8685825499024418,
+          "liftN": 24.823937084193304,
+          "liftMinusWeightN": 1.0658141036401503e-14,
+          "pitchNm": -1.670330540548548e-13,
+          "maxSectionLiftResidual": 2.1917023751427678e-11
+        },
+        {
+          "alphaDeg": 9.5,
+          "mainWingLocalAlphaDeg": [
+            4.11701010991483,
+            8.802088447381522
+          ],
+          "mainWingLocalReynolds": [
+            125859.56182289319,
+            164391.31637583234
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.122257740287328,
+          "elevatorDeg": -3.056457862870922,
+          "liftN": 24.823937084193194,
+          "liftMinusWeightN": -9.947598300641403e-14,
+          "pitchNm": -1.9839685450051547e-13,
+          "maxSectionLiftResidual": 2.6200874803095076e-11
+        },
+        {
+          "alphaDeg": 9.75,
+          "mainWingLocalAlphaDeg": [
+            4.248921768966198,
+            9.03984542846905
+          ],
+          "mainWingLocalReynolds": [
+            124935.48402367624,
+            163219.4919498535
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.068903668043156,
+          "elevatorDeg": -3.2505473442662485,
+          "liftN": 24.82393708419303,
+          "liftMinusWeightN": -2.6290081223123707e-13,
+          "pitchNm": -2.1632695634821175e-13,
+          "maxSectionLiftResidual": 3.433658912754822e-11
+        },
+        {
+          "alphaDeg": 10.0,
+          "mainWingLocalAlphaDeg": [
+            4.379453568751686,
+            9.280033508269398
+          ],
+          "mainWingLocalReynolds": [
+            124065.5878366772,
+            162115.9538206074
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.01911971398384,
+          "elevatorDeg": -3.4495316179635345,
+          "liftN": 24.823937084193314,
+          "liftMinusWeightN": 2.1316282072803006e-14,
+          "pitchNm": 5.218048215738236e-15,
+          "maxSectionLiftResidual": 1.0199063815719e-12
+        },
+        {
+          "alphaDeg": 10.25,
+          "mainWingLocalAlphaDeg": [
+            4.508557957756665,
+            9.523730751383297
+          ],
+          "mainWingLocalReynolds": [
+            123255.25388792214,
+            161087.07492323633
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.973260040431193,
+          "elevatorDeg": -3.6569167958385185,
+          "liftN": 24.82393708419331,
+          "liftMinusWeightN": 1.7763568394002505e-14,
+          "pitchNm": 6.716849298982197e-15,
+          "maxSectionLiftResidual": 1.456945675215593e-12
+        },
+        {
+          "alphaDeg": 10.5,
+          "mainWingLocalAlphaDeg": [
+            4.635955210452721,
+            9.77214304679174
+          ],
+          "mainWingLocalReynolds": [
+            122509.59761360097,
+            160140.34262372964
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.931662507655036,
+          "elevatorDeg": -3.8725819257116436,
+          "liftN": 24.823937084193297,
+          "liftMinusWeightN": 3.552713678800501e-15,
+          "pitchNm": 7.827072323607354e-15,
+          "maxSectionLiftResidual": 2.1441182163073336e-12
+        },
+        {
+          "alphaDeg": 10.75,
+          "mainWingLocalAlphaDeg": [
+            4.761844011167398,
+            10.016219411744487
+          ],
+          "mainWingLocalReynolds": [
+            121813.8742034393,
+            159256.8013343604
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.893379625606,
+          "elevatorDeg": -4.099337859993805,
+          "liftN": 24.8239370841933,
+          "liftMinusWeightN": 7.105427357601002e-15,
+          "pitchNm": 7.993605777301127e-15,
+          "maxSectionLiftResidual": 2.555899936140804e-12
+        },
+        {
+          "alphaDeg": 11.0,
+          "mainWingLocalAlphaDeg": [
+            4.8866462606321335,
+            10.261066318850013
+          ],
+          "mainWingLocalReynolds": [
+            121148.209836594,
+            158410.63817112162
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.8571285125500365,
+          "elevatorDeg": -4.3293396003640545,
+          "liftN": 24.82393708419329,
+          "liftMinusWeightN": -3.552713678800501e-15,
+          "pitchNm": 3.164135620181696e-15,
+          "maxSectionLiftResidual": 3.804845327692874e-12
+        },
+        {
+          "alphaDeg": 11.25,
+          "mainWingLocalAlphaDeg": [
+            5.009594678793064,
+            10.515774557000896
+          ],
+          "mainWingLocalReynolds": [
+            120533.06912704035,
+            157628.41096101128
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.824240226960939,
+          "elevatorDeg": -4.561655722786673,
+          "liftN": 24.823937084193297,
+          "liftMinusWeightN": 3.552713678800501e-15,
+          "pitchNm": -8.326672684688674e-16,
+          "maxSectionLiftResidual": 5.06816810741384e-12
+        },
+        {
+          "alphaDeg": 11.5,
+          "mainWingLocalAlphaDeg": [
+            5.128777453447356,
+            10.790904385956068
+          ],
+          "mainWingLocalReynolds": [
+            120012.61806567763,
+            156966.82224420863
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.797590036998955,
+          "elevatorDeg": -4.804375619058695,
+          "liftN": 24.823937084193336,
+          "liftMinusWeightN": 4.263256414560601e-14,
+          "pitchNm": 2.980948821118545e-14,
+          "maxSectionLiftResidual": 9.987954907586527e-12
+        },
+        {
+          "alphaDeg": 11.75,
+          "mainWingLocalAlphaDeg": [
+            5.243694070952415,
+            11.079030879722112
+          ],
+          "mainWingLocalReynolds": [
+            119622.43307049894,
+            156472.28214400643
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.779508751399479,
+          "elevatorDeg": -5.069368228779625,
+          "liftN": 24.823937084193318,
+          "liftMinusWeightN": 2.4868995751603507e-14,
+          "pitchNm": 2.19824158875781e-14,
+          "maxSectionLiftResidual": 8.774647675124925e-12
+        },
+        {
+          "alphaDeg": 12.0,
+          "mainWingLocalAlphaDeg": [
+            5.355946662098589,
+            11.350292581024163
+          ],
+          "mainWingLocalReynolds": [
+            119306.46901620003,
+            156073.37951256422
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.7663712316434195,
+          "elevatorDeg": -5.365459836873756,
+          "liftN": 24.82393708419328,
+          "liftMinusWeightN": -1.4210854715202004e-14,
+          "pitchNm": 4.030109579389318e-14,
+          "maxSectionLiftResidual": 7.182809902417375e-12
+        },
+        {
+          "alphaDeg": 12.25,
+          "mainWingLocalAlphaDeg": [
+            5.466722833105052,
+            11.618234889918256
+          ],
+          "mainWingLocalReynolds": [
+            119036.92904855043,
+            155733.3144790057
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.756380602172256,
+          "elevatorDeg": -5.673040320911761,
+          "liftN": 24.823937084193304,
+          "liftMinusWeightN": 1.0658141036401503e-14,
+          "pitchNm": -3.913536161803677e-14,
+          "maxSectionLiftResidual": 8.188671962727767e-12
+        },
+        {
+          "alphaDeg": 12.5,
+          "mainWingLocalAlphaDeg": [
+            5.576475799289952,
+            11.88709831101687
+          ],
+          "mainWingLocalReynolds": [
+            118807.82646558991,
+            155444.64507502972
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.749155386643206,
+          "elevatorDeg": -5.98993480613397,
+          "liftN": 24.82393708419332,
+          "liftMinusWeightN": 2.842170943040401e-14,
+          "pitchNm": -1.141309269314661e-13,
+          "maxSectionLiftResidual": 4.047706614329627e-12
+        },
+        {
+          "alphaDeg": 12.75,
+          "mainWingLocalAlphaDeg": [
+            5.684765006157576,
+            12.169998500167296
+          ],
+          "mainWingLocalReynolds": [
+            118633.00004435236,
+            155225.64033116214
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.7456064257863115,
+          "elevatorDeg": -6.316962592210716,
+          "liftN": 24.8239370841933,
+          "liftMinusWeightN": 7.105427357601002e-15,
+          "pitchNm": 9.314771176605063e-14,
+          "maxSectionLiftResidual": 1.3122447573010732e-11
+        },
+        {
+          "alphaDeg": 13.0,
+          "mainWingLocalAlphaDeg": [
+            5.790612044193139,
+            12.467859462549782
+          ],
+          "mainWingLocalReynolds": [
+            118549.72395340582,
+            155124.4628514989
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.7481813139332,
+          "elevatorDeg": -6.66487138931303,
+          "liftN": 24.823937084193272,
+          "liftMinusWeightN": -2.1316282072803006e-14,
+          "pitchNm": -3.3306690738754696e-16,
+          "maxSectionLiftResidual": 6.161737786669619e-15
+        },
+        {
+          "alphaDeg": 13.25,
+          "mainWingLocalAlphaDeg": [
+            5.892588958160928,
+            12.751771687178291
+          ],
+          "mainWingLocalReynolds": [
+            118597.85274979609,
+            155193.01948258118
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.7595059518566005,
+          "elevatorDeg": -7.055479014264663,
+          "liftN": 24.823937084193275,
+          "liftMinusWeightN": -1.7763568394002505e-14,
+          "pitchNm": 3.530509218307998e-14,
+          "maxSectionLiftResidual": 1.5898393712632242e-13
+        },
+        {
+          "alphaDeg": 13.5,
+          "mainWingLocalAlphaDeg": [
+            5.948961850968331,
+            13.290715091172686
+          ],
+          "mainWingLocalReynolds": [
+            120307.80492664217,
+            157435.84492548168
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.879835925880021,
+          "elevatorDeg": -7.856162414623188,
+          "liftN": 24.823937084193815,
+          "liftMinusWeightN": 5.222489107836736e-13,
+          "pitchNm": -3.3698044354935064e-12,
+          "maxSectionLiftResidual": 8.610001600573014e-12
+        },
+        {
+          "alphaDeg": 13.75,
+          "mainWingLocalAlphaDeg": [
+            5.996658675118724,
+            14.136735067978208
+          ],
+          "mainWingLocalReynolds": [
+            122800.13754011119,
+            160700.52640977435
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.05190542926327,
+          "elevatorDeg": -8.770484612300672,
+          "liftN": 24.82393708419318,
+          "liftMinusWeightN": -1.1368683772161603e-13,
+          "pitchNm": 1.471600619140645e-13,
+          "maxSectionLiftResidual": 4.944622489233552e-11
+        },
+        {
+          "alphaDeg": 14.0,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 14.25,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 14.5,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 14.75,
+          "mainWingLocalAlphaDeg": [
+            6.396854125070462,
+            17.52291533584284
+          ],
+          "mainWingLocalReynolds": [
+            122967.10252565469,
+            160926.90838921833
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.099867501570632,
+          "elevatorDeg": -11.078609363433086,
+          "liftN": 24.82393708419335,
+          "liftMinusWeightN": 5.684341886080802e-14,
+          "pitchNm": 3.493316746983055e-13,
+          "maxSectionLiftResidual": 3.739897280752302e-12
+        },
+        {
+          "alphaDeg": 15.0,
+          "mainWingLocalAlphaDeg": [
+            6.494298819279578,
+            18.308845543488985
+          ],
+          "mainWingLocalReynolds": [
+            122813.65386427194,
+            160719.25923187283
+          ],
+          "status": "balanced",
+          "airspeedMs": 8.099420585821656,
+          "elevatorDeg": -11.427788355382436,
+          "liftN": 24.82393708419339,
+          "liftMinusWeightN": 9.592326932761353e-14,
+          "pitchNm": 6.765699112065704e-13,
+          "maxSectionLiftResidual": 7.353673225907187e-12
+        },
+        {
+          "alphaDeg": 15.25,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 15.5,
+          "status": "trim-did-not-converge"
+        },
+        {
+          "alphaDeg": 15.75,
+          "mainWingLocalAlphaDeg": [
+            6.453665389482751,
+            23.60432706820265
+          ],
+          "mainWingLocalReynolds": [
+            124296.91056729075,
+            162442.59038710335
+          ],
+          "status": "outside-measured-section-grid"
+        },
+        {
+          "alphaDeg": 16.0,
+          "mainWingLocalAlphaDeg": [
+            6.762919962840257,
+            20.544322486475664
+          ],
+          "mainWingLocalReynolds": [
+            124338.3844364433,
+            162542.92645763032
+          ],
+          "status": "outside-measured-section-grid"
+        }
+      ],
+      "continuousSamples": 28,
+      "boundaryStatus": "interior-speed-minimum",
+      "boundary": {
+        "alphaDeg": 12.779134883020529,
+        "mainWingLocalAlphaDeg": [
+          5.697255731219087,
+          12.204570734678981
+        ],
+        "mainWingLocalReynolds": [
+          118617.98143769822,
+          155207.01470074416
+        ],
+        "status": "balanced",
+        "airspeedMs": 7.745551689312007,
+        "elevatorDeg": -6.355464598853982,
+        "liftN": 24.823937084193293,
+        "liftMinusWeightN": 0.0,
+        "pitchNm": -1.5931700403370996e-14,
+        "maxSectionLiftResidual": 9.64783808399261e-13
+      },
+      "bracket": [
+        {
+          "alphaDeg": 12.5,
+          "mainWingLocalAlphaDeg": [
+            5.576475799289952,
+            11.88709831101687
+          ],
+          "mainWingLocalReynolds": [
+            118807.82646558991,
+            155444.64507502972
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.749155386643206,
+          "elevatorDeg": -5.98993480613397,
+          "liftN": 24.82393708419332,
+          "liftMinusWeightN": 2.842170943040401e-14,
+          "pitchNm": -1.141309269314661e-13,
+          "maxSectionLiftResidual": 4.047706614329627e-12
+        },
+        {
+          "alphaDeg": 13.0,
+          "mainWingLocalAlphaDeg": [
+            5.790612044193139,
+            12.467859462549782
+          ],
+          "mainWingLocalReynolds": [
+            118549.72395340582,
+            155124.4628514989
+          ],
+          "status": "balanced",
+          "airspeedMs": 7.7481813139332,
+          "elevatorDeg": -6.66487138931303,
+          "liftN": 24.823937084193272,
+          "liftMinusWeightN": -2.1316282072803006e-14,
+          "pitchNm": -3.3306690738754696e-16,
+          "maxSectionLiftResidual": 6.161737786669619e-15
+        }
+      ]
+    }
+  ]
+}

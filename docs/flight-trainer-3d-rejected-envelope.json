@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "stage": "1C",
+  "adapter": "trainer-3d-adapter-1",
+  "modelId": "trainer-3d-v1",
+  "limits": {
+    "reynolds": [
+      100000,
+      800000
+    ],
+    "alphaDeg": [
+      -4,
+      10
+    ],
+    "elevatorDeg": [
+      -15,
+      15
+    ],
+    "betaDeg": [
+      -5,
+      5
+    ],
+    "aileronDeg": [
+      -8,
+      8
+    ],
+    "rudderDeg": [
+      -8,
+      8
+    ],
+    "pHat": [
+      -0.03,
+      0.03
+    ],
+    "qHat": [
+      -0.02,
+      0.02
+    ],
+    "rHat": [
+      -0.03,
+      0.03
+    ],
+    "airspeedMs": [
+      8,
+      30
+    ]
+  },
+  "directReferencePoints": 210,
+  "failedPoints": 102,
+  "passes": false,
+  "worstByField": {
+    "CX_body": {
+      "absoluteError": 0.00860892986294946,
+      "caseId": "mixed-050",
+      "input": {
+        "reynolds": 222455.2050152021,
+        "alphaDeg": 7.900478455036957,
+        "elevatorDeg": 9.694274887235828,
+        "betaDeg": 1.529859380547995,
+        "aileronDeg": -7.869200401465557,
+        "rudderDeg": 0.5876947321657671,
+        "pHat": -0.013803983812873087,
+        "qHat": 0.00578489079974584,
+        "rHat": 0.009505172814305539
+      },
+      "limit": 0.004
+    },
+    "CY_body": {
+      "absoluteError": 0.014908509385702547,
+      "caseId": "combined-edge-0",
+      "input": {
+        "reynolds": 180000,
+        "alphaDeg": 7.3,
+        "elevatorDeg": -9.1,
+        "betaDeg": -5,
+        "aileronDeg": -8,
+        "rudderDeg": -8,
+        "pHat": 0.03,
+        "qHat": -0.02,
+        "rHat": 0.03
+      },
+      "limit": 0.008
+    },
+    "CZ_body": {
+      "absoluteError": 0.033902665930895415,
+      "caseId": "mixed-050",
+      "input": {
+        "reynolds": 222455.2050152021,
+        "alphaDeg": 7.900478455036957,
+        "elevatorDeg": 9.694274887235828,
+        "betaDeg": 1.529859380547995,
+        "aileronDeg": -7.869200401465557,
+        "rudderDeg": 0.5876947321657671,
+        "pHat": -0.013803983812873087,
+        "qHat": 0.00578489079974584,
+        "rHat": 0.009505172814305539
+      },
+      "limit": 0.035
+    },
+    "Cl_body": {
+      "absoluteError": 0.01131910712090365,
+      "caseId": "mixed-074",
+      "input": {
+        "reynolds": 117828.97399362593,
+        "alphaDeg": -1.4612294782946291,
+        "elevatorDeg": 7.814118086940553,
+        "betaDeg": 1.252326103645304,
+        "aileronDeg": 5.837706503126158,
+        "rudderDeg": -4.706917383699194,
+        "pHat": 0.024301036826670917,
+        "qHat": -0.006004270096711405,
+        "rHat": 0.024212140675370704
+      },
+      "limit": 0.004
+    },
+    "Cm_body": {
+      "absoluteError": 0.09436662346156766,
+      "caseId": "mixed-050",
+      "input": {
+        "reynolds": 222455.2050152021,
+        "alphaDeg": 7.900478455036957,
+        "elevatorDeg": 9.694274887235828,
+        "betaDeg": 1.529859380547995,
+        "aileronDeg": -7.869200401465557,
+        "rudderDeg": 0.5876947321657671,
+        "pHat": -0.013803983812873087,
+        "qHat": 0.00578489079974584,
+        "rHat": 0.009505172814305539
+      },
+      "limit": 0.008
+    },
+    "Cn_body": {
+      "absoluteError": 0.008878874341853464,
+      "caseId": "combined-edge-0",
+      "input": {
+        "reynolds": 180000,
+        "alphaDeg": 7.3,
+        "elevatorDeg": -9.1,
+        "betaDeg": -5,
+        "aileronDeg": -8,
+        "rudderDeg": -8,
+        "pHat": 0.03,
+        "qHat": -0.02,
+        "rHat": 0.03
+      },
+      "limit": 0.004
+    }
+  },
+  "provenance": {
+    "aerosandboxVersion": "4.2.10",
+    "neuralfoilVersion": "0.3.3",
+    "sourceSha256": {
+      "simulation/trainer_3d_model.py": "d2aa7ac80c355e105367cb24c4b4ceaf252492640e4722ccf50a1ade9a3a5201",
+      "simulation/generate_trainer_3d.py": "e973925db9ad818c4b57f2b743f81d723b719b9031e95de23a5bf10b23b6f4ae",
+      "simulation/aircraft_model.py": "8a9afff8f00272f46a93fdd954d4eee55199c1959a5471cb18e4fcda80439ad4"
+    },
+    "repository": "https://github.com/peterdsharpe/AeroSandbox",
+    "method": "AeroBuildup body-axis forces/moments; full quadratic perturbations; log(Re)/alpha/elevator interpolation"
+  },
+  "sourceSha256": {
+    "simulation/runtime/trainer-3d.js": "346fa3305bdaa784567c77556bfebebb64e0c7de4b8d26e7a79acf6ffe95bf0b",
+    "simulation/data/trainer-3d-v1.json": "e5f2ecbc231a7c8431b06225e17bec7a93e7d41cf4747368eaa5563ee0c6f5c1",
+    "tests/fixtures/trainer-3d-reference-v1.json": "b8e669e37a316a744cd7bacd4e2d40a6aad36ba31386efbb882b70b422c60b57"
+  },
+  "scope": "Numerical surrogate comparison with direct AeroSandbox, not measured aircraft validation. Full test suite covers mass, signs, scaling, motion and regression."
+}

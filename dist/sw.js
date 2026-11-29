@@ -1,5 +1,5 @@
-const CACHE = 'aerolab-v24';
-const SHELL = ['./', './index.html', './styles.css', './console.css', './wing-comparison.css', './hybrid-coach.css?v=2', './app.js?v=0.1.7', './physics.js', './firebase-client.js?v=0.1.1', './firebase-client.js?v=0.1.3', './firebase-client.js?v=0.1.4', './firebase-config.js', './icon.svg', './manifest.webmanifest', './airfoils.html', './airfoils.css?v=2', './airfoils.js?v=4', './airfoil-data.js', './airfoil-experiments.js', './airfoil-experiments.js?v=3'];
+const CACHE = 'aerolab-v25';
+const SHELL = ['./', './index.html', './styles.css', './console.css', './wing-comparison.css', './hybrid-coach.css?v=3', './app.js?v=0.1.8', './physics.js', './firebase-client.js?v=0.1.1', './firebase-client.js?v=0.1.3', './firebase-client.js?v=0.1.4', './firebase-config.js', './icon.svg', './manifest.webmanifest', './airfoils.html', './airfoils.css?v=2', './airfoils.js?v=4', './airfoil-data.js', './airfoil-experiments.js', './airfoil-experiments.js?v=3'];
 SHELL.push('./flight-3d.js', './flight.html', './flight.css', './flight.js', './flight-physics.js', './flight-designs.js', './flight-design-worker.js');
 SHELL.push('./coach-navigation.js?v=3', './coach-navigation.css?v=3');
 SHELL.push('./flight-design-lab.html', './trainer-view/flight-view.css', './trainer-view/flight-view.js',

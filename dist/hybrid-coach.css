@@ -19,7 +19,23 @@
 .coach-reading > div { flex: 1 1 15rem; }
 .hybrid-coach .coach-kind { color: var(--mint); font: 11px var(--mono); }
 .hybrid-coach #coach-text { color: var(--ink); margin: 6px 0 0; min-height: 0; font-size: 13px; line-height: 1.5; }
-.coach-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+.coach-question { display: grid; gap: 8px; margin-top: 12px; }
+.coach-question label { font-weight: 600; }
+.coach-question label span { font-weight: 400; color: var(--muted); }
+.coach-question textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  resize: vertical;
+}
+.coach-question textarea::placeholder { color: var(--muted); }
+.coach-question textarea:focus-visible { outline: 2px solid var(--green); }
+.coach-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .hybrid-coach .coach-fallback { margin: 12px 0 6px; align-items: flex-start; }
 .hybrid-coach .coach-fallback input { accent-color: var(--green); flex: none; }
 .hybrid-coach .coach-status { font: 11px/1.6 var(--mono); color: var(--muted); margin: 0; min-height: 1.7em; overflow-wrap: anywhere; }

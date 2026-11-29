@@ -13,6 +13,8 @@
   <link rel="stylesheet" href="./wing-comparison.css">
   <link rel="stylesheet" href="./hybrid-coach.css?v=2">
   <script type="module" src="./app.js?v=0.1.7"></script>
+  <link rel="stylesheet" href="./coach-navigation.css">
+  <script type="module" src="./coach-navigation.js"></script>
 </head>
 <body class="wing-lab">
   <a class="skip-link" href="#main">Skip to lab</a>
@@ -47,7 +49,7 @@
           <section class="tunnel" aria-label="Schematic airflow visualization"><div class="tunnel-top"><div><span class="live-dot"></span><span id="tunnel-state">FLOW VISUALIZATION</span></div><button id="pause" aria-label="Pause airflow animation">Ⅱ <span>Pause</span></button></div><canvas id="flow" aria-label="Schematic airflow around the selected wing section, with lift and drag direction arrows"></canvas><div class="tunnel-bottom"><span id="section-label">2412-INSPIRED SECTION</span><span>Schematic flow · not CFD</span></div><div class="tunnel-scale"><span id="tunnel-speed">30</span><small>m/s →</small></div></section>
           <div id="range-warning" class="warning" role="status" hidden>Outside the −6° to 10° working range. Results are extrapolated; stall is not modeled.</div>
           <section class="metrics" aria-label="Calculated performance"><article><span class="metric-label"><i class="mint"></i>Lift</span><div><strong id="lift">—</strong><span>N</span></div><small id="delta-lift">Upward force</small></article><article><span class="metric-label"><i class="orange"></i>Drag</span><div><strong id="drag">—</strong><span>N</span></div><small id="delta-drag">Resistance to motion</small></article><article><span class="metric-label">Wing L/D · estimate</span><div><strong id="ratio">—</strong><span>: 1</span></div><small id="delta-ratio">Includes induced drag</small></article><article><span class="metric-label">Lift coefficient</span><div><strong id="cl">—</strong><span>C<sub>L</sub></span></div><small id="delta-cl">Dimensionless</small></article></section>
-          <section class="coach panel hybrid-coach" id="wing-coach" aria-labelledby="coach-title">
+          <section class="coach panel hybrid-coach" id="wing-coach" aria-labelledby="coach-title" tabindex="-1">
             <div class="panel-heading"><h2 id="coach-title">Hybrid AI coach</h2><span id="coach-mode" class="badge">On-device only</span></div>
             <div class="coach-reading"><div><span class="coach-kind">Live simulation insight</span><p id="coach-text"></p></div><button type="button" class="text-button" id="challenge">Try doubling speed</button></div>
             <div class="coach-controls">

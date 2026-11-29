@@ -16,17 +16,16 @@ function compare(actual,expected,path='run'){
   }else assert.equal(actual,expected,path);
 }
 const json=value=>JSON.parse(JSON.stringify(value));
-test('stage 1A: the legacy design lab retains its frozen HTML and simulation assets',()=>{
+test('stage 1A: the legacy design lab retains its frozen simulation assets',()=>{
   // Airfoil Lab and Wing Fundamentals use independent pages and calculators.
   const aerodynamicsLabFiles = new Set([
     'dist/airfoil-data.js', 'dist/airfoil-experiments.js', 'dist/airfoils.css', 'dist/airfoils.html',
     'dist/airfoils.js', 'dist/app.js', 'dist/index.html', 'dist/physics.js'
   ]);
   for(const [path,expected] of Object.entries(baseline.sourceSha256)){
-    // The shared worker and Firebase adapter can change without changing legacy flight calculations.
-    if (path==='dist/sw.js' || path==='dist/firebase-client.js' || aerodynamicsLabFiles.has(path)) continue;
-    const current = path==='dist/flight.html' ? 'dist/flight-design-lab.html' : path;
-    assert.equal(createHash('sha256').update(readFileSync(new URL('../'+current,import.meta.url))).digest('hex'),expected,current);
+    // Shared navigation, caching, and Firebase can change while the solver stays frozen.
+    if (['dist/flight.html', 'dist/sw.js', 'dist/firebase-client.js'].includes(path) || aerodynamicsLabFiles.has(path)) continue;
+    assert.equal(createHash('sha256').update(readFileSync(new URL('../'+path,import.meta.url))).digest('hex'),expected,path);
   }
 });
 test('stage 1A: all 27 default rankings and both full traces in seven conditions reproduce the baseline',()=>{

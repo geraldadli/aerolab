@@ -13,7 +13,7 @@ export async function deviceAvailability() {
   try { return await model.availability(deviceOptions); } catch { return 'unavailable'; }
 }
 export function isDevicePrepared() { return services?.prepared === true; }
-export async function connectFirebase(config, { siteKey = '', debug = false } = {}) {
+export async function connectFirebase(config, { siteKey = '', debug = false, responseSchema } = {}) {
   if (!config || typeof config !== 'object' || !config.apiKey || !config.projectId || !config.appId) throw new Error('Provide a Firebase web config with apiKey, projectId, and appId.');
   if (config.private_key || config.type === 'service_account') throw new Error('Use the public web app configuration, never a service-account key.');
   const localhost = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
@@ -34,9 +34,16 @@ export async function connectFirebase(config, { siteKey = '', debug = false } = 
     appCheck = appCheckSDK.initializeAppCheck(app, { provider: new appCheckSDK.ReCaptchaEnterpriseProvider(siteKey || 'localhost-debug'), isTokenAutoRefreshEnabled: true });
   }
   const ai = aiSDK.getAI(app, { backend: new aiSDK.GoogleAIBackend() });
+  const generationConfig = { maxOutputTokens: 700, temperature: 0.3 };
+  const onDeviceParams = { createOptions: deviceOptions };
+  if (responseSchema) {
+    generationConfig.responseMimeType = 'application/json';
+    generationConfig.responseSchema = responseSchema;
+    onDeviceParams.promptOptions = { responseConstraint: responseSchema };
+  }
   const options = mode => ({ mode,
-    inCloudParams: { model: 'gemini-3.5-flash-lite', generationConfig: { maxOutputTokens: 700, temperature: 0.3 } },
-    onDeviceParams: { createOptions: deviceOptions }
+    inCloudParams: { model: 'gemini-3.5-flash-lite', generationConfig },
+    onDeviceParams
   });
   services = { app, aiSDK, getAppCheckToken: () => appCheckSDK.getToken(appCheck),
     local: aiSDK.getGenerativeModel(ai, options(aiSDK.InferenceMode.ONLY_ON_DEVICE)),
@@ -81,7 +88,7 @@ export async function askCoach(prompt, { compare = false, short = false, onText,
     contents: [{ role: 'user', parts: [{ text: prompt }] }],
     generationConfig: { maxOutputTokens: 128 }
   } : prompt;
-  onStatus?.('Waiting for the first words…');
+  onStatus?.(onText ? 'Waiting for the first words…' : 'Writing an explanation…');
   const start = performance.now();
   let response;
   if (onText) {

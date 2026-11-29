@@ -34,6 +34,7 @@ test('measurement overlay preserves separate runs and excludes the down sweep',(
 test('AI output cannot invent GUI actions or choose arbitrary selectors',()=>{
  const answer=parseCoachAnswer('{"summary":"Check the angle","focus":"body","reason":"One change"}','angle');
  assert.equal(answer.focus,'angle');assert.equal(answer.summary,'Check the angle');
+ assert.equal(parseCoachAnswer('{"summary":"Review the result","focus":"constructor"}','evidence').focus,'evidence');
  assert.equal(parseCoachAnswer('A plain response','flow').focus,'flow');
  assert.equal(parseCoachAnswer('```json\n{"summary":"Look at moment","focus":"moment"}\n```','flow').focus,'moment');
  const prompt=coachPrompt(DEFAULT_EXPERIMENT,fixtures,makeGuidance(DEFAULT_EXPERIMENT,fixtures),'beginner',{});

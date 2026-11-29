@@ -33,7 +33,7 @@ Run `npm test` for the numerical, replay, and data-handling tests. Run `npm run 
 2. Leave cloud fallback off and select **Explain these results**. A successful local answer is labelled **On-device AI**.
 3. In a browser where the local model is unavailable, enable **Allow cloud fallback** and run the same explanation. A successful cloud answer is labelled **Cloud AI**. The coach displays first-text and completion times.
 
-[The Firebase adapter](dist/firebase-client.js) imports Firebase AI Logic at runtime, prepares Chrome's on-device model, and streams the response. The Wing Fundamentals coach uses `ONLY_ON_DEVICE` with cloud consent off and `PREFER_ON_DEVICE` with consent on. Cloud access uses Firebase App Check. The wing solver supplies the numbers and the calculation stays visible while AI responds. Airfoil Lab and the Design & weather lab use explicitly selected cloud coaching.
+[The Firebase adapter](dist/firebase-client.js) imports Firebase AI Logic at runtime, prepares Chrome's on-device model, and streams the response. The Wing Fundamentals coach uses `ONLY_ON_DEVICE` with cloud consent off and `PREFER_ON_DEVICE` with consent on. Cloud access uses Firebase App Check. The wing solver supplies the numbers and the calculation stays visible while AI responds. Airfoil Lab uses the same on-device-first flow with opt-in cloud fallback. A structured response identifies which airfoil control or metric to highlight. The Design & weather lab uses cloud coaching after consent.
 
 The published site has passed on-device and public cloud fallback checks in Chrome. Firebase Hosting serves the app. Firebase Authentication and Firestore support optional notebook sync, with [rules](firestore.rules) that scope notebooks to their owners.
 

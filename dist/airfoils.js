@@ -1,12 +1,14 @@
 import { compareAirfoils, airfoilCurve, cloudJSON } from './airfoil-data.js';
-import { AIRFOIL_NAMES, DEFAULT_EXPERIMENT, FOCUS_TARGETS, conditions, sectionLoads, validateDataset, makeGuidance, experimentChange, nearestMeasurement, coachPrompt, parseCoachAnswer } from './airfoil-experiments.js';
-import { connectFirebase, isConnected, setCloudAllowed, askCoach } from './firebase-client.js?v=0.1.1';
+import { AIRFOIL_NAMES, DEFAULT_EXPERIMENT, FOCUS_TARGETS, AIRFOIL_COACH_SCHEMA, conditions, sectionLoads, validateDataset, makeGuidance, experimentChange, nearestMeasurement, coachPrompt, parseCoachAnswer } from './airfoil-experiments.js?v=2';
+import { connectFirebase, isConnected, setCloudAllowed, askCoach, deviceAvailability, prepareLocal, isDevicePrepared } from './firebase-client.js?v=0.1.4';
 import { FIREBASE_CONFIG, APP_CHECK_SITE_KEY } from './firebase-config.js';
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const COLORS={e387:'#82bcff',sd7037:'#ffb26c',clarky:'#83e9ac'};
 let dataset=null, validation=null, measured=null, measurementPromise=null;
 let state={...DEFAULT_EXPERIMENT}, results=[], level='beginner', baseline=null, guidance=null, revision=0, busy=false, aiFocus='comparison';
+let device = 'checking', preparing = false, coachMessage = '';
+const cloudConsent = $('#cloud-coach-consent');
 const fmt=(n,d=1)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 async function loadData() {
@@ -29,7 +31,7 @@ async function loadData() {
 function change(patch) {
   state={...state,...patch}; revision++;
   $('#ai-answer').hidden=true;
-  $('#ai-status').textContent=busy?'Conditions changed. The pending answer will not be applied.':$('#cloud-coach-consent').checked?'Ready for an explanation of these conditions.':'Choose cloud coaching to enable the AI explanation.';
+  coachMessage = busy ? 'Conditions changed. Request a new explanation for these results.' : '';
   render();
 }
 for(const [key,id,min,max] of [['alphaDeg','alpha',-8,16],['speed','speed',1,80],['chord','chord',.05,1]]) {
@@ -75,7 +77,7 @@ function render() {
   $('#send-wing').href=`./?airfoil=${encodeURIComponent(state.airfoilId)}`;
   $('#send-wing').textContent=`Use ${AIRFOIL_NAMES[state.airfoilId]} in Wing Fundamentals →`;
   $('#angle-feedback').textContent=state.alphaDeg < -6 || state.alphaDeg > 10?'Outside the suggested demo range. Inspect the model limits.':'';
-  if(!dataset)return;
+  if(!dataset){paintCoach();return;}
   try {results=compareAirfoils(dataset,{alphaDeg:state.alphaDeg,reynolds:flow.reynolds});$('#unsupported').hidden=true;}
   catch(error){results=[];$('#unsupported').hidden=false;$('#unsupported').textContent='This flow condition is outside the supplied data. Adjust speed or chord, or load the notebook reference. No extrapolated coefficients are shown.';}
   guidance=makeGuidance(state,results,level);$('#guidance').classList.toggle('attention',guidance.severity==='attention');
@@ -83,7 +85,7 @@ function render() {
   $('#guidance-title').textContent=guidance.title;$('#guidance-body').textContent=guidance.body;
   $('#next-title').textContent=guidance.experiment.title;$('#next-body').textContent=guidance.experiment.body;
   $('#apply-experiment').disabled=false;$('#pin-condition').disabled=!results.length;
-  $('#ask-airfoil-coach').disabled=busy||!results.length||!$('#cloud-coach-consent').checked;
+  paintCoach();
   renderScene(flow);renderCards(flow);renderPlot();renderBaseline();renderEvidence();
 }
 function geometryPath(foil,scale=100,offsetX=0,offsetY=0) {
@@ -141,28 +143,94 @@ function renderEvidence() {
   if(!m){$('#evidence-values').textContent='Comparison metrics unavailable.';return;}
   $('#evidence-values').innerHTML=`<div class="evidence-stats"><span>Lift coefficient MAE · ${Number(m.lift_cl.n)} points<strong>${fmt(m.lift_cl.mae,5)}</strong></span><span>Drag coefficient MAE · ${Number(m.drag_cd.n)} points<strong>${fmt(m.drag_cd.mae,5)}</strong></span><span>Moment coefficient MAE · ${Number(m.lift_cm.n)} points<strong>${fmt(m.lift_cm.mae,5)}</strong></span></div>`;
 }
-$('#cloud-coach-consent').addEventListener('change',()=>{
-  setCloudAllowed($('#cloud-coach-consent').checked);revision++;$('#ai-answer').hidden=true;
-  $('#ai-status').textContent=$('#cloud-coach-consent').checked?'Ready. AI uses the displayed results and selected explanation level.':'Cloud AI is off. Live calculated guidance remains available.';
-  $('#ask-airfoil-coach').disabled=busy||!results.length||!$('#cloud-coach-consent').checked;
+function paintCoach() {
+  const prepared = isDevicePrepared();
+  const availability = prepared ? 'On-device ready' : device === 'checking' ? 'Checking on-device AI…'
+    : device === 'available' ? 'On-device AI available' : device === 'unavailable' ? 'Device model unavailable' : 'On-device setup available';
+  $('#ai-status').textContent = coachMessage || (cloudConsent.checked
+    ? `${availability} · Cloud fallback allowed.`
+    : device === 'unavailable' ? 'Local AI is unavailable here. Allow cloud fallback to get an AI explanation.' : availability);
+  $('#airfoil-ai-mode').textContent = cloudConsent.checked ? 'Local AI + cloud fallback' : 'On-device only';
+  const canAsk = prepared || device === 'available' || cloudConsent.checked;
+  $('#ask-airfoil-coach').disabled = busy || preparing || !results.length || !canAsk;
+  $('#prepare-airfoil-coach').hidden = device === 'unavailable' || prepared;
+  $('#prepare-airfoil-coach').disabled = busy || preparing || device === 'checking';
+}
+
+function setCoachStatus(message) {
+  coachMessage = message;
+  paintCoach();
+}
+
+async function connectAirfoilCoach() {
+  if (isConnected()) return;
+  await connectFirebase(FIREBASE_CONFIG, { siteKey: APP_CHECK_SITE_KEY, responseSchema: AIRFOIL_COACH_SCHEMA });
+}
+
+cloudConsent.addEventListener('change', () => {
+  setCloudAllowed(cloudConsent.checked);
+  revision++;
+  $('#ai-answer').hidden = true;
+  setCoachStatus(busy ? 'AI settings changed. Request a new explanation when ready.' : '');
 });
-$('#ask-airfoil-coach').addEventListener('click',async()=>{
-  if(busy||!results.length||!$('#cloud-coach-consent').checked)return;
-  const captured=revision,prompt=coachPrompt({...state},results,guidance,level,validation?.aggregate?.[state.airfoilId]),fallback=guidance.focus;
-  busy=true;$('#ask-airfoil-coach').disabled=true;$('#ai-status').textContent='Connecting to the cloud coach…';$('#ai-answer').hidden=true;
-  try{
-    if(!isConnected())await connectFirebase(FIREBASE_CONFIG,{siteKey:APP_CHECK_SITE_KEY});
-    if(captured!==revision||!$('#cloud-coach-consent').checked){$('#ai-status').textContent='Conditions or consent changed. Request an explanation when ready.';return;}
-    setCloudAllowed(true);$('#ai-status').textContent='The coach is reading this experiment…';
-    const response=await askCoach(prompt,{compare:true});
-    if(captured!==revision||!$('#cloud-coach-consent').checked){$('#ai-status').textContent='That answer was for earlier conditions. Request a new explanation for the current experiment.';return;}
-    const answer=parseCoachAnswer(response.text,fallback);aiFocus=answer.focus;
-    $('#ai-summary').textContent=answer.summary;$('#ai-reason').textContent=answer.reason;
-    $('#ai-source').textContent=response.source==='IN_CLOUD'?'CLOUD AI · GOOGLE':response.source==='ON_DEVICE'?'ON-DEVICE AI':'AI · SOURCE UNREPORTED';
-    $('#ai-answer').hidden=false;$('#ai-status').textContent=`${level==='technical'?'Technical':'Plain-language'} explanation · ${(response.duration/1000).toFixed(1)} seconds. The coach explains; the numerical model supplies the results.`;
-  }catch(error){$('#ai-status').textContent=`The AI explanation could not finish. Live guidance still works. ${String(error.message).slice(0,220)}`;}
-  finally{busy=false;$('#ask-airfoil-coach').disabled=!results.length||!$('#cloud-coach-consent').checked;}
+$('#prepare-airfoil-coach').addEventListener('click', async () => {
+  if (preparing || busy) return;
+  preparing = true;
+  setCoachStatus('Connecting to Firebase…');
+  try {
+    await connectAirfoilCoach();
+    if (device !== 'available' && navigator.userActivation && !navigator.userActivation.isActive) {
+      setCoachStatus('Select Prepare on-device again to start the Chrome download.');
+      return;
+    }
+    setCoachStatus('Preparing the on-device model…');
+    await prepareLocal(progress => setCoachStatus(`Downloading the on-device model · ${Math.round(progress * 100)}%`));
+    device = 'available';
+    setCoachStatus('On-device model ready. Choose Explain this experiment with AI.');
+  } catch (error) {
+    setCoachStatus(String(error.message).slice(0, 220));
+  } finally {
+    preparing = false;
+    paintCoach();
+  }
 });
+$('#ask-airfoil-coach').addEventListener('click', async () => {
+  if ($('#ask-airfoil-coach').disabled) return;
+  const captured = revision;
+  const current = () => captured === revision;
+  const prompt = coachPrompt({ ...state }, results, guidance, level, validation?.aggregate?.[state.airfoilId]);
+  const fallback = guidance.focus;
+  busy = true;
+  $('#ai-answer').hidden = true;
+  setCoachStatus('Connecting to Firebase…');
+  try {
+    await connectAirfoilCoach();
+    if (!current()) return;
+    if (device === 'available' && !isDevicePrepared()) {
+      setCoachStatus('Starting on-device AI…');
+      try { await prepareLocal(); } catch (error) { if (!cloudConsent.checked) throw error; }
+    }
+    if (!current()) return;
+    const response = await askCoach(prompt, { onStatus: message => { if (current()) setCoachStatus(message); } });
+    if (!current()) return;
+    const answer = parseCoachAnswer(response.text, fallback);
+    aiFocus = answer.focus;
+    $('#ai-summary').textContent = answer.summary;
+    $('#ai-reason').textContent = answer.reason;
+    $('#ai-source').textContent = response.source === 'IN_CLOUD' ? 'Cloud AI'
+      : response.source === 'ON_DEVICE' ? 'On-device AI' : 'AI · source unreported';
+    $('#ai-answer').hidden = false;
+    setCoachStatus(`${level === 'technical' ? 'Technical' : 'Plain-language'} explanation · ${(response.duration / 1000).toFixed(1)} s`);
+  } catch (error) {
+    if (current()) setCoachStatus(`AI could not finish. Live guidance is available. ${String(error.message).slice(0, 220)}`);
+  } finally {
+    busy = false;
+    paintCoach();
+  }
+});
+cloudConsent.checked = false;
+setCloudAllowed(false);
+deviceAvailability().then(available => { device = available; paintCoach(); });
 window.addEventListener('offline',()=>{$('#dataset-status').textContent='Offline · only this visit’s in-memory results remain available; cloud AI and new data requests need internet.';});
 window.addEventListener('online',()=>{if(!dataset)loadData();else $('#dataset-status').textContent='Cloud connection restored · Kaggle results available in this visit.';});
 loadData();

@@ -1,7 +1,7 @@
-const CACHE = 'aerolab-v21';
+const CACHE = 'aerolab-v22';
 const SHELL = ['./', './index.html', './styles.css', './console.css', './wing-comparison.css', './hybrid-coach.css?v=2', './app.js?v=0.1.7', './physics.js', './firebase-client.js?v=0.1.1', './firebase-client.js?v=0.1.3', './firebase-config.js', './icon.svg', './manifest.webmanifest', './airfoils.html', './airfoils.css', './airfoils.js?v=2', './airfoil-data.js', './airfoil-experiments.js'];
 SHELL.push('./flight-3d.js', './flight.html', './flight.css', './flight.js', './flight-physics.js', './flight-designs.js', './flight-design-worker.js');
-SHELL.push('./coach-navigation.js?v=2', './coach-navigation.css?v=2');
+SHELL.push('./coach-navigation.js?v=3', './coach-navigation.css?v=3');
 SHELL.push('./flight-design-lab.html', './trainer-view/flight-view.css', './trainer-view/flight-view.js',
   './trainer-view/scene.js', './trainer-view/preview/replay-model.js', './trainer-view/runtime/rigid-body.js',
   './trainer-view/calm.json', './trainer-view/from-left.json', './trainer-view/from-right.json');

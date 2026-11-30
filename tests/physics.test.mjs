@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DEFAULTS, PROFILES, normalizeState, atmosphere, calculate, sectionPoints, sanitizeRun, runsCSV, fitAirfoilWingState, compareWingAirfoils, TRAINER_WING_COMPARISON } from '../dist/physics.js';
+import { wingDragExperiments, selectedWingDragExperiment, wingDragExperimentText } from '../dist/wing-experiments.js';
 const near = (actual, expected, tolerance = 1e-8) => assert.ok(Math.abs(actual - expected) < tolerance, `${actual} should be near ${expected}`);
 test('standard sea-level air is about 1.225 kg/m³ and gets thinner at altitude', () => {
   near(atmosphere(0).density, 1.225, 0.001); assert.ok(atmosphere(6000).density < atmosphere(0).density);
@@ -57,6 +58,31 @@ const testPolars = {
     }))
   }))
 };
+
+test('wing suggestion shows the solver’s drag increase from aspect ratio 8 to 4', () => {
+  const current = calculate(DEFAULTS);
+  const trial = calculate({ ...DEFAULTS, aspect: 4 });
+  const options = wingDragExperiments(current);
+  const selected = selectedWingDragExperiment(options, 'A');
+  assert.deepEqual(selected.inducedDrag, [current.inducedDrag, trial.inducedDrag]);
+  assert.deepEqual(selected.totalDrag, [current.drag, trial.drag]);
+  assert.match(wingDragExperimentText(selected), /8:1 to 4:1.*\nModel estimate: induced drag rises from 145\.27 N to 192\.90 N\. Total drag rises from 268\.75 N to 316\.38 N\./);
+  assert.equal(selectedWingDragExperiment(options, 'A. Induced drag decreases.'), undefined);
+});
+
+test('wing suggestion uses transferred airfoil data and skips unsupported trials', () => {
+  const input = { ...DEFAULTS, airfoilId: 'clarky', speed: 20 };
+  const current = calculate(input, testPolars);
+  const aspectTrial = calculate({ ...input, aspect: 4 }, testPolars);
+  assert.equal(current.valid, true);
+  assert.equal(aspectTrial.valid, false);
+  const options = wingDragExperiments(current, testPolars);
+  assert.deepEqual(options.map(option => option.id), ['B', 'C']);
+  assert.equal(selectedWingDragExperiment(options, 'A'), undefined);
+  const slower = calculate({ ...input, speed: 10 }, testPolars);
+  assert.deepEqual(selectedWingDragExperiment(options, 'B').inducedDrag, [current.inducedDrag, slower.inducedDrag]);
+  assert.deepEqual(wingDragExperiments(calculate({ ...DEFAULTS, alpha: 12 })), []);
+});
 test('transferred foil uses its polar and downwash to recalculate wing lift and drag', () => {
   const input = { ...DEFAULTS, airfoilId: 'clarky', speed: 18 };
   const wing = calculate(input, testPolars);
